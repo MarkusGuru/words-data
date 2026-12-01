@@ -1,5 +1,305 @@
 [
  {
+  "id": "τυρί",
+  "front": "το τυρί",
+  "lemma": "τυρί",
+  "back": "cheese",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "cheese",
+  "examples": [
+   "Η φέτα είναι το πιο γνωστό ελληνικό τυρί."
+  ],
+  "examples_en": [
+   "Feta is the best-known Greek cheese."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.55,
+  "share": 98.0,
+  "hint": "made from milk",
+  "hint_context": "goat cheese",
+  "example_marks": [
+   {
+    "text": "τυρί",
+    "nth": 1
+   }
+  ],
+  "order": 248
+ },
+ {
+  "id": "Πάσχα",
+  "front": "το Πάσχα",
+  "lemma": "Πάσχα",
+  "back": "Easter",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "Easter – the biggest Greek holiday ('Καλό Πάσχα!')",
+  "examples": [
+   "Το Πάσχα τρώμε αρνί και κόκκινα αυγά."
+  ],
+  "examples_en": [
+   "At Easter we eat lamb and red eggs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.51,
+  "share": 98.0,
+  "hint": "spring feast",
+  "hint_context": "Happy Easter",
+  "example_marks": [
+   {
+    "text": "Πάσχα",
+    "nth": 1
+   }
+  ],
+  "order": 252
+ },
+ {
+  "id": "φρούτο",
+  "front": "το φρούτο",
+  "lemma": "φρούτο",
+  "back": "fruit",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a fruit; 'φρούτα' = fruit (plural)",
+  "examples": [
+   "Στο τέλος μας έφεραν φρούτα κερασμένα."
+  ],
+  "examples_en": [
+   "At the end they brought us fruit on the house."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.51,
+  "share": 98.0,
+  "hint": "apples, grapes…",
+  "hint_context": "fresh fruit",
+  "example_marks": [
+   {
+    "text": "φρούτα",
+    "nth": 1
+   }
+  ],
+  "order": 253
+ },
+ {
+  "id": "λάδι",
+  "front": "το λάδι",
+  "lemma": "λάδι",
+  "back": "olive oil",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "oil"
+  ],
+  "definition": "oil; in Greece usually olive oil",
+  "examples": [
+   "Η σαλάτα θέλει λίγο λάδι."
+  ],
+  "examples_en": [
+   "The salad needs a little olive oil."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.5,
+  "share": 98.0,
+  "hint": "for cooking",
+  "hint_context": "olive oil",
+  "example_marks": [
+   {
+    "text": "λάδι",
+    "nth": 1
+   }
+  ],
+  "order": 254
+ },
+ {
+  "id": "γιορτή",
+  "front": "η γιορτή",
+  "lemma": "γιορτή",
+  "back": "name day",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "feast day"
+  ],
+  "definition": "a name day (often bigger than a birthday)",
+  "examples": [
+   "Σήμερα έχει τη γιορτή του ο Γιώργος."
+  ],
+  "examples_en": [
+   "Today is Giorgos's name day."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.75,
+  "lemma_id": "γιορτή",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Σήμερα έχει τη γιορτή του ο Γιώργος.",
+  "share": 55.0,
+  "hint": "saint's day",
+  "hint_context": "Happy name day",
+  "example_marks": [
+   {
+    "text": "γιορτή",
+    "nth": 1
+   }
+  ],
+  "order": 256
+ },
+ {
+  "id": "ταξί",
+  "front": "το ταξί",
+  "lemma": "ταξί",
+  "back": "taxi",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cab"
+  ],
+  "definition": "a taxi",
+  "examples": [
+   "Μπορείτε να μου καλέσετε ένα ταξί;"
+  ],
+  "examples_en": [
+   "Could you call me a taxi?"
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.46,
+  "share": 98.0,
+  "hint": "car with driver",
+  "hint_context": "call a taxi",
+  "example_marks": [
+   {
+    "text": "ταξί",
+    "nth": 1
+   }
+  ],
+  "order": 263
+ },
+ {
+  "id": "κρύος",
+  "front": "κρύος",
+  "lemma": "κρύος",
+  "back": "cold",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "cold; 'κάνει κρύο' = it's cold (weather)",
+  "examples": [
+   "Θέλω ένα κρύο νερό, παρακαλώ."
+  ],
+  "examples_en": [
+   "I'd like a cold water, please."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.44,
+  "share": 98.0,
+  "hint": "low temperature",
+  "hint_context": "a cold drink",
+  "example_marks": [
+   {
+    "text": "κρύο",
+    "nth": 1
+   }
+  ],
+  "order": 268
+ },
+ {
+  "id": "ήλιος",
+  "front": "ο ήλιος",
+  "lemma": "ήλιος",
+  "back": "sun",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the sun",
+  "examples": [
+   "Ο ήλιος καίει πολύ σήμερα."
+  ],
+  "examples_en": [
+   "The sun is really strong today."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.41,
+  "share": 98.0,
+  "hint": "in the sky",
+  "hint_context": "in the sun",
+  "example_marks": [
+   {
+    "text": "ήλιος",
+    "nth": 1
+   }
+  ],
+  "order": 270
+ },
+ {
+  "id": "νόστιμος",
+  "front": "νόστιμος",
+  "lemma": "νόστιμος",
+  "back": "delicious",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "tasty"
+  ],
+  "definition": "tasty, delicious",
+  "examples": [
+   "Όλα ήταν πολύ νόστιμα!"
+  ],
+  "examples_en": [
+   "Everything was very tasty!"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.37,
+  "share": 98.0,
+  "hint": "good taste",
+  "hint_context": "a tasty meal",
+  "example_marks": [
+   {
+    "text": "νόστιμα",
+    "nth": 1
+   }
+  ],
+  "order": 272
+ },
+ {
   "id": "γεια",
   "front": "γεια",
   "lemma": "γεια",
@@ -34,7 +334,117 @@
     "text": "Γεια",
     "nth": 1
    }
-  ]
+  ],
+  "order": 274
+ },
+ {
+  "id": "φαρμακείο",
+  "front": "το φαρμακείο",
+  "lemma": "φαρμακείο",
+  "back": "pharmacy",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "drugstore"
+  ],
+  "definition": "a pharmacy",
+  "examples": [
+   "Υπάρχει φαρμακείο εδώ κοντά;"
+  ],
+  "examples_en": [
+   "Is there a pharmacy near here?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.26,
+  "share": 98.0,
+  "hint": "medicine",
+  "hint_context": "the pharmacy",
+  "example_marks": [
+   {
+    "text": "φαρμακείο",
+    "nth": 1
+   }
+  ],
+  "order": 280
+ },
+ {
+  "id": "τιμή#2",
+  "front": "η τιμή",
+  "lemma": "τιμή",
+  "back": "honor",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "honor",
+  "examples": [
+   "Είναι μεγάλη τιμή για μένα."
+  ],
+  "examples_en": [
+   "It's a great honor for me."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.2,
+  "lemma_id": "τιμή",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Είναι μεγάλη τιμή για μένα.",
+  "share": 20.0,
+  "hint": "respect",
+  "hint_context": "an honor",
+  "example_marks": [
+   {
+    "text": "τιμή",
+    "nth": 1
+   }
+  ],
+  "order": 288
+ },
+ {
+  "id": "γιορτή#2",
+  "front": "η γιορτή",
+  "lemma": "γιορτή",
+  "back": "celebration",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "holiday",
+   "party"
+  ],
+  "definition": "a festival, celebration",
+  "examples": [
+   "Στο χωριό έχει μεγάλη γιορτή τον Αύγουστο."
+  ],
+  "examples_en": [
+   "The village has a big festival in August."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.75,
+  "lemma_id": "γιορτή",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Στο χωριό έχει μεγάλη γιορτή τον Αύγουστο.",
+  "share": 43.0,
+  "hint": "festival",
+  "hint_context": "a village festival",
+  "example_marks": [
+   {
+    "text": "γιορτή",
+    "nth": 1
+   }
+  ],
+  "order": 295
  },
  {
   "id": "παρακαλώ#2",
@@ -69,7 +479,8 @@
     "text": "Παρακαλώ",
     "nth": 1
    }
-  ]
+  ],
+  "order": 301
  },
  {
   "id": "παρακαλώ#3",
@@ -107,6 +518,7 @@
     "text": "Παρακαλώ",
     "nth": 1
    }
-  ]
+  ],
+  "order": 317
  }
 ]

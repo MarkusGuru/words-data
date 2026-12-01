@@ -1,5 +1,200 @@
 [
  {
+  "id": "σαλάτα",
+  "front": "η σαλάτα",
+  "lemma": "σαλάτα",
+  "back": "salad",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a salad; 'χωριάτικη' = Greek salad",
+  "examples": [
+   "Μια χωριάτικη σαλάτα για όλους."
+  ],
+  "examples_en": [
+   "One Greek salad for everyone."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.24,
+  "share": 98.0,
+  "hint": "vegetables",
+  "hint_context": "a Greek salad",
+  "example_marks": [
+   {
+    "text": "σαλάτα",
+    "nth": 1
+   }
+  ],
+  "order": 281
+ },
+ {
+  "id": "κουρασμένος",
+  "front": "κουρασμένος",
+  "lemma": "κουρασμένος",
+  "back": "tired",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "tired",
+  "examples": [
+   "Είμαι πολύ κουρασμένη από το ταξίδι."
+  ],
+  "examples_en": [
+   "I'm very tired from the trip."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "need rest",
+  "hint_context": "too tired",
+  "example_marks": [
+   {
+    "text": "κουρασμένη",
+    "nth": 1
+   }
+  ],
+  "order": 292
+ },
+ {
+  "id": "κολυμπάω",
+  "front": "κολυμπάω",
+  "lemma": "κολυμπάω",
+  "back": "swim",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to swim",
+  "examples": [
+   "Κάθε πρωί κολυμπάω πριν από το πρωινό."
+  ],
+  "examples_en": [
+   "Every morning I swim before breakfast."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.99,
+  "share": 98.0,
+  "hint": "in the sea",
+  "hint_context": "go swimming",
+  "example_marks": [
+   {
+    "text": "κολυμπάω",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "κολυμπήσω",
+  "order": 296
+ },
+ {
+  "id": "ταβέρνα",
+  "front": "η ταβέρνα",
+  "lemma": "ταβέρνα",
+  "back": "taverna",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "tavern"
+  ],
+  "definition": "a traditional Greek restaurant",
+  "examples": [
+   "Ξέρεις μια καλή ταβέρνα εδώ κοντά;"
+  ],
+  "examples_en": [
+   "Do you know a good taverna near here?"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "Greek restaurant",
+  "hint_context": "eat at a taverna",
+  "example_marks": [
+   {
+    "text": "ταβέρνα",
+    "nth": 1
+   }
+  ],
+  "order": 300
+ },
+ {
+  "id": "ευθεία",
+  "front": "ευθεία",
+  "lemma": "ευθεία",
+  "back": "straight ahead",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "straight on",
+  "examples": [
+   "Πηγαίνετε ευθεία και μετά δεξιά."
+  ],
+  "examples_en": [
+   "Go straight ahead and then right."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "direction",
+  "hint_context": "straight on",
+  "example_marks": [
+   {
+    "text": "ευθεία",
+    "nth": 1
+   }
+  ],
+  "order": 304
+ },
+ {
+  "id": "πάντα",
+  "front": "πάντα",
+  "lemma": "πάντα",
+  "back": "always",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "at all times",
+  "examples": [
+   "Το καλοκαίρι πάντα πάμε στην Κρήτη."
+  ],
+  "examples_en": [
+   "In the summer we always go to Crete."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "every time",
+  "hint_context": "as always",
+  "example_marks": [
+   {
+    "text": "πάντα",
+    "nth": 1
+   }
+  ],
+  "order": 308
+ },
+ {
   "id": "γεια#2",
   "front": "γεια",
   "lemma": "γεια",
@@ -34,37 +229,7 @@
     "text": "Γεια",
     "nth": 1
    }
-  ]
- },
- {
-  "id": "πάντα",
-  "front": "πάντα",
-  "lemma": "πάντα",
-  "back": "always",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "at all times",
-  "examples": [
-   "Το καλοκαίρι πάντα πάμε στην Κρήτη."
   ],
-  "examples_en": [
-   "In the summer we always go to Crete."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 3.93,
-  "share": 98.0,
-  "hint": "every time",
-  "hint_context": "as always",
-  "example_marks": [
-   {
-    "text": "πάντα",
-    "nth": 1
-   }
-  ]
+  "order": 312
  }
 ]

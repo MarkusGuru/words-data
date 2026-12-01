@@ -1,70 +1,37 @@
 [
  {
-  "id": "wzdychać",
-  "front": "wzdychać",
-  "lemma": "wzdychać",
-  "back": "sigh",
-  "band": 7,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to sigh",
-  "examples": [
-   "Mama wzdycha i zaczyna sprzątać."
-  ],
-  "examples_en": [
-   "Mom sighs and starts cleaning."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.22,
-  "share": 98.0,
-  "hint": "breath of tiredness",
-  "hint_context": "sigh deeply",
-  "example_marks": [
-   {
-    "text": "wzdycha",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "westchnąć"
- },
- {
-  "id": "opłatek",
-  "front": "opłatek",
-  "lemma": "opłatek",
-  "back": "Christmas wafer",
+  "id": "kelnerka",
+  "front": "kelnerka",
+  "lemma": "kelnerka",
+  "back": "waitress",
   "band": 7,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "wafer"
+   "server"
   ],
-  "definition": "a thin wafer shared on Christmas Eve with wishes",
+  "definition": "a woman who serves in a restaurant or café",
   "examples": [
-   "Dzielimy się opłatkiem przed kolacją."
+   "Kelnerka przyniosła nam kartę."
   ],
   "examples_en": [
-   "We share the wafer before supper."
+   "The waitress brought us the menu."
   ],
   "claude": true,
-  "topic": "christmas",
+  "topic": "",
   "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.2,
+  "gender": "f",
+  "zipf": 3.01,
   "share": 98.0,
-  "hint": "shared on Wigilia",
-  "hint_context": "share the wafer",
+  "hint": "female server",
+  "hint_context": "ask the waitress",
   "example_marks": [
    {
-    "text": "opłatkiem",
+    "text": "Kelnerka",
     "nth": 1
    }
   ],
-  "animacy": "inan"
+  "order": 5
  },
  {
   "id": "lekarka",
@@ -97,39 +64,8 @@
     "text": "lekarka",
     "nth": 1
    }
-  ]
- },
- {
-  "id": "obrus",
-  "front": "obrus",
-  "lemma": "obrus",
-  "back": "tablecloth",
-  "band": 7,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a tablecloth",
-  "examples": [
-   "Na stole leży biały obrus."
   ],
-  "examples_en": [
-   "There's a white tablecloth on the table."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.14,
-  "share": 98.0,
-  "hint": "on the table",
-  "hint_context": "a white tablecloth",
-  "example_marks": [
-   {
-    "text": "obrus",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan"
+  "order": 227
  },
  {
   "id": "lukier",
@@ -163,7 +99,272 @@
     "nth": 1
    }
   ],
-  "animacy": "inan"
+  "animacy": "inan",
+  "order": 335
+ },
+ {
+  "id": "opłatek",
+  "front": "opłatek",
+  "lemma": "opłatek",
+  "back": "Christmas wafer",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wafer"
+  ],
+  "definition": "a thin wafer shared on Christmas Eve with wishes",
+  "examples": [
+   "Dzielimy się opłatkiem przed kolacją."
+  ],
+  "examples_en": [
+   "We share the wafer before supper."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.2,
+  "share": 98.0,
+  "hint": "shared on Wigilia",
+  "hint_context": "share the wafer",
+  "example_marks": [
+   {
+    "text": "opłatkiem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 348
+ },
+ {
+  "id": "obrus",
+  "front": "obrus",
+  "lemma": "obrus",
+  "back": "tablecloth",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a tablecloth",
+  "examples": [
+   "Na stole leży biały obrus."
+  ],
+  "examples_en": [
+   "There's a white tablecloth on the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.14,
+  "share": 98.0,
+  "hint": "on the table",
+  "hint_context": "a white tablecloth",
+  "example_marks": [
+   {
+    "text": "obrus",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 355
+ },
+ {
+  "id": "zaspa",
+  "front": "zaspa",
+  "lemma": "zaspa",
+  "back": "snowdrift",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a snowdrift",
+  "examples": [
+   "Samochód utknął w zaspie."
+  ],
+  "examples_en": [
+   "The car got stuck in a snowdrift."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.03,
+  "share": 98.0,
+  "hint": "pile of snow",
+  "hint_context": "stuck in a snowdrift",
+  "example_marks": [
+   {
+    "text": "zaspie",
+    "nth": 1
+   }
+  ],
+  "order": 361
+ },
+ {
+  "id": "chrapać",
+  "front": "chrapać",
+  "lemma": "chrapać",
+  "back": "snore",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to snore",
+  "examples": [
+   "Mój mąż głośno chrapie."
+  ],
+  "examples_en": [
+   "My husband snores loudly."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.01,
+  "share": 98.0,
+  "hint": "in sleep",
+  "hint_context": "snore loudly",
+  "example_marks": [
+   {
+    "text": "chrapie",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 368
+ },
+ {
+  "id": "narzeczona",
+  "front": "narzeczona",
+  "lemma": "narzeczona",
+  "back": "fiancée",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "fiancée",
+  "examples": [
+   "Przedstawiam ci moją narzeczoną."
+  ],
+  "examples_en": [
+   "Let me introduce my fiancée."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.28,
+  "share": 98.0,
+  "hint": "engaged woman",
+  "hint_context": "his fiancée",
+  "example_marks": [
+   {
+    "text": "narzeczoną",
+    "nth": 1
+   }
+  ],
+  "order": 803
+ },
+ {
+  "id": "toast",
+  "front": "toast",
+  "lemma": "toast",
+  "back": "toast",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a toast (drinking to someone); 'wznieść toast' = propose a toast",
+  "examples": [
+   "Wznoszę toast za zdrowie pary młodej!"
+  ],
+  "examples_en": [
+   "I propose a toast to the health of the bride and groom!"
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.25,
+  "share": 98.0,
+  "hint": "raise a glass",
+  "hint_context": "propose a toast",
+  "example_marks": [
+   {
+    "text": "toast",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 805
+ },
+ {
+  "id": "wzdychać",
+  "front": "wzdychać",
+  "lemma": "wzdychać",
+  "back": "sigh",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to sigh",
+  "examples": [
+   "Mama wzdycha i zaczyna sprzątać."
+  ],
+  "examples_en": [
+   "Mom sighs and starts cleaning."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.22,
+  "share": 98.0,
+  "hint": "breath of tiredness",
+  "hint_context": "sigh deeply",
+  "example_marks": [
+   {
+    "text": "wzdycha",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "westchnąć",
+  "order": 808
+ },
+ {
+  "id": "kuzynka",
+  "front": "kuzynka",
+  "lemma": "kuzynka",
+  "back": "cousin",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a (female) cousin",
+  "examples": [
+   "Moja kuzynka wychodzi za mąż."
+  ],
+  "examples_en": [
+   "My cousin is getting married."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.17,
+  "share": 98.0,
+  "hint": "female",
+  "hint_context": "my cousin Ola",
+  "example_marks": [
+   {
+    "text": "kuzynka",
+    "nth": 1
+   }
+  ],
+  "order": 809
  },
  {
   "id": "lepić",
@@ -199,7 +400,8 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "ulepić"
+  "aspect_pair": "ulepić",
+  "order": 811
  },
  {
   "id": "kichać",
@@ -232,7 +434,41 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "kichnąć"
+  "aspect_pair": "kichnąć",
+  "order": 812
+ },
+ {
+  "id": "welon",
+  "front": "welon",
+  "lemma": "welon",
+  "back": "veil",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a bride's veil",
+  "examples": [
+   "Na oczepinach panna młoda rzuca welon."
+  ],
+  "examples_en": [
+   "At the oczepiny the bride throws her veil."
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.07,
+  "share": 98.0,
+  "hint": "bride's head",
+  "hint_context": "throw the veil",
+  "example_marks": [
+   {
+    "text": "welon",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 813
  },
  {
   "id": "suchar",
@@ -271,102 +507,7 @@
     "nth": 1
    }
   ],
-  "animacy": "anim"
- },
- {
-  "id": "zaspa",
-  "front": "zaspa",
-  "lemma": "zaspa",
-  "back": "snowdrift",
-  "band": 7,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a snowdrift",
-  "examples": [
-   "Samochód utknął w zaspie."
-  ],
-  "examples_en": [
-   "The car got stuck in a snowdrift."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.03,
-  "share": 98.0,
-  "hint": "pile of snow",
-  "hint_context": "stuck in a snowdrift",
-  "example_marks": [
-   {
-    "text": "zaspie",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "chrapać",
-  "front": "chrapać",
-  "lemma": "chrapać",
-  "back": "snore",
-  "band": 7,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to snore",
-  "examples": [
-   "Mój mąż głośno chrapie."
-  ],
-  "examples_en": [
-   "My husband snores loudly."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.01,
-  "share": 98.0,
-  "hint": "in sleep",
-  "hint_context": "snore loudly",
-  "example_marks": [
-   {
-    "text": "chrapie",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf"
- },
- {
-  "id": "kelnerka",
-  "front": "kelnerka",
-  "lemma": "kelnerka",
-  "back": "waitress",
-  "band": 7,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "server"
-  ],
-  "definition": "a woman who serves in a restaurant or café",
-  "examples": [
-   "Kelnerka przyniosła nam kartę."
-  ],
-  "examples_en": [
-   "The waitress brought us the menu."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.01,
-  "share": 98.0,
-  "hint": "female server",
-  "hint_context": "ask the waitress",
-  "example_marks": [
-   {
-    "text": "Kelnerka",
-    "nth": 1
-   }
-  ]
+  "animacy": "anim",
+  "order": 814
  }
 ]

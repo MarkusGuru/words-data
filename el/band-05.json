@@ -1,5 +1,37 @@
 [
  {
+  "id": "ελιά",
+  "front": "η ελιά",
+  "lemma": "ελιά",
+  "back": "olive",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an olive; also an olive tree",
+  "examples": [
+   "Στο τραπέζι υπάρχουν πάντα ελιές και ψωμί."
+  ],
+  "examples_en": [
+   "There are always olives and bread on the table."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.85,
+  "share": 98.0,
+  "hint": "small green or black fruit",
+  "hint_context": "black olives",
+  "example_marks": [
+   {
+    "text": "ελιές",
+    "nth": 1
+   }
+  ],
+  "order": 305
+ },
+ {
   "id": "καλά",
   "front": "καλά",
   "lemma": "καλά",
@@ -32,7 +64,40 @@
     "text": "καλά",
     "nth": 1
    }
-  ]
+  ],
+  "order": 311
+ },
+ {
+  "id": "κρέας",
+  "front": "το κρέας",
+  "lemma": "κρέας",
+  "back": "meat",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "meat",
+  "examples": [
+   "Δεν τρώω κρέας, μόνο ψάρι."
+  ],
+  "examples_en": [
+   "I don't eat meat, only fish."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.66,
+  "share": 98.0,
+  "hint": "food",
+  "hint_context": "grilled meat",
+  "example_marks": [
+   {
+    "text": "κρέας",
+    "nth": 1
+   }
+  ],
+  "order": 313
  },
  {
   "id": "καλά#2",
@@ -69,6 +134,7 @@
     "text": "Καλά",
     "nth": 1
    }
-  ]
+  ],
+  "order": 322
  }
 ]

@@ -1,99 +1,70 @@
 [
  {
-  "id": "szalik",
-  "front": "szalik",
-  "lemma": "szalik",
-  "back": "scarf",
+  "id": "filiżanka",
+  "front": "filiżanka",
+  "lemma": "filiżanka",
+  "back": "cup",
   "band": 6,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "a scarf worn round the neck",
+  "alts": [
+   "teacup"
+  ],
+  "definition": "a small cup with a saucer",
   "examples": [
-   "Babcia zrobiła mi ciepły szalik."
+   "Poproszę filiżankę gorącej czekolady."
   ],
   "examples_en": [
-   "Grandma knitted me a warm scarf."
+   "A cup of hot chocolate, please."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.53,
+  "share": 98.0,
+  "hint": "small, with saucer",
+  "hint_context": "a cup of coffee",
+  "example_marks": [
+   {
+    "text": "filiżankę",
+    "nth": 1
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "gofr",
+  "front": "gofr",
+  "lemma": "gofr",
+  "back": "waffle",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a waffle (sold at the seaside with cream and fruit)",
+  "examples": [
+   "Nad morzem zawsze jemy gofry."
+  ],
+  "examples_en": [
+   "At the seaside we always eat waffles."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
   "gender": "m",
-  "zipf": 3.58,
+  "zipf": 3.3,
   "share": 98.0,
-  "hint": "around the neck",
-  "hint_context": "a warm scarf",
+  "hint": "seaside snack",
+  "hint_context": "waffles with cream",
   "example_marks": [
    {
-    "text": "szalik",
+    "text": "gofry",
     "nth": 1
    }
   ],
-  "animacy": "inan"
- },
- {
-  "id": "przymierzać",
-  "front": "przymierzać",
-  "lemma": "przymierzać",
-  "back": "try on",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to try on clothes",
-  "examples": [
-   "Przymierzam już trzecią sukienkę."
-  ],
-  "examples_en": [
-   "I'm already trying on my third dress."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.56,
-  "share": 98.0,
-  "hint": "clothes",
-  "hint_context": "try on a dress",
-  "example_marks": [
-   {
-    "text": "Przymierzam",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "przymierzyć"
- },
- {
-  "id": "trzysta",
-  "front": "trzysta",
-  "lemma": "trzysta",
-  "back": "three hundred",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the number 300",
-  "examples": [
-   "Bilet kosztował trzysta złotych."
-  ],
-  "examples_en": [
-   "The ticket cost three hundred zloty."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Numeral",
-  "gender": "",
-  "zipf": 3.56,
-  "share": 98.0,
-  "hint": "number 300",
-  "hint_context": "three hundred zloty",
-  "example_marks": [
-   {
-    "text": "trzysta",
-    "nth": 1
-   }
-  ]
+  "animacy": "anim",
+  "order": 121
  },
  {
   "id": "bigos",
@@ -127,7 +98,78 @@
     "nth": 1
    }
   ],
-  "animacy": "inan"
+  "animacy": "inan",
+  "order": 142
+ },
+ {
+  "id": "żurek",
+  "front": "żurek",
+  "lemma": "żurek",
+  "back": "żurek",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "sour rye soup"
+  ],
+  "definition": "a sour rye soup, often with sausage and egg",
+  "examples": [
+   "Na Wielkanoc zawsze jemy żurek."
+  ],
+  "examples_en": [
+   "At Easter we always have żurek."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.32,
+  "share": 98.0,
+  "hint": "Polish soup",
+  "hint_context": "a bowl of żurek",
+  "example_marks": [
+   {
+    "text": "żurek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 150
+ },
+ {
+  "id": "grzecznie",
+  "front": "grzecznie",
+  "lemma": "grzecznie",
+  "back": "nicely",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "politely",
+   "well-behaved"
+  ],
+  "definition": "politely; (of children) well",
+  "examples": [
+   "Dzieci siedziały grzecznie przy stole."
+  ],
+  "examples_en": [
+   "The kids sat nicely at the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 3.54,
+  "share": 98.0,
+  "hint": "polite, well-behaved",
+  "hint_context": "ask politely",
+  "example_marks": [
+   {
+    "text": "grzecznie",
+    "nth": 1
+   }
+  ],
+  "order": 160
  },
  {
   "id": "zaopiekować się",
@@ -166,74 +208,311 @@
    }
   ],
   "aspect": "pf",
-  "aspect_pair": "opiekować się"
+  "aspect_pair": "opiekować się",
+  "order": 168
  },
  {
-  "id": "grzecznie",
-  "front": "grzecznie",
-  "lemma": "grzecznie",
-  "back": "nicely",
+  "id": "dmuchać",
+  "front": "dmuchać",
+  "lemma": "dmuchać",
+  "back": "blow",
   "band": 6,
   "kind": "word",
   "register": "neutral",
-  "alts": [
-   "politely",
-   "well-behaved"
-  ],
-  "definition": "politely; (of children) well",
+  "alts": [],
+  "definition": "to blow air",
   "examples": [
-   "Dzieci siedziały grzecznie przy stole."
+   "Dmuchaj na zupę, jest gorąca."
   ],
   "examples_en": [
-   "The kids sat nicely at the table."
+   "Blow on the soup, it's hot."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adverb",
+  "pos": "Verb",
   "gender": "",
-  "zipf": 3.54,
+  "zipf": 3.4,
   "share": 98.0,
-  "hint": "polite, well-behaved",
-  "hint_context": "ask politely",
+  "hint": "air from the mouth",
+  "hint_context": "blow out candles",
   "example_marks": [
    {
-    "text": "grzecznie",
+    "text": "Dmuchaj",
     "nth": 1
    }
-  ]
+  ],
+  "aspect": "impf",
+  "aspect_pair": "dmuchnąć",
+  "order": 179
  },
  {
-  "id": "filiżanka",
-  "front": "filiżanka",
-  "lemma": "filiżanka",
-  "back": "cup",
+  "id": "kasjerka",
+  "front": "kasjerka",
+  "lemma": "kasjerka",
+  "back": "cashier",
   "band": 6,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "teacup"
+   "ticket clerk"
   ],
-  "definition": "a small cup with a saucer",
+  "definition": "a woman who works at a checkout or ticket office",
   "examples": [
-   "Poproszę filiżankę gorącej czekolady."
+   "Kasjerka wydała mi za mało reszty."
   ],
   "examples_en": [
-   "A cup of hot chocolate, please."
+   "The cashier gave me too little change."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 3.53,
+  "zipf": 3.38,
   "share": 98.0,
-  "hint": "small, with saucer",
-  "hint_context": "a cup of coffee",
+  "hint": "at the checkout",
+  "hint_context": "ask the cashier",
   "example_marks": [
    {
-    "text": "filiżankę",
+    "text": "Kasjerka",
     "nth": 1
    }
-  ]
+  ],
+  "order": 190
+ },
+ {
+  "id": "przymierzać",
+  "front": "przymierzać",
+  "lemma": "przymierzać",
+  "back": "try on",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to try on clothes",
+  "examples": [
+   "Przymierzam już trzecią sukienkę."
+  ],
+  "examples_en": [
+   "I'm already trying on my third dress."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.56,
+  "share": 98.0,
+  "hint": "clothes",
+  "hint_context": "try on a dress",
+  "example_marks": [
+   {
+    "text": "Przymierzam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "przymierzyć",
+  "order": 220
+ },
+ {
+  "id": "szalik",
+  "front": "szalik",
+  "lemma": "szalik",
+  "back": "scarf",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a scarf worn round the neck",
+  "examples": [
+   "Babcia zrobiła mi ciepły szalik."
+  ],
+  "examples_en": [
+   "Grandma knitted me a warm scarf."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.58,
+  "share": 98.0,
+  "hint": "around the neck",
+  "hint_context": "a warm scarf",
+  "example_marks": [
+   {
+    "text": "szalik",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 223
+ },
+ {
+  "id": "bałwan",
+  "front": "bałwan",
+  "lemma": "bałwan",
+  "back": "snowman",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a snowman",
+  "examples": [
+   "Dzieci lepią bałwana w ogrodzie."
+  ],
+  "examples_en": [
+   "The kids are building a snowman in the yard."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.29,
+  "share": 98.0,
+  "hint": "made of snow",
+  "hint_context": "build a snowman",
+  "example_marks": [
+   {
+    "text": "bałwana",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 244
+ },
+ {
+  "id": "Mikołajki",
+  "front": "Mikołajki",
+  "lemma": "Mikołajki",
+  "back": "St. Nicholas Day",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "December 6th, when children get small presents",
+  "examples": [
+   "Na Mikołajki dzieci dostają słodycze."
+  ],
+  "examples_en": [
+   "On St. Nicholas Day children get sweets."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "",
+  "zipf": 3.34,
+  "share": 98.0,
+  "hint": "December 6",
+  "hint_context": "on St. Nicholas Day",
+  "example_marks": [
+   {
+    "text": "Mikołajki",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 288
+ },
+ {
+  "id": "mandarynka",
+  "front": "mandarynka",
+  "lemma": "mandarynka",
+  "back": "tangerine",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "mandarin"
+  ],
+  "definition": "a tangerine – a classic Christmas fruit",
+  "examples": [
+   "Cały dom pachnie mandarynkami."
+  ],
+  "examples_en": [
+   "The whole house smells of tangerines."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.32,
+  "share": 98.0,
+  "hint": "fruit",
+  "hint_context": "a tangerine",
+  "example_marks": [
+   {
+    "text": "mandarynkami",
+    "nth": 1
+   }
+  ],
+  "order": 299
+ },
+ {
+  "id": "piernik",
+  "front": "piernik",
+  "lemma": "piernik",
+  "back": "gingerbread",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "gingerbread cookie"
+  ],
+  "definition": "gingerbread (cake or cookie)",
+  "examples": [
+   "Toruń słynie z pierników."
+  ],
+  "examples_en": [
+   "Toruń is famous for its gingerbread."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.45,
+  "share": 98.0,
+  "hint": "spiced honey cake",
+  "hint_context": "gingerbread cookies",
+  "example_marks": [
+   {
+    "text": "pierników",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 308
+ },
+ {
+  "id": "cynamon",
+  "front": "cynamon",
+  "lemma": "cynamon",
+  "back": "cinnamon",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "cinnamon",
+  "examples": [
+   "Szarlotka z cynamonem pachnie świętami."
+  ],
+  "examples_en": [
+   "Apple pie with cinnamon smells like Christmas."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.41,
+  "share": 98.0,
+  "hint": "spice",
+  "hint_context": "a pinch of cinnamon",
+  "example_marks": [
+   {
+    "text": "cynamonem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 331
  },
  {
   "id": "barszcz",
@@ -267,7 +546,109 @@
     "nth": 1
    }
   ],
-  "animacy": "inan"
+  "animacy": "inan",
+  "order": 350
+ },
+ {
+  "id": "siano",
+  "front": "siano",
+  "lemma": "siano",
+  "back": "hay",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "dried grass; on Wigilia a little goes under the tablecloth",
+  "examples": [
+   "Pod obrusem kładziemy trochę siana."
+  ],
+  "examples_en": [
+   "We put a little hay under the tablecloth."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.38,
+  "share": 98.0,
+  "hint": "dried grass",
+  "hint_context": "a little hay",
+  "example_marks": [
+   {
+    "text": "siana",
+    "nth": 1
+   }
+  ],
+  "order": 358
+ },
+ {
+  "id": "zwrotka",
+  "front": "zwrotka",
+  "lemma": "zwrotka",
+  "back": "verse",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stanza"
+  ],
+  "definition": "a verse of a song",
+  "examples": [
+   "Znam tylko pierwszą zwrotkę."
+  ],
+  "examples_en": [
+   "I only know the first verse."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.43,
+  "share": 98.0,
+  "hint": "part of a song",
+  "hint_context": "the first verse",
+  "example_marks": [
+   {
+    "text": "zwrotkę",
+    "nth": 1
+   }
+  ],
+  "order": 378
+ },
+ {
+  "id": "rosół",
+  "front": "rosół",
+  "lemma": "rosół",
+  "back": "chicken soup",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "broth"
+  ],
+  "definition": "clear chicken broth with noodles – the classic first course",
+  "examples": [
+   "Najpierw jest rosół z makaronem."
+  ],
+  "examples_en": [
+   "First there's chicken soup with noodles."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.57,
+  "share": 98.0,
+  "hint": "clear soup",
+  "hint_context": "chicken soup with noodles",
+  "example_marks": [
+   {
+    "text": "rosół",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 795
  },
  {
   "id": "obcinać",
@@ -302,41 +683,43 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "obciąć"
+  "aspect_pair": "obciąć",
+  "order": 796
  },
  {
-  "id": "piernik",
-  "front": "piernik",
-  "lemma": "piernik",
-  "back": "gingerbread",
+  "id": "schabowy",
+  "front": "schabowy",
+  "lemma": "schabowy",
+  "back": "pork cutlet",
   "band": 6,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "gingerbread cookie"
+   "breaded pork chop"
   ],
-  "definition": "gingerbread (cake or cookie)",
+  "definition": "a breaded pork cutlet ('kotlet schabowy')",
   "examples": [
-   "Toruń słynie z pierników."
+   "Na obiad są schabowe z ziemniakami."
   ],
   "examples_en": [
-   "Toruń is famous for its gingerbread."
+   "For lunch there are pork cutlets with potatoes."
   ],
   "claude": true,
-  "topic": "christmas",
+  "topic": "food",
   "pos": "Noun",
   "gender": "m",
-  "zipf": 3.45,
+  "zipf": 3.43,
   "share": 98.0,
-  "hint": "spiced honey cake",
-  "hint_context": "gingerbread cookies",
+  "hint": "breaded, fried",
+  "hint_context": "a pork cutlet",
   "example_marks": [
    {
-    "text": "pierników",
+    "text": "schabowe",
     "nth": 1
    }
   ],
-  "animacy": "inan"
+  "animacy": "inan",
+  "order": 797
  },
  {
   "id": "wycierać",
@@ -371,335 +754,74 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "wytrzeć"
+  "aspect_pair": "wytrzeć",
+  "order": 798
  },
  {
-  "id": "zwrotka",
-  "front": "zwrotka",
-  "lemma": "zwrotka",
-  "back": "verse",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "stanza"
-  ],
-  "definition": "a verse of a song",
-  "examples": [
-   "Znam tylko pierwszą zwrotkę."
-  ],
-  "examples_en": [
-   "I only know the first verse."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.43,
-  "share": 98.0,
-  "hint": "part of a song",
-  "hint_context": "the first verse",
-  "example_marks": [
-   {
-    "text": "zwrotkę",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "cynamon",
-  "front": "cynamon",
-  "lemma": "cynamon",
-  "back": "cinnamon",
+  "id": "trzysta",
+  "front": "trzysta",
+  "lemma": "trzysta",
+  "back": "three hundred",
   "band": 6,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "cinnamon",
+  "definition": "the number 300",
   "examples": [
-   "Szarlotka z cynamonem pachnie świętami."
+   "Bilet kosztował trzysta złotych."
   ],
   "examples_en": [
-   "Apple pie with cinnamon smells like Christmas."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.41,
-  "share": 98.0,
-  "hint": "spice",
-  "hint_context": "a pinch of cinnamon",
-  "example_marks": [
-   {
-    "text": "cynamonem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan"
- },
- {
-  "id": "dmuchać",
-  "front": "dmuchać",
-  "lemma": "dmuchać",
-  "back": "blow",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to blow air",
-  "examples": [
-   "Dmuchaj na zupę, jest gorąca."
-  ],
-  "examples_en": [
-   "Blow on the soup, it's hot."
+   "The ticket cost three hundred zloty."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Verb",
+  "pos": "Numeral",
   "gender": "",
-  "zipf": 3.4,
+  "zipf": 3.56,
   "share": 98.0,
-  "hint": "air from the mouth",
-  "hint_context": "blow out candles",
+  "hint": "number 300",
+  "hint_context": "three hundred zloty",
   "example_marks": [
    {
-    "text": "Dmuchaj",
+    "text": "trzysta",
     "nth": 1
    }
   ],
-  "aspect": "impf",
-  "aspect_pair": "dmuchnąć"
+  "order": 799
  },
  {
-  "id": "smutno",
-  "front": "smutno",
-  "lemma": "smutno",
-  "back": "sad",
+  "id": "smacznego",
+  "front": "Smacznego!",
+  "lemma": "smacznego",
+  "back": "Enjoy your meal!",
   "band": 6,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "sadly"
+   "Bon appétit!"
   ],
-  "definition": "'smutno mi' = I feel sad",
+  "definition": "said before or at the start of a meal",
   "examples": [
-   "Smutno mi, że już wyjeżdżasz."
+   "Smacznego! – Dziękuję, nawzajem!"
   ],
   "examples_en": [
-   "I'm sad that you're leaving already."
+   "Enjoy your meal! – Thanks, you too!"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adverb",
+  "pos": "Expression",
   "gender": "",
-  "zipf": 3.4,
+  "zipf": 3.54,
   "share": 98.0,
-  "hint": "feel sad (adverb)",
-  "hint_context": "I feel sad",
+  "hint": "before eating",
+  "hint_context": "enjoy your meal",
   "example_marks": [
    {
-    "text": "Smutno",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "wspaniale",
-  "front": "wspaniale",
-  "lemma": "wspaniale",
-  "back": "wonderful",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "great",
-   "wonderfully"
-  ],
-  "definition": "very well, splendidly",
-  "examples": [
-   "Wspaniale dziś wyglądasz!"
-  ],
-  "examples_en": [
-   "You look wonderful today!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 3.39,
-  "share": 98.0,
-  "hint": "splendid",
-  "hint_context": "that's wonderful",
-  "example_marks": [
-   {
-    "text": "Wspaniale",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "kasjerka",
-  "front": "kasjerka",
-  "lemma": "kasjerka",
-  "back": "cashier",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "ticket clerk"
-  ],
-  "definition": "a woman who works at a checkout or ticket office",
-  "examples": [
-   "Kasjerka wydała mi za mało reszty."
-  ],
-  "examples_en": [
-   "The cashier gave me too little change."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.38,
-  "share": 98.0,
-  "hint": "at the checkout",
-  "hint_context": "ask the cashier",
-  "example_marks": [
-   {
-    "text": "Kasjerka",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "siano",
-  "front": "siano",
-  "lemma": "siano",
-  "back": "hay",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "dried grass; on Wigilia a little goes under the tablecloth",
-  "examples": [
-   "Pod obrusem kładziemy trochę siana."
-  ],
-  "examples_en": [
-   "We put a little hay under the tablecloth."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 3.38,
-  "share": 98.0,
-  "hint": "dried grass",
-  "hint_context": "a little hay",
-  "example_marks": [
-   {
-    "text": "siana",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "Mikołajki",
-  "front": "Mikołajki",
-  "lemma": "Mikołajki",
-  "back": "St. Nicholas Day",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "December 6th, when children get small presents",
-  "examples": [
-   "Na Mikołajki dzieci dostają słodycze."
-  ],
-  "examples_en": [
-   "On St. Nicholas Day children get sweets."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.34,
-  "share": 98.0,
-  "hint": "December 6",
-  "hint_context": "on St. Nicholas Day",
-  "example_marks": [
-   {
-    "text": "Mikołajki",
+    "text": "Smacznego",
     "nth": 1
    }
   ],
-  "number": "pl"
- },
- {
-  "id": "mandarynka",
-  "front": "mandarynka",
-  "lemma": "mandarynka",
-  "back": "tangerine",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "mandarin"
-  ],
-  "definition": "a tangerine – a classic Christmas fruit",
-  "examples": [
-   "Cały dom pachnie mandarynkami."
-  ],
-  "examples_en": [
-   "The whole house smells of tangerines."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.32,
-  "share": 98.0,
-  "hint": "fruit",
-  "hint_context": "a tangerine",
-  "example_marks": [
-   {
-    "text": "mandarynkami",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "żurek",
-  "front": "żurek",
-  "lemma": "żurek",
-  "back": "żurek",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "sour rye soup"
-  ],
-  "definition": "a sour rye soup, often with sausage and egg",
-  "examples": [
-   "Na Wielkanoc zawsze jemy żurek."
-  ],
-  "examples_en": [
-   "At Easter we always have żurek."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.32,
-  "share": 98.0,
-  "hint": "Polish soup",
-  "hint_context": "a bowl of żurek",
-  "example_marks": [
-   {
-    "text": "żurek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan"
+  "order": 801
  },
  {
   "id": "klaskać",
@@ -734,70 +856,76 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "klasnąć"
+  "aspect_pair": "klasnąć",
+  "order": 802
  },
  {
-  "id": "gofr",
-  "front": "gofr",
-  "lemma": "gofr",
-  "back": "waffle",
+  "id": "smutno",
+  "front": "smutno",
+  "lemma": "smutno",
+  "back": "sad",
   "band": 6,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "a waffle (sold at the seaside with cream and fruit)",
+  "alts": [
+   "sadly"
+  ],
+  "definition": "'smutno mi' = I feel sad",
   "examples": [
-   "Nad morzem zawsze jemy gofry."
+   "Smutno mi, że już wyjeżdżasz."
   ],
   "examples_en": [
-   "At the seaside we always eat waffles."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.3,
-  "share": 98.0,
-  "hint": "seaside snack",
-  "hint_context": "waffles with cream",
-  "example_marks": [
-   {
-    "text": "gofry",
-    "nth": 1
-   }
-  ],
-  "animacy": "anim"
- },
- {
-  "id": "bałwan",
-  "front": "bałwan",
-  "lemma": "bałwan",
-  "back": "snowman",
-  "band": 6,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a snowman",
-  "examples": [
-   "Dzieci lepią bałwana w ogrodzie."
-  ],
-  "examples_en": [
-   "The kids are building a snowman in the yard."
+   "I'm sad that you're leaving already."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.29,
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 3.4,
   "share": 98.0,
-  "hint": "made of snow",
-  "hint_context": "build a snowman",
+  "hint": "feel sad (adverb)",
+  "hint_context": "I feel sad",
   "example_marks": [
    {
-    "text": "bałwana",
+    "text": "Smutno",
     "nth": 1
    }
   ],
-  "animacy": "anim"
+  "order": 804
+ },
+ {
+  "id": "wspaniale",
+  "front": "wspaniale",
+  "lemma": "wspaniale",
+  "back": "wonderful",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "great",
+   "wonderfully"
+  ],
+  "definition": "very well, splendidly",
+  "examples": [
+   "Wspaniale dziś wyglądasz!"
+  ],
+  "examples_en": [
+   "You look wonderful today!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 3.39,
+  "share": 98.0,
+  "hint": "splendid",
+  "hint_context": "that's wonderful",
+  "example_marks": [
+   {
+    "text": "Wspaniale",
+    "nth": 1
+   }
+  ],
+  "order": 806
  }
 ]

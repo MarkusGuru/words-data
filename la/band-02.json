@@ -1,5 +1,42 @@
 [
  {
+  "id": "discō",
+  "front": "discō, discere, didicī",
+  "lemma": "discō",
+  "back": "learn",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "study"
+  ],
+  "definition": "to learn (by study)",
+  "examples": [
+   "Nōn scholae, sed vītae discimus."
+  ],
+  "examples_en": [
+   "We learn not for school but for life."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.96,
+  "share": 98.0,
+  "hint": "by studying",
+  "hint_context": "learn Latin",
+  "example_marks": [
+   {
+    "text": "discimus",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it discepolo · en disciple · pl dyscyplina",
+  "source": "after Sen. Ep. 106.12",
+  "order": 152
+ },
+ {
   "id": "amō",
   "front": "amō, amāre, amāvī, amātum",
   "lemma": "amō",
@@ -32,7 +69,8 @@
    }
   ],
   "inflection": "1st conj.",
-  "cognates": "it amare · en amateur, amiable · pl amator"
+  "cognates": "it amare · en amateur, amiable · pl amator",
+  "order": 154
  },
  {
   "id": "vīvō",
@@ -71,44 +109,42 @@
    }
   ],
   "inflection": "3rd conj.",
-  "cognates": "it vivere · en vivid, survive · pl —"
+  "cognates": "it vivere · en vivid, survive · pl —",
+  "order": 156
  },
  {
-  "id": "lingua#2",
-  "front": "lingua, linguae",
-  "lemma": "lingua",
-  "back": "tongue",
+  "id": "dea",
+  "front": "dea, deae",
+  "lemma": "dea",
+  "back": "goddess",
   "band": 2,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "the tongue",
+  "definition": "a goddess",
   "examples": [
-   "Tenē linguam, puer!"
+   "Minerva dea sapientiae est."
   ],
   "examples_en": [
-   "Hold your tongue, boy!"
+   "Minerva is the goddess of wisdom."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 5.33,
-  "lemma_id": "lingua",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Tenē linguam, puer!",
-  "share": 40.0,
-  "hint": "in the mouth",
-  "hint_context": "hold your tongue",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "female god",
+  "hint_context": "the goddess Venus",
   "example_marks": [
    {
-    "text": "linguam",
+    "text": "dea",
     "nth": 1
    }
   ],
-  "inflection": "1st decl.",
-  "cognates": "it lingua · en language, linguistic · pl lingwistyka"
+  "inflection": "1st decl. (dat./abl. pl. deābus)",
+  "cognates": "it dea · en deity · pl —",
+  "order": 158
  },
  {
   "id": "cadō",
@@ -141,44 +177,8 @@
    }
   ],
   "inflection": "3rd conj.",
-  "cognates": "it cadere · en cadence, case · pl kazus"
- },
- {
-  "id": "altus#2",
-  "front": "altus, alta, altum",
-  "lemma": "altus",
-  "back": "deep",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "deep",
-  "examples": [
-   "Mare altum est."
-  ],
-  "examples_en": [
-   "The sea is deep."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.36,
-  "lemma_id": "altus",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Mare altum est.",
-  "share": 33.0,
-  "hint": "downward",
-  "hint_context": "deep water",
-  "example_marks": [
-   {
-    "text": "altum",
-    "nth": 1
-   }
-  ],
-  "inflection": "adjective",
-  "cognates": "it alto · en altitude · pl alt"
+  "cognates": "it cadere · en cadence, case · pl kazus",
+  "order": 160
  },
  {
   "id": "patria",
@@ -215,7 +215,8 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it patria · en patriot · pl patriota",
-  "source": "Hor. Carm. 3.2.13"
+  "source": "Hor. Carm. 3.2.13",
+  "order": 161
  },
  {
   "id": "fēmina",
@@ -248,6 +249,154 @@
    }
   ],
   "inflection": "1st decl.",
-  "cognates": "it femmina · en female, feminine · pl feminizm"
+  "cognates": "it femmina · en female, feminine · pl feminizm",
+  "order": 166
+ },
+ {
+  "id": "nāvigō",
+  "front": "nāvigō, nāvigāre, nāvigāvī, nāvigātum",
+  "lemma": "nāvigō",
+  "back": "sail",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to sail",
+  "examples": [
+   "Nautae in Graeciam nāvigant."
+  ],
+  "examples_en": [
+   "The sailors are sailing to Greece."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.75,
+  "share": 98.0,
+  "hint": "by ship",
+  "hint_context": "sail to Greece",
+  "example_marks": [
+   {
+    "text": "nāvigant",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it navigare · en navigate · pl nawigować",
+  "order": 168
+ },
+ {
+  "id": "pulcher",
+  "front": "pulcher, pulchra, pulchrum",
+  "lemma": "pulcher",
+  "back": "beautiful",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "handsome",
+   "fine"
+  ],
+  "definition": "beautiful, handsome",
+  "examples": [
+   "Quam pulchra est haec urbs!"
+  ],
+  "examples_en": [
+   "How beautiful this city is!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.94,
+  "share": 98.0,
+  "hint": "lovely to look at",
+  "hint_context": "a beautiful girl",
+  "example_marks": [
+   {
+    "text": "pulchra",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it — · en pulchritude · pl —",
+  "order": 170
+ },
+ {
+  "id": "lingua#2",
+  "front": "lingua, linguae",
+  "lemma": "lingua",
+  "back": "tongue",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the tongue",
+  "examples": [
+   "Tenē linguam, puer!"
+  ],
+  "examples_en": [
+   "Hold your tongue, boy!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.33,
+  "lemma_id": "lingua",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Tenē linguam, puer!",
+  "share": 40.0,
+  "hint": "in the mouth",
+  "hint_context": "hold your tongue",
+  "example_marks": [
+   {
+    "text": "linguam",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it lingua · en language, linguistic · pl lingwistyka",
+  "order": 181
+ },
+ {
+  "id": "altus#2",
+  "front": "altus, alta, altum",
+  "lemma": "altus",
+  "back": "deep",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "deep",
+  "examples": [
+   "Mare altum est."
+  ],
+  "examples_en": [
+   "The sea is deep."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.36,
+  "lemma_id": "altus",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Mare altum est.",
+  "share": 33.0,
+  "hint": "downward",
+  "hint_context": "deep water",
+  "example_marks": [
+   {
+    "text": "altum",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it alto · en altitude · pl alt",
+  "order": 184
  }
 ]

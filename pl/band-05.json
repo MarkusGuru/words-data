@@ -1,203 +1,37 @@
 [
  {
-  "id": "marchewka",
-  "front": "marchewka",
-  "lemma": "marchewka",
-  "back": "carrot",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a carrot",
-  "examples": [
-   "Kroję marchewkę do zupy."
-  ],
-  "examples_en": [
-   "I'm chopping a carrot for the soup."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.91,
-  "share": 98.0,
-  "hint": "orange vegetable",
-  "hint_context": "a carrot",
-  "example_marks": [
-   {
-    "text": "marchewkę",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "narty",
-  "front": "narty",
-  "lemma": "narty",
-  "back": "skis",
+  "id": "rezerwacja",
+  "front": "rezerwacja",
+  "lemma": "rezerwacja",
+  "back": "reservation",
   "band": 5,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "skiing"
+   "booking"
   ],
-  "definition": "skis ('jeździć na nartach' = to ski)",
+  "definition": "a booking for a room, table or ticket",
   "examples": [
-   "Zimą jeździmy na nartach w Alpach."
+   "Mam rezerwację na dwie noce."
   ],
   "examples_en": [
-   "In winter we ski in the Alps."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.91,
-  "share": 98.0,
-  "hint": "winter sport",
-  "hint_context": "go skiing",
-  "example_marks": [
-   {
-    "text": "nartach",
-    "nth": 1
-   }
-  ],
-  "number": "pl"
- },
- {
-  "id": "rękawiczka",
-  "front": "rękawiczka",
-  "lemma": "rękawiczka",
-  "back": "glove",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "mitten"
-  ],
-  "definition": "a glove",
-  "examples": [
-   "Zgubiłem jedną rękawiczkę."
-  ],
-  "examples_en": [
-   "I lost one glove."
+   "I have a reservation for two nights."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 3.91,
+  "zipf": 3.74,
   "share": 98.0,
-  "hint": "for the hand",
-  "hint_context": "a pair of gloves",
+  "hint": "booking",
+  "hint_context": "make a reservation",
   "example_marks": [
    {
-    "text": "rękawiczkę",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "zamek#3",
-  "front": "zamek",
-  "lemma": "zamek",
-  "back": "zipper",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "zip"
-  ],
-  "definition": "a fastener with interlocking teeth on clothes or bags",
-  "examples": [
-   "Zepsuł mi się zamek w kurtce."
-  ],
-  "examples_en": [
-   "The zipper on my jacket broke."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.82,
-  "lemma_id": "zamek",
-  "sense_index": 3,
-  "sense_count": 3,
-  "cue": "Zepsuł mi się zamek w kurtce.",
-  "share": 12.0,
-  "hint": "on a jacket",
-  "hint_context": "zip up a jacket",
-  "example_marks": [
-   {
-    "text": "zamek",
+    "text": "rezerwację",
     "nth": 1
    }
   ],
-  "animacy": "inan"
- },
- {
-  "id": "kapusta",
-  "front": "kapusta",
-  "lemma": "kapusta",
-  "back": "cabbage",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "cabbage (also sauerkraut: 'kiszona kapusta')",
-  "examples": [
-   "Pierogi z kapustą i grzybami są pyszne."
-  ],
-  "examples_en": [
-   "Pierogi with cabbage and mushrooms are delicious."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.9,
-  "share": 98.0,
-  "hint": "vegetable",
-  "hint_context": "cabbage with mushrooms",
-  "example_marks": [
-   {
-    "text": "kapustą",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "powrotny",
-  "front": "powrotny",
-  "lemma": "powrotny",
-  "back": "return",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "round-trip"
-  ],
-  "definition": "for the way back ('bilet powrotny' = round-trip ticket)",
-  "examples": [
-   "Kupiłem bilet powrotny do Krakowa."
-  ],
-  "examples_en": [
-   "I bought a round-trip ticket to Kraków."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 3.89,
-  "share": 98.0,
-  "hint": "for the way back",
-  "hint_context": "a round-trip ticket",
-  "example_marks": [
-   {
-    "text": "powrotny",
-    "nth": 1
-   }
-  ]
+  "order": 107
  },
  {
   "id": "ratownik",
@@ -232,143 +66,8 @@
     "nth": 1
    }
   ],
-  "animacy": "pers"
- },
- {
-  "id": "surowy#2",
-  "front": "surowy",
-  "lemma": "surowy",
-  "back": "strict",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "severe"
-  ],
-  "definition": "strict, severe",
-  "examples": [
-   "Nasz nauczyciel jest bardzo surowy."
-  ],
-  "examples_en": [
-   "Our teacher is very strict."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.43,
-  "lemma_id": "surowy",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Nasz nauczyciel jest bardzo surowy.",
-  "share": 28.0,
-  "hint": "a person",
-  "hint_context": "a strict teacher",
-  "example_marks": [
-   {
-    "text": "surowy",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "pianino",
-  "front": "pianino",
-  "lemma": "pianino",
-  "back": "piano",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "upright piano"
-  ],
-  "definition": "an upright piano",
-  "examples": [
-   "Moja siostra gra na pianinie."
-  ],
-  "examples_en": [
-   "My sister plays the piano."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 3.88,
-  "share": 98.0,
-  "hint": "instrument",
-  "hint_context": "play the piano",
-  "example_marks": [
-   {
-    "text": "pianinie",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "słoik",
-  "front": "słoik",
-  "lemma": "słoik",
-  "back": "jar",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a glass jar",
-  "examples": [
-   "Babcia dała nam słoiki z ogórkami."
-  ],
-  "examples_en": [
-   "Grandma gave us jars of pickles."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.87,
-  "share": 98.0,
-  "hint": "glass container",
-  "hint_context": "a jar of jam",
-  "example_marks": [
-   {
-    "text": "słoiki",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan"
- },
- {
-  "id": "czubek",
-  "front": "czubek",
-  "lemma": "czubek",
-  "back": "tip",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "top"
-  ],
-  "definition": "the tip, the very top",
-  "examples": [
-   "Na czubku choinki jest gwiazda."
-  ],
-  "examples_en": [
-   "There's a star on the top of the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.86,
-  "share": 98.0,
-  "hint": "pointed end",
-  "hint_context": "the tip of the tree",
-  "example_marks": [
-   {
-    "text": "czubku",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan"
+  "animacy": "pers",
+  "order": 127
  },
  {
   "id": "kelner",
@@ -402,7 +101,481 @@
     "nth": 1
    }
   ],
-  "animacy": "pers"
+  "animacy": "pers",
+  "order": 133
+ },
+ {
+  "id": "sąsiadka",
+  "front": "sąsiadka",
+  "lemma": "sąsiadka",
+  "back": "neighbor",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a woman who lives next door",
+  "examples": [
+   "Sąsiadka zawsze pyta o moją mamę."
+  ],
+  "examples_en": [
+   "The lady next door always asks about my mom."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.63,
+  "share": 98.0,
+  "hint": "woman next door",
+  "hint_context": "her neighbor",
+  "example_marks": [
+   {
+    "text": "Sąsiadka",
+    "nth": 1
+   }
+  ],
+  "order": 158
+ },
+ {
+  "id": "świeczka",
+  "front": "świeczka",
+  "lemma": "świeczka",
+  "back": "candle",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a small candle",
+  "examples": [
+   "Na torcie było trzydzieści świeczek."
+  ],
+  "examples_en": [
+   "There were thirty candles on the cake."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.79,
+  "share": 98.0,
+  "hint": "on a cake",
+  "hint_context": "blow out the candles",
+  "example_marks": [
+   {
+    "text": "świeczek",
+    "nth": 1
+   }
+  ],
+  "order": 176
+ },
+ {
+  "id": "peron",
+  "front": "peron",
+  "lemma": "peron",
+  "back": "platform",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a railway platform",
+  "examples": [
+   "Pociąg odjeżdża z peronu trzeciego."
+  ],
+  "examples_en": [
+   "The train leaves from platform three."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.72,
+  "share": 98.0,
+  "hint": "at the station",
+  "hint_context": "on the platform",
+  "example_marks": [
+   {
+    "text": "peronu",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 192
+ },
+ {
+  "id": "powrotny",
+  "front": "powrotny",
+  "lemma": "powrotny",
+  "back": "return",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "round-trip"
+  ],
+  "definition": "for the way back ('bilet powrotny' = round-trip ticket)",
+  "examples": [
+   "Kupiłem bilet powrotny do Krakowa."
+  ],
+  "examples_en": [
+   "I bought a round-trip ticket to Kraków."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.89,
+  "share": 98.0,
+  "hint": "for the way back",
+  "hint_context": "a round-trip ticket",
+  "example_marks": [
+   {
+    "text": "powrotny",
+    "nth": 1
+   }
+  ],
+  "order": 196
+ },
+ {
+  "id": "rękawiczka",
+  "front": "rękawiczka",
+  "lemma": "rękawiczka",
+  "back": "glove",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "mitten"
+  ],
+  "definition": "a glove",
+  "examples": [
+   "Zgubiłem jedną rękawiczkę."
+  ],
+  "examples_en": [
+   "I lost one glove."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.91,
+  "share": 98.0,
+  "hint": "for the hand",
+  "hint_context": "a pair of gloves",
+  "example_marks": [
+   {
+    "text": "rękawiczkę",
+    "nth": 1
+   }
+  ],
+  "order": 221
+ },
+ {
+  "id": "poczekalnia",
+  "front": "poczekalnia",
+  "lemma": "poczekalnia",
+  "back": "waiting room",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a waiting room",
+  "examples": [
+   "Proszę poczekać w poczekalni."
+  ],
+  "examples_en": [
+   "Please wait in the waiting room."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.6,
+  "share": 98.0,
+  "hint": "at a doctor's, station",
+  "hint_context": "in the waiting room",
+  "example_marks": [
+   {
+    "text": "poczekalni",
+    "nth": 1
+   }
+  ],
+  "order": 239
+ },
+ {
+  "id": "przychodnia",
+  "front": "przychodnia",
+  "lemma": "przychodnia",
+  "back": "clinic",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "doctor's office"
+  ],
+  "definition": "an outpatient clinic",
+  "examples": [
+   "Przychodnia jest otwarta od ósmej."
+  ],
+  "examples_en": [
+   "The clinic opens at eight."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.81,
+  "share": 98.0,
+  "hint": "outpatient doctors",
+  "hint_context": "call the clinic",
+  "example_marks": [
+   {
+    "text": "Przychodnia",
+    "nth": 1
+   }
+  ],
+  "order": 241
+ },
+ {
+  "id": "narty",
+  "front": "narty",
+  "lemma": "narty",
+  "back": "skis",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "skiing"
+  ],
+  "definition": "skis ('jeździć na nartach' = to ski)",
+  "examples": [
+   "Zimą jeździmy na nartach w Alpach."
+  ],
+  "examples_en": [
+   "In winter we ski in the Alps."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "",
+  "zipf": 3.91,
+  "share": 98.0,
+  "hint": "winter sport",
+  "hint_context": "go skiing",
+  "example_marks": [
+   {
+    "text": "nartach",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 245
+ },
+ {
+  "id": "schronisko#2",
+  "front": "schronisko",
+  "lemma": "schronisko",
+  "back": "shelter",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "animal shelter"
+  ],
+  "definition": "an animal shelter",
+  "examples": [
+   "Wzięliśmy psa ze schroniska."
+  ],
+  "examples_en": [
+   "We adopted a dog from the shelter."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.29,
+  "lemma_id": "schronisko",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Wzięliśmy psa ze schroniska.",
+  "share": 28.0,
+  "hint": "for animals",
+  "hint_context": "adopt from a shelter",
+  "example_marks": [
+   {
+    "text": "schroniska",
+    "nth": 1
+   }
+  ],
+  "order": 251
+ },
+ {
+  "id": "marchewka",
+  "front": "marchewka",
+  "lemma": "marchewka",
+  "back": "carrot",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a carrot",
+  "examples": [
+   "Kroję marchewkę do zupy."
+  ],
+  "examples_en": [
+   "I'm chopping a carrot for the soup."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.91,
+  "share": 98.0,
+  "hint": "orange vegetable",
+  "hint_context": "a carrot",
+  "example_marks": [
+   {
+    "text": "marchewkę",
+    "nth": 1
+   }
+  ],
+  "order": 256
+ },
+ {
+  "id": "dżem",
+  "front": "dżem",
+  "lemma": "dżem",
+  "back": "jam",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "jelly"
+  ],
+  "definition": "fruit jam",
+  "examples": [
+   "Na śniadanie jem chleb z dżemem."
+  ],
+  "examples_en": [
+   "For breakfast I have bread with jam."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.79,
+  "share": 98.0,
+  "hint": "fruit spread",
+  "hint_context": "strawberry jam",
+  "example_marks": [
+   {
+    "text": "dżemem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 268
+ },
+ {
+  "id": "pianino",
+  "front": "pianino",
+  "lemma": "pianino",
+  "back": "piano",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "upright piano"
+  ],
+  "definition": "an upright piano",
+  "examples": [
+   "Moja siostra gra na pianinie."
+  ],
+  "examples_en": [
+   "My sister plays the piano."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.88,
+  "share": 98.0,
+  "hint": "instrument",
+  "hint_context": "play the piano",
+  "example_marks": [
+   {
+    "text": "pianinie",
+    "nth": 1
+   }
+  ],
+  "order": 278
+ },
+ {
+  "id": "słoik",
+  "front": "słoik",
+  "lemma": "słoik",
+  "back": "jar",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a glass jar",
+  "examples": [
+   "Babcia dała nam słoiki z ogórkami."
+  ],
+  "examples_en": [
+   "Grandma gave us jars of pickles."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.87,
+  "share": 98.0,
+  "hint": "glass container",
+  "hint_context": "a jar of jam",
+  "example_marks": [
+   {
+    "text": "słoiki",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 283
+ },
+ {
+  "id": "czubek",
+  "front": "czubek",
+  "lemma": "czubek",
+  "back": "tip",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "top"
+  ],
+  "definition": "the tip, the very top",
+  "examples": [
+   "Na czubku choinki jest gwiazda."
+  ],
+  "examples_en": [
+   "There's a star on the top of the tree."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.86,
+  "share": 98.0,
+  "hint": "pointed end",
+  "hint_context": "the tip of the tree",
+  "example_marks": [
+   {
+    "text": "czubku",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 307
  },
  {
   "id": "ubierać#2",
@@ -441,7 +614,247 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "ubrać"
+  "aspect_pair": "ubrać",
+  "order": 312
+ },
+ {
+  "id": "światełka",
+  "front": "światełka",
+  "lemma": "światełka",
+  "back": "fairy lights",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "Christmas lights"
+  ],
+  "definition": "small lights on a tree or a window",
+  "examples": [
+   "Światełka świecą na choince."
+  ],
+  "examples_en": [
+   "The lights are shining on the tree."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "",
+  "zipf": 3.59,
+  "share": 98.0,
+  "hint": "on the tree",
+  "hint_context": "turn on the lights",
+  "example_marks": [
+   {
+    "text": "Światełka",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 322
+ },
+ {
+  "id": "piekarnik",
+  "front": "piekarnik",
+  "lemma": "piekarnik",
+  "back": "oven",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an oven",
+  "examples": [
+   "Ciasto jest jeszcze w piekarniku."
+  ],
+  "examples_en": [
+   "The cake is still in the oven."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.69,
+  "share": 98.0,
+  "hint": "for baking",
+  "hint_context": "in the oven",
+  "example_marks": [
+   {
+    "text": "piekarniku",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 326
+ },
+ {
+  "id": "surowy#2",
+  "front": "surowy",
+  "lemma": "surowy",
+  "back": "strict",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "severe"
+  ],
+  "definition": "strict, severe",
+  "examples": [
+   "Nasz nauczyciel jest bardzo surowy."
+  ],
+  "examples_en": [
+   "Our teacher is very strict."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.43,
+  "lemma_id": "surowy",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Nasz nauczyciel jest bardzo surowy.",
+  "share": 28.0,
+  "hint": "a person",
+  "hint_context": "a strict teacher",
+  "example_marks": [
+   {
+    "text": "surowy",
+    "nth": 1
+   }
+  ],
+  "order": 344
+ },
+ {
+  "id": "karp",
+  "front": "karp",
+  "lemma": "karp",
+  "back": "carp",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "carp – the Christmas Eve fish in Poland",
+  "examples": [
+   "Na Wigilię jemy smażonego karpia."
+  ],
+  "examples_en": [
+   "On Christmas Eve we eat fried carp."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.62,
+  "share": 98.0,
+  "hint": "Christmas Eve fish",
+  "hint_context": "fried carp",
+  "example_marks": [
+   {
+    "text": "karpia",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 347
+ },
+ {
+  "id": "kapusta",
+  "front": "kapusta",
+  "lemma": "kapusta",
+  "back": "cabbage",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "cabbage (also sauerkraut: 'kiszona kapusta')",
+  "examples": [
+   "Pierogi z kapustą i grzybami są pyszne."
+  ],
+  "examples_en": [
+   "Pierogi with cabbage and mushrooms are delicious."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.9,
+  "share": 98.0,
+  "hint": "vegetable",
+  "hint_context": "cabbage with mushrooms",
+  "example_marks": [
+   {
+    "text": "kapustą",
+    "nth": 1
+   }
+  ],
+  "order": 353
+ },
+ {
+  "id": "pukać",
+  "front": "pukać",
+  "lemma": "pukać",
+  "back": "knock",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to knock (at a door)",
+  "examples": [
+   "Ktoś puka do drzwi."
+  ],
+  "examples_en": [
+   "Someone is knocking at the door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.81,
+  "share": 98.0,
+  "hint": "at the door",
+  "hint_context": "knock on the door",
+  "example_marks": [
+   {
+    "text": "puka",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "zapukać",
+  "order": 356
+ },
+ {
+  "id": "kolęda",
+  "front": "kolęda",
+  "lemma": "kolęda",
+  "back": "Christmas carol",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "carol"
+  ],
+  "definition": "a Christmas carol",
+  "examples": [
+   "Śpiewamy kolędy przy choince."
+  ],
+  "examples_en": [
+   "We sing carols by the tree."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.7,
+  "share": 98.0,
+  "hint": "Christmas song",
+  "hint_context": "sing carols",
+  "example_marks": [
+   {
+    "text": "kolędy",
+    "nth": 1
+   }
+  ],
+  "order": 366
  },
  {
   "id": "pękać",
@@ -477,7 +890,8 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "pęknąć"
+  "aspect_pair": "pęknąć",
+  "order": 772
  },
  {
   "id": "buzia",
@@ -510,7 +924,8 @@
     "text": "buzią",
     "nth": 1
    }
-  ]
+  ],
+  "order": 773
  },
  {
   "id": "śmietana",
@@ -543,42 +958,8 @@
     "text": "śmietaną",
     "nth": 1
    }
-  ]
- },
- {
-  "id": "para#3",
-  "front": "para",
-  "lemma": "para",
-  "back": "steam",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "water vapor",
-  "examples": [
-   "Z garnka leci para."
   ],
-  "examples_en": [
-   "Steam is coming out of the pot."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.73,
-  "lemma_id": "para",
-  "sense_index": 3,
-  "sense_count": 3,
-  "cue": "Z garnka leci para.",
-  "share": 12.0,
-  "hint": "hot vapor",
-  "hint_context": "steam from the pot",
-  "example_marks": [
-   {
-    "text": "para",
-    "nth": 1
-   }
-  ]
+  "order": 774
  },
  {
   "id": "parasol",
@@ -612,73 +993,8 @@
     "nth": 1
    }
   ],
-  "animacy": "inan"
- },
- {
-  "id": "przychodnia",
-  "front": "przychodnia",
-  "lemma": "przychodnia",
-  "back": "clinic",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "doctor's office"
-  ],
-  "definition": "an outpatient clinic",
-  "examples": [
-   "Przychodnia jest otwarta od ósmej."
-  ],
-  "examples_en": [
-   "The clinic opens at eight."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.81,
-  "share": 98.0,
-  "hint": "outpatient doctors",
-  "hint_context": "call the clinic",
-  "example_marks": [
-   {
-    "text": "Przychodnia",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "pukać",
-  "front": "pukać",
-  "lemma": "pukać",
-  "back": "knock",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to knock (at a door)",
-  "examples": [
-   "Ktoś puka do drzwi."
-  ],
-  "examples_en": [
-   "Someone is knocking at the door."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.81,
-  "share": 98.0,
-  "hint": "at the door",
-  "hint_context": "knock on the door",
-  "example_marks": [
-   {
-    "text": "puka",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zapukać"
+  "animacy": "inan",
+  "order": 776
  },
  {
   "id": "umawiać się",
@@ -717,107 +1033,44 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "umówić się"
+  "aspect_pair": "umówić się",
+  "order": 777
  },
  {
-  "id": "kolano#2",
-  "front": "kolano",
-  "lemma": "kolano",
-  "back": "lap",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "'na kolanach' = on one's lap",
-  "examples": [
-   "Kot śpi babci na kolanach."
-  ],
-  "examples_en": [
-   "The cat is sleeping on Grandma's lap."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.67,
-  "lemma_id": "kolano",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Kot śpi babci na kolanach.",
-  "share": 13.0,
-  "hint": "na kolanach",
-  "hint_context": "sit on my lap",
-  "example_marks": [
-   {
-    "text": "kolanach",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "dżem",
-  "front": "dżem",
-  "lemma": "dżem",
-  "back": "jam",
+  "id": "kieliszek",
+  "front": "kieliszek",
+  "lemma": "kieliszek",
+  "back": "glass",
   "band": 5,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "jelly"
+   "shot glass",
+   "wine glass"
   ],
-  "definition": "fruit jam",
+  "definition": "a small glass with a stem, or a shot glass",
   "examples": [
-   "Na śniadanie jem chleb z dżemem."
+   "Poproszę jeszcze jeden kieliszek wina."
   ],
   "examples_en": [
-   "For breakfast I have bread with jam."
+   "Another glass of wine, please."
   ],
   "claude": true,
-  "topic": "food",
+  "topic": "wedding",
   "pos": "Noun",
   "gender": "m",
   "zipf": 3.79,
   "share": 98.0,
-  "hint": "fruit spread",
-  "hint_context": "strawberry jam",
+  "hint": "with a stem, shots",
+  "hint_context": "a glass of wine",
   "example_marks": [
    {
-    "text": "dżemem",
+    "text": "kieliszek",
     "nth": 1
    }
   ],
-  "animacy": "inan"
- },
- {
-  "id": "świeczka",
-  "front": "świeczka",
-  "lemma": "świeczka",
-  "back": "candle",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a small candle",
-  "examples": [
-   "Na torcie było trzydzieści świeczek."
-  ],
-  "examples_en": [
-   "There were thirty candles on the cake."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.79,
-  "share": 98.0,
-  "hint": "on a cake",
-  "hint_context": "blow out the candles",
-  "example_marks": [
-   {
-    "text": "świeczek",
-    "nth": 1
-   }
-  ]
+  "animacy": "inan",
+  "order": 778
  },
  {
   "id": "wieszać",
@@ -852,7 +1105,8 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "powiesić"
+  "aspect_pair": "powiesić",
+  "order": 779
  },
  {
   "id": "kotlet",
@@ -886,109 +1140,175 @@
     "nth": 1
    }
   ],
-  "animacy": "anim"
+  "animacy": "anim",
+  "order": 780
  },
  {
-  "id": "schronisko#2",
-  "front": "schronisko",
-  "lemma": "schronisko",
-  "back": "shelter",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "animal shelter"
-  ],
-  "definition": "an animal shelter",
-  "examples": [
-   "Wzięliśmy psa ze schroniska."
-  ],
-  "examples_en": [
-   "We adopted a dog from the shelter."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.29,
-  "lemma_id": "schronisko",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Wzięliśmy psa ze schroniska.",
-  "share": 28.0,
-  "hint": "for animals",
-  "hint_context": "adopt from a shelter",
-  "example_marks": [
-   {
-    "text": "schroniska",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "rezerwacja",
-  "front": "rezerwacja",
-  "lemma": "rezerwacja",
-  "back": "reservation",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "booking"
-  ],
-  "definition": "a booking for a room, table or ticket",
-  "examples": [
-   "Mam rezerwację na dwie noce."
-  ],
-  "examples_en": [
-   "I have a reservation for two nights."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.74,
-  "share": 98.0,
-  "hint": "booking",
-  "hint_context": "make a reservation",
-  "example_marks": [
-   {
-    "text": "rezerwację",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "peron",
-  "front": "peron",
-  "lemma": "peron",
-  "back": "platform",
+  "id": "szwagier",
+  "front": "szwagier",
+  "lemma": "szwagier",
+  "back": "brother-in-law",
   "band": 5,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "a railway platform",
+  "definition": "a brother-in-law",
   "examples": [
-   "Pociąg odjeżdża z peronu trzeciego."
+   "Szwagier pomaga mi z samochodem."
   ],
   "examples_en": [
-   "The train leaves from platform three."
+   "My brother-in-law is helping me with the car."
   ],
   "claude": true,
-  "topic": "",
+  "topic": "family",
   "pos": "Noun",
   "gender": "m",
-  "zipf": 3.72,
+  "zipf": 3.76,
   "share": 98.0,
-  "hint": "at the station",
-  "hint_context": "on the platform",
+  "hint": "in-law",
+  "hint_context": "my brother-in-law",
   "example_marks": [
    {
-    "text": "peronu",
+    "text": "Szwagier",
     "nth": 1
    }
   ],
-  "animacy": "inan"
+  "animacy": "pers",
+  "order": 781
+ },
+ {
+  "id": "szampan",
+  "front": "szampan",
+  "lemma": "szampan",
+  "back": "champagne",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "champagne, sparkling wine",
+  "examples": [
+   "Parę młodą witamy szampanem."
+  ],
+  "examples_en": [
+   "We welcome the couple with champagne."
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "sparkling",
+  "hint_context": "open the champagne",
+  "example_marks": [
+   {
+    "text": "szampanem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 782
+ },
+ {
+  "id": "teściowa",
+  "front": "teściowa",
+  "lemma": "teściowa",
+  "back": "mother-in-law",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "mother-in-law (spouse's mother)",
+  "examples": [
+   "Teściowa przygotowała cały obiad."
+  ],
+  "examples_en": [
+   "My mother-in-law made the whole lunch."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "spouse's mother",
+  "hint_context": "my mother-in-law",
+  "example_marks": [
+   {
+    "text": "Teściowa",
+    "nth": 1
+   }
+  ],
+  "order": 783
+ },
+ {
+  "id": "żenić się",
+  "front": "żenić się",
+  "lemma": "żenić się",
+  "back": "marry",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "get married (man)"
+  ],
+  "definition": "(of a man) to get married ('z' + instrumental)",
+  "examples": [
+   "Marek żeni się z Olą."
+  ],
+  "examples_en": [
+   "Marek is marrying Ola."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "said of the groom",
+  "hint_context": "he's getting married",
+  "example_marks": [
+   {
+    "text": "żeni",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "ożenić się",
+  "order": 784
+ },
+ {
+  "id": "bukiet",
+  "front": "bukiet",
+  "lemma": "bukiet",
+  "back": "bouquet",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a bouquet of flowers",
+  "examples": [
+   "Kupiłem bukiet róż dla mamy."
+  ],
+  "examples_en": [
+   "I bought a bouquet of roses for Mum."
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.71,
+  "share": 98.0,
+  "hint": "flowers tied together",
+  "hint_context": "the bride's bouquet",
+  "example_marks": [
+   {
+    "text": "bukiet",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 785
  },
  {
   "id": "recepcja",
@@ -1021,135 +1341,79 @@
     "text": "recepcji",
     "nth": 1
    }
-  ]
+  ],
+  "order": 786
  },
  {
-  "id": "kolęda",
-  "front": "kolęda",
-  "lemma": "kolęda",
-  "back": "Christmas carol",
+  "id": "przytulać",
+  "front": "przytulać",
+  "lemma": "przytulać",
+  "back": "hug",
   "band": 5,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "carol"
+   "cuddle"
   ],
-  "definition": "a Christmas carol",
+  "definition": "to hug",
   "examples": [
-   "Śpiewamy kolędy przy choince."
+   "Babcia przytula wszystkich gości."
   ],
   "examples_en": [
-   "We sing carols by the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.7,
-  "share": 98.0,
-  "hint": "Christmas song",
-  "hint_context": "sing carols",
-  "example_marks": [
-   {
-    "text": "kolędy",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "piekarnik",
-  "front": "piekarnik",
-  "lemma": "piekarnik",
-  "back": "oven",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "an oven",
-  "examples": [
-   "Ciasto jest jeszcze w piekarniku."
-  ],
-  "examples_en": [
-   "The cake is still in the oven."
+   "Grandma hugs all the guests."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Noun",
-  "gender": "m",
+  "pos": "Verb",
+  "gender": "",
   "zipf": 3.69,
   "share": 98.0,
-  "hint": "for baking",
-  "hint_context": "in the oven",
+  "hint": "embrace",
+  "hint_context": "give a hug",
   "example_marks": [
    {
-    "text": "piekarniku",
+    "text": "przytula",
     "nth": 1
    }
   ],
-  "animacy": "inan"
+  "aspect": "impf",
+  "aspect_pair": "przytulić",
+  "order": 787
  },
  {
-  "id": "sąsiadka",
-  "front": "sąsiadka",
-  "lemma": "sąsiadka",
-  "back": "neighbor",
+  "id": "krawat",
+  "front": "krawat",
+  "lemma": "krawat",
+  "back": "tie",
   "band": 5,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "a woman who lives next door",
+  "alts": [
+   "necktie"
+  ],
+  "definition": "a necktie",
   "examples": [
-   "Sąsiadka zawsze pyta o moją mamę."
+   "O północy wszyscy panowie zdejmują krawaty."
   ],
   "examples_en": [
-   "The lady next door always asks about my mom."
+   "At midnight all the men take their ties off."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.63,
-  "share": 98.0,
-  "hint": "woman next door",
-  "hint_context": "her neighbor",
-  "example_marks": [
-   {
-    "text": "Sąsiadka",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "karp",
-  "front": "karp",
-  "lemma": "karp",
-  "back": "carp",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "carp – the Christmas Eve fish in Poland",
-  "examples": [
-   "Na Wigilię jemy smażonego karpia."
-  ],
-  "examples_en": [
-   "On Christmas Eve we eat fried carp."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
   "gender": "m",
-  "zipf": 3.62,
+  "zipf": 3.65,
   "share": 98.0,
-  "hint": "Christmas Eve fish",
-  "hint_context": "fried carp",
+  "hint": "around the neck",
+  "hint_context": "loosen your tie",
   "example_marks": [
    {
-    "text": "karpia",
+    "text": "krawaty",
     "nth": 1
    }
   ],
-  "animacy": "anim"
+  "animacy": "inan",
+  "order": 788
  },
  {
   "id": "wjeżdżać",
@@ -1185,71 +1449,253 @@
    }
   ],
   "aspect": "impf",
-  "aspect_pair": "wjechać"
+  "aspect_pair": "wjechać",
+  "order": 790
  },
  {
-  "id": "poczekalnia",
-  "front": "poczekalnia",
-  "lemma": "poczekalnia",
-  "back": "waiting room",
+  "id": "pierścionek",
+  "front": "pierścionek",
+  "lemma": "pierścionek",
+  "back": "ring",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "engagement ring"
+  ],
+  "definition": "a ring with a stone; 'pierścionek zaręczynowy' = engagement ring",
+  "examples": [
+   "Dostała pierścionek zaręczynowy."
+  ],
+  "examples_en": [
+   "She got an engagement ring."
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.61,
+  "share": 98.0,
+  "hint": "with a stone",
+  "hint_context": "an engagement ring",
+  "example_marks": [
+   {
+    "text": "pierścionek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 791
+ },
+ {
+  "id": "sernik",
+  "front": "sernik",
+  "lemma": "sernik",
+  "back": "cheesecake",
   "band": 5,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "a waiting room",
+  "definition": "Polish cheesecake (made with twaróg)",
   "examples": [
-   "Proszę poczekać w poczekalni."
+   "Sernik babci jest najlepszy."
   ],
   "examples_en": [
-   "Please wait in the waiting room."
+   "Grandma's cheesecake is the best."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.61,
+  "share": 98.0,
+  "hint": "cake with cheese",
+  "hint_context": "a piece of cheesecake",
+  "example_marks": [
+   {
+    "text": "Sernik",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 792
+ },
+ {
+  "id": "obrączka",
+  "front": "obrączka",
+  "lemma": "obrączka",
+  "back": "wedding ring",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "band"
+  ],
+  "definition": "a wedding ring (an engagement ring is 'pierścionek')",
+  "examples": [
+   "Nosisz obrączkę na prawej ręce?"
+  ],
+  "examples_en": [
+   "Do you wear your wedding ring on your right hand?"
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.6,
+  "share": 98.0,
+  "hint": "after the wedding",
+  "hint_context": "exchange rings",
+  "example_marks": [
+   {
+    "text": "obrączkę",
+    "nth": 1
+   }
+  ],
+  "order": 793
+ },
+ {
+  "id": "teść",
+  "front": "teść",
+  "lemma": "teść",
+  "back": "father-in-law",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "father-in-law (spouse's father); 'teściowie' = in-laws",
+  "examples": [
+   "Teść wznosi pierwszy toast."
+  ],
+  "examples_en": [
+   "The father-in-law proposes the first toast."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.6,
+  "share": 98.0,
+  "hint": "spouse's father",
+  "hint_context": "my father-in-law",
+  "example_marks": [
+   {
+    "text": "Teść",
+    "nth": 1
+   }
+  ],
+  "animacy": "pers",
+  "order": 794
+ },
+ {
+  "id": "kolano#2",
+  "front": "kolano",
+  "lemma": "kolano",
+  "back": "lap",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "'na kolanach' = on one's lap",
+  "examples": [
+   "Kot śpi babci na kolanach."
+  ],
+  "examples_en": [
+   "The cat is sleeping on Grandma's lap."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.67,
+  "lemma_id": "kolano",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Kot śpi babci na kolanach.",
+  "share": 13.0,
+  "hint": "na kolanach",
+  "hint_context": "sit on my lap",
+  "example_marks": [
+   {
+    "text": "kolanach",
+    "nth": 1
+   }
+  ],
+  "order": 800
+ },
+ {
+  "id": "zamek#3",
+  "front": "zamek",
+  "lemma": "zamek",
+  "back": "zipper",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "zip"
+  ],
+  "definition": "a fastener with interlocking teeth on clothes or bags",
+  "examples": [
+   "Zepsuł mi się zamek w kurtce."
+  ],
+  "examples_en": [
+   "The zipper on my jacket broke."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.82,
+  "lemma_id": "zamek",
+  "sense_index": 3,
+  "sense_count": 3,
+  "cue": "Zepsuł mi się zamek w kurtce.",
+  "share": 12.0,
+  "hint": "on a jacket",
+  "hint_context": "zip up a jacket",
+  "example_marks": [
+   {
+    "text": "zamek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 810
+ },
+ {
+  "id": "para#3",
+  "front": "para",
+  "lemma": "para",
+  "back": "steam",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "water vapor",
+  "examples": [
+   "Z garnka leci para."
+  ],
+  "examples_en": [
+   "Steam is coming out of the pot."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 3.6,
-  "share": 98.0,
-  "hint": "at a doctor's, station",
-  "hint_context": "in the waiting room",
+  "zipf": 4.73,
+  "lemma_id": "para",
+  "sense_index": 3,
+  "sense_count": 3,
+  "cue": "Z garnka leci para.",
+  "share": 12.0,
+  "hint": "hot vapor",
+  "hint_context": "steam from the pot",
   "example_marks": [
    {
-    "text": "poczekalni",
-    "nth": 1
-   }
-  ]
- },
- {
-  "id": "światełka",
-  "front": "światełka",
-  "lemma": "światełka",
-  "back": "fairy lights",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "Christmas lights"
-  ],
-  "definition": "small lights on a tree or a window",
-  "examples": [
-   "Światełka świecą na choince."
-  ],
-  "examples_en": [
-   "The lights are shining on the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.59,
-  "share": 98.0,
-  "hint": "on the tree",
-  "hint_context": "turn on the lights",
-  "example_marks": [
-   {
-    "text": "Światełka",
+    "text": "para",
     "nth": 1
    }
   ],
-  "number": "pl"
+  "order": 815
  }
 ]
