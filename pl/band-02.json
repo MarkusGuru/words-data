@@ -2845,7 +2845,7 @@
     "nth": 1
    }
   ],
-  "order": 603
+  "order": 627
  },
  {
   "id": "hasło",
@@ -2877,7 +2877,39 @@
     "nth": 1
    }
   ],
-  "order": 649
+  "order": 738
+ },
+ {
+  "id": "rzeka",
+  "front": "rzeka",
+  "lemma": "rzeka",
+  "back": "river",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a river",
+  "examples": [
+   "Wisła to najdłuższa rzeka w Polsce."
+  ],
+  "examples_en": [
+   "The Vistula is the longest river in Poland."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "flowing water",
+  "hint_context": "along the river",
+  "example_marks": [
+   {
+    "text": "rzeka",
+    "nth": 1
+   }
+  ],
+  "order": 739
  },
  {
   "id": "pani",
@@ -2916,7 +2948,7 @@
     "nth": 1
    }
   ],
-  "order": 650
+  "order": 740
  },
  {
   "id": "pić",
@@ -2950,7 +2982,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wypić",
-  "order": 651
+  "order": 741
  },
  {
   "id": "sala",
@@ -2984,7 +3016,7 @@
     "nth": 1
    }
   ],
-  "order": 652
+  "order": 742
  },
  {
   "id": "smutny",
@@ -3016,7 +3048,7 @@
     "nth": 1
    }
   ],
-  "order": 653
+  "order": 743
  },
  {
   "id": "prosić",
@@ -3057,7 +3089,39 @@
   ],
   "aspect": "impf",
   "aspect_pair": "poprosić",
-  "order": 654
+  "order": 744
+ },
+ {
+  "id": "łatwy",
+  "front": "łatwy",
+  "lemma": "łatwy",
+  "back": "easy",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "easy ('łatwo' = easily)",
+  "examples": [
+   "Polski nie jest łatwy."
+  ],
+  "examples_en": [
+   "Polish isn't easy."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.98,
+  "share": 98.0,
+  "hint": "not hard",
+  "hint_context": "an easy question",
+  "example_marks": [
+   {
+    "text": "łatwy",
+    "nth": 1
+   }
+  ],
+  "order": 745
  },
  {
   "id": "dodawać",
@@ -3091,7 +3155,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "dodać",
-  "order": 658
+  "order": 749
+ },
+ {
+  "id": "niebo",
+  "front": "niebo",
+  "lemma": "niebo",
+  "back": "sky",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "heaven"
+  ],
+  "definition": "the sky; heaven",
+  "examples": [
+   "Niebo jest dziś bez chmur."
+  ],
+  "examples_en": [
+   "The sky is cloudless today."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.97,
+  "share": 98.0,
+  "hint": "up above",
+  "hint_context": "blue sky",
+  "example_marks": [
+   {
+    "text": "Niebo",
+    "nth": 1
+   }
+  ],
+  "order": 750
  },
  {
   "id": "życzyć",
@@ -3124,7 +3222,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 660
+  "order": 752
  },
  {
   "id": "kupować",
@@ -3158,7 +3256,40 @@
   ],
   "aspect": "impf",
   "aspect_pair": "kupić",
-  "order": 661
+  "order": 753
+ },
+ {
+  "id": "list",
+  "front": "list",
+  "lemma": "list",
+  "back": "letter",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a letter (mail)",
+  "examples": [
+   "Babcia wciąż pisze listy."
+  ],
+  "examples_en": [
+   "Grandma still writes letters."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.95,
+  "share": 98.0,
+  "hint": "mail",
+  "hint_context": "write a letter",
+  "example_marks": [
+   {
+    "text": "listy",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 754
  },
  {
   "id": "przychodzić",
@@ -3194,7 +3325,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjść",
-  "order": 662
+  "order": 755
  },
  {
   "id": "zjeść",
@@ -3230,7 +3361,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "jeść",
-  "order": 663
+  "order": 756
  },
  {
   "id": "autobus",
@@ -3263,7 +3394,41 @@
    }
   ],
   "animacy": "inan",
-  "order": 666
+  "order": 759
+ },
+ {
+  "id": "sprzedać",
+  "front": "sprzedać",
+  "lemma": "sprzedać",
+  "back": "sell",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to sell (once)",
+  "examples": [
+   "Sprzedałem stary samochód."
+  ],
+  "examples_en": [
+   "I sold my old car."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "once, done",
+  "hint_context": "sell a house",
+  "example_marks": [
+   {
+    "text": "Sprzedałem",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "sprzedawać",
+  "order": 760
  },
  {
   "id": "strach",
@@ -3296,7 +3461,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 667
+  "order": 761
  },
  {
   "id": "weekend",
@@ -3329,7 +3494,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 668
+  "order": 762
  },
  {
   "id": "piątek",
@@ -3362,7 +3527,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 669
+  "order": 763
  },
  {
   "id": "interesować się",
@@ -3396,7 +3561,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zainteresować się",
-  "order": 670
+  "order": 764
  },
  {
   "id": "adres",
@@ -3429,7 +3594,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 674
+  "order": 768
  },
  {
   "id": "gorący",
@@ -3461,7 +3626,7 @@
     "nth": 1
    }
   ],
-  "order": 675
+  "order": 769
  },
  {
   "id": "kwiat",
@@ -3494,7 +3659,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 676
+  "order": 770
  },
  {
   "id": "piwo",
@@ -3526,7 +3691,7 @@
     "nth": 1
    }
   ],
-  "order": 677
+  "order": 771
  },
  {
   "id": "płakać",
@@ -3561,7 +3726,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 678
+  "order": 772
  },
  {
   "id": "dochodzić",
@@ -3597,7 +3762,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "dojść",
-  "order": 679
+  "order": 773
  },
  {
   "id": "witać",
@@ -3633,7 +3798,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przywitać",
-  "order": 680
+  "order": 774
  },
  {
   "id": "świadek",
@@ -3668,7 +3833,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 681
+  "order": 775
  },
  {
   "id": "lotnisko",
@@ -3700,7 +3865,7 @@
     "nth": 1
    }
   ],
-  "order": 683
+  "order": 777
  },
  {
   "id": "mięso",
@@ -3732,7 +3897,7 @@
     "nth": 1
    }
   ],
-  "order": 684
+  "order": 778
  },
  {
   "id": "sekunda",
@@ -3766,7 +3931,7 @@
     "nth": 1
    }
   ],
-  "order": 685
+  "order": 779
  },
  {
   "id": "ślub",
@@ -3801,7 +3966,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 686
+  "order": 780
  },
  {
   "id": "dziadek",
@@ -3836,7 +4001,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 687
+  "order": 781
  },
  {
   "id": "tani",
@@ -3870,7 +4035,7 @@
     "nth": 1
    }
   ],
-  "order": 688
+  "order": 782
  },
  {
   "id": "śpiewać",
@@ -3904,7 +4069,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaśpiewać",
-  "order": 690
+  "order": 784
  },
  {
   "id": "cześć",
@@ -3939,7 +4104,7 @@
     "nth": 1
    }
   ],
-  "order": 691
+  "order": 786
  },
  {
   "id": "krzyczeć",
@@ -3976,7 +4141,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "krzyknąć",
-  "order": 692
+  "order": 787
  },
  {
   "id": "sąsiad",
@@ -4009,7 +4174,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 693
+  "order": 788
  },
  {
   "id": "tata",
@@ -4044,7 +4209,39 @@
    }
   ],
   "animacy": "pers",
-  "order": 694
+  "order": 789
+ },
+ {
+  "id": "wiosna",
+  "front": "wiosna",
+  "lemma": "wiosna",
+  "back": "spring",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "spring ('wiosną' = in spring)",
+  "examples": [
+   "Wiosną wszystko kwitnie."
+  ],
+  "examples_en": [
+   "In spring everything blooms."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.83,
+  "share": 98.0,
+  "hint": "season",
+  "hint_context": "in spring",
+  "example_marks": [
+   {
+    "text": "Wiosną",
+    "nth": 1
+   }
+  ],
+  "order": 792
  },
  {
   "id": "czwarty",
@@ -4076,7 +4273,7 @@
     "nth": 1
    }
   ],
-  "order": 696
+  "order": 793
  },
  {
   "id": "nos",
@@ -4109,7 +4306,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 699
+  "order": 796
  },
  {
   "id": "otwierać",
@@ -4143,7 +4340,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "otworzyć",
-  "order": 700
+  "order": 797
  },
  {
   "id": "wysoko",
@@ -4177,7 +4374,41 @@
     "nth": 1
    }
   ],
-  "order": 703
+  "order": 800
+ },
+ {
+  "id": "wychodzić za mąż",
+  "front": "wychodzić za mąż",
+  "lemma": "wychodzić za mąż",
+  "back": "marry",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "get married (woman)"
+  ],
+  "definition": "(of a woman) to get married ('wyjść za mąż' = once)",
+  "examples": [
+   "Ola wychodzi za mąż w sobotę."
+  ],
+  "examples_en": [
+   "Ola is getting married on Saturday."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Expression",
+  "gender": "",
+  "zipf": 4.94,
+  "share": 98.0,
+  "hint": "said of the bride",
+  "hint_context": "she's getting married",
+  "example_marks": [
+   {
+    "text": "wychodzi",
+    "nth": 1
+   }
+  ],
+  "order": 801
  },
  {
   "id": "klucz",
@@ -4210,7 +4441,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 704
+  "order": 802
  },
  {
   "id": "zakupy",
@@ -4245,7 +4476,39 @@
    }
   ],
   "number": "pl",
-  "order": 705
+  "order": 803
+ },
+ {
+  "id": "siedem",
+  "front": "siedem",
+  "lemma": "siedem",
+  "back": "seven",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "seven",
+  "examples": [
+   "Wesele trwa do siódmej rano, czyli siedem godzin po północy."
+  ],
+  "examples_en": [
+   "The wedding lasts till seven in the morning – seven hours after midnight."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "number 7",
+  "hint_context": "seven days",
+  "example_marks": [
+   {
+    "text": "siedem",
+    "nth": 1
+   }
+  ],
+  "order": 804
  },
  {
   "id": "przyjemność",
@@ -4277,7 +4540,7 @@
     "nth": 1
    }
   ],
-  "order": 707
+  "order": 806
  },
  {
   "id": "taniec",
@@ -4310,7 +4573,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 708
+  "order": 807
  },
  {
   "id": "deszcz",
@@ -4343,7 +4606,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 709
+  "order": 808
  },
  {
   "id": "oddawać",
@@ -4379,7 +4642,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "oddać",
-  "order": 711
+  "order": 810
  },
  {
   "id": "pogoda",
@@ -4411,7 +4674,7 @@
     "nth": 1
    }
   ],
-  "order": 712
+  "order": 811
  },
  {
   "id": "wiatr",
@@ -4444,7 +4707,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 713
+  "order": 812
  },
  {
   "id": "jasne",
@@ -4478,7 +4741,7 @@
     "nth": 1
    }
   ],
-  "order": 714
+  "order": 814
  },
  {
   "id": "piąty",
@@ -4510,7 +4773,7 @@
     "nth": 1
    }
   ],
-  "order": 716
+  "order": 816
  },
  {
   "id": "ciężko",
@@ -4544,7 +4807,42 @@
     "nth": 1
    }
   ],
-  "order": 717
+  "order": 817
+ },
+ {
+  "id": "chętnie",
+  "front": "chętnie",
+  "lemma": "chętnie",
+  "back": "gladly",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "with pleasure",
+   "I'd love to"
+  ],
+  "definition": "gladly, with pleasure",
+  "examples": [
+   "Zatańczysz? – Chętnie!"
+  ],
+  "examples_en": [
+   "Will you dance? – I'd love to!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.84,
+  "share": 98.0,
+  "hint": "happy to",
+  "hint_context": "I'd love to",
+  "example_marks": [
+   {
+    "text": "Chętnie",
+    "nth": 1
+   }
+  ],
+  "order": 819
  },
  {
   "id": "przynosić",
@@ -4578,7 +4876,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przynieść",
-  "order": 720
+  "order": 822
  },
  {
   "id": "uśmiech",
@@ -4611,7 +4909,39 @@
    }
   ],
   "animacy": "inan",
-  "order": 721
+  "order": 823
+ },
+ {
+  "id": "osiem",
+  "front": "osiem",
+  "lemma": "osiem",
+  "back": "eight",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "eight",
+  "examples": [
+   "Kolacja jest o ósmej, za osiem minut."
+  ],
+  "examples_en": [
+   "Supper is at eight, in eight minutes."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.81,
+  "share": 98.0,
+  "hint": "number 8",
+  "hint_context": "eight hours",
+  "example_marks": [
+   {
+    "text": "osiem",
+    "nth": 1
+   }
+  ],
+  "order": 825
  },
  {
   "id": "sto",
@@ -4645,7 +4975,7 @@
     "nth": 1
    }
   ],
-  "order": 722
+  "order": 826
  },
  {
   "id": "pizza",
@@ -4677,7 +5007,7 @@
     "nth": 1
    }
   ],
-  "order": 723
+  "order": 827
  },
  {
   "id": "łazienka",
@@ -4709,7 +5039,7 @@
     "nth": 1
    }
   ],
-  "order": 724
+  "order": 828
  },
  {
   "id": "chleb",
@@ -4742,7 +5072,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 726
+  "order": 830
  },
  {
   "id": "dziesięć",
@@ -4774,7 +5104,7 @@
     "nth": 1
    }
   ],
-  "order": 727
+  "order": 831
  },
  {
   "id": "kolano",
@@ -4810,7 +5140,7 @@
     "nth": 1
    }
   ],
-  "order": 728
+  "order": 832
  },
  {
   "id": "szczęście#2",
@@ -4848,7 +5178,7 @@
     "nth": 1
    }
   ],
-  "order": 730
+  "order": 834
  },
  {
   "id": "wesoły",
@@ -4883,7 +5213,7 @@
     "nth": 1
    }
   ],
-  "order": 731
+  "order": 835
  },
  {
   "id": "gratulacje",
@@ -4916,7 +5246,7 @@
    }
   ],
   "number": "pl",
-  "order": 732
+  "order": 836
  },
  {
   "id": "gratulować",
@@ -4950,7 +5280,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pogratulować",
-  "order": 733
+  "order": 837
  },
  {
   "id": "piętro",
@@ -4984,7 +5314,7 @@
     "nth": 1
    }
   ],
-  "order": 734
+  "order": 838
  },
  {
   "id": "przystanek",
@@ -5019,7 +5349,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 735
+  "order": 839
  },
  {
   "id": "zamek",
@@ -5056,7 +5386,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 736
+  "order": 840
  },
  {
   "id": "dziura",
@@ -5088,7 +5418,7 @@
     "nth": 1
    }
   ],
-  "order": 737
+  "order": 841
  },
  {
   "id": "łamać",
@@ -5122,7 +5452,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "złamać",
-  "order": 738
+  "order": 842
  },
  {
   "id": "prosić#2",
@@ -5162,7 +5492,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "poprosić",
-  "order": 741
+  "order": 845
  },
  {
   "id": "iść#2",
@@ -5202,7 +5532,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pójść",
-  "order": 743
+  "order": 848
  },
  {
   "id": "mały#2",
@@ -5240,7 +5570,7 @@
     "nth": 1
    }
   ],
-  "order": 744
+  "order": 849
  },
  {
   "id": "dobranoc",
@@ -5272,7 +5602,7 @@
     "nth": 1
    }
   ],
-  "order": 750
+  "order": 855
  },
  {
   "id": "język#2",
@@ -5309,7 +5639,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 754
+  "order": 859
  },
  {
   "id": "ręka#2",
@@ -5345,7 +5675,39 @@
     "nth": 1
    }
   ],
-  "order": 755
+  "order": 860
+ },
+ {
+  "id": "dziewięć",
+  "front": "dziewięć",
+  "lemma": "dziewięć",
+  "back": "nine",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "nine",
+  "examples": [
+   "Przy stole siedzi dziewięć osób."
+  ],
+  "examples_en": [
+   "Nine people are sitting at the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.59,
+  "share": 98.0,
+  "hint": "number 9",
+  "hint_context": "nine people",
+  "example_marks": [
+   {
+    "text": "dziewięć",
+    "nth": 1
+   }
+  ],
+  "order": 869
  },
  {
   "id": "pewnie#2",
@@ -5383,7 +5745,7 @@
     "nth": 1
    }
   ],
-  "order": 765
+  "order": 872
  },
  {
   "id": "duży#2",
@@ -5421,7 +5783,7 @@
     "nth": 1
    }
   ],
-  "order": 767
+  "order": 874
  },
  {
   "id": "zobaczyć#2",
@@ -5459,7 +5821,45 @@
   ],
   "aspect": "pf",
   "aspect_pair": "widzieć",
-  "order": 770
+  "order": 877
+ },
+ {
+  "id": "klasa#2",
+  "front": "klasa",
+  "lemma": "klasa",
+  "back": "great",
+  "band": 2,
+  "kind": "word",
+  "register": "informal",
+  "alts": [
+   "classy"
+  ],
+  "definition": "'Klasa!' = Great! (informal)",
+  "examples": [
+   "Wesele było klasa!"
+  ],
+  "examples_en": [
+   "The wedding was great!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.48,
+  "lemma_id": "klasa",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Wesele było klasa!",
+  "share": 18.0,
+  "hint": "slang: top-notch",
+  "hint_context": "first-rate",
+  "example_marks": [
+   {
+    "text": "klasa",
+    "nth": 1
+   }
+  ],
+  "order": 885
  },
  {
   "id": "reszta#2",
@@ -5495,7 +5895,7 @@
     "nth": 1
    }
   ],
-  "order": 779
+  "order": 887
  },
  {
   "id": "pokój#2",
@@ -5532,7 +5932,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 790
+  "order": 898
  },
  {
   "id": "pani#2",
@@ -5570,7 +5970,7 @@
     "nth": 1
    }
   ],
-  "order": 792
+  "order": 900
  },
  {
   "id": "drogi#2",
@@ -5606,7 +6006,7 @@
     "nth": 1
    }
   ],
-  "order": 798
+  "order": 906
  },
  {
   "id": "pan#3",
@@ -5645,7 +6045,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 809
+  "order": 917
  },
  {
   "id": "pani#3",
@@ -5683,6 +6083,6 @@
     "nth": 1
    }
   ],
-  "order": 835
+  "order": 943
  }
 ]

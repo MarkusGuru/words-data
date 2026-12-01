@@ -5112,35 +5112,34 @@
   "order": 250
  },
  {
-  "id": "też",
-  "front": "też",
-  "lemma": "też",
-  "back": "too",
+  "id": "nasz",
+  "front": "nasz",
+  "lemma": "nasz",
+  "back": "our",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "also",
-   "as well"
+   "ours"
   ],
-  "definition": "in addition, likewise",
+  "definition": "our, ours",
   "examples": [
-   "Ja też chcę iść do kina."
+   "To jest nasz stolik."
   ],
   "examples_en": [
-   "I want to go to the movies too."
+   "This is our table."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Particle",
+  "pos": "Determiner",
   "gender": "",
-  "zipf": 6.21,
-  "share": 97.0,
-  "hint": "too, likewise",
-  "hint_context": "me too",
+  "zipf": 6.22,
+  "share": 98.0,
+  "hint": "belongs to us",
+  "hint_context": "our family",
   "example_marks": [
    {
-    "text": "też",
+    "text": "nasz",
     "nth": 1
    }
   ],
@@ -5179,34 +5178,35 @@
   "order": 259
  },
  {
-  "id": "coś",
-  "front": "coś",
-  "lemma": "coś",
-  "back": "something",
+  "id": "też",
+  "front": "też",
+  "lemma": "też",
+  "back": "too",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "anything"
+   "also",
+   "as well"
   ],
-  "definition": "an unknown or unnamed thing",
+  "definition": "in addition, likewise",
   "examples": [
-   "Chcesz coś do picia?"
+   "Ja też chcę iść do kina."
   ],
   "examples_en": [
-   "Do you want something to drink?"
+   "I want to go to the movies too."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Pronoun",
+  "pos": "Particle",
   "gender": "",
-  "zipf": 6.18,
-  "share": 98.0,
-  "hint": "some thing",
-  "hint_context": "something to drink",
+  "zipf": 6.21,
+  "share": 97.0,
+  "hint": "too, likewise",
+  "hint_context": "me too",
   "example_marks": [
    {
-    "text": "coś",
+    "text": "też",
     "nth": 1
    }
   ],
@@ -5317,6 +5317,74 @@
   "order": 265
  },
  {
+  "id": "coś",
+  "front": "coś",
+  "lemma": "coś",
+  "back": "something",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "anything"
+  ],
+  "definition": "an unknown or unnamed thing",
+  "examples": [
+   "Chcesz coś do picia?"
+  ],
+  "examples_en": [
+   "Do you want something to drink?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 6.18,
+  "share": 98.0,
+  "hint": "some thing",
+  "hint_context": "something to drink",
+  "example_marks": [
+   {
+    "text": "coś",
+    "nth": 1
+   }
+  ],
+  "order": 267
+ },
+ {
+  "id": "mieszkanie",
+  "front": "mieszkanie",
+  "lemma": "mieszkanie",
+  "back": "apartment",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "flat"
+  ],
+  "definition": "an apartment",
+  "examples": [
+   "Szukamy większego mieszkania."
+  ],
+  "examples_en": [
+   "We're looking for a bigger apartment."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.12,
+  "share": 98.0,
+  "hint": "home in a building",
+  "hint_context": "rent an apartment",
+  "example_marks": [
+   {
+    "text": "mieszkania",
+    "nth": 1
+   }
+  ],
+  "order": 271
+ },
+ {
   "id": "czy~conjunction",
   "front": "czy",
   "lemma": "czy",
@@ -5379,41 +5447,7 @@
     ]
    }
   ],
-  "order": 267
- },
- {
-  "id": "mieszkanie",
-  "front": "mieszkanie",
-  "lemma": "mieszkanie",
-  "back": "apartment",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "flat"
-  ],
-  "definition": "an apartment",
-  "examples": [
-   "Szukamy większego mieszkania."
-  ],
-  "examples_en": [
-   "We're looking for a bigger apartment."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.12,
-  "share": 98.0,
-  "hint": "home in a building",
-  "hint_context": "rent an apartment",
-  "example_marks": [
-   {
-    "text": "mieszkania",
-    "nth": 1
-   }
-  ],
-  "order": 271
+  "order": 273
  },
  {
   "id": "każdy",
@@ -5445,38 +5479,6 @@
   "example_marks": [
    {
     "text": "Każdy",
-    "nth": 1
-   }
-  ],
-  "order": 273
- },
- {
-  "id": "jako",
-  "front": "jako",
-  "lemma": "jako",
-  "back": "as",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [],
-  "definition": "in the role or function of",
-  "examples": [
-   "Pracuję jako kelner w hotelu."
-  ],
-  "examples_en": [
-   "I work as a waiter at a hotel."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Preposition",
-  "gender": "",
-  "zipf": 6.16,
-  "share": 95.0,
-  "hint": "in the role of",
-  "hint_context": "work as a waiter",
-  "example_marks": [
-   {
-    "text": "jako",
     "nth": 1
    }
   ],
@@ -5515,32 +5517,32 @@
   "order": 281
  },
  {
-  "id": "nawet",
-  "front": "nawet",
-  "lemma": "nawet",
-  "back": "even",
+  "id": "jako",
+  "front": "jako",
+  "lemma": "jako",
+  "back": "as",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [],
-  "definition": "stresses something surprising",
+  "definition": "in the role or function of",
   "examples": [
-   "Nawet dzieci to wiedzą."
+   "Pracuję jako kelner w hotelu."
   ],
   "examples_en": [
-   "Even children know that."
+   "I work as a waiter at a hotel."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Particle",
+  "pos": "Preposition",
   "gender": "",
-  "zipf": 6.13,
-  "share": 98.0,
-  "hint": "surprising inclusion",
-  "hint_context": "even children",
+  "zipf": 6.16,
+  "share": 95.0,
+  "hint": "in the role of",
+  "hint_context": "work as a waiter",
   "example_marks": [
    {
-    "text": "Nawet",
+    "text": "jako",
     "nth": 1
    }
   ],
@@ -5582,34 +5584,32 @@
   "order": 290
  },
  {
-  "id": "by",
-  "front": "by",
-  "lemma": "by",
-  "back": "would",
+  "id": "nawet",
+  "front": "nawet",
+  "lemma": "nawet",
+  "back": "even",
   "band": 1,
   "kind": "function",
   "register": "neutral",
-  "alts": [
-   "would have"
-  ],
-  "definition": "forms the conditional mood, with the past-tense verb",
+  "alts": [],
+  "definition": "stresses something surprising",
   "examples": [
-   "Ja bym tego nie zrobił."
+   "Nawet dzieci to wiedzą."
   ],
   "examples_en": [
-   "I wouldn't do that."
+   "Even children know that."
   ],
   "claude": true,
   "topic": "",
   "pos": "Particle",
   "gender": "",
-  "zipf": 6.34,
-  "share": 60.0,
-  "hint": "conditional mood",
-  "hint_context": "I wouldn't do that",
+  "zipf": 6.13,
+  "share": 98.0,
+  "hint": "surprising inclusion",
+  "hint_context": "even children",
   "example_marks": [
    {
-    "text": "bym",
+    "text": "Nawet",
     "nth": 1
    }
   ],
@@ -5650,34 +5650,34 @@
   "order": 296
  },
  {
-  "id": "wszystko",
-  "front": "wszystko",
-  "lemma": "wszystko",
-  "back": "everything",
+  "id": "by",
+  "front": "by",
+  "lemma": "by",
+  "back": "would",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "all"
+   "would have"
   ],
-  "definition": "all things",
+  "definition": "forms the conditional mood, with the past-tense verb",
   "examples": [
-   "Czy wszystko w porządku?"
+   "Ja bym tego nie zrobił."
   ],
   "examples_en": [
-   "Is everything all right?"
+   "I wouldn't do that."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Pronoun",
+  "pos": "Particle",
   "gender": "",
-  "zipf": 6.12,
-  "share": 98.0,
-  "hint": "all things",
-  "hint_context": "everything is fine",
+  "zipf": 6.34,
+  "share": 60.0,
+  "hint": "conditional mood",
+  "hint_context": "I wouldn't do that",
   "example_marks": [
    {
-    "text": "wszystko",
+    "text": "bym",
     "nth": 1
    }
   ],
@@ -5717,6 +5717,40 @@
   "order": 299
  },
  {
+  "id": "wszystko",
+  "front": "wszystko",
+  "lemma": "wszystko",
+  "back": "everything",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "all"
+  ],
+  "definition": "all things",
+  "examples": [
+   "Czy wszystko w porządku?"
+  ],
+  "examples_en": [
+   "Is everything all right?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 6.12,
+  "share": 98.0,
+  "hint": "all things",
+  "hint_context": "everything is fine",
+  "example_marks": [
+   {
+    "text": "wszystko",
+    "nth": 1
+   }
+  ],
+  "order": 303
+ },
+ {
   "id": "ktoś",
   "front": "ktoś",
   "lemma": "ktoś",
@@ -5748,7 +5782,7 @@
     "nth": 1
    }
   ],
-  "order": 303
+  "order": 309
  },
  {
   "id": "żeby",
@@ -5814,7 +5848,41 @@
     ]
    }
   ],
-  "order": 309
+  "order": 315
+ },
+ {
+  "id": "wierzyć",
+  "front": "wierzyć",
+  "lemma": "wierzyć",
+  "back": "believe",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to believe (someone: dative; in something: 'w' + acc.)",
+  "examples": [
+   "Nie wierzę ci!"
+  ],
+  "examples_en": [
+   "I don't believe you!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.51,
+  "share": 98.0,
+  "hint": "think it's true",
+  "hint_context": "believe in Santa",
+  "example_marks": [
+   {
+    "text": "wierzę",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "uwierzyć",
+  "order": 319
  },
  {
   "id": "no",
@@ -5879,41 +5947,41 @@
     ]
    }
   ],
-  "order": 315
+  "order": 321
  },
  {
-  "id": "wierzyć",
-  "front": "wierzyć",
-  "lemma": "wierzyć",
-  "back": "believe",
+  "id": "średni",
+  "front": "średni",
+  "lemma": "średni",
+  "back": "medium",
   "band": 1,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "to believe (someone: dative; in something: 'w' + acc.)",
+  "alts": [
+   "average"
+  ],
+  "definition": "medium; average",
   "examples": [
-   "Nie wierzę ci!"
+   "Poproszę średnią pizzę."
   ],
   "examples_en": [
-   "I don't believe you!"
+   "A medium pizza, please."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Verb",
+  "pos": "Adjective",
   "gender": "",
-  "zipf": 5.51,
+  "zipf": 5.15,
   "share": 98.0,
-  "hint": "think it's true",
-  "hint_context": "believe in Santa",
+  "hint": "size",
+  "hint_context": "medium-sized",
   "example_marks": [
    {
-    "text": "wierzę",
+    "text": "średnią",
     "nth": 1
    }
   ],
-  "aspect": "impf",
-  "aspect_pair": "uwierzyć",
-  "order": 319
+  "order": 322
  },
  {
   "id": "pod",
@@ -5979,74 +6047,6 @@
     ]
    }
   ],
-  "order": 321
- },
- {
-  "id": "średni",
-  "front": "średni",
-  "lemma": "średni",
-  "back": "medium",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "average"
-  ],
-  "definition": "medium; average",
-  "examples": [
-   "Poproszę średnią pizzę."
-  ],
-  "examples_en": [
-   "A medium pizza, please."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.15,
-  "share": 98.0,
-  "hint": "size",
-  "hint_context": "medium-sized",
-  "example_marks": [
-   {
-    "text": "średnią",
-    "nth": 1
-   }
-  ],
-  "order": 322
- },
- {
-  "id": "nic",
-  "front": "nic",
-  "lemma": "nic",
-  "back": "nothing",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "not anything"
-  ],
-  "definition": "not anything (with 'nie')",
-  "examples": [
-   "Od rana nic nie jadłem."
-  ],
-  "examples_en": [
-   "I've eaten nothing since morning."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 6.09,
-  "share": 98.0,
-  "hint": "not anything",
-  "hint_context": "nothing at all",
-  "example_marks": [
-   {
-    "text": "nic",
-    "nth": 1
-   }
-  ],
   "order": 327
  },
  {
@@ -6087,6 +6087,40 @@
   "order": 329
  },
  {
+  "id": "nic",
+  "front": "nic",
+  "lemma": "nic",
+  "back": "nothing",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "not anything"
+  ],
+  "definition": "not anything (with 'nie')",
+  "examples": [
+   "Od rana nic nie jadłem."
+  ],
+  "examples_en": [
+   "I've eaten nothing since morning."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 6.09,
+  "share": 98.0,
+  "hint": "not anything",
+  "hint_context": "nothing at all",
+  "example_marks": [
+   {
+    "text": "nic",
+    "nth": 1
+   }
+  ],
+  "order": 333
+ },
+ {
   "id": "jakiś",
   "front": "jakiś",
   "lemma": "jakiś",
@@ -6119,7 +6153,7 @@
     "nth": 1
    }
   ],
-  "order": 333
+  "order": 339
  },
  {
   "id": "kto",
@@ -6151,7 +6185,7 @@
     "nth": 1
    }
   ],
-  "order": 339
+  "order": 345
  },
  {
   "id": "więc",
@@ -6185,7 +6219,7 @@
     "nth": 1
    }
   ],
-  "order": 345
+  "order": 351
  },
  {
   "id": "bez",
@@ -6214,40 +6248,6 @@
   "example_marks": [
    {
     "text": "bez",
-    "nth": 1
-   }
-  ],
-  "order": 351
- },
- {
-  "id": "gdy",
-  "front": "gdy",
-  "lemma": "gdy",
-  "back": "when",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "as soon as"
-  ],
-  "definition": "at the time that (more written than 'kiedy')",
-  "examples": [
-   "Gdy wróciłem, wszyscy już spali."
-  ],
-  "examples_en": [
-   "When I got back, everyone was already asleep."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Conjunction",
-  "gender": "",
-  "zipf": 6.06,
-  "share": 97.0,
-  "hint": "when, written style",
-  "hint_context": "when I got back",
-  "example_marks": [
-   {
-    "text": "Gdy",
     "nth": 1
    }
   ],
@@ -6291,6 +6291,76 @@
    }
   ],
   "order": 361
+ },
+ {
+  "id": "gdy",
+  "front": "gdy",
+  "lemma": "gdy",
+  "back": "when",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "as soon as"
+  ],
+  "definition": "at the time that (more written than 'kiedy')",
+  "examples": [
+   "Gdy wróciłem, wszyscy już spali."
+  ],
+  "examples_en": [
+   "When I got back, everyone was already asleep."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 6.06,
+  "share": 97.0,
+  "hint": "when, written style",
+  "hint_context": "when I got back",
+  "example_marks": [
+   {
+    "text": "Gdy",
+    "nth": 1
+   }
+  ],
+  "order": 363
+ },
+ {
+  "id": "wolny#2",
+  "front": "wolny",
+  "lemma": "wolny",
+  "back": "slow",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "slow",
+  "examples": [
+   "Internet jest dziś bardzo wolny."
+  ],
+  "examples_en": [
+   "The internet is very slow today."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.53,
+  "lemma_id": "wolny",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Internet jest dziś bardzo wolny.",
+  "share": 38.0,
+  "hint": "not fast",
+  "hint_context": "a slow train",
+  "example_marks": [
+   {
+    "text": "wolny",
+    "nth": 1
+   }
+  ],
+  "order": 364
  },
  {
   "id": "przed",
@@ -6355,43 +6425,40 @@
     ]
    }
   ],
-  "order": 363
+  "order": 369
  },
  {
-  "id": "wolny#2",
-  "front": "wolny",
-  "lemma": "wolny",
-  "back": "slow",
+  "id": "ksiądz",
+  "front": "ksiądz",
+  "lemma": "ksiądz",
+  "back": "priest",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "slow",
+  "definition": "a (Catholic) priest",
   "examples": [
-   "Internet jest dziś bardzo wolny."
+   "Ksiądz odwiedza nas po świętach."
   ],
   "examples_en": [
-   "The internet is very slow today."
+   "The priest visits us after Christmas."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.53,
-  "lemma_id": "wolny",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Internet jest dziś bardzo wolny.",
-  "share": 38.0,
-  "hint": "not fast",
-  "hint_context": "a slow train",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.08,
+  "share": 98.0,
+  "hint": "in church",
+  "hint_context": "the parish priest",
   "example_marks": [
    {
-    "text": "wolny",
+    "text": "Ksiądz",
     "nth": 1
    }
   ],
-  "order": 364
+  "animacy": "pers",
+  "order": 372
  },
  {
   "id": "jaki",
@@ -6456,71 +6523,6 @@
       "nth": 1
      }
     ]
-   }
-  ],
-  "order": 369
- },
- {
-  "id": "ksiądz",
-  "front": "ksiądz",
-  "lemma": "ksiądz",
-  "back": "priest",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a (Catholic) priest",
-  "examples": [
-   "Ksiądz odwiedza nas po świętach."
-  ],
-  "examples_en": [
-   "The priest visits us after Christmas."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.08,
-  "share": 98.0,
-  "hint": "in church",
-  "hint_context": "the parish priest",
-  "example_marks": [
-   {
-    "text": "Ksiądz",
-    "nth": 1
-   }
-  ],
-  "animacy": "pers",
-  "order": 372
- },
- {
-  "id": "lub",
-  "front": "lub",
-  "lemma": "lub",
-  "back": "or",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [],
-  "definition": "introduces an alternative (mostly written)",
-  "examples": [
-   "Można zapłacić kartą lub gotówką."
-  ],
-  "examples_en": [
-   "You can pay by card or in cash."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Conjunction",
-  "gender": "",
-  "zipf": 6.03,
-  "share": 98.0,
-  "hint": "or, written style",
-  "hint_context": "card or cash",
-  "example_marks": [
-   {
-    "text": "lub",
-    "nth": 1
    }
   ],
   "order": 375
@@ -6625,69 +6627,33 @@
   "order": 380
  },
  {
-  "id": "sam~particle",
-  "front": "sam",
-  "lemma": "sam",
-  "back": "myself",
+  "id": "lub",
+  "front": "lub",
+  "lemma": "lub",
+  "back": "or",
   "band": 1,
   "kind": "function",
   "register": "neutral",
-  "alts": [
-   "himself",
-   "herself",
-   "very",
-   "exact",
-   "right"
-  ],
-  "definition": "emphasizes the subject: the person personally, not others",
+  "alts": [],
+  "definition": "introduces an alternative (mostly written)",
   "examples": [
-   "Sam dyrektor przyszedł nas powitać.",
-   "Stałem w samym środku tłumu."
+   "Można zapłacić kartą lub gotówką."
   ],
   "examples_en": [
-   "The director himself came to greet us.",
-   "I stood in the very middle of the crowd."
+   "You can pay by card or in cash."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Particle",
+  "pos": "Conjunction",
   "gender": "",
-  "zipf": 6.36,
-  "share": 45.0,
-  "hint": "emphatic, in person",
-  "hint_context": "the director himself",
+  "zipf": 6.03,
+  "share": 98.0,
+  "hint": "or, written style",
+  "hint_context": "card or cash",
   "example_marks": [
    {
-    "text": "Sam",
+    "text": "lub",
     "nth": 1
-   }
-  ],
-  "uses": [
-   {
-    "back": "myself",
-    "hint": "emphatic, in person",
-    "definition": "emphasizes the subject: the person personally, not others",
-    "example": "Sam dyrektor przyszedł nas powitać.",
-    "example_en": "The director himself came to greet us.",
-    "example_marks": [
-     {
-      "text": "Sam",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "very",
-    "hint": "exact, emphasis",
-    "definition": "emphasizes exactness of a place, time or thing: the very",
-    "example": "Stałem w samym środku tłumu.",
-    "example_en": "I stood in the very middle of the crowd.",
-    "example_marks": [
-     {
-      "text": "samym",
-      "nth": 1
-     }
-    ]
    }
   ],
   "order": 381
@@ -6862,81 +6828,66 @@
   "order": 386
  },
  {
-  "id": "przy",
-  "front": "przy",
-  "lemma": "przy",
-  "back": "by",
+  "id": "sam~particle",
+  "front": "sam",
+  "lemma": "sam",
+  "back": "myself",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "next to",
-   "at",
-   "while",
-   "during",
-   "in front of"
+   "himself",
+   "herself",
+   "very",
+   "exact",
+   "right"
   ],
-  "definition": "close to, beside (+ locative)",
+  "definition": "emphasizes the subject: the person personally, not others",
   "examples": [
-   "Usiądźmy przy oknie.",
-   "Nie rozmawiaj przy jedzeniu.",
-   "Nie kłóćcie się przy dzieciach."
+   "Sam dyrektor przyszedł nas powitać.",
+   "Stałem w samym środku tłumu."
   ],
   "examples_en": [
-   "Let's sit by the window.",
-   "Don't talk while you're eating.",
-   "Don't argue in front of the kids."
+   "The director himself came to greet us.",
+   "I stood in the very middle of the crowd."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Preposition",
+  "pos": "Particle",
   "gender": "",
-  "zipf": 6.01,
-  "share": 95.0,
-  "hint": "beside",
-  "hint_context": "sit by the window",
+  "zipf": 6.36,
+  "share": 45.0,
+  "hint": "emphatic, in person",
+  "hint_context": "the director himself",
   "example_marks": [
    {
-    "text": "przy",
+    "text": "Sam",
     "nth": 1
    }
   ],
   "uses": [
    {
-    "back": "by",
-    "hint": "beside",
-    "definition": "close to, beside (+ locative)",
-    "example": "Usiądźmy przy oknie.",
-    "example_en": "Let's sit by the window.",
+    "back": "myself",
+    "hint": "emphatic, in person",
+    "definition": "emphasizes the subject: the person personally, not others",
+    "example": "Sam dyrektor przyszedł nas powitać.",
+    "example_en": "The director himself came to greet us.",
     "example_marks": [
      {
-      "text": "przy",
+      "text": "Sam",
       "nth": 1
      }
     ]
    },
    {
-    "back": "while",
-    "hint": "during an activity",
-    "definition": "during an activity",
-    "example": "Nie rozmawiaj przy jedzeniu.",
-    "example_en": "Don't talk while you're eating.",
+    "back": "very",
+    "hint": "exact, emphasis",
+    "definition": "emphasizes exactness of a place, time or thing: the very",
+    "example": "Stałem w samym środku tłumu.",
+    "example_en": "I stood in the very middle of the crowd.",
     "example_marks": [
      {
-      "text": "przy",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "in front of",
-    "hint": "in someone's presence",
-    "definition": "in someone's presence",
-    "example": "Nie kłóćcie się przy dzieciach.",
-    "example_en": "Don't argue in front of the kids.",
-    "example_marks": [
-     {
-      "text": "przy",
+      "text": "samym",
       "nth": 1
      }
     ]
@@ -7121,67 +7072,35 @@
   "order": 392
  },
  {
-  "id": "chyba",
-  "front": "chyba",
-  "lemma": "chyba",
-  "back": "probably",
+  "id": "twój",
+  "front": "twój",
+  "lemma": "twój",
+  "back": "your (sg.)",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "I think",
-   "I guess",
-   "unless"
+   "yours"
   ],
-  "definition": "expresses a cautious guess",
+  "definition": "your, yours (one person, informal)",
   "examples": [
-   "Chyba będzie padać.",
-   "Przyjdę, chyba że będzie padać."
+   "Czy to twój telefon?"
   ],
   "examples_en": [
-   "I think it's going to rain.",
-   "I'll come, unless it rains."
+   "Is this your phone?"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Particle",
+  "pos": "Determiner",
   "gender": "",
-  "zipf": 5.99,
+  "zipf": 6.0,
   "share": 98.0,
-  "hint": "cautious guess",
-  "hint_context": "I guess so",
+  "hint": "belongs to you",
+  "hint_context": "your mother",
   "example_marks": [
    {
-    "text": "Chyba",
+    "text": "twój",
     "nth": 1
-   }
-  ],
-  "uses": [
-   {
-    "back": "probably",
-    "hint": "cautious guess",
-    "definition": "expresses a cautious guess",
-    "example": "Chyba będzie padać.",
-    "example_en": "I think it's going to rain.",
-    "example_marks": [
-     {
-      "text": "Chyba",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "unless",
-    "hint": "chyba że",
-    "definition": "'chyba że' = unless",
-    "example": "Przyjdę, chyba że będzie padać.",
-    "example_en": "I'll come, unless it rains.",
-    "example_marks": [
-     {
-      "text": "chyba",
-      "nth": 1
-     }
-    ]
    }
   ],
   "order": 393
@@ -7357,36 +7276,84 @@
   "order": 398
  },
  {
-  "id": "także",
-  "front": "także",
-  "lemma": "także",
-  "back": "also",
+  "id": "przy",
+  "front": "przy",
+  "lemma": "przy",
+  "back": "by",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "too",
-   "as well"
+   "next to",
+   "at",
+   "while",
+   "during",
+   "in front of"
   ],
-  "definition": "in addition (neutral, slightly more careful than 'też')",
+  "definition": "close to, beside (+ locative)",
   "examples": [
-   "Mówię po polsku, a także po niemiecku."
+   "Usiądźmy przy oknie.",
+   "Nie rozmawiaj przy jedzeniu.",
+   "Nie kłóćcie się przy dzieciach."
   ],
   "examples_en": [
-   "I speak Polish, and also German."
+   "Let's sit by the window.",
+   "Don't talk while you're eating.",
+   "Don't argue in front of the kids."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Particle",
+  "pos": "Preposition",
   "gender": "",
-  "zipf": 5.99,
-  "share": 97.0,
-  "hint": "in addition, neutral",
-  "hint_context": "and also German",
+  "zipf": 6.01,
+  "share": 95.0,
+  "hint": "beside",
+  "hint_context": "sit by the window",
   "example_marks": [
    {
-    "text": "także",
+    "text": "przy",
     "nth": 1
+   }
+  ],
+  "uses": [
+   {
+    "back": "by",
+    "hint": "beside",
+    "definition": "close to, beside (+ locative)",
+    "example": "Usiądźmy przy oknie.",
+    "example_en": "Let's sit by the window.",
+    "example_marks": [
+     {
+      "text": "przy",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "while",
+    "hint": "during an activity",
+    "definition": "during an activity",
+    "example": "Nie rozmawiaj przy jedzeniu.",
+    "example_en": "Don't talk while you're eating.",
+    "example_marks": [
+     {
+      "text": "przy",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "in front of",
+    "hint": "in someone's presence",
+    "definition": "in someone's presence",
+    "example": "Nie kłóćcie się przy dzieciach.",
+    "example_en": "Don't argue in front of the kids.",
+    "example_marks": [
+     {
+      "text": "przy",
+      "nth": 1
+     }
+    ]
    }
   ],
   "order": 399
@@ -7559,35 +7526,67 @@
   "order": 404
  },
  {
-  "id": "za~particle",
-  "front": "za",
-  "lemma": "za",
-  "back": "too",
+  "id": "chyba",
+  "front": "chyba",
+  "lemma": "chyba",
+  "back": "probably",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "overly"
+   "I think",
+   "I guess",
+   "unless"
   ],
-  "definition": "to an excessive degree, before an adjective or adverb",
+  "definition": "expresses a cautious guess",
   "examples": [
-   "Ta zupa jest za gorąca, poczekaj."
+   "Chyba będzie padać.",
+   "Przyjdę, chyba że będzie padać."
   ],
   "examples_en": [
-   "This soup is too hot, wait a bit."
+   "I think it's going to rain.",
+   "I'll come, unless it rains."
   ],
   "claude": true,
   "topic": "",
   "pos": "Particle",
   "gender": "",
-  "zipf": 6.67,
-  "share": 20.0,
-  "hint": "excess, too much",
-  "hint_context": "too hot",
+  "zipf": 5.99,
+  "share": 98.0,
+  "hint": "cautious guess",
+  "hint_context": "I guess so",
   "example_marks": [
    {
-    "text": "za",
+    "text": "Chyba",
     "nth": 1
+   }
+  ],
+  "uses": [
+   {
+    "back": "probably",
+    "hint": "cautious guess",
+    "definition": "expresses a cautious guess",
+    "example": "Chyba będzie padać.",
+    "example_en": "I think it's going to rain.",
+    "example_marks": [
+     {
+      "text": "Chyba",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "unless",
+    "hint": "chyba że",
+    "definition": "'chyba że' = unless",
+    "example": "Przyjdę, chyba że będzie padać.",
+    "example_en": "I'll come, unless it rains.",
+    "example_marks": [
+     {
+      "text": "chyba",
+      "nth": 1
+     }
+    ]
    }
   ],
   "order": 405
@@ -7764,34 +7763,35 @@
   "order": 410
  },
  {
-  "id": "kiedy~conjunction",
-  "front": "kiedy",
-  "lemma": "kiedy",
-  "back": "when",
+  "id": "także",
+  "front": "także",
+  "lemma": "także",
+  "back": "also",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "while"
+   "too",
+   "as well"
   ],
-  "definition": "at the time that",
+  "definition": "in addition (neutral, slightly more careful than 'też')",
   "examples": [
-   "Kiedy byłem mały, mieszkałem na wsi."
+   "Mówię po polsku, a także po niemiecku."
   ],
   "examples_en": [
-   "When I was little, I lived in the country."
+   "I speak Polish, and also German."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Conjunction",
+  "pos": "Particle",
   "gender": "",
-  "zipf": 6.22,
-  "share": 56.0,
-  "hint": "at the time that",
-  "hint_context": "when I was little",
+  "zipf": 5.99,
+  "share": 97.0,
+  "hint": "in addition, neutral",
+  "hint_context": "and also German",
   "example_marks": [
    {
-    "text": "Kiedy",
+    "text": "także",
     "nth": 1
    }
   ],
@@ -7970,65 +7970,35 @@
   "order": 416
  },
  {
-  "id": "on",
-  "front": "on",
-  "lemma": "on",
-  "back": "he",
+  "id": "za~particle",
+  "front": "za",
+  "lemma": "za",
+  "back": "too",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "it"
+   "overly"
   ],
-  "definition": "third person masculine singular",
+  "definition": "to an excessive degree, before an adjective or adverb",
   "examples": [
-   "On pracuje w banku.",
-   "Gdzie jest mój telefon? On ciągle gdzieś znika."
+   "Ta zupa jest za gorąca, poczekaj."
   ],
   "examples_en": [
-   "He works at a bank.",
-   "Where's my phone? It keeps disappearing."
+   "This soup is too hot, wait a bit."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Pronoun",
+  "pos": "Particle",
   "gender": "",
-  "zipf": 5.96,
-  "share": 100.0,
-  "hint": "male person",
-  "hint_context": "he works",
+  "zipf": 6.67,
+  "share": 20.0,
+  "hint": "excess, too much",
+  "hint_context": "too hot",
   "example_marks": [
    {
-    "text": "On",
+    "text": "za",
     "nth": 1
-   }
-  ],
-  "uses": [
-   {
-    "back": "he",
-    "hint": "male person",
-    "definition": "third person masculine singular",
-    "example": "On pracuje w banku.",
-    "example_en": "He works at a bank.",
-    "example_marks": [
-     {
-      "text": "On",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "it",
-    "hint": "masculine thing",
-    "definition": "refers to a masculine noun (thing)",
-    "example": "Gdzie jest mój telefon? On ciągle gdzieś znika.",
-    "example_en": "Where's my phone? It keeps disappearing.",
-    "example_marks": [
-     {
-      "text": "On",
-      "nth": 1
-     }
-    ]
    }
   ],
   "order": 417
@@ -8214,34 +8184,34 @@
   "order": 422
  },
  {
-  "id": "u",
-  "front": "u",
-  "lemma": "u",
-  "back": "at",
+  "id": "kiedy~conjunction",
+  "front": "kiedy",
+  "lemma": "kiedy",
+  "back": "when",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "at someone's place"
+   "while"
   ],
-  "definition": "at the home or office of (+ genitive)",
+  "definition": "at the time that",
   "examples": [
-   "Dziś śpię u babci."
+   "Kiedy byłem mały, mieszkałem na wsi."
   ],
   "examples_en": [
-   "Tonight I'm sleeping at Grandma's."
+   "When I was little, I lived in the country."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Preposition",
+  "pos": "Conjunction",
   "gender": "",
-  "zipf": 5.97,
-  "share": 95.0,
-  "hint": "at someone's home",
-  "hint_context": "at Grandma's",
+  "zipf": 6.22,
+  "share": 56.0,
+  "hint": "at the time that",
+  "hint_context": "when I was little",
   "example_marks": [
    {
-    "text": "u",
+    "text": "Kiedy",
     "nth": 1
    }
   ],
@@ -8427,6 +8397,457 @@
   "order": 428
  },
  {
+  "id": "on",
+  "front": "on",
+  "lemma": "on",
+  "back": "he",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "it"
+  ],
+  "definition": "third person masculine singular",
+  "examples": [
+   "On pracuje w banku.",
+   "Gdzie jest mój telefon? On ciągle gdzieś znika."
+  ],
+  "examples_en": [
+   "He works at a bank.",
+   "Where's my phone? It keeps disappearing."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 5.96,
+  "share": 100.0,
+  "hint": "male person",
+  "hint_context": "he works",
+  "example_marks": [
+   {
+    "text": "On",
+    "nth": 1
+   }
+  ],
+  "uses": [
+   {
+    "back": "he",
+    "hint": "male person",
+    "definition": "third person masculine singular",
+    "example": "On pracuje w banku.",
+    "example_en": "He works at a bank.",
+    "example_marks": [
+     {
+      "text": "On",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "it",
+    "hint": "masculine thing",
+    "definition": "refers to a masculine noun (thing)",
+    "example": "Gdzie jest mój telefon? On ciągle gdzieś znika.",
+    "example_en": "Where's my phone? It keeps disappearing.",
+    "example_marks": [
+     {
+      "text": "On",
+      "nth": 1
+     }
+    ]
+   }
+  ],
+  "order": 429
+ },
+ {
+  "id": "powinien",
+  "front": "powinien",
+  "lemma": "powinien",
+  "back": "should",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "ought to"
+  ],
+  "definition": "should, ought to (powinienem = I should)",
+  "examples": [
+   "Powinienem już iść."
+  ],
+  "examples_en": [
+   "I should go now."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.98,
+  "share": 98.0,
+  "hint": "obligation",
+  "hint_context": "you should",
+  "example_marks": [
+   {
+    "text": "Powinienem",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 430
+ },
+ {
+  "id": "teraz",
+  "front": "teraz",
+  "lemma": "teraz",
+  "back": "now",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "at the moment"
+  ],
+  "definition": "at this moment; nowadays",
+  "examples": [
+   "Teraz nie mogę rozmawiać, oddzwonię."
+  ],
+  "examples_en": [
+   "I can't talk now, I'll call back."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.13,
+  "share": 98.0,
+  "hint": "at this moment",
+  "hint_context": "right now",
+  "example_marks": [
+   {
+    "text": "Teraz",
+    "nth": 1
+   }
+  ],
+  "order": 431
+ },
+ {
+  "id": "jeden",
+  "front": "jeden",
+  "lemma": "jeden",
+  "back": "one",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the cardinal number 1",
+  "examples": [
+   "Na stole leży jeden długopis."
+  ],
+  "examples_en": [
+   "There is one pen on the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 6.32,
+  "share": 60.0,
+  "hint": "the number 1",
+  "hint_context": "one pen on the table",
+  "example_marks": [
+   {
+    "text": "jeden",
+    "nth": 1
+   }
+  ],
+  "order": 432
+ },
+ {
+  "id": "mówić",
+  "front": "mówić",
+  "lemma": "mówić",
+  "back": "speak",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "talk"
+  ],
+  "definition": "to use one's voice or a language; to talk",
+  "examples": [
+   "Czy mówisz trochę po polsku?"
+  ],
+  "examples_en": [
+   "Do you speak a little Polish?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 6.2,
+  "lemma_id": "mówić",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Czy mówisz trochę po polsku?",
+  "share": 55.0,
+  "hint": "talk, a language",
+  "hint_context": "speak Polish",
+  "example_marks": [
+   {
+    "text": "mówisz",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "powiedzieć",
+  "order": 433
+ },
+ {
+  "id": "kraj",
+  "front": "kraj",
+  "lemma": "kraj",
+  "back": "country",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "land"
+  ],
+  "definition": "a nation and its territory",
+  "examples": [
+   "Polska to piękny kraj."
+  ],
+  "examples_en": [
+   "Poland is a beautiful country."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.94,
+  "share": 98.0,
+  "hint": "nation",
+  "hint_context": "a foreign country",
+  "example_marks": [
+   {
+    "text": "kraj",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 434
+ },
+ {
+  "id": "u",
+  "front": "u",
+  "lemma": "u",
+  "back": "at",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "at someone's place"
+  ],
+  "definition": "at the home or office of (+ genitive)",
+  "examples": [
+   "Dziś śpię u babci."
+  ],
+  "examples_en": [
+   "Tonight I'm sleeping at Grandma's."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Preposition",
+  "gender": "",
+  "zipf": 5.97,
+  "share": 95.0,
+  "hint": "at someone's home",
+  "hint_context": "at Grandma's",
+  "example_marks": [
+   {
+    "text": "u",
+    "nth": 1
+   }
+  ],
+  "order": 435
+ },
+ {
+  "id": "dwa",
+  "front": "dwa",
+  "lemma": "dwa",
+  "back": "two",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the number 2 (dwa m/n, dwie f, dwaj m. personal)",
+  "examples": [
+   "Poproszę dwa bilety do Krakowa."
+  ],
+  "examples_en": [
+   "Two tickets to Kraków, please."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 6.08,
+  "share": 98.0,
+  "hint": "number 2",
+  "hint_context": "two tickets",
+  "example_marks": [
+   {
+    "text": "dwa",
+    "nth": 1
+   }
+  ],
+  "order": 436
+ },
+ {
+  "id": "zostać",
+  "front": "zostać",
+  "lemma": "zostać",
+  "back": "stay",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "remain"
+  ],
+  "definition": "to remain in a place or state",
+  "examples": [
+   "Zostań u nas na noc, jest już późno."
+  ],
+  "examples_en": [
+   "Stay with us overnight, it's already late."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 6.31,
+  "lemma_id": "zostać",
+  "sense_index": 1,
+  "sense_count": 4,
+  "cue": "Zostań u nas na noc, jest już późno.",
+  "share": 40.0,
+  "hint": "not leave",
+  "hint_context": "stay overnight",
+  "example_marks": [
+   {
+    "text": "Zostań",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "zostawać",
+  "order": 437
+ },
+ {
+  "id": "koniec",
+  "front": "koniec",
+  "lemma": "koniec",
+  "back": "end",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the last part ('na końcu' = at the end, finally)",
+  "examples": [
+   "Na końcu filmu wszyscy płakali."
+  ],
+  "examples_en": [
+   "At the end of the movie everyone cried."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.92,
+  "share": 98.0,
+  "hint": "last part",
+  "hint_context": "the end of the day",
+  "example_marks": [
+   {
+    "text": "końcu",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 438
+ },
+ {
+  "id": "miasto",
+  "front": "miasto",
+  "lemma": "miasto",
+  "back": "city",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "town"
+  ],
+  "definition": "a large town; an urban area",
+  "examples": [
+   "Mieszkamy w centrum miasta, blisko rynku."
+  ],
+  "examples_en": [
+   "We live in the city center, near the main square."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.92,
+  "share": 98.0,
+  "hint": "urban area",
+  "hint_context": "in the city",
+  "example_marks": [
+   {
+    "text": "miasta",
+    "nth": 1
+   }
+  ],
+  "order": 439
+ },
+ {
+  "id": "sam",
+  "front": "sam",
+  "lemma": "sam",
+  "back": "alone",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "by oneself"
+  ],
+  "definition": "without other people present or company",
+  "examples": [
+   "Jestem sam w domu, rodzice są w pracy."
+  ],
+  "examples_en": [
+   "I'm home alone, my parents are at work."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 6.36,
+  "lemma_id": "sam",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Jestem sam w domu, rodzice są w pracy.",
+  "share": 35.0,
+  "hint": "without company",
+  "hint_context": "home alone",
+  "example_marks": [
+   {
+    "text": "sam",
+    "nth": 1
+   }
+  ],
+  "order": 440
+ },
+ {
   "id": "tylko~conjunction",
   "front": "tylko",
   "lemma": "tylko",
@@ -8491,180 +8912,181 @@
     ]
    }
   ],
-  "order": 429
+  "order": 441
  },
  {
-  "id": "teraz",
-  "front": "teraz",
-  "lemma": "teraz",
-  "back": "now",
+  "id": "dziecko",
+  "front": "dziecko",
+  "lemma": "dziecko",
+  "back": "child",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "at the moment"
+   "kid"
   ],
-  "definition": "at this moment; nowadays",
+  "definition": "a young human being; a son or daughter",
   "examples": [
-   "Teraz nie mogę rozmawiać, oddzwonię."
+   "Mają troje dzieci i dużego psa."
   ],
   "examples_en": [
-   "I can't talk now, I'll call back."
+   "They have three children and a big dog."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 6.13,
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.91,
   "share": 98.0,
-  "hint": "at this moment",
-  "hint_context": "right now",
+  "hint": "young person",
+  "hint_context": "three children",
   "example_marks": [
    {
-    "text": "Teraz",
+    "text": "dzieci",
     "nth": 1
    }
   ],
-  "order": 430
+  "order": 442
  },
  {
-  "id": "jeden",
-  "front": "jeden",
-  "lemma": "jeden",
-  "back": "one",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the cardinal number 1",
-  "examples": [
-   "Na stole leży jeden długopis."
-  ],
-  "examples_en": [
-   "There is one pen on the table."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Numeral",
-  "gender": "",
-  "zipf": 6.32,
-  "share": 60.0,
-  "hint": "the number 1",
-  "hint_context": "one pen on the table",
-  "example_marks": [
-   {
-    "text": "jeden",
-    "nth": 1
-   }
-  ],
-  "order": 431
- },
- {
-  "id": "mówić",
-  "front": "mówić",
-  "lemma": "mówić",
-  "back": "speak",
+  "id": "ostatni",
+  "front": "ostatni",
+  "lemma": "ostatni",
+  "back": "last",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "talk"
+   "final"
   ],
-  "definition": "to use one's voice or a language; to talk",
+  "definition": "last, final",
   "examples": [
-   "Czy mówisz trochę po polsku?"
+   "To jest ostatni kawałek ciasta."
   ],
   "examples_en": [
-   "Do you speak a little Polish?"
+   "This is the last piece of cake."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Verb",
+  "pos": "Adjective",
   "gender": "",
-  "zipf": 6.2,
-  "lemma_id": "mówić",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Czy mówisz trochę po polsku?",
-  "share": 55.0,
-  "hint": "talk, a language",
-  "hint_context": "speak Polish",
+  "zipf": 5.91,
+  "share": 98.0,
+  "hint": "final one",
+  "hint_context": "the last piece",
   "example_marks": [
    {
-    "text": "mówisz",
+    "text": "ostatni",
     "nth": 1
    }
   ],
-  "aspect": "impf",
-  "aspect_pair": "powiedzieć",
-  "order": 432
+  "order": 443
  },
  {
-  "id": "kraj",
-  "front": "kraj",
-  "lemma": "kraj",
-  "back": "country",
+  "id": "problem",
+  "front": "problem",
+  "lemma": "problem",
+  "back": "problem",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "land"
+   "issue"
   ],
-  "definition": "a nation and its territory",
+  "definition": "a difficulty ('nie ma problemu' = no problem)",
   "examples": [
-   "Polska to piękny kraj."
+   "Mamy mały problem z samochodem."
   ],
   "examples_en": [
-   "Poland is a beautiful country."
+   "We have a small problem with the car."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "m",
-  "zipf": 5.94,
+  "zipf": 5.91,
   "share": 98.0,
-  "hint": "nation",
-  "hint_context": "a foreign country",
+  "hint": "difficulty",
+  "hint_context": "no problem",
   "example_marks": [
    {
-    "text": "kraj",
+    "text": "problem",
     "nth": 1
    }
   ],
   "animacy": "inan",
-  "order": 433
+  "order": 444
  },
  {
-  "id": "dwa",
-  "front": "dwa",
-  "lemma": "dwa",
-  "back": "two",
+  "id": "gdzie",
+  "front": "gdzie",
+  "lemma": "gdzie",
+  "back": "where",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "the number 2 (dwa m/n, dwie f, dwaj m. personal)",
+  "definition": "in or to what place",
   "examples": [
-   "Poproszę dwa bilety do Krakowa."
+   "Gdzie jest najbliższa apteka?"
   ],
   "examples_en": [
-   "Two tickets to Kraków, please."
+   "Where is the nearest pharmacy?"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Numeral",
+  "pos": "Adverb",
   "gender": "",
-  "zipf": 6.08,
+  "zipf": 6.06,
   "share": 98.0,
-  "hint": "number 2",
-  "hint_context": "two tickets",
+  "hint": "which place",
+  "hint_context": "where is it",
   "example_marks": [
    {
-    "text": "dwa",
+    "text": "Gdzie",
     "nth": 1
    }
   ],
-  "order": 434
+  "order": 445
+ },
+ {
+  "id": "sprawa",
+  "front": "sprawa",
+  "lemma": "sprawa",
+  "back": "matter",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "issue",
+   "affair"
+  ],
+  "definition": "a situation or subject that has to be dealt with",
+  "examples": [
+   "Mam do ciebie ważną sprawę."
+  ],
+  "examples_en": [
+   "I have an important matter to discuss with you."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 6.02,
+  "lemma_id": "sprawa",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Mam do ciebie ważną sprawę.",
+  "share": 75.0,
+  "hint": "issue to handle",
+  "hint_context": "an important matter",
+  "example_marks": [
+   {
+    "text": "sprawę",
+    "nth": 1
+   }
+  ],
+  "order": 446
  },
  {
   "id": "by~conjunction",
@@ -8730,358 +9152,7 @@
     ]
    }
   ],
-  "order": 435
- },
- {
-  "id": "zostać",
-  "front": "zostać",
-  "lemma": "zostać",
-  "back": "stay",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "remain"
-  ],
-  "definition": "to remain in a place or state",
-  "examples": [
-   "Zostań u nas na noc, jest już późno."
-  ],
-  "examples_en": [
-   "Stay with us overnight, it's already late."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 6.31,
-  "lemma_id": "zostać",
-  "sense_index": 1,
-  "sense_count": 4,
-  "cue": "Zostań u nas na noc, jest już późno.",
-  "share": 40.0,
-  "hint": "not leave",
-  "hint_context": "stay overnight",
-  "example_marks": [
-   {
-    "text": "Zostań",
-    "nth": 1
-   }
-  ],
-  "aspect": "pf",
-  "aspect_pair": "zostawać",
-  "order": 436
- },
- {
-  "id": "koniec",
-  "front": "koniec",
-  "lemma": "koniec",
-  "back": "end",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the last part ('na końcu' = at the end, finally)",
-  "examples": [
-   "Na końcu filmu wszyscy płakali."
-  ],
-  "examples_en": [
-   "At the end of the movie everyone cried."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.92,
-  "share": 98.0,
-  "hint": "last part",
-  "hint_context": "the end of the day",
-  "example_marks": [
-   {
-    "text": "końcu",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 437
- },
- {
-  "id": "miasto",
-  "front": "miasto",
-  "lemma": "miasto",
-  "back": "city",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "town"
-  ],
-  "definition": "a large town; an urban area",
-  "examples": [
-   "Mieszkamy w centrum miasta, blisko rynku."
-  ],
-  "examples_en": [
-   "We live in the city center, near the main square."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.92,
-  "share": 98.0,
-  "hint": "urban area",
-  "hint_context": "in the city",
-  "example_marks": [
-   {
-    "text": "miasta",
-    "nth": 1
-   }
-  ],
-  "order": 438
- },
- {
-  "id": "sam",
-  "front": "sam",
-  "lemma": "sam",
-  "back": "alone",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "by oneself"
-  ],
-  "definition": "without other people present or company",
-  "examples": [
-   "Jestem sam w domu, rodzice są w pracy."
-  ],
-  "examples_en": [
-   "I'm home alone, my parents are at work."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 6.36,
-  "lemma_id": "sam",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Jestem sam w domu, rodzice są w pracy.",
-  "share": 35.0,
-  "hint": "without company",
-  "hint_context": "home alone",
-  "example_marks": [
-   {
-    "text": "sam",
-    "nth": 1
-   }
-  ],
-  "order": 439
- },
- {
-  "id": "dziecko",
-  "front": "dziecko",
-  "lemma": "dziecko",
-  "back": "child",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "kid"
-  ],
-  "definition": "a young human being; a son or daughter",
-  "examples": [
-   "Mają troje dzieci i dużego psa."
-  ],
-  "examples_en": [
-   "They have three children and a big dog."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.91,
-  "share": 98.0,
-  "hint": "young person",
-  "hint_context": "three children",
-  "example_marks": [
-   {
-    "text": "dzieci",
-    "nth": 1
-   }
-  ],
-  "order": 440
- },
- {
-  "id": "niż",
-  "front": "niż",
-  "lemma": "niż",
-  "back": "than",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [],
-  "definition": "introduces the second part of a comparison",
-  "examples": [
-   "Mój brat jest starszy niż ja."
-  ],
-  "examples_en": [
-   "My brother is older than me."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Conjunction",
-  "gender": "",
-  "zipf": 5.95,
-  "share": 98.0,
-  "hint": "comparison: niż + nominative",
-  "hint_context": "older than me",
-  "example_marks": [
-   {
-    "text": "niż",
-    "nth": 1
-   }
-  ],
-  "order": 441
- },
- {
-  "id": "ostatni",
-  "front": "ostatni",
-  "lemma": "ostatni",
-  "back": "last",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "final"
-  ],
-  "definition": "last, final",
-  "examples": [
-   "To jest ostatni kawałek ciasta."
-  ],
-  "examples_en": [
-   "This is the last piece of cake."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.91,
-  "share": 98.0,
-  "hint": "final one",
-  "hint_context": "the last piece",
-  "example_marks": [
-   {
-    "text": "ostatni",
-    "nth": 1
-   }
-  ],
-  "order": 442
- },
- {
-  "id": "problem",
-  "front": "problem",
-  "lemma": "problem",
-  "back": "problem",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "issue"
-  ],
-  "definition": "a difficulty ('nie ma problemu' = no problem)",
-  "examples": [
-   "Mamy mały problem z samochodem."
-  ],
-  "examples_en": [
-   "We have a small problem with the car."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.91,
-  "share": 98.0,
-  "hint": "difficulty",
-  "hint_context": "no problem",
-  "example_marks": [
-   {
-    "text": "problem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 443
- },
- {
-  "id": "gdzie",
-  "front": "gdzie",
-  "lemma": "gdzie",
-  "back": "where",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "in or to what place",
-  "examples": [
-   "Gdzie jest najbliższa apteka?"
-  ],
-  "examples_en": [
-   "Where is the nearest pharmacy?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 6.06,
-  "share": 98.0,
-  "hint": "which place",
-  "hint_context": "where is it",
-  "example_marks": [
-   {
-    "text": "Gdzie",
-    "nth": 1
-   }
-  ],
-  "order": 444
- },
- {
-  "id": "sprawa",
-  "front": "sprawa",
-  "lemma": "sprawa",
-  "back": "matter",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "issue",
-   "affair"
-  ],
-  "definition": "a situation or subject that has to be dealt with",
-  "examples": [
-   "Mam do ciebie ważną sprawę."
-  ],
-  "examples_en": [
-   "I have an important matter to discuss with you."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 6.02,
-  "lemma_id": "sprawa",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Mam do ciebie ważną sprawę.",
-  "share": 75.0,
-  "hint": "issue to handle",
-  "hint_context": "an important matter",
-  "example_marks": [
-   {
-    "text": "sprawę",
-    "nth": 1
-   }
-  ],
-  "order": 445
+  "order": 447
  },
  {
   "id": "tak~adverb",
@@ -9119,42 +9190,7 @@
     "nth": 1
    }
   ],
-  "order": 446
- },
- {
-  "id": "wszyscy",
-  "front": "wszyscy",
-  "lemma": "wszyscy",
-  "back": "everyone",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "everybody",
-   "all"
-  ],
-  "definition": "all people",
-  "examples": [
-   "Wszyscy już siedzą przy stole."
-  ],
-  "examples_en": [
-   "Everyone's already sitting at the table."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 5.95,
-  "share": 98.0,
-  "hint": "all people",
-  "hint_context": "everyone is here",
-  "example_marks": [
-   {
-    "text": "Wszyscy",
-    "nth": 1
-   }
-  ],
-  "order": 447
+  "order": 448
  },
  {
   "id": "rzecz",
@@ -9188,7 +9224,7 @@
     "nth": 1
    }
   ],
-  "order": 448
+  "order": 449
  },
  {
   "id": "praca",
@@ -9224,7 +9260,7 @@
     "nth": 1
    }
   ],
-  "order": 449
+  "order": 450
  },
  {
   "id": "robić",
@@ -9262,7 +9298,74 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zrobić",
-  "order": 450
+  "order": 451
+ },
+ {
+  "id": "film",
+  "front": "film",
+  "lemma": "film",
+  "back": "film",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "movie"
+  ],
+  "definition": "a film, movie",
+  "examples": [
+   "Oglądaliśmy wczoraj świetny film."
+  ],
+  "examples_en": [
+   "Yesterday we watched a great film."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.87,
+  "share": 98.0,
+  "hint": "cinema",
+  "hint_context": "a good movie",
+  "example_marks": [
+   {
+    "text": "film",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 452
+ },
+ {
+  "id": "niż",
+  "front": "niż",
+  "lemma": "niż",
+  "back": "than",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "introduces the second part of a comparison",
+  "examples": [
+   "Mój brat jest starszy niż ja."
+  ],
+  "examples_en": [
+   "My brother is older than me."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 5.95,
+  "share": 98.0,
+  "hint": "comparison: niż + nominative",
+  "hint_context": "older than me",
+  "example_marks": [
+   {
+    "text": "niż",
+    "nth": 1
+   }
+  ],
+  "order": 453
  },
  {
   "id": "kobieta",
@@ -9296,7 +9399,71 @@
     "nth": 1
    }
   ],
-  "order": 451
+  "order": 454
+ },
+ {
+  "id": "szkoła",
+  "front": "szkoła",
+  "lemma": "szkoła",
+  "back": "school",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a school",
+  "examples": [
+   "Chodziliśmy razem do szkoły."
+  ],
+  "examples_en": [
+   "We went to school together."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.87,
+  "share": 98.0,
+  "hint": "pupils, teachers",
+  "hint_context": "go to school",
+  "example_marks": [
+   {
+    "text": "szkoły",
+    "nth": 1
+   }
+  ],
+  "order": 455
+ },
+ {
+  "id": "część",
+  "front": "część",
+  "lemma": "część",
+  "back": "part",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a part; 'Cześć' (hello) is a different word!",
+  "examples": [
+   "Część gości jest już na sali."
+  ],
+  "examples_en": [
+   "Some of the guests are already in the hall."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.86,
+  "share": 98.0,
+  "hint": "piece of a whole",
+  "hint_context": "the first part",
+  "example_marks": [
+   {
+    "text": "Część",
+    "nth": 1
+   }
+  ],
+  "order": 456
  },
  {
   "id": "wielki",
@@ -9331,42 +9498,7 @@
     "nth": 1
    }
   ],
-  "order": 452
- },
- {
-  "id": "również",
-  "front": "również",
-  "lemma": "również",
-  "back": "also",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "as well",
-   "likewise"
-  ],
-  "definition": "in addition (formal; 'Mnie również' = likewise)",
-  "examples": [
-   "Na wesele zapraszamy również dzieci."
-  ],
-  "examples_en": [
-   "Children are also welcome at the wedding."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 5.94,
-  "share": 97.0,
-  "hint": "also, formal",
-  "hint_context": "likewise",
-  "example_marks": [
-   {
-    "text": "również",
-    "nth": 1
-   }
-  ],
-  "order": 453
+  "order": 457
  },
  {
   "id": "sposób",
@@ -9402,7 +9534,42 @@
    }
   ],
   "animacy": "inan",
-  "order": 454
+  "order": 458
+ },
+ {
+  "id": "wszyscy",
+  "front": "wszyscy",
+  "lemma": "wszyscy",
+  "back": "everyone",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "everybody",
+   "all"
+  ],
+  "definition": "all people",
+  "examples": [
+   "Wszyscy już siedzą przy stole."
+  ],
+  "examples_en": [
+   "Everyone's already sitting at the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 5.95,
+  "share": 98.0,
+  "hint": "all people",
+  "hint_context": "everyone is here",
+  "example_marks": [
+   {
+    "text": "Wszyscy",
+    "nth": 1
+   }
+  ],
+  "order": 459
  },
  {
   "id": "znaleźć",
@@ -9436,7 +9603,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "znajdować",
-  "order": 455
+  "order": 460
  },
  {
   "id": "mama",
@@ -9470,7 +9637,7 @@
     "nth": 1
    }
   ],
-  "order": 456
+  "order": 461
  },
  {
   "id": "tu",
@@ -9502,7 +9669,7 @@
     "nth": 1
    }
   ],
-  "order": 457
+  "order": 462
  },
  {
   "id": "zrobić",
@@ -9540,42 +9707,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "robić",
-  "order": 458
- },
- {
-  "id": "wy",
-  "front": "wy",
-  "lemma": "wy",
-  "back": "you (plural)",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "you all",
-   "you guys"
-  ],
-  "definition": "second person plural",
-  "examples": [
-   "Wy też jedziecie na wesele?"
-  ],
-  "examples_en": [
-   "Are you guys going to the wedding too?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 5.92,
-  "share": 98.0,
-  "hint": "several people",
-  "hint_context": "you all",
-  "example_marks": [
-   {
-    "text": "Wy",
-    "nth": 1
-   }
-  ],
-  "order": 459
+  "order": 463
  },
  {
   "id": "stać",
@@ -9613,7 +9745,42 @@
   ],
   "aspect": "impf",
   "aspect_pair": "stanąć",
-  "order": 460
+  "order": 464
+ },
+ {
+  "id": "również",
+  "front": "również",
+  "lemma": "również",
+  "back": "also",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "as well",
+   "likewise"
+  ],
+  "definition": "in addition (formal; 'Mnie również' = likewise)",
+  "examples": [
+   "Na wesele zapraszamy również dzieci."
+  ],
+  "examples_en": [
+   "Children are also welcome at the wedding."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Particle",
+  "gender": "",
+  "zipf": 5.94,
+  "share": 97.0,
+  "hint": "also, formal",
+  "hint_context": "likewise",
+  "example_marks": [
+   {
+    "text": "również",
+    "nth": 1
+   }
+  ],
+  "order": 465
  },
  {
   "id": "duży",
@@ -9651,7 +9818,7 @@
     "nth": 1
    }
   ],
-  "order": 461
+  "order": 466
  },
  {
   "id": "znać",
@@ -9686,7 +9853,74 @@
    }
   ],
   "aspect": "impf",
-  "order": 462
+  "order": 467
+ },
+ {
+  "id": "grupa",
+  "front": "grupa",
+  "lemma": "grupa",
+  "back": "group",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a group",
+  "examples": [
+   "Zróbmy zdjęcie całej grupy!"
+  ],
+  "examples_en": [
+   "Let's take a photo of the whole group!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.81,
+  "share": 98.0,
+  "hint": "several people",
+  "hint_context": "a group of friends",
+  "example_marks": [
+   {
+    "text": "grupy",
+    "nth": 1
+   }
+  ],
+  "order": 468
+ },
+ {
+  "id": "kolejny",
+  "front": "kolejny",
+  "lemma": "kolejny",
+  "back": "another",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "next",
+   "one more"
+  ],
+  "definition": "next, another one (in a row)",
+  "examples": [
+   "To już kolejny toast!"
+  ],
+  "examples_en": [
+   "That's yet another toast!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.79,
+  "share": 98.0,
+  "hint": "one more in a row",
+  "hint_context": "another one",
+  "example_marks": [
+   {
+    "text": "kolejny",
+    "nth": 1
+   }
+  ],
+  "order": 469
  },
  {
   "id": "rodzina",
@@ -9718,7 +9952,42 @@
     "nth": 1
    }
   ],
-  "order": 463
+  "order": 470
+ },
+ {
+  "id": "wy",
+  "front": "wy",
+  "lemma": "wy",
+  "back": "you (plural)",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "you all",
+   "you guys"
+  ],
+  "definition": "second person plural",
+  "examples": [
+   "Wy też jedziecie na wesele?"
+  ],
+  "examples_en": [
+   "Are you guys going to the wedding too?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 5.92,
+  "share": 98.0,
+  "hint": "several people",
+  "hint_context": "you all",
+  "example_marks": [
+   {
+    "text": "Wy",
+    "nth": 1
+   }
+  ],
+  "order": 471
  },
  {
   "id": "zawsze",
@@ -9750,7 +10019,152 @@
     "nth": 1
    }
   ],
-  "order": 464
+  "order": 472
+ },
+ {
+  "id": "strona",
+  "front": "strona",
+  "lemma": "strona",
+  "back": "side",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "one of two or more parts or directions",
+  "examples": [
+   "Sklep jest po drugiej stronie ulicy."
+  ],
+  "examples_en": [
+   "The store is on the other side of the street."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 6.13,
+  "lemma_id": "strona",
+  "sense_index": 1,
+  "sense_count": 3,
+  "cue": "Sklep jest po drugiej stronie ulicy.",
+  "share": 42.0,
+  "hint": "left/right, part",
+  "hint_context": "the other side",
+  "example_marks": [
+   {
+    "text": "stronie",
+    "nth": 1
+   }
+  ],
+  "order": 473
+ },
+ {
+  "id": "temat",
+  "front": "temat",
+  "lemma": "temat",
+  "back": "topic",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "subject"
+  ],
+  "definition": "a topic, subject",
+  "examples": [
+   "Zmieńmy temat."
+  ],
+  "examples_en": [
+   "Let's change the subject."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.76,
+  "share": 98.0,
+  "hint": "what you talk about",
+  "hint_context": "on the topic",
+  "example_marks": [
+   {
+    "text": "temat",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 474
+ },
+ {
+  "id": "zacząć",
+  "front": "zacząć",
+  "lemma": "zacząć",
+  "back": "start",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "begin"
+  ],
+  "definition": "to start, begin (once)",
+  "examples": [
+   "Nagle zaczęło padać."
+  ],
+  "examples_en": [
+   "Suddenly it started to rain."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.76,
+  "share": 98.0,
+  "hint": "begin, once",
+  "hint_context": "start dancing",
+  "example_marks": [
+   {
+    "text": "zaczęło",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "zaczynać",
+  "order": 475
+ },
+ {
+  "id": "mały",
+  "front": "mały",
+  "lemma": "mały",
+  "back": "small",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "little"
+  ],
+  "definition": "not big",
+  "examples": [
+   "Mamy mały dom z ogrodem."
+  ],
+  "examples_en": [
+   "We have a small house with a garden."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.81,
+  "lemma_id": "mały",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Mamy mały dom z ogrodem.",
+  "share": 85.0,
+  "hint": "size",
+  "hint_context": "a small house",
+  "example_marks": [
+   {
+    "text": "mały",
+    "nth": 1
+   }
+  ],
+  "order": 476
  },
  {
   "id": "właśnie",
@@ -9816,81 +10230,7 @@
     ]
    }
   ],
-  "order": 465
- },
- {
-  "id": "strona",
-  "front": "strona",
-  "lemma": "strona",
-  "back": "side",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "one of two or more parts or directions",
-  "examples": [
-   "Sklep jest po drugiej stronie ulicy."
-  ],
-  "examples_en": [
-   "The store is on the other side of the street."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 6.13,
-  "lemma_id": "strona",
-  "sense_index": 1,
-  "sense_count": 3,
-  "cue": "Sklep jest po drugiej stronie ulicy.",
-  "share": 42.0,
-  "hint": "left/right, part",
-  "hint_context": "the other side",
-  "example_marks": [
-   {
-    "text": "stronie",
-    "nth": 1
-   }
-  ],
-  "order": 466
- },
- {
-  "id": "mały",
-  "front": "mały",
-  "lemma": "mały",
-  "back": "small",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "little"
-  ],
-  "definition": "not big",
-  "examples": [
-   "Mamy mały dom z ogrodem."
-  ],
-  "examples_en": [
-   "We have a small house with a garden."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.81,
-  "lemma_id": "mały",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Mamy mały dom z ogrodem.",
-  "share": 85.0,
-  "hint": "size",
-  "hint_context": "a small house",
-  "example_marks": [
-   {
-    "text": "mały",
-    "nth": 1
-   }
-  ],
-  "order": 467
+  "order": 477
  },
  {
   "id": "drugi",
@@ -9926,7 +10266,39 @@
     "nth": 1
    }
   ],
-  "order": 468
+  "order": 478
+ },
+ {
+  "id": "słowo",
+  "front": "słowo",
+  "lemma": "słowo",
+  "back": "word",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a word; 'dać słowo' = give one's word",
+  "examples": [
+   "Jak się mówi to słowo?"
+  ],
+  "examples_en": [
+   "How do you say this word?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.74,
+  "share": 98.0,
+  "hint": "single word",
+  "hint_context": "in a word",
+  "example_marks": [
+   {
+    "text": "słowo",
+    "nth": 1
+   }
+  ],
+  "order": 479
  },
  {
   "id": "chodzić",
@@ -9966,7 +10338,45 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pójść",
-  "order": 469
+  "order": 480
+ },
+ {
+  "id": "prawo",
+  "front": "prawo",
+  "lemma": "prawo",
+  "back": "law",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "right"
+  ],
+  "definition": "law; a right ('mieć prawo' = have the right)",
+  "examples": [
+   "Każdy ma prawo do błędu."
+  ],
+  "examples_en": [
+   "Everyone has the right to make a mistake."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.81,
+  "lemma_id": "prawo",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Każdy ma prawo do błędu.",
+  "share": 80.0,
+  "hint": "rules, a right",
+  "hint_context": "by law",
+  "example_marks": [
+   {
+    "text": "prawo",
+    "nth": 1
+   }
+  ],
+  "order": 481
  },
  {
   "id": "jeszcze",
@@ -10002,7 +10412,7 @@
     "nth": 1
    }
   ],
-  "order": 470
+  "order": 482
  },
  {
   "id": "aby",
@@ -10036,7 +10446,7 @@
     "nth": 1
    }
   ],
-  "order": 471
+  "order": 483
  },
  {
   "id": "kiedy",
@@ -10068,7 +10478,71 @@
     "nth": 1
    }
   ],
-  "order": 472
+  "order": 484
+ },
+ {
+  "id": "gra",
+  "front": "gra",
+  "lemma": "gra",
+  "back": "game",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a game; acting, playing",
+  "examples": [
+   "Gramy w nową grę."
+  ],
+  "examples_en": [
+   "We're playing a new game."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.7,
+  "share": 98.0,
+  "hint": "played for fun",
+  "hint_context": "a board game",
+  "example_marks": [
+   {
+    "text": "grę",
+    "nth": 1
+   }
+  ],
+  "order": 485
+ },
+ {
+  "id": "informacja",
+  "front": "informacja",
+  "lemma": "informacja",
+  "back": "information",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "information; plural 'informacje' = pieces of information",
+  "examples": [
+   "Dziękuję za informację."
+  ],
+  "examples_en": [
+   "Thanks for the information."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.7,
+  "share": 98.0,
+  "hint": "facts",
+  "hint_context": "more information",
+  "example_marks": [
+   {
+    "text": "informację",
+    "nth": 1
+   }
+  ],
+  "order": 486
  },
  {
   "id": "rozumieć",
@@ -10102,7 +10576,74 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zrozumieć",
-  "order": 473
+  "order": 487
+ },
+ {
+  "id": "zmiana",
+  "front": "zmiana",
+  "lemma": "zmiana",
+  "back": "change",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a change; a (work) shift",
+  "examples": [
+   "To duża zmiana w moim życiu."
+  ],
+  "examples_en": [
+   "It's a big change in my life."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.69,
+  "share": 98.0,
+  "hint": "noun",
+  "hint_context": "a big change",
+  "example_marks": [
+   {
+    "text": "zmiana",
+    "nth": 1
+   }
+  ],
+  "order": 488
+ },
+ {
+  "id": "jednak",
+  "front": "jednak",
+  "lemma": "jednak",
+  "back": "however",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "but",
+   "yet"
+  ],
+  "definition": "introduces a contrast",
+  "examples": [
+   "Chciałem przyjść, jednak zachorowałem."
+  ],
+  "examples_en": [
+   "I wanted to come; however, I got sick."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 6.03,
+  "share": 68.0,
+  "hint": "contrast, a bit formal",
+  "hint_context": "however, I got sick",
+  "example_marks": [
+   {
+    "text": "jednak",
+    "nth": 1
+   }
+  ],
+  "order": 489
  },
  {
   "id": "dom",
@@ -10141,7 +10682,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 474
+  "order": 490
  },
  {
   "id": "miejsce",
@@ -10179,7 +10720,75 @@
     "nth": 1
    }
   ],
-  "order": 475
+  "order": 491
+ },
+ {
+  "id": "cel",
+  "front": "cel",
+  "lemma": "cel",
+  "back": "goal",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "aim",
+   "purpose"
+  ],
+  "definition": "a goal, aim; destination",
+  "examples": [
+   "Jaki jest cel twojej podróży?"
+  ],
+  "examples_en": [
+   "What's the purpose of your trip?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.68,
+  "share": 98.0,
+  "hint": "aim",
+  "hint_context": "reach a goal",
+  "example_marks": [
+   {
+    "text": "cel",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 492
+ },
+ {
+  "id": "prawda",
+  "front": "prawda",
+  "lemma": "prawda",
+  "back": "truth",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the truth; '…, prawda?' = …, right?",
+  "examples": [
+   "Powiedz prawdę!"
+  ],
+  "examples_en": [
+   "Tell the truth!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.68,
+  "share": 98.0,
+  "hint": "what is true",
+  "hint_context": "it's true",
+  "example_marks": [
+   {
+    "text": "prawdę",
+    "nth": 1
+   }
+  ],
+  "order": 493
  },
  {
   "id": "dobrze",
@@ -10215,213 +10824,7 @@
     "nth": 1
    }
   ],
-  "order": 476
- },
- {
-  "id": "jednak",
-  "front": "jednak",
-  "lemma": "jednak",
-  "back": "however",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "but",
-   "yet"
-  ],
-  "definition": "introduces a contrast",
-  "examples": [
-   "Chciałem przyjść, jednak zachorowałem."
-  ],
-  "examples_en": [
-   "I wanted to come; however, I got sick."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Conjunction",
-  "gender": "",
-  "zipf": 6.03,
-  "share": 68.0,
-  "hint": "contrast, a bit formal",
-  "hint_context": "however, I got sick",
-  "example_marks": [
-   {
-    "text": "jednak",
-    "nth": 1
-   }
-  ],
-  "order": 477
- },
- {
-  "id": "dlaczego",
-  "front": "dlaczego",
-  "lemma": "dlaczego",
-  "back": "why",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "for what reason",
-  "examples": [
-   "Dlaczego nic nie mówisz?"
-  ],
-  "examples_en": [
-   "Why aren't you saying anything?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.82,
-  "share": 98.0,
-  "hint": "asking the reason",
-  "hint_context": "why not",
-  "example_marks": [
-   {
-    "text": "Dlaczego",
-    "nth": 1
-   }
-  ],
-  "order": 478
- },
- {
-  "id": "iść",
-  "front": "iść",
-  "lemma": "iść",
-  "back": "go",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "walk"
-  ],
-  "definition": "to move on foot; to be on one's way (now, one direction)",
-  "examples": [
-   "Idę do sklepu, coś ci kupić?"
-  ],
-  "examples_en": [
-   "I'm going to the store, can I get you anything?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.75,
-  "lemma_id": "iść",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Idę do sklepu, coś ci kupić?",
-  "share": 80.0,
-  "hint": "on foot, now",
-  "hint_context": "going to the store",
-  "example_marks": [
-   {
-    "text": "Idę",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "pójść",
-  "order": 479
- },
- {
-  "id": "lubić",
-  "front": "lubić",
-  "lemma": "lubić",
-  "back": "like",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to find someone or something pleasant",
-  "examples": [
-   "Lubię chodzić po górach latem."
-  ],
-  "examples_en": [
-   "I like hiking in the mountains in summer."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.66,
-  "share": 98.0,
-  "hint": "enjoy",
-  "hint_context": "I like it",
-  "example_marks": [
-   {
-    "text": "Lubię",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "polubić",
-  "order": 480
- },
- {
-  "id": "nigdy",
-  "front": "nigdy",
-  "lemma": "nigdy",
-  "back": "never",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "not at any time (with 'nie')",
-  "examples": [
-   "Nigdy nie byłem w Grecji."
-  ],
-  "examples_en": [
-   "I've never been to Greece."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.81,
-  "share": 98.0,
-  "hint": "not ever",
-  "hint_context": "never again",
-  "example_marks": [
-   {
-    "text": "Nigdy",
-    "nth": 1
-   }
-  ],
-  "order": 481
- },
- {
-  "id": "tydzień",
-  "front": "tydzień",
-  "lemma": "tydzień",
-  "back": "week",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a week",
-  "examples": [
-   "Za tydzień są święta."
-  ],
-  "examples_en": [
-   "Christmas is in a week."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.64,
-  "share": 98.0,
-  "hint": "seven days",
-  "hint_context": "next week",
-  "example_marks": [
-   {
-    "text": "tydzień",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 482
+  "order": 494
  },
  {
   "id": "albo",
@@ -10485,7 +10888,484 @@
     ]
    }
   ],
-  "order": 483
+  "order": 495
+ },
+ {
+  "id": "dlaczego",
+  "front": "dlaczego",
+  "lemma": "dlaczego",
+  "back": "why",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "for what reason",
+  "examples": [
+   "Dlaczego nic nie mówisz?"
+  ],
+  "examples_en": [
+   "Why aren't you saying anything?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.82,
+  "share": 98.0,
+  "hint": "asking the reason",
+  "hint_context": "why not",
+  "example_marks": [
+   {
+    "text": "Dlaczego",
+    "nth": 1
+   }
+  ],
+  "order": 496
+ },
+ {
+  "id": "powód",
+  "front": "powód",
+  "lemma": "powód",
+  "back": "reason",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a reason ('z powodu' = because of)",
+  "examples": [
+   "Nie ma powodu do stresu."
+  ],
+  "examples_en": [
+   "There's no reason to stress."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.67,
+  "share": 98.0,
+  "hint": "why",
+  "hint_context": "for that reason",
+  "example_marks": [
+   {
+    "text": "powodu",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 497
+ },
+ {
+  "id": "iść",
+  "front": "iść",
+  "lemma": "iść",
+  "back": "go",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "walk"
+  ],
+  "definition": "to move on foot; to be on one's way (now, one direction)",
+  "examples": [
+   "Idę do sklepu, coś ci kupić?"
+  ],
+  "examples_en": [
+   "I'm going to the store, can I get you anything?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.75,
+  "lemma_id": "iść",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Idę do sklepu, coś ci kupić?",
+  "share": 80.0,
+  "hint": "on foot, now",
+  "hint_context": "going to the store",
+  "example_marks": [
+   {
+    "text": "Idę",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "pójść",
+  "order": 498
+ },
+ {
+  "id": "lubić",
+  "front": "lubić",
+  "lemma": "lubić",
+  "back": "like",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to find someone or something pleasant",
+  "examples": [
+   "Lubię chodzić po górach latem."
+  ],
+  "examples_en": [
+   "I like hiking in the mountains in summer."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.66,
+  "share": 98.0,
+  "hint": "enjoy",
+  "hint_context": "I like it",
+  "example_marks": [
+   {
+    "text": "Lubię",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "polubić",
+  "order": 499
+ },
+ {
+  "id": "różny",
+  "front": "różny",
+  "lemma": "różny",
+  "back": "various",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "different"
+  ],
+  "definition": "various, different",
+  "examples": [
+   "Na stole są różne ciasta."
+  ],
+  "examples_en": [
+   "There are various cakes on the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.66,
+  "share": 98.0,
+  "hint": "of many kinds",
+  "hint_context": "different kinds",
+  "example_marks": [
+   {
+    "text": "różne",
+    "nth": 1
+   }
+  ],
+  "order": 500
+ },
+ {
+  "id": "nikt",
+  "front": "nikt",
+  "lemma": "nikt",
+  "back": "nobody",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "no one"
+  ],
+  "definition": "no person (with 'nie')",
+  "examples": [
+   "Nikt nie wie, gdzie on jest."
+  ],
+  "examples_en": [
+   "Nobody knows where he is."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 5.84,
+  "share": 98.0,
+  "hint": "no person",
+  "hint_context": "nobody knows",
+  "example_marks": [
+   {
+    "text": "Nikt",
+    "nth": 1
+   }
+  ],
+  "order": 501
+ },
+ {
+  "id": "żyć",
+  "front": "żyć",
+  "lemma": "żyć",
+  "back": "live",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be alive"
+  ],
+  "definition": "to live, be alive",
+  "examples": [
+   "Mój pradziadek żył sto lat."
+  ],
+  "examples_en": [
+   "My great-grandfather lived to a hundred."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.66,
+  "share": 98.0,
+  "hint": "be alive",
+  "hint_context": "long live",
+  "example_marks": [
+   {
+    "text": "żył",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 502
+ },
+ {
+  "id": "nigdy",
+  "front": "nigdy",
+  "lemma": "nigdy",
+  "back": "never",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "not at any time (with 'nie')",
+  "examples": [
+   "Nigdy nie byłem w Grecji."
+  ],
+  "examples_en": [
+   "I've never been to Greece."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.81,
+  "share": 98.0,
+  "hint": "not ever",
+  "hint_context": "never again",
+  "example_marks": [
+   {
+    "text": "Nigdy",
+    "nth": 1
+   }
+  ],
+  "order": 503
+ },
+ {
+  "id": "uwaga",
+  "front": "uwaga",
+  "lemma": "uwaga",
+  "back": "attention",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "caution"
+  ],
+  "definition": "attention; 'Uwaga!' = Watch out!",
+  "examples": [
+   "Uwaga, schody!"
+  ],
+  "examples_en": [
+   "Watch out, stairs!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.65,
+  "share": 98.0,
+  "hint": "warning, focus",
+  "hint_context": "pay attention",
+  "example_marks": [
+   {
+    "text": "Uwaga",
+    "nth": 1
+   }
+  ],
+  "order": 504
+ },
+ {
+  "id": "pomoc",
+  "front": "pomoc",
+  "lemma": "pomoc",
+  "back": "help",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "aid"
+  ],
+  "definition": "help (noun); 'Pomocy!' = Help!",
+  "examples": [
+   "Dziękuję za pomoc!"
+  ],
+  "examples_en": [
+   "Thanks for the help!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.64,
+  "share": 98.0,
+  "hint": "noun",
+  "hint_context": "ask for help",
+  "example_marks": [
+   {
+    "text": "pomoc",
+    "nth": 1
+   }
+  ],
+  "order": 505
+ },
+ {
+  "id": "sytuacja",
+  "front": "sytuacja",
+  "lemma": "sytuacja",
+  "back": "situation",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a situation",
+  "examples": [
+   "To trudna sytuacja."
+  ],
+  "examples_en": [
+   "It's a difficult situation."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.64,
+  "share": 98.0,
+  "hint": "state of things",
+  "hint_context": "the situation",
+  "example_marks": [
+   {
+    "text": "sytuacja",
+    "nth": 1
+   }
+  ],
+  "order": 506
+ },
+ {
+  "id": "ale~particle",
+  "front": "ale",
+  "lemma": "ale",
+  "back": "what a",
+  "band": 1,
+  "kind": "function",
+  "register": "informal",
+  "alts": [
+   "so",
+   "how",
+   "wow"
+  ],
+  "definition": "emphasis in exclamations: how, what a (colloquial)",
+  "examples": [
+   "Ale ta zupa jest dobra!"
+  ],
+  "examples_en": [
+   "This soup is so good!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Particle",
+  "gender": "",
+  "zipf": 6.75,
+  "share": 12.0,
+  "hint": "exclamation, intensifier",
+  "hint_context": "so good, what a soup",
+  "example_marks": [
+   {
+    "text": "Ale",
+    "nth": 1
+   }
+  ],
+  "order": 507
+ },
+ {
+  "id": "tydzień",
+  "front": "tydzień",
+  "lemma": "tydzień",
+  "back": "week",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a week",
+  "examples": [
+   "Za tydzień są święta."
+  ],
+  "examples_en": [
+   "Christmas is in a week."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.64,
+  "share": 98.0,
+  "hint": "seven days",
+  "hint_context": "next week",
+  "example_marks": [
+   {
+    "text": "tydzień",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 508
+ },
+ {
+  "id": "chwila",
+  "front": "chwila",
+  "lemma": "chwila",
+  "back": "moment",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "while"
+  ],
+  "definition": "a moment, short while ('Chwileczkę!' = Just a moment!)",
+  "examples": [
+   "Poczekaj chwilę!"
+  ],
+  "examples_en": [
+   "Wait a moment!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.63,
+  "share": 98.0,
+  "hint": "short while",
+  "hint_context": "just a moment",
+  "example_marks": [
+   {
+    "text": "chwilę",
+    "nth": 1
+   }
+  ],
+  "order": 509
  },
  {
   "id": "dawać",
@@ -10519,7 +11399,40 @@
   ],
   "aspect": "impf",
   "aspect_pair": "dać",
-  "order": 484
+  "order": 510
+ },
+ {
+  "id": "miesiąc",
+  "front": "miesiąc",
+  "lemma": "miesiąc",
+  "back": "month",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a month",
+  "examples": [
+   "Za miesiąc są święta."
+  ],
+  "examples_en": [
+   "Christmas is in a month."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.63,
+  "share": 98.0,
+  "hint": "about 30 days",
+  "hint_context": "next month",
+  "example_marks": [
+   {
+    "text": "miesiąc",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 511
  },
  {
   "id": "pieniądze",
@@ -10554,7 +11467,42 @@
    }
   ],
   "number": "pl",
-  "order": 485
+  "order": 512
+ },
+ {
+  "id": "z~particle",
+  "front": "z",
+  "lemma": "z",
+  "back": "about",
+  "band": 1,
+  "kind": "function",
+  "register": "informal",
+  "alts": [
+   "around",
+   "or so"
+  ],
+  "definition": "approximately, roughly (colloquial, before a number)",
+  "examples": [
+   "Kupiłem z pięć książek na wyprzedaży."
+  ],
+  "examples_en": [
+   "I bought about five books at the sale."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Particle",
+  "gender": "",
+  "zipf": 7.35,
+  "share": 3.0,
+  "hint": "approximate number",
+  "hint_context": "five or so",
+  "example_marks": [
+   {
+    "text": "z",
+    "nth": 1
+   }
+  ],
+  "order": 513
  },
  {
   "id": "można",
@@ -10593,7 +11541,7 @@
     "nth": 1
    }
   ],
-  "order": 486
+  "order": 514
  },
  {
   "id": "firma",
@@ -10628,7 +11576,7 @@
     "nth": 1
    }
   ],
-  "order": 487
+  "order": 515
  },
  {
   "id": "kochać",
@@ -10662,41 +11610,142 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pokochać",
-  "order": 488
+  "order": 516
  },
  {
-  "id": "nikt",
-  "front": "nikt",
-  "lemma": "nikt",
-  "back": "nobody",
+  "id": "napisać",
+  "front": "napisać",
+  "lemma": "napisać",
+  "back": "write",
   "band": 1,
-  "kind": "function",
+  "kind": "word",
   "register": "neutral",
   "alts": [
-   "no one"
+   "write down"
   ],
-  "definition": "no person (with 'nie')",
+  "definition": "to write (once, to the end)",
   "examples": [
-   "Nikt nie wie, gdzie on jest."
+   "Napiszę do ciebie z Niemiec."
   ],
   "examples_en": [
-   "Nobody knows where he is."
+   "I'll write to you from Germany."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Pronoun",
+  "pos": "Verb",
   "gender": "",
-  "zipf": 5.84,
+  "zipf": 5.62,
   "share": 98.0,
-  "hint": "no person",
-  "hint_context": "nobody knows",
+  "hint": "once, finished",
+  "hint_context": "write a message",
   "example_marks": [
    {
-    "text": "Nikt",
+    "text": "Napiszę",
     "nth": 1
    }
   ],
-  "order": 489
+  "aspect": "pf",
+  "aspect_pair": "pisać",
+  "order": 517
+ },
+ {
+  "id": "przypadek",
+  "front": "przypadek",
+  "lemma": "przypadek",
+  "back": "case",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "chance"
+  ],
+  "definition": "a case; chance ('przypadkiem' = by chance)",
+  "examples": [
+   "W takim przypadku zadzwoń do mnie."
+  ],
+  "examples_en": [
+   "In that case call me."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.62,
+  "share": 98.0,
+  "hint": "situation, chance",
+  "hint_context": "just in case",
+  "example_marks": [
+   {
+    "text": "przypadku",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 518
+ },
+ {
+  "id": "podczas",
+  "front": "podczas",
+  "lemma": "podczas",
+  "back": "during",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "in the course of (+ genitive)",
+  "examples": [
+   "Podczas obiadu nie używamy telefonów."
+  ],
+  "examples_en": [
+   "We don't use phones during lunch."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Preposition",
+  "gender": "",
+  "zipf": 5.83,
+  "share": 98.0,
+  "hint": "in the course of",
+  "hint_context": "during lunch",
+  "example_marks": [
+   {
+    "text": "Podczas",
+    "nth": 1
+   }
+  ],
+  "order": 519
+ },
+ {
+  "id": "ważny",
+  "front": "ważny",
+  "lemma": "ważny",
+  "back": "important",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "important; (ticket, passport) valid",
+  "examples": [
+   "To dla mnie bardzo ważny dzień."
+  ],
+  "examples_en": [
+   "This is a very important day for me."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.62,
+  "share": 98.0,
+  "hint": "matters a lot",
+  "hint_context": "very important",
+  "example_marks": [
+   {
+    "text": "ważny",
+    "nth": 1
+   }
+  ],
+  "order": 520
  },
  {
   "id": "trochę",
@@ -10731,7 +11780,7 @@
     "nth": 1
    }
   ],
-  "order": 490
+  "order": 521
  },
  {
   "id": "pracować",
@@ -10765,7 +11814,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "popracować",
-  "order": 491
+  "order": 522
  },
  {
   "id": "brać",
@@ -10799,7 +11848,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wziąć",
-  "order": 492
+  "order": 523
  },
  {
   "id": "dostać",
@@ -10835,658 +11884,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "dostawać",
-  "order": 493
- },
- {
-  "id": "numer",
-  "front": "numer",
-  "lemma": "numer",
-  "back": "number",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a number of a room, phone, house, etc.",
-  "examples": [
-   "Podaj mi swój numer telefonu."
-  ],
-  "examples_en": [
-   "Give me your phone number."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.6,
-  "share": 98.0,
-  "hint": "phone, room, house",
-  "hint_context": "phone number",
-  "example_marks": [
-   {
-    "text": "numer",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 494
- },
- {
-  "id": "ale~particle",
-  "front": "ale",
-  "lemma": "ale",
-  "back": "what a",
-  "band": 1,
-  "kind": "function",
-  "register": "informal",
-  "alts": [
-   "so",
-   "how",
-   "wow"
-  ],
-  "definition": "emphasis in exclamations: how, what a (colloquial)",
-  "examples": [
-   "Ale ta zupa jest dobra!"
-  ],
-  "examples_en": [
-   "This soup is so good!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 6.75,
-  "share": 12.0,
-  "hint": "exclamation, intensifier",
-  "hint_context": "so good, what a soup",
-  "example_marks": [
-   {
-    "text": "Ale",
-    "nth": 1
-   }
-  ],
-  "order": 495
- },
- {
-  "id": "woda",
-  "front": "woda",
-  "lemma": "woda",
-  "back": "water",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the clear liquid of rain, rivers and drinking",
-  "examples": [
-   "Poproszę szklankę wody bez gazu."
-  ],
-  "examples_en": [
-   "A glass of still water, please."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.6,
-  "share": 98.0,
-  "hint": "liquid",
-  "hint_context": "a glass of water",
-  "example_marks": [
-   {
-    "text": "wody",
-    "nth": 1
-   }
-  ],
-  "order": 496
- },
- {
-  "id": "zobaczyć",
-  "front": "zobaczyć",
-  "lemma": "zobaczyć",
-  "back": "see",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to catch sight of; to visit and see once",
-  "examples": [
-   "Chcę zobaczyć Kraków w zimie."
-  ],
-  "examples_en": [
-   "I want to see Kraków in winter."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.65,
-  "lemma_id": "zobaczyć",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Chcę zobaczyć Kraków w zimie.",
-  "share": 85.0,
-  "hint": "catch sight, once",
-  "hint_context": "I want to see it",
-  "example_marks": [
-   {
-    "text": "zobaczyć",
-    "nth": 1
-   }
-  ],
-  "aspect": "pf",
-  "aspect_pair": "widzieć",
-  "order": 497
- },
- {
-  "id": "dlatego",
-  "front": "dlatego",
-  "lemma": "dlatego",
-  "back": "that's why",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "so",
-   "therefore"
-  ],
-  "definition": "for that reason",
-  "examples": [
-   "Byłem chory, dlatego nie przyszedłem."
-  ],
-  "examples_en": [
-   "I was sick, that's why I didn't come."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.73,
-  "share": 98.0,
-  "hint": "for that reason",
-  "hint_context": "that's why",
-  "example_marks": [
-   {
-    "text": "dlatego",
-    "nth": 1
-   }
-  ],
-  "order": 498
- },
- {
-  "id": "wziąć",
-  "front": "wziąć",
-  "lemma": "wziąć",
-  "back": "take",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "grab"
-  ],
-  "definition": "to take or pick up, once",
-  "examples": [
-   "Weź parasol, będzie padać."
-  ],
-  "examples_en": [
-   "Take an umbrella, it's going to rain."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.58,
-  "share": 98.0,
-  "hint": "pick up, once",
-  "hint_context": "take an umbrella",
-  "example_marks": [
-   {
-    "text": "Weź",
-    "nth": 1
-   }
-  ],
-  "aspect": "pf",
-  "aspect_pair": "brać",
-  "order": 499
- },
- {
-  "id": "stary",
-  "front": "stary",
-  "lemma": "stary",
-  "back": "old",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "elderly"
-  ],
-  "definition": "having lived or existed for a long time",
-  "examples": [
-   "Mój dziadek jest już bardzo stary."
-  ],
-  "examples_en": [
-   "My grandpa is very old now."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.62,
-  "share": 88.0,
-  "hint": "not young or new",
-  "hint_context": "an old man",
-  "example_marks": [
-   {
-    "text": "stary",
-    "nth": 1
-   }
-  ],
-  "order": 500
- },
- {
-  "id": "z~particle",
-  "front": "z",
-  "lemma": "z",
-  "back": "about",
-  "band": 1,
-  "kind": "function",
-  "register": "informal",
-  "alts": [
-   "around",
-   "or so"
-  ],
-  "definition": "approximately, roughly (colloquial, before a number)",
-  "examples": [
-   "Kupiłem z pięć książek na wyprzedaży."
-  ],
-  "examples_en": [
-   "I bought about five books at the sale."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 7.35,
-  "share": 3.0,
-  "hint": "approximate number",
-  "hint_context": "five or so",
-  "example_marks": [
-   {
-    "text": "z",
-    "nth": 1
-   }
-  ],
-  "order": 501
- },
- {
-  "id": "czekać",
-  "front": "czekać",
-  "lemma": "czekać",
-  "back": "wait",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to wait ('czekać na' + accusative = wait for)",
-  "examples": [
-   "Czekam na ciebie przed domem."
-  ],
-  "examples_en": [
-   "I'm waiting for you in front of the house."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.57,
-  "share": 98.0,
-  "hint": "wait for someone",
-  "hint_context": "wait for me",
-  "example_marks": [
-   {
-    "text": "Czekam",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "poczekać",
-  "order": 502
- },
- {
-  "id": "prawdziwy",
-  "front": "prawdziwy",
-  "lemma": "prawdziwy",
-  "back": "real",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "true"
-  ],
-  "definition": "real, true, genuine",
-  "examples": [
-   "To jest prawdziwa choinka, nie sztuczna."
-  ],
-  "examples_en": [
-   "It's a real tree, not an artificial one."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.57,
-  "share": 98.0,
-  "hint": "genuine",
-  "hint_context": "a true friend",
-  "example_marks": [
-   {
-    "text": "prawdziwa",
-    "nth": 1
-   }
-  ],
-  "order": 503
- },
- {
-  "id": "naprawdę",
-  "front": "naprawdę",
-  "lemma": "naprawdę",
-  "back": "really",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "truly"
-  ],
-  "definition": "in fact; very much so",
-  "examples": [
-   "Naprawdę mi przykro."
-  ],
-  "examples_en": [
-   "I'm really sorry."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.72,
-  "share": 98.0,
-  "hint": "truly",
-  "hint_context": "really sorry",
-  "example_marks": [
-   {
-    "text": "Naprawdę",
-    "nth": 1
-   }
-  ],
-  "order": 504
- },
- {
-  "id": "trzeba",
-  "front": "trzeba",
-  "lemma": "trzeba",
-  "back": "need to",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "have to",
-   "one must"
-  ],
-  "definition": "impersonal: it is necessary",
-  "examples": [
-   "Trzeba kupić chleb na śniadanie."
-  ],
-  "examples_en": [
-   "We need to buy bread for breakfast."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.72,
-  "share": 98.0,
-  "hint": "impersonal necessity",
-  "hint_context": "you need to",
-  "example_marks": [
-   {
-    "text": "Trzeba",
-    "nth": 1
-   }
-  ],
-  "order": 505
- },
- {
-  "id": "trzy",
-  "front": "trzy",
-  "lemma": "trzy",
-  "back": "three",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the number 3 (trzej + male persons)",
-  "examples": [
-   "Mamy trzy koty."
-  ],
-  "examples_en": [
-   "We have three cats."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Numeral",
-  "gender": "",
-  "zipf": 5.71,
-  "share": 98.0,
-  "hint": "number 3",
-  "hint_context": "three cats",
-  "example_marks": [
-   {
-    "text": "trzy",
-    "nth": 1
-   }
-  ],
-  "order": 506
- },
- {
-  "id": "podczas",
-  "front": "podczas",
-  "lemma": "podczas",
-  "back": "during",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [],
-  "definition": "in the course of (+ genitive)",
-  "examples": [
-   "Podczas obiadu nie używamy telefonów."
-  ],
-  "examples_en": [
-   "We don't use phones during lunch."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Preposition",
-  "gender": "",
-  "zipf": 5.83,
-  "share": 98.0,
-  "hint": "in the course of",
-  "hint_context": "during lunch",
-  "example_marks": [
-   {
-    "text": "Podczas",
-    "nth": 1
-   }
-  ],
-  "order": 507
- },
- {
-  "id": "język",
-  "front": "język",
-  "lemma": "język",
-  "back": "language",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a system of communication used by a people or nation",
-  "examples": [
-   "Polski to trudny, ale piękny język."
-  ],
-  "examples_en": [
-   "Polish is a difficult but beautiful language."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.64,
-  "lemma_id": "język",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Polski to trudny, ale piękny język.",
-  "share": 80.0,
-  "hint": "Polish, English…",
-  "hint_context": "learn a language",
-  "example_marks": [
-   {
-    "text": "język",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 508
- },
- {
-  "id": "inny#2",
-  "front": "inny",
-  "lemma": "inny",
-  "back": "other",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "another"
-  ],
-  "definition": "not this one; some other one, a further one",
-  "examples": [
-   "Nie mam teraz czasu, może innym razem."
-  ],
-  "examples_en": [
-   "I don't have time now, maybe another time."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 6.34,
-  "lemma_id": "inny",
-  "sense_index": 2,
-  "sense_count": 3,
-  "cue": "Nie mam teraz czasu, może innym razem.",
-  "share": 40.0,
-  "hint": "another one, further",
-  "hint_context": "another time",
-  "example_marks": [
-   {
-    "text": "innym",
-    "nth": 1
-   }
-  ],
-  "order": 509
- },
- {
-  "id": "więcej",
-  "front": "więcej",
-  "lemma": "więcej",
-  "back": "more",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a greater amount (comparative of 'dużo')",
-  "examples": [
-   "Chcesz więcej zupy?"
-  ],
-  "examples_en": [
-   "Do you want more soup?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.69,
-  "share": 98.0,
-  "hint": "greater amount",
-  "hint_context": "more soup",
-  "example_marks": [
-   {
-    "text": "więcej",
-    "nth": 1
-   }
-  ],
-  "order": 510
- },
- {
-  "id": "pełny",
-  "front": "pełny",
-  "lemma": "pełny",
-  "back": "full",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "filled completely",
-  "examples": [
-   "Autobus był pełny ludzi."
-  ],
-  "examples_en": [
-   "The bus was full of people."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.53,
-  "share": 98.0,
-  "hint": "filled",
-  "hint_context": "a full glass",
-  "example_marks": [
-   {
-    "text": "pełny",
-    "nth": 1
-   }
-  ],
-  "order": 511
- },
- {
-  "id": "piękny",
-  "front": "piękny",
-  "lemma": "piękny",
-  "back": "beautiful",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "beautiful",
-  "examples": [
-   "Panna młoda jest piękna!"
-  ],
-  "examples_en": [
-   "The bride is beautiful!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.53,
-  "share": 98.0,
-  "hint": "very pretty",
-  "hint_context": "a beautiful day",
-  "example_marks": [
-   {
-    "text": "piękna",
-    "nth": 1
-   }
-  ],
-  "order": 512
+  "order": 524
  },
  {
   "id": "nad",
@@ -11552,7 +11950,1095 @@
     ]
    }
   ],
-  "order": 513
+  "order": 525
+ },
+ {
+  "id": "nadzieja",
+  "front": "nadzieja",
+  "lemma": "nadzieja",
+  "back": "hope",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "hope ('mam nadzieję' = I hope)",
+  "examples": [
+   "Mam nadzieję, że przyjedziesz."
+  ],
+  "examples_en": [
+   "I hope you'll come."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.6,
+  "share": 98.0,
+  "hint": "mam nadzieję",
+  "hint_context": "I hope so",
+  "example_marks": [
+   {
+    "text": "nadzieję",
+    "nth": 1
+   }
+  ],
+  "order": 526
+ },
+ {
+  "id": "numer",
+  "front": "numer",
+  "lemma": "numer",
+  "back": "number",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a number of a room, phone, house, etc.",
+  "examples": [
+   "Podaj mi swój numer telefonu."
+  ],
+  "examples_en": [
+   "Give me your phone number."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.6,
+  "share": 98.0,
+  "hint": "phone, room, house",
+  "hint_context": "phone number",
+  "example_marks": [
+   {
+    "text": "numer",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 527
+ },
+ {
+  "id": "pytanie",
+  "front": "pytanie",
+  "lemma": "pytanie",
+  "back": "question",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a question",
+  "examples": [
+   "Mam pytanie."
+  ],
+  "examples_en": [
+   "I have a question."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.6,
+  "share": 98.0,
+  "hint": "something you ask",
+  "hint_context": "a good question",
+  "example_marks": [
+   {
+    "text": "pytanie",
+    "nth": 1
+   }
+  ],
+  "order": 528
+ },
+ {
+  "id": "woda",
+  "front": "woda",
+  "lemma": "woda",
+  "back": "water",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the clear liquid of rain, rivers and drinking",
+  "examples": [
+   "Poproszę szklankę wody bez gazu."
+  ],
+  "examples_en": [
+   "A glass of still water, please."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.6,
+  "share": 98.0,
+  "hint": "liquid",
+  "hint_context": "a glass of water",
+  "example_marks": [
+   {
+    "text": "wody",
+    "nth": 1
+   }
+  ],
+  "order": 529
+ },
+ {
+  "id": "śmierć",
+  "front": "śmierć",
+  "lemma": "śmierć",
+  "back": "death",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "death",
+  "examples": [
+   "Po śmierci dziadka babcia mieszka sama."
+  ],
+  "examples_en": [
+   "Since grandpa's death, grandma lives alone."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.6,
+  "share": 98.0,
+  "hint": "end of life",
+  "hint_context": "life and death",
+  "example_marks": [
+   {
+    "text": "śmierci",
+    "nth": 1
+   }
+  ],
+  "order": 530
+ },
+ {
+  "id": "żaden",
+  "front": "żaden",
+  "lemma": "żaden",
+  "back": "no",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "none",
+   "not any"
+  ],
+  "definition": "no, none (with 'nie')",
+  "examples": [
+   "Nie mam żadnego problemu."
+  ],
+  "examples_en": [
+   "I have no problem at all."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Determiner",
+  "gender": "",
+  "zipf": 5.78,
+  "share": 98.0,
+  "hint": "not a single",
+  "hint_context": "no problem",
+  "example_marks": [
+   {
+    "text": "żadnego",
+    "nth": 1
+   }
+  ],
+  "order": 531
+ },
+ {
+  "id": "większość",
+  "front": "większość",
+  "lemma": "większość",
+  "back": "majority",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "most"
+  ],
+  "definition": "the majority, most",
+  "examples": [
+   "Większość gości przyjechała z Krakowa."
+  ],
+  "examples_en": [
+   "Most of the guests came from Kraków."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.59,
+  "share": 98.0,
+  "hint": "more than half",
+  "hint_context": "most people",
+  "example_marks": [
+   {
+    "text": "Większość",
+    "nth": 1
+   }
+  ],
+  "order": 532
+ },
+ {
+  "id": "zobaczyć",
+  "front": "zobaczyć",
+  "lemma": "zobaczyć",
+  "back": "see",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to catch sight of; to visit and see once",
+  "examples": [
+   "Chcę zobaczyć Kraków w zimie."
+  ],
+  "examples_en": [
+   "I want to see Kraków in winter."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.65,
+  "lemma_id": "zobaczyć",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Chcę zobaczyć Kraków w zimie.",
+  "share": 85.0,
+  "hint": "catch sight, once",
+  "hint_context": "I want to see it",
+  "example_marks": [
+   {
+    "text": "zobaczyć",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "widzieć",
+  "order": 533
+ },
+ {
+  "id": "dlatego",
+  "front": "dlatego",
+  "lemma": "dlatego",
+  "back": "that's why",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "so",
+   "therefore"
+  ],
+  "definition": "for that reason",
+  "examples": [
+   "Byłem chory, dlatego nie przyszedłem."
+  ],
+  "examples_en": [
+   "I was sick, that's why I didn't come."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.73,
+  "share": 98.0,
+  "hint": "for that reason",
+  "hint_context": "that's why",
+  "example_marks": [
+   {
+    "text": "dlatego",
+    "nth": 1
+   }
+  ],
+  "order": 534
+ },
+ {
+  "id": "książka",
+  "front": "książka",
+  "lemma": "książka",
+  "back": "book",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a book",
+  "examples": [
+   "Czytam teraz ciekawą książkę."
+  ],
+  "examples_en": [
+   "I'm reading an interesting book right now."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.58,
+  "share": 98.0,
+  "hint": "to read",
+  "hint_context": "a good book",
+  "example_marks": [
+   {
+    "text": "książkę",
+    "nth": 1
+   }
+  ],
+  "order": 535
+ },
+ {
+  "id": "wziąć",
+  "front": "wziąć",
+  "lemma": "wziąć",
+  "back": "take",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grab"
+  ],
+  "definition": "to take or pick up, once",
+  "examples": [
+   "Weź parasol, będzie padać."
+  ],
+  "examples_en": [
+   "Take an umbrella, it's going to rain."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.58,
+  "share": 98.0,
+  "hint": "pick up, once",
+  "hint_context": "take an umbrella",
+  "example_marks": [
+   {
+    "text": "Weź",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "brać",
+  "order": 536
+ },
+ {
+  "id": "oni",
+  "front": "oni",
+  "lemma": "oni",
+  "back": "they",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a group with at least one man ('one' for others)",
+  "examples": [
+   "Oni mieszkają w Gdańsku."
+  ],
+  "examples_en": [
+   "They live in Gdańsk."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 5.75,
+  "share": 100.0,
+  "hint": "group incl. a man",
+  "hint_context": "they live there",
+  "example_marks": [
+   {
+    "text": "Oni",
+    "nth": 1
+   }
+  ],
+  "order": 537
+ },
+ {
+  "id": "stary",
+  "front": "stary",
+  "lemma": "stary",
+  "back": "old",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "elderly"
+  ],
+  "definition": "having lived or existed for a long time",
+  "examples": [
+   "Mój dziadek jest już bardzo stary."
+  ],
+  "examples_en": [
+   "My grandpa is very old now."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.62,
+  "share": 88.0,
+  "hint": "not young or new",
+  "hint_context": "an old man",
+  "example_marks": [
+   {
+    "text": "stary",
+    "nth": 1
+   }
+  ],
+  "order": 538
+ },
+ {
+  "id": "czekać",
+  "front": "czekać",
+  "lemma": "czekać",
+  "back": "wait",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to wait ('czekać na' + accusative = wait for)",
+  "examples": [
+   "Czekam na ciebie przed domem."
+  ],
+  "examples_en": [
+   "I'm waiting for you in front of the house."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.57,
+  "share": 98.0,
+  "hint": "wait for someone",
+  "hint_context": "wait for me",
+  "example_marks": [
+   {
+    "text": "Czekam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "poczekać",
+  "order": 539
+ },
+ {
+  "id": "prawdziwy",
+  "front": "prawdziwy",
+  "lemma": "prawdziwy",
+  "back": "real",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "true"
+  ],
+  "definition": "real, true, genuine",
+  "examples": [
+   "To jest prawdziwa choinka, nie sztuczna."
+  ],
+  "examples_en": [
+   "It's a real tree, not an artificial one."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.57,
+  "share": 98.0,
+  "hint": "genuine",
+  "hint_context": "a true friend",
+  "example_marks": [
+   {
+    "text": "prawdziwa",
+    "nth": 1
+   }
+  ],
+  "order": 540
+ },
+ {
+  "id": "wydawać się",
+  "front": "wydawać się",
+  "lemma": "wydawać się",
+  "back": "seem",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to seem ('wydaje mi się' = I think, it seems to me)",
+  "examples": [
+   "Wydaje mi się, że pada."
+  ],
+  "examples_en": [
+   "I think it's raining."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.57,
+  "share": 98.0,
+  "hint": "appear, seem",
+  "hint_context": "it seems",
+  "example_marks": [
+   {
+    "text": "Wydaje",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "wydać się",
+  "order": 541
+ },
+ {
+  "id": "naprawdę",
+  "front": "naprawdę",
+  "lemma": "naprawdę",
+  "back": "really",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "truly"
+  ],
+  "definition": "in fact; very much so",
+  "examples": [
+   "Naprawdę mi przykro."
+  ],
+  "examples_en": [
+   "I'm really sorry."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.72,
+  "share": 98.0,
+  "hint": "truly",
+  "hint_context": "really sorry",
+  "example_marks": [
+   {
+    "text": "Naprawdę",
+    "nth": 1
+   }
+  ],
+  "order": 542
+ },
+ {
+  "id": "że~particle",
+  "front": "że",
+  "lemma": "że",
+  "back": "how could",
+  "band": 1,
+  "kind": "function",
+  "register": "informal",
+  "alts": [
+   "to think that"
+  ],
+  "definition": "in the exclamation 'że też', expresses indignation, surprise or regret",
+  "examples": [
+   "Że też zapomniałeś o moich urodzinach!"
+  ],
+  "examples_en": [
+   "How could you forget my birthday!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Particle",
+  "gender": "",
+  "zipf": 7.05,
+  "share": 5.0,
+  "hint": "exasperated exclamation",
+  "hint_context": "how could you forget",
+  "example_marks": [
+   {
+    "text": "Że też",
+    "nth": 1
+   }
+  ],
+  "order": 543
+ },
+ {
+  "id": "trzeba",
+  "front": "trzeba",
+  "lemma": "trzeba",
+  "back": "need to",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "have to",
+   "one must"
+  ],
+  "definition": "impersonal: it is necessary",
+  "examples": [
+   "Trzeba kupić chleb na śniadanie."
+  ],
+  "examples_en": [
+   "We need to buy bread for breakfast."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.72,
+  "share": 98.0,
+  "hint": "impersonal necessity",
+  "hint_context": "you need to",
+  "example_marks": [
+   {
+    "text": "Trzeba",
+    "nth": 1
+   }
+  ],
+  "order": 544
+ },
+ {
+  "id": "trzy",
+  "front": "trzy",
+  "lemma": "trzy",
+  "back": "three",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the number 3 (trzej + male persons)",
+  "examples": [
+   "Mamy trzy koty."
+  ],
+  "examples_en": [
+   "We have three cats."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 5.71,
+  "share": 98.0,
+  "hint": "number 3",
+  "hint_context": "three cats",
+  "example_marks": [
+   {
+    "text": "trzy",
+    "nth": 1
+   }
+  ],
+  "order": 545
+ },
+ {
+  "id": "język",
+  "front": "język",
+  "lemma": "język",
+  "back": "language",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a system of communication used by a people or nation",
+  "examples": [
+   "Polski to trudny, ale piękny język."
+  ],
+  "examples_en": [
+   "Polish is a difficult but beautiful language."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.64,
+  "lemma_id": "język",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Polski to trudny, ale piękny język.",
+  "share": 80.0,
+  "hint": "Polish, English…",
+  "hint_context": "learn a language",
+  "example_marks": [
+   {
+    "text": "język",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 546
+ },
+ {
+  "id": "inny#2",
+  "front": "inny",
+  "lemma": "inny",
+  "back": "other",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "another"
+  ],
+  "definition": "not this one; some other one, a further one",
+  "examples": [
+   "Nie mam teraz czasu, może innym razem."
+  ],
+  "examples_en": [
+   "I don't have time now, maybe another time."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 6.34,
+  "lemma_id": "inny",
+  "sense_index": 2,
+  "sense_count": 3,
+  "cue": "Nie mam teraz czasu, może innym razem.",
+  "share": 40.0,
+  "hint": "another one, further",
+  "hint_context": "another time",
+  "example_marks": [
+   {
+    "text": "innym",
+    "nth": 1
+   }
+  ],
+  "order": 547
+ },
+ {
+  "id": "brak",
+  "front": "brak",
+  "lemma": "brak",
+  "back": "lack",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "shortage"
+  ],
+  "definition": "a lack ('brak czasu' = no time)",
+  "examples": [
+   "Brak mi słów!"
+  ],
+  "examples_en": [
+   "I'm lost for words!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.55,
+  "share": 98.0,
+  "hint": "missing",
+  "hint_context": "lack of time",
+  "example_marks": [
+   {
+    "text": "Brak",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 548
+ },
+ {
+  "id": "co~preposition",
+  "front": "co",
+  "lemma": "co",
+  "back": "every",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "each"
+  ],
+  "definition": "every (time interval), with accusative",
+  "examples": [
+   "Chodzę na basen co tydzień."
+  ],
+  "examples_en": [
+   "I go swimming every week."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Preposition",
+  "gender": "",
+  "zipf": 6.83,
+  "share": 8.0,
+  "hint": "time interval",
+  "hint_context": "every week",
+  "example_marks": [
+   {
+    "text": "co",
+    "nth": 1
+   }
+  ],
+  "order": 549
+ },
+ {
+  "id": "mężczyzna",
+  "front": "mężczyzna",
+  "lemma": "mężczyzna",
+  "back": "man",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a man (adult male); declines like a feminine noun",
+  "examples": [
+   "Ten mężczyzna w garniturze to mój wujek."
+  ],
+  "examples_en": [
+   "That man in the suit is my uncle."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.55,
+  "share": 98.0,
+  "hint": "grown man (mężczyzna)",
+  "hint_context": "a tall man",
+  "example_marks": [
+   {
+    "text": "mężczyzna",
+    "nth": 1
+   }
+  ],
+  "animacy": "pers",
+  "order": 550
+ },
+ {
+  "id": "początek",
+  "front": "początek",
+  "lemma": "początek",
+  "back": "beginning",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "start"
+  ],
+  "definition": "the beginning ('na początku' = at first)",
+  "examples": [
+   "Na początku nic nie rozumiałem."
+  ],
+  "examples_en": [
+   "At first I didn't understand anything."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.55,
+  "share": 98.0,
+  "hint": "start",
+  "hint_context": "at the beginning",
+  "example_marks": [
+   {
+    "text": "początku",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 551
+ },
+ {
+  "id": "wyjść",
+  "front": "wyjść",
+  "lemma": "wyjść",
+  "back": "go out",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "leave",
+   "get out"
+  ],
+  "definition": "to go out, leave (on foot)",
+  "examples": [
+   "Wyszedł na chwilę na papierosa."
+  ],
+  "examples_en": [
+   "He went out for a cigarette for a moment."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.55,
+  "share": 98.0,
+  "hint": "leave on foot, once",
+  "hint_context": "go out",
+  "example_marks": [
+   {
+    "text": "Wyszedł",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "wychodzić",
+  "order": 552
+ },
+ {
+  "id": "więcej",
+  "front": "więcej",
+  "lemma": "więcej",
+  "back": "more",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a greater amount (comparative of 'dużo')",
+  "examples": [
+   "Chcesz więcej zupy?"
+  ],
+  "examples_en": [
+   "Do you want more soup?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.69,
+  "share": 98.0,
+  "hint": "greater amount",
+  "hint_context": "more soup",
+  "example_marks": [
+   {
+    "text": "więcej",
+    "nth": 1
+   }
+  ],
+  "order": 553
+ },
+ {
+  "id": "pełny",
+  "front": "pełny",
+  "lemma": "pełny",
+  "back": "full",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "filled completely",
+  "examples": [
+   "Autobus był pełny ludzi."
+  ],
+  "examples_en": [
+   "The bus was full of people."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.53,
+  "share": 98.0,
+  "hint": "filled",
+  "hint_context": "a full glass",
+  "example_marks": [
+   {
+    "text": "pełny",
+    "nth": 1
+   }
+  ],
+  "order": 554
+ },
+ {
+  "id": "co~particle",
+  "front": "co",
+  "lemma": "co",
+  "back": "right?",
+  "band": 1,
+  "kind": "function",
+  "register": "informal",
+  "alts": [
+   "isn't it?"
+  ],
+  "definition": "tag question: isn't it, right?",
+  "examples": [
+   "Ładna pogoda dzisiaj, co?"
+  ],
+  "examples_en": [
+   "Nice weather today, isn't it?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Particle",
+  "gender": "",
+  "zipf": 6.83,
+  "share": 7.0,
+  "hint": "tag question",
+  "hint_context": "nice day, isn't it",
+  "example_marks": [
+   {
+    "text": "co",
+    "nth": 1
+   }
+  ],
+  "order": 555
+ },
+ {
+  "id": "piękny",
+  "front": "piękny",
+  "lemma": "piękny",
+  "back": "beautiful",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "beautiful",
+  "examples": [
+   "Panna młoda jest piękna!"
+  ],
+  "examples_en": [
+   "The bride is beautiful!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.53,
+  "share": 98.0,
+  "hint": "very pretty",
+  "hint_context": "a beautiful day",
+  "example_marks": [
+   {
+    "text": "piękna",
+    "nth": 1
+   }
+  ],
+  "order": 556
+ },
+ {
+  "id": "ziemia",
+  "front": "ziemia",
+  "lemma": "ziemia",
+  "back": "earth",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "ground",
+   "land"
+  ],
+  "definition": "the earth, ground; land; 'Ziemia' = the Earth",
+  "examples": [
+   "Telefon spadł na ziemię."
+  ],
+  "examples_en": [
+   "The phone fell on the ground."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.53,
+  "share": 98.0,
+  "hint": "ground, land",
+  "hint_context": "on the ground",
+  "example_marks": [
+   {
+    "text": "ziemię",
+    "nth": 1
+   }
+  ],
+  "order": 557
  },
  {
   "id": "dziś",
@@ -11584,7 +13070,7 @@
     "nth": 1
    }
   ],
-  "order": 514
+  "order": 558
  },
  {
   "id": "minuta",
@@ -11616,7 +13102,107 @@
     "nth": 1
    }
   ],
-  "order": 515
+  "order": 559
+ },
+ {
+  "id": "przykład",
+  "front": "przykład",
+  "lemma": "przykład",
+  "back": "example",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an example ('na przykład' = for example)",
+  "examples": [
+   "Na przykład w sobotę."
+  ],
+  "examples_en": [
+   "For example on Saturday."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.52,
+  "share": 98.0,
+  "hint": "na przykład",
+  "hint_context": "for example",
+  "example_marks": [
+   {
+    "text": "przykład",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 560
+ },
+ {
+  "id": "dzięki",
+  "front": "dzięki",
+  "lemma": "dzięki",
+  "back": "thanks to",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "because of someone's help or something good (+ dative)",
+  "examples": [
+   "Dzięki tobie zdałem egzamin."
+  ],
+  "examples_en": [
+   "Thanks to you, I passed the exam."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Preposition",
+  "gender": "",
+  "zipf": 5.83,
+  "share": 70.0,
+  "hint": "because of help",
+  "hint_context": "thanks to you",
+  "example_marks": [
+   {
+    "text": "Dzięki",
+    "nth": 1
+   }
+  ],
+  "order": 561
+ },
+ {
+  "id": "moment",
+  "front": "moment",
+  "lemma": "moment",
+  "back": "moment",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "point in time"
+  ],
+  "definition": "a moment, point in time ('w tym momencie' = right now)",
+  "examples": [
+   "W tym momencie weszła panna młoda."
+  ],
+  "examples_en": [
+   "At that moment the bride came in."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.51,
+  "share": 98.0,
+  "hint": "point in time",
+  "hint_context": "at that moment",
+  "example_marks": [
+   {
+    "text": "momencie",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 562
  },
  {
   "id": "a~interjection",
@@ -11650,7 +13236,75 @@
     "nth": 1
    }
   ],
-  "order": 516
+  "order": 563
+ },
+ {
+  "id": "ciekawy",
+  "front": "ciekawy",
+  "lemma": "ciekawy",
+  "back": "interesting",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "curious"
+  ],
+  "definition": "interesting; curious",
+  "examples": [
+   "To bardzo ciekawe!"
+  ],
+  "examples_en": [
+   "That's very interesting!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.5,
+  "share": 98.0,
+  "hint": "not boring",
+  "hint_context": "an interesting story",
+  "example_marks": [
+   {
+    "text": "ciekawe",
+    "nth": 1
+   }
+  ],
+  "order": 564
+ },
+ {
+  "id": "czytać",
+  "front": "czytać",
+  "lemma": "czytać",
+  "back": "read",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to read",
+  "examples": [
+   "Codziennie czytam po polsku."
+  ],
+  "examples_en": [
+   "Every day I read in Polish."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.5,
+  "share": 98.0,
+  "hint": "a text",
+  "hint_context": "read a book",
+  "example_marks": [
+   {
+    "text": "czytam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "przeczytać",
+  "order": 565
  },
  {
   "id": "wtedy",
@@ -11685,7 +13339,41 @@
     "nth": 1
    }
   ],
-  "order": 517
+  "order": 566
+ },
+ {
+  "id": "ile",
+  "front": "ile",
+  "lemma": "ile",
+  "back": "how much",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "how many"
+  ],
+  "definition": "question about quantity or price",
+  "examples": [
+   "Ile kosztuje ten chleb?"
+  ],
+  "examples_en": [
+   "How much is this bread?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 5.67,
+  "share": 98.0,
+  "hint": "quantity, price",
+  "hint_context": "how much is it",
+  "example_marks": [
+   {
+    "text": "Ile",
+    "nth": 1
+   }
+  ],
+  "order": 567
  },
  {
   "id": "czuć",
@@ -11723,39 +13411,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "poczuć",
-  "order": 518
- },
- {
-  "id": "oni",
-  "front": "oni",
-  "lemma": "oni",
-  "back": "they",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a group with at least one man ('one' for others)",
-  "examples": [
-   "Oni mieszkają w Gdańsku."
-  ],
-  "examples_en": [
-   "They live in Gdańsk."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 5.75,
-  "share": 100.0,
-  "hint": "group incl. a man",
-  "hint_context": "they live there",
-  "example_marks": [
-   {
-    "text": "Oni",
-    "nth": 1
-   }
-  ],
-  "order": 519
+  "order": 568
  },
  {
   "id": "zaczynać",
@@ -11791,7 +13447,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zacząć",
-  "order": 520
+  "order": 569
  },
  {
   "id": "często",
@@ -11825,7 +13481,7 @@
     "nth": 1
    }
   ],
-  "order": 521
+  "order": 570
  },
  {
   "id": "potem",
@@ -11860,7 +13516,110 @@
     "nth": 1
    }
   ],
-  "order": 522
+  "order": 571
+ },
+ {
+  "id": "matka",
+  "front": "matka",
+  "lemma": "matka",
+  "back": "mother",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "mother (neutral; informally 'mama')",
+  "examples": [
+   "Matka panny młodej płacze ze szczęścia."
+  ],
+  "examples_en": [
+   "The bride's mother is crying with happiness."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.48,
+  "share": 98.0,
+  "hint": "parent, formal",
+  "hint_context": "mother and daughter",
+  "example_marks": [
+   {
+    "text": "Matka",
+    "nth": 1
+   }
+  ],
+  "order": 572
+ },
+ {
+  "id": "ten~particle",
+  "front": "ten",
+  "lemma": "ten",
+  "back": "um",
+  "band": 1,
+  "kind": "function",
+  "register": "informal",
+  "alts": [
+   "uh",
+   "well"
+  ],
+  "definition": "filler word used while hesitating or searching for words",
+  "examples": [
+   "No... ten, wiesz, chyba pojadę jutro."
+  ],
+  "examples_en": [
+   "Well... um, you know, I think I'll go tomorrow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Particle",
+  "gender": "",
+  "zipf": 7.18,
+  "share": 3.0,
+  "hint": "hesitation filler",
+  "hint_context": "um, you know",
+  "example_marks": [
+   {
+    "text": "ten",
+    "nth": 1
+   }
+  ],
+  "order": 573
+ },
+ {
+  "id": "udać się",
+  "front": "udać się",
+  "lemma": "udać się",
+  "back": "succeed",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "work out"
+  ],
+  "definition": "to work out, succeed ('udało mi się' = I managed)",
+  "examples": [
+   "Udało nam się zdążyć na ślub!"
+  ],
+  "examples_en": [
+   "We managed to make it to the ceremony in time!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.48,
+  "share": 98.0,
+  "hint": "it worked out",
+  "hint_context": "I managed to",
+  "example_marks": [
+   {
+    "text": "Udało",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "udawać się",
+  "order": 574
  },
  {
   "id": "jeden~adjective",
@@ -11898,7 +13657,7 @@
     "nth": 1
    }
   ],
-  "order": 523
+  "order": 575
  },
  {
   "id": "ręka",
@@ -11934,41 +13693,7 @@
     "nth": 1
    }
   ],
-  "order": 524
- },
- {
-  "id": "że~particle",
-  "front": "że",
-  "lemma": "że",
-  "back": "how could",
-  "band": 1,
-  "kind": "function",
-  "register": "informal",
-  "alts": [
-   "to think that"
-  ],
-  "definition": "in the exclamation 'że też', expresses indignation, surprise or regret",
-  "examples": [
-   "Że też zapomniałeś o moich urodzinach!"
-  ],
-  "examples_en": [
-   "How could you forget my birthday!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 7.05,
-  "share": 5.0,
-  "hint": "exasperated exclamation",
-  "hint_context": "how could you forget",
-  "example_marks": [
-   {
-    "text": "Że też",
-    "nth": 1
-   }
-  ],
-  "order": 525
+  "order": 576
  },
  {
   "id": "noc",
@@ -12000,7 +13725,72 @@
     "nth": 1
    }
   ],
-  "order": 526
+  "order": 577
+ },
+ {
+  "id": "pomysł",
+  "front": "pomysł",
+  "lemma": "pomysł",
+  "back": "idea",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an idea",
+  "examples": [
+   "Mam świetny pomysł!"
+  ],
+  "examples_en": [
+   "I have a great idea!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.47,
+  "share": 98.0,
+  "hint": "thought",
+  "hint_context": "a good idea",
+  "example_marks": [
+   {
+    "text": "pomysł",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 578
+ },
+ {
+  "id": "my",
+  "front": "my",
+  "lemma": "my",
+  "back": "we",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the speaker together with others",
+  "examples": [
+   "My też idziemy na wesele."
+  ],
+  "examples_en": [
+   "We're going to the wedding too."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 5.63,
+  "share": 100.0,
+  "hint": "speaker plus others",
+  "hint_context": "we're coming",
+  "example_marks": [
+   {
+    "text": "My",
+    "nth": 1
+   }
+  ],
+  "order": 579
  },
  {
   "id": "o~interjection",
@@ -12035,7 +13825,7 @@
     "nth": 1
    }
   ],
-  "order": 527
+  "order": 580
  },
  {
   "id": "oczywiście",
@@ -12069,7 +13859,41 @@
     "nth": 1
    }
   ],
-  "order": 528
+  "order": 581
+ },
+ {
+  "id": "imię",
+  "front": "imię",
+  "lemma": "imię",
+  "back": "first name",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "name"
+  ],
+  "definition": "a first name ('nazwisko' = surname)",
+  "examples": [
+   "Jak masz na imię? – Mam na imię Markus."
+  ],
+  "examples_en": [
+   "What's your name? – My name is Markus."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.45,
+  "share": 98.0,
+  "hint": "given name",
+  "hint_context": "your first name",
+  "example_marks": [
+   {
+    "text": "imię",
+    "nth": 1
+   }
+  ],
+  "order": 582
  },
  {
   "id": "kupić",
@@ -12103,7 +13927,112 @@
   ],
   "aspect": "pf",
   "aspect_pair": "kupować",
-  "order": 529
+  "order": 583
+ },
+ {
+  "id": "ojciec",
+  "front": "ojciec",
+  "lemma": "ojciec",
+  "back": "father",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "father (neutral; informally 'tata')",
+  "examples": [
+   "Mój ojciec był inżynierem."
+  ],
+  "examples_en": [
+   "My father was an engineer."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.45,
+  "share": 98.0,
+  "hint": "parent, formal",
+  "hint_context": "father and son",
+  "example_marks": [
+   {
+    "text": "ojciec",
+    "nth": 1
+   }
+  ],
+  "animacy": "pers",
+  "order": 584
+ },
+ {
+  "id": "jednak~particle",
+  "front": "jednak",
+  "lemma": "jednak",
+  "back": "after all",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "contrary to what was expected",
+  "examples": [
+   "Jednak przyszedłeś! Tak się cieszę."
+  ],
+  "examples_en": [
+   "You came after all! I'm so glad."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Particle",
+  "gender": "",
+  "zipf": 6.03,
+  "share": 30.0,
+  "hint": "contrary to expectation",
+  "hint_context": "you came after all",
+  "example_marks": [
+   {
+    "text": "Jednak",
+    "nth": 1
+   }
+  ],
+  "order": 585
+ },
+ {
+  "id": "uważać",
+  "front": "uważać",
+  "lemma": "uważać",
+  "back": "think",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "consider",
+   "believe"
+  ],
+  "definition": "to think, consider (an opinion)",
+  "examples": [
+   "Uważam, że to świetny pomysł."
+  ],
+  "examples_en": [
+   "I think it's a great idea."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.66,
+  "lemma_id": "uważać",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Uważam, że to świetny pomysł.",
+  "share": 60.0,
+  "hint": "hold an opinion",
+  "hint_context": "I think that",
+  "example_marks": [
+   {
+    "text": "Uważam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 586
  },
  {
   "id": "człowiek#2",
@@ -12140,41 +14069,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 530
- },
- {
-  "id": "co~preposition",
-  "front": "co",
-  "lemma": "co",
-  "back": "every",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "each"
-  ],
-  "definition": "every (time interval), with accusative",
-  "examples": [
-   "Chodzę na basen co tydzień."
-  ],
-  "examples_en": [
-   "I go swimming every week."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Preposition",
-  "gender": "",
-  "zipf": 6.83,
-  "share": 8.0,
-  "hint": "time interval",
-  "hint_context": "every week",
-  "example_marks": [
-   {
-    "text": "co",
-    "nth": 1
-   }
-  ],
-  "order": 531
+  "order": 587
  },
  {
   "id": "biały",
@@ -12206,7 +14101,7 @@
     "nth": 1
    }
   ],
-  "order": 532
+  "order": 588
  },
  {
   "id": "rodzice",
@@ -12239,7 +14134,73 @@
    }
   ],
   "number": "pl",
-  "order": 533
+  "order": 589
+ },
+ {
+  "id": "wiadomość",
+  "front": "wiadomość",
+  "lemma": "wiadomość",
+  "back": "message",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "news"
+  ],
+  "definition": "a message; 'wiadomości' = the news",
+  "examples": [
+   "Wyślę ci wiadomość."
+  ],
+  "examples_en": [
+   "I'll send you a message."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.44,
+  "share": 98.0,
+  "hint": "text, news",
+  "hint_context": "send a message",
+  "example_marks": [
+   {
+    "text": "wiadomość",
+    "nth": 1
+   }
+  ],
+  "order": 590
+ },
+ {
+  "id": "co~conjunction",
+  "front": "co",
+  "lemma": "co",
+  "back": "as",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "as, in comparisons after 'same'",
+  "examples": [
+   "Mam taki sam telefon co ty."
+  ],
+  "examples_en": [
+   "I have the same phone as you."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 6.83,
+  "share": 4.0,
+  "hint": "same as",
+  "hint_context": "same as you",
+  "example_marks": [
+   {
+    "text": "co",
+    "nth": 1
+   }
+  ],
+  "order": 591
  },
  {
   "id": "później",
@@ -12273,7 +14234,43 @@
     "nth": 1
    }
   ],
-  "order": 534
+  "order": 592
+ },
+ {
+  "id": "zły",
+  "front": "zły",
+  "lemma": "zły",
+  "back": "bad",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "bad ('źle' = badly)",
+  "examples": [
+   "To nie jest zły pomysł."
+  ],
+  "examples_en": [
+   "That's not a bad idea."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.65,
+  "lemma_id": "zły",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "To nie jest zły pomysł.",
+  "share": 60.0,
+  "hint": "not good",
+  "hint_context": "a bad day",
+  "example_marks": [
+   {
+    "text": "zły",
+    "nth": 1
+   }
+  ],
+  "order": 593
  },
  {
   "id": "mówić#2",
@@ -12313,7 +14310,111 @@
   ],
   "aspect": "impf",
   "aspect_pair": "powiedzieć",
-  "order": 535
+  "order": 594
+ },
+ {
+  "id": "rodzaj",
+  "front": "rodzaj",
+  "lemma": "rodzaj",
+  "back": "kind",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "type",
+   "sort"
+  ],
+  "definition": "a kind, type; (grammar) gender",
+  "examples": [
+   "Jaki to rodzaj ciasta?"
+  ],
+  "examples_en": [
+   "What kind of cake is this?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.43,
+  "share": 98.0,
+  "hint": "sort",
+  "hint_context": "a kind of",
+  "example_marks": [
+   {
+    "text": "rodzaj",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 595
+ },
+ {
+  "id": "słyszeć",
+  "front": "słyszeć",
+  "lemma": "słyszeć",
+  "back": "hear",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to hear",
+  "examples": [
+   "Nic nie słyszę, muzyka jest za głośno!"
+  ],
+  "examples_en": [
+   "I can't hear anything, the music is too loud!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.43,
+  "share": 98.0,
+  "hint": "with the ears",
+  "hint_context": "I can't hear",
+  "example_marks": [
+   {
+    "text": "słyszę",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "usłyszeć",
+  "order": 596
+ },
+ {
+  "id": "ani",
+  "front": "ani",
+  "lemma": "ani",
+  "back": "neither ... nor",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "nor"
+  ],
+  "definition": "'nie ... ani ..., ani ...'",
+  "examples": [
+   "Nie piję ani kawy, ani herbaty."
+  ],
+  "examples_en": [
+   "I drink neither coffee nor tea."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 5.59,
+  "share": 60.0,
+  "hint": "ani ..., ani ...",
+  "hint_context": "neither coffee nor tea",
+  "example_marks": [
+   {
+    "text": "ani",
+    "nth": 1
+   }
+  ],
+  "order": 597
  },
  {
   "id": "telefon",
@@ -12349,41 +14450,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 536
- },
- {
-  "id": "co~particle",
-  "front": "co",
-  "lemma": "co",
-  "back": "right?",
-  "band": 1,
-  "kind": "function",
-  "register": "informal",
-  "alts": [
-   "isn't it?"
-  ],
-  "definition": "tag question: isn't it, right?",
-  "examples": [
-   "Ładna pogoda dzisiaj, co?"
-  ],
-  "examples_en": [
-   "Nice weather today, isn't it?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 6.83,
-  "share": 7.0,
-  "hint": "tag question",
-  "hint_context": "nice day, isn't it",
-  "example_marks": [
-   {
-    "text": "co",
-    "nth": 1
-   }
-  ],
-  "order": 537
+  "order": 598
  },
  {
   "id": "ulica",
@@ -12415,7 +14482,42 @@
     "nth": 1
    }
   ],
-  "order": 538
+  "order": 599
+ },
+ {
+  "id": "dziać się",
+  "front": "dziać się",
+  "lemma": "dziać się",
+  "back": "happen",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "go on"
+  ],
+  "definition": "to happen ('co się dzieje?' = what's going on?)",
+  "examples": [
+   "Co się tu dzieje?"
+  ],
+  "examples_en": [
+   "What's going on here?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.42,
+  "share": 98.0,
+  "hint": "be going on",
+  "hint_context": "what's happening",
+  "example_marks": [
+   {
+    "text": "dzieje",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 600
  },
  {
   "id": "nadal",
@@ -12447,7 +14549,7 @@
     "nth": 1
    }
   ],
-  "order": 539
+  "order": 601
  },
  {
   "id": "droga",
@@ -12483,7 +14585,41 @@
     "nth": 1
    }
   ],
-  "order": 540
+  "order": 602
+ },
+ {
+  "id": "aż",
+  "front": "aż",
+  "lemma": "aż",
+  "back": "until",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "till"
+  ],
+  "definition": "up to the moment when something happens",
+  "examples": [
+   "Poczekam, aż wrócisz."
+  ],
+  "examples_en": [
+   "I'll wait until you come back."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 5.66,
+  "share": 50.0,
+  "hint": "till something happens",
+  "hint_context": "wait until you return",
+  "example_marks": [
+   {
+    "text": "aż",
+    "nth": 1
+   }
+  ],
+  "order": 603
  },
  {
   "id": "tak~adverb#2",
@@ -12523,7 +14659,39 @@
     "nth": 1
    }
   ],
-  "order": 541
+  "order": 604
+ },
+ {
+  "id": "ciało",
+  "front": "ciało",
+  "lemma": "ciało",
+  "back": "body",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the body",
+  "examples": [
+   "Po weselu boli mnie całe ciało."
+  ],
+  "examples_en": [
+   "After the wedding my whole body aches."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.41,
+  "share": 98.0,
+  "hint": "physical",
+  "hint_context": "the human body",
+  "example_marks": [
+   {
+    "text": "ciało",
+    "nth": 1
+   }
+  ],
+  "order": 605
  },
  {
   "id": "długi",
@@ -12555,39 +14723,7 @@
     "nth": 1
    }
   ],
-  "order": 542
- },
- {
-  "id": "dzięki",
-  "front": "dzięki",
-  "lemma": "dzięki",
-  "back": "thanks to",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [],
-  "definition": "because of someone's help or something good (+ dative)",
-  "examples": [
-   "Dzięki tobie zdałem egzamin."
-  ],
-  "examples_en": [
-   "Thanks to you, I passed the exam."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Preposition",
-  "gender": "",
-  "zipf": 5.83,
-  "share": 70.0,
-  "hint": "because of help",
-  "hint_context": "thanks to you",
-  "example_marks": [
-   {
-    "text": "Dzięki",
-    "nth": 1
-   }
-  ],
-  "order": 543
+  "order": 606
  },
  {
   "id": "mieszkać",
@@ -12623,7 +14759,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zamieszkać",
-  "order": 544
+  "order": 607
  },
  {
   "id": "wrócić",
@@ -12660,7 +14796,41 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wracać",
-  "order": 545
+  "order": 608
+ },
+ {
+  "id": "wasz",
+  "front": "wasz",
+  "lemma": "wasz",
+  "back": "your (pl.)",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "yours"
+  ],
+  "definition": "your, yours (several people)",
+  "examples": [
+   "Wasz ślub był przepiękny!"
+  ],
+  "examples_en": [
+   "Your wedding was wonderful!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Determiner",
+  "gender": "",
+  "zipf": 5.34,
+  "share": 98.0,
+  "hint": "belongs to you all",
+  "hint_context": "your family",
+  "example_marks": [
+   {
+    "text": "Wasz",
+    "nth": 1
+   }
+  ],
+  "order": 609
  },
  {
   "id": "polski~noun",
@@ -12695,7 +14865,78 @@
    }
   ],
   "animacy": "inan",
-  "order": 546
+  "order": 610
+ },
+ {
+  "id": "klasa",
+  "front": "klasa",
+  "lemma": "klasa",
+  "back": "class",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grade",
+   "classroom"
+  ],
+  "definition": "a class, school year; classroom",
+  "examples": [
+   "Jesteśmy z jednej klasy."
+  ],
+  "examples_en": [
+   "We're from the same class."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.48,
+  "lemma_id": "klasa",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Jesteśmy z jednej klasy.",
+  "share": 80.0,
+  "hint": "at school",
+  "hint_context": "first class",
+  "example_marks": [
+   {
+    "text": "klasy",
+    "nth": 1
+   }
+  ],
+  "order": 611
+ },
+ {
+  "id": "spotkanie",
+  "front": "spotkanie",
+  "lemma": "spotkanie",
+  "back": "meeting",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a meeting",
+  "examples": [
+   "Mam jutro ważne spotkanie."
+  ],
+  "examples_en": [
+   "I have an important meeting tomorrow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.39,
+  "share": 98.0,
+  "hint": "people meet",
+  "hint_context": "a business meeting",
+  "example_marks": [
+   {
+    "text": "spotkanie",
+    "nth": 1
+   }
+  ],
+  "order": 612
  },
  {
   "id": "mieć#2",
@@ -12734,7 +14975,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 547
+  "order": 613
  },
  {
   "id": "Polak",
@@ -12769,41 +15010,42 @@
    }
   ],
   "animacy": "pers",
-  "order": 548
+  "order": 614
  },
  {
-  "id": "ile",
-  "front": "ile",
-  "lemma": "ile",
-  "back": "how much",
+  "id": "aż~particle",
+  "front": "aż",
+  "lemma": "aż",
+  "back": "as much as",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "how many"
+   "a whole",
+   "as many as"
   ],
-  "definition": "question about quantity or price",
+  "definition": "stresses that an amount is surprisingly large",
   "examples": [
-   "Ile kosztuje ten chleb?"
+   "Czekałem na autobus aż godzinę!"
   ],
   "examples_en": [
-   "How much is this bread?"
+   "I waited for the bus a whole hour!"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Pronoun",
+  "pos": "Particle",
   "gender": "",
-  "zipf": 5.67,
-  "share": 98.0,
-  "hint": "quantity, price",
-  "hint_context": "how much is it",
+  "zipf": 5.66,
+  "share": 45.0,
+  "hint": "surprisingly much",
+  "hint_context": "a whole hour",
   "example_marks": [
    {
-    "text": "Ile",
+    "text": "aż",
     "nth": 1
    }
   ],
-  "order": 549
+  "order": 615
  },
  {
   "id": "dzisiaj",
@@ -12835,7 +15077,76 @@
     "nth": 1
    }
   ],
-  "order": 550
+  "order": 616
+ },
+ {
+  "id": "odpowiedź",
+  "front": "odpowiedź",
+  "lemma": "odpowiedź",
+  "back": "answer",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "reply"
+  ],
+  "definition": "an answer, reply",
+  "examples": [
+   "Czekam na odpowiedź."
+  ],
+  "examples_en": [
+   "I'm waiting for an answer."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.38,
+  "share": 98.0,
+  "hint": "noun",
+  "hint_context": "the right answer",
+  "example_marks": [
+   {
+    "text": "odpowiedź",
+    "nth": 1
+   }
+  ],
+  "order": 617
+ },
+ {
+  "id": "okazja",
+  "front": "okazja",
+  "lemma": "okazja",
+  "back": "occasion",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "opportunity",
+   "bargain"
+  ],
+  "definition": "an occasion; opportunity; a bargain",
+  "examples": [
+   "Z okazji ślubu życzymy wam szczęścia!"
+  ],
+  "examples_en": [
+   "On the occasion of your wedding we wish you happiness!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.38,
+  "share": 98.0,
+  "hint": "special event, chance",
+  "hint_context": "on the occasion of",
+  "example_marks": [
+   {
+    "text": "okazji",
+    "nth": 1
+   }
+  ],
+  "order": 618
  },
  {
   "id": "pytać",
@@ -12871,7 +15182,174 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zapytać",
-  "order": 551
+  "order": 619
+ },
+ {
+  "id": "skończyć",
+  "front": "skończyć",
+  "lemma": "skończyć",
+  "back": "finish",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "end"
+  ],
+  "definition": "to finish (once)",
+  "examples": [
+   "Skończyłeś już jeść?"
+  ],
+  "examples_en": [
+   "Have you finished eating?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.38,
+  "share": 98.0,
+  "hint": "complete",
+  "hint_context": "finish work",
+  "example_marks": [
+   {
+    "text": "Skończyłeś",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "kończyć",
+  "order": 620
+ },
+ {
+  "id": "ani~particle",
+  "front": "ani",
+  "lemma": "ani",
+  "back": "not a single",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "not even"
+  ],
+  "definition": "with negation: not even one",
+  "examples": [
+   "Nie mam przy sobie ani grosza."
+  ],
+  "examples_en": [
+   "I don't have a single penny on me."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Particle",
+  "gender": "",
+  "zipf": 5.59,
+  "share": 38.0,
+  "hint": "not even one",
+  "hint_context": "not a single penny",
+  "example_marks": [
+   {
+    "text": "ani",
+    "nth": 1
+   }
+  ],
+  "order": 621
+ },
+ {
+  "id": "miłość",
+  "front": "miłość",
+  "lemma": "miłość",
+  "back": "love",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "love (noun)",
+  "examples": [
+   "To była miłość od pierwszego wejrzenia."
+  ],
+  "examples_en": [
+   "It was love at first sight."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.37,
+  "share": 98.0,
+  "hint": "noun: love",
+  "hint_context": "true love",
+  "example_marks": [
+   {
+    "text": "miłość",
+    "nth": 1
+   }
+  ],
+  "order": 622
+ },
+ {
+  "id": "twarz",
+  "front": "twarz",
+  "lemma": "twarz",
+  "back": "face",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the face",
+  "examples": [
+   "Ma bardzo miłą twarz."
+  ],
+  "examples_en": [
+   "She has a very kind face."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.37,
+  "share": 98.0,
+  "hint": "front of the head",
+  "hint_context": "a happy face",
+  "example_marks": [
+   {
+    "text": "twarz",
+    "nth": 1
+   }
+  ],
+  "order": 623
+ },
+ {
+  "id": "tysiąc",
+  "front": "tysiąc",
+  "lemma": "tysiąc",
+  "back": "thousand",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a thousand",
+  "examples": [
+   "Na weselu było prawie dwieście gości, nie tysiąc!"
+  ],
+  "examples_en": [
+   "There were almost two hundred guests at the wedding, not a thousand!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.37,
+  "share": 98.0,
+  "hint": "1000",
+  "hint_context": "a thousand times",
+  "example_marks": [
+   {
+    "text": "tysiąc",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 624
  },
  {
   "id": "prawie",
@@ -12905,7 +15383,7 @@
     "nth": 1
    }
   ],
-  "order": 552
+  "order": 625
  },
  {
   "id": "ale~noun",
@@ -12943,7 +15421,7 @@
     "nth": 1
    }
   ],
-  "order": 553
+  "order": 626
  },
  {
   "id": "następny",
@@ -12977,42 +15455,7 @@
     "nth": 1
    }
   ],
-  "order": 554
- },
- {
-  "id": "ten~particle",
-  "front": "ten",
-  "lemma": "ten",
-  "back": "um",
-  "band": 1,
-  "kind": "function",
-  "register": "informal",
-  "alts": [
-   "uh",
-   "well"
-  ],
-  "definition": "filler word used while hesitating or searching for words",
-  "examples": [
-   "No... ten, wiesz, chyba pojadę jutro."
-  ],
-  "examples_en": [
-   "Well... um, you know, I think I'll go tomorrow."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 7.18,
-  "share": 3.0,
-  "hint": "hesitation filler",
-  "hint_context": "um, you know",
-  "example_marks": [
-   {
-    "text": "ten",
-    "nth": 1
-   }
-  ],
-  "order": 555
+  "order": 628
  },
  {
   "id": "dużo",
@@ -13047,7 +15490,43 @@
     "nth": 1
    }
   ],
-  "order": 556
+  "order": 629
+ },
+ {
+  "id": "historia",
+  "front": "historia",
+  "lemma": "historia",
+  "back": "history",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "history",
+  "examples": [
+   "Interesuję się historią Polski."
+  ],
+  "examples_en": [
+   "I'm interested in Polish history."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.61,
+  "lemma_id": "historia",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Interesuję się historią Polski.",
+  "share": 55.0,
+  "hint": "the past",
+  "hint_context": "Polish history",
+  "example_marks": [
+   {
+    "text": "historią",
+    "nth": 1
+   }
+  ],
+  "order": 630
  },
  {
   "id": "doktor",
@@ -13082,7 +15561,40 @@
    }
   ],
   "animacy": "pers",
-  "order": 557
+  "order": 631
+ },
+ {
+  "id": "należeć",
+  "front": "należeć",
+  "lemma": "należeć",
+  "back": "belong",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to belong ('do' + genitive)",
+  "examples": [
+   "Do kogo należy ten płaszcz?"
+  ],
+  "examples_en": [
+   "Whose coat is this? (lit. To whom does it belong?)"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.35,
+  "share": 98.0,
+  "hint": "be someone's",
+  "hint_context": "belong to",
+  "example_marks": [
+   {
+    "text": "należy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 632
  },
  {
   "id": "syn",
@@ -13115,7 +15627,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 558
+  "order": 633
  },
  {
   "id": "zdrowie",
@@ -13147,7 +15659,41 @@
     "nth": 1
    }
   ],
-  "order": 559
+  "order": 634
+ },
+ {
+  "id": "trudny",
+  "front": "trudny",
+  "lemma": "trudny",
+  "back": "difficult",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hard"
+  ],
+  "definition": "difficult ('trudno' = it's hard; oh well)",
+  "examples": [
+   "Ta gramatyka jest trudna."
+  ],
+  "examples_en": [
+   "This grammar is difficult."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.34,
+  "share": 98.0,
+  "hint": "not easy",
+  "hint_context": "a difficult language",
+  "example_marks": [
+   {
+    "text": "trudna",
+    "nth": 1
+   }
+  ],
+  "order": 635
  },
  {
   "id": "fajny",
@@ -13182,39 +15728,7 @@
     "nth": 1
    }
   ],
-  "order": 560
- },
- {
-  "id": "my",
-  "front": "my",
-  "lemma": "my",
-  "back": "we",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the speaker together with others",
-  "examples": [
-   "My też idziemy na wesele."
-  ],
-  "examples_en": [
-   "We're going to the wedding too."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 5.63,
-  "share": 100.0,
-  "hint": "speaker plus others",
-  "hint_context": "we're coming",
-  "example_marks": [
-   {
-    "text": "My",
-    "nth": 1
-   }
-  ],
-  "order": 561
+  "order": 636
  },
  {
   "id": "lekarz",
@@ -13249,7 +15763,39 @@
    }
   ],
   "animacy": "pers",
-  "order": 562
+  "order": 637
+ },
+ {
+  "id": "możliwy",
+  "front": "możliwy",
+  "lemma": "możliwy",
+  "back": "possible",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "possible ('to możliwe' = that's possible)",
+  "examples": [
+   "Czy to możliwe?"
+  ],
+  "examples_en": [
+   "Is that possible?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.33,
+  "share": 98.0,
+  "hint": "can happen",
+  "hint_context": "as soon as possible",
+  "example_marks": [
+   {
+    "text": "możliwe",
+    "nth": 1
+   }
+  ],
+  "order": 638
  },
  {
   "id": "przyjść",
@@ -13285,7 +15831,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "przychodzić",
-  "order": 563
+  "order": 639
  },
  {
   "id": "raz#2",
@@ -13324,7 +15870,45 @@
    }
   ],
   "animacy": "inan",
-  "order": 564
+  "order": 640
+ },
+ {
+  "id": "dziewczyna",
+  "front": "dziewczyna",
+  "lemma": "dziewczyna",
+  "back": "girl",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "young woman"
+  ],
+  "definition": "a girl, young woman",
+  "examples": [
+   "Ta dziewczyna świetnie tańczy."
+  ],
+  "examples_en": [
+   "That girl dances really well."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.54,
+  "lemma_id": "dziewczyna",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Ta dziewczyna świetnie tańczy.",
+  "share": 60.0,
+  "hint": "young woman",
+  "hint_context": "a nice girl",
+  "example_marks": [
+   {
+    "text": "dziewczyna",
+    "nth": 1
+   }
+  ],
+  "order": 641
  },
  {
   "id": "jechać",
@@ -13361,7 +15945,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pojechać",
-  "order": 565
+  "order": 642
  },
  {
   "id": "brat",
@@ -13394,39 +15978,41 @@
    }
   ],
   "animacy": "pers",
-  "order": 566
+  "order": 643
  },
  {
-  "id": "jednak~particle",
-  "front": "jednak",
-  "lemma": "jednak",
-  "back": "after all",
+  "id": "rozmowa",
+  "front": "rozmowa",
+  "lemma": "rozmowa",
+  "back": "conversation",
   "band": 1,
-  "kind": "function",
+  "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "contrary to what was expected",
+  "alts": [
+   "talk"
+  ],
+  "definition": "a conversation, talk",
   "examples": [
-   "Jednak przyszedłeś! Tak się cieszę."
+   "To była miła rozmowa."
   ],
   "examples_en": [
-   "You came after all! I'm so glad."
+   "That was a nice conversation."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 6.03,
-  "share": 30.0,
-  "hint": "contrary to expectation",
-  "hint_context": "you came after all",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.32,
+  "share": 98.0,
+  "hint": "talking together",
+  "hint_context": "a long talk",
   "example_marks": [
    {
-    "text": "Jednak",
+    "text": "rozmowa",
     "nth": 1
    }
   ],
-  "order": 567
+  "order": 644
  },
  {
   "id": "wiek",
@@ -13463,7 +16049,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 568
+  "order": 645
  },
  {
   "id": "pan",
@@ -13502,7 +16088,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 569
+  "order": 646
  },
  {
   "id": "już#2",
@@ -13540,7 +16126,7 @@
     "nth": 1
    }
   ],
-  "order": 570
+  "order": 647
  },
  {
   "id": "zostać#2",
@@ -13580,7 +16166,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "zostawać",
-  "order": 571
+  "order": 648
  },
  {
   "id": "pewnie",
@@ -13618,39 +16204,7 @@
     "nth": 1
    }
   ],
-  "order": 572
- },
- {
-  "id": "co~conjunction",
-  "front": "co",
-  "lemma": "co",
-  "back": "as",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [],
-  "definition": "as, in comparisons after 'same'",
-  "examples": [
-   "Mam taki sam telefon co ty."
-  ],
-  "examples_en": [
-   "I have the same phone as you."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Conjunction",
-  "gender": "",
-  "zipf": 6.83,
-  "share": 4.0,
-  "hint": "same as",
-  "hint_context": "same as you",
-  "example_marks": [
-   {
-    "text": "co",
-    "nth": 1
-   }
-  ],
-  "order": 573
+  "order": 649
  },
  {
   "id": "Niemiec",
@@ -13685,7 +16239,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 574
+  "order": 650
  },
  {
   "id": "muzyka",
@@ -13717,7 +16271,7 @@
     "nth": 1
    }
   ],
-  "order": 575
+  "order": 651
  },
  {
   "id": "niemiecki",
@@ -13749,7 +16303,7 @@
     "nth": 1
    }
   ],
-  "order": 576
+  "order": 652
  },
  {
   "id": "dalej",
@@ -13787,7 +16341,7 @@
     "nth": 1
    }
   ],
-  "order": 577
+  "order": 653
  },
  {
   "id": "pokój",
@@ -13824,41 +16378,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 578
- },
- {
-  "id": "ani",
-  "front": "ani",
-  "lemma": "ani",
-  "back": "neither ... nor",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "nor"
-  ],
-  "definition": "'nie ... ani ..., ani ...'",
-  "examples": [
-   "Nie piję ani kawy, ani herbaty."
-  ],
-  "examples_en": [
-   "I drink neither coffee nor tea."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Conjunction",
-  "gender": "",
-  "zipf": 5.59,
-  "share": 60.0,
-  "hint": "ani ..., ani ...",
-  "hint_context": "neither coffee nor tea",
-  "example_marks": [
-   {
-    "text": "ani",
-    "nth": 1
-   }
-  ],
-  "order": 579
+  "order": 654
  },
  {
   "id": "pan młody",
@@ -13892,7 +16412,7 @@
     "nth": 1
    }
   ],
-  "order": 580
+  "order": 655
  },
  {
   "id": "pomagać",
@@ -13926,7 +16446,44 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pomóc",
-  "order": 581
+  "order": 656
+ },
+ {
+  "id": "cieszyć się",
+  "front": "cieszyć się",
+  "lemma": "cieszyć się",
+  "back": "be glad",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be happy",
+   "look forward"
+  ],
+  "definition": "to be glad; 'cieszyć się na' = look forward to",
+  "examples": [
+   "Cieszę się, że jesteś!"
+  ],
+  "examples_en": [
+   "I'm glad you're here!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.29,
+  "share": 98.0,
+  "hint": "happy about",
+  "hint_context": "I'm glad",
+  "example_marks": [
+   {
+    "text": "Cieszę",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "ucieszyć się",
+  "order": 657
  },
  {
   "id": "pochodzić",
@@ -13961,7 +16518,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 582
+  "order": 658
  },
  {
   "id": "bardzo#2",
@@ -14000,7 +16557,42 @@
     "nth": 1
    }
   ],
-  "order": 583
+  "order": 659
+ },
+ {
+  "id": "błąd",
+  "front": "błąd",
+  "lemma": "błąd",
+  "back": "mistake",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "error"
+  ],
+  "definition": "a mistake, error",
+  "examples": [
+   "Przepraszam, to mój błąd."
+  ],
+  "examples_en": [
+   "Sorry, that's my mistake."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.28,
+  "share": 98.0,
+  "hint": "something wrong",
+  "hint_context": "make a mistake",
+  "example_marks": [
+   {
+    "text": "błąd",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 660
  },
  {
   "id": "praca#2",
@@ -14038,41 +16630,7 @@
     "nth": 1
    }
   ],
-  "order": 584
- },
- {
-  "id": "aż",
-  "front": "aż",
-  "lemma": "aż",
-  "back": "until",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "till"
-  ],
-  "definition": "up to the moment when something happens",
-  "examples": [
-   "Poczekam, aż wrócisz."
-  ],
-  "examples_en": [
-   "I'll wait until you come back."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Conjunction",
-  "gender": "",
-  "zipf": 5.66,
-  "share": 50.0,
-  "hint": "till something happens",
-  "hint_context": "wait until you return",
-  "example_marks": [
-   {
-    "text": "aż",
-    "nth": 1
-   }
-  ],
-  "order": 585
+  "order": 661
  },
  {
   "id": "jak#2",
@@ -14108,7 +16666,7 @@
     "nth": 1
    }
   ],
-  "order": 586
+  "order": 662
  },
  {
   "id": "specjalny",
@@ -14140,7 +16698,7 @@
     "nth": 1
    }
   ],
-  "order": 587
+  "order": 663
  },
  {
   "id": "trzeci",
@@ -14172,7 +16730,7 @@
     "nth": 1
    }
   ],
-  "order": 588
+  "order": 664
  },
  {
   "id": "wchodzić",
@@ -14209,7 +16767,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wejść",
-  "order": 589
+  "order": 665
  },
  {
   "id": "wychodzić",
@@ -14245,42 +16803,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyjść",
-  "order": 590
- },
- {
-  "id": "aż~particle",
-  "front": "aż",
-  "lemma": "aż",
-  "back": "as much as",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "a whole",
-   "as many as"
-  ],
-  "definition": "stresses that an amount is surprisingly large",
-  "examples": [
-   "Czekałem na autobus aż godzinę!"
-  ],
-  "examples_en": [
-   "I waited for the bus a whole hour!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 5.66,
-  "share": 45.0,
-  "hint": "surprisingly much",
-  "hint_context": "a whole hour",
-  "example_marks": [
-   {
-    "text": "aż",
-    "nth": 1
-   }
-  ],
-  "order": 591
+  "order": 666
  },
  {
   "id": "sam#2",
@@ -14319,7 +16842,7 @@
     "nth": 1
    }
   ],
-  "order": 592
+  "order": 667
  },
  {
   "id": "młody",
@@ -14355,7 +16878,39 @@
     "nth": 1
    }
   ],
-  "order": 593
+  "order": 668
+ },
+ {
+  "id": "krótki",
+  "front": "krótki",
+  "lemma": "krótki",
+  "back": "short",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "short (length, time)",
+  "examples": [
+   "Mam krótką przemowę."
+  ],
+  "examples_en": [
+   "I have a short speech."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.26,
+  "share": 98.0,
+  "hint": "not long",
+  "hint_context": "a short speech",
+  "example_marks": [
+   {
+    "text": "krótką",
+    "nth": 1
+   }
+  ],
+  "order": 669
  },
  {
   "id": "sprawdzić",
@@ -14389,7 +16944,41 @@
   ],
   "aspect": "pf",
   "aspect_pair": "sprawdzać",
-  "order": 594
+  "order": 670
+ },
+ {
+  "id": "zapomnieć",
+  "front": "zapomnieć",
+  "lemma": "zapomnieć",
+  "back": "forget",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to forget (once)",
+  "examples": [
+   "Zapomniałem kupić prezent!"
+  ],
+  "examples_en": [
+   "I forgot to buy a present!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.26,
+  "share": 98.0,
+  "hint": "not remember",
+  "hint_context": "don't forget",
+  "example_marks": [
+   {
+    "text": "Zapomniałem",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "zapominać",
+  "order": 671
  },
  {
   "id": "żona",
@@ -14421,7 +17010,7 @@
     "nth": 1
    }
   ],
-  "order": 595
+  "order": 672
  },
  {
   "id": "strona#2",
@@ -14457,41 +17046,7 @@
     "nth": 1
    }
   ],
-  "order": 596
- },
- {
-  "id": "ani~particle",
-  "front": "ani",
-  "lemma": "ani",
-  "back": "not a single",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "not even"
-  ],
-  "definition": "with negation: not even one",
-  "examples": [
-   "Nie mam przy sobie ani grosza."
-  ],
-  "examples_en": [
-   "I don't have a single penny on me."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Particle",
-  "gender": "",
-  "zipf": 5.59,
-  "share": 38.0,
-  "hint": "not even one",
-  "hint_context": "not a single penny",
-  "example_marks": [
-   {
-    "text": "ani",
-    "nth": 1
-   }
-  ],
-  "order": 597
+  "order": 673
  },
  {
   "id": "robić#2",
@@ -14531,7 +17086,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zrobić",
-  "order": 598
+  "order": 674
  },
  {
   "id": "córka",
@@ -14563,7 +17118,7 @@
     "nth": 1
    }
   ],
-  "order": 599
+  "order": 675
  },
  {
   "id": "poznać",
@@ -14599,7 +17154,40 @@
   ],
   "aspect": "pf",
   "aspect_pair": "poznawać",
-  "order": 600
+  "order": 676
+ },
+ {
+  "id": "zależeć",
+  "front": "zależeć",
+  "lemma": "zależeć",
+  "back": "depend",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to depend ('to zależy' = it depends; 'zależy mi' = it matters to me)",
+  "examples": [
+   "To zależy od pogody."
+  ],
+  "examples_en": [
+   "It depends on the weather."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.24,
+  "share": 98.0,
+  "hint": "it depends",
+  "hint_context": "it depends on",
+  "example_marks": [
+   {
+    "text": "zależy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 677
  },
  {
   "id": "super",
@@ -14634,7 +17222,7 @@
     "nth": 1
    }
   ],
-  "order": 601
+  "order": 678
  },
  {
   "id": "móc#2",
@@ -14674,7 +17262,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 602
+  "order": 679
  },
  {
   "id": "Boże Narodzenie",
@@ -14708,7 +17296,7 @@
     "nth": 1
    }
   ],
-  "order": 604
+  "order": 680
  },
  {
   "id": "dziękować",
@@ -14742,7 +17330,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "podziękować",
-  "order": 605
+  "order": 681
+ },
+ {
+  "id": "otworzyć",
+  "front": "otworzyć",
+  "lemma": "otworzyć",
+  "back": "open",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to open (once)",
+  "examples": [
+   "Otwórz okno, jest gorąco."
+  ],
+  "examples_en": [
+   "Open the window, it's hot."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.22,
+  "share": 98.0,
+  "hint": "once, now",
+  "hint_context": "open the door",
+  "example_marks": [
+   {
+    "text": "Otwórz",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "otwierać",
+  "order": 682
  },
  {
   "id": "dobrze#2",
@@ -14781,7 +17403,39 @@
     "nth": 1
    }
   ],
-  "order": 606
+  "order": 683
+ },
+ {
+  "id": "cztery",
+  "front": "cztery",
+  "lemma": "cztery",
+  "back": "four",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "four",
+  "examples": [
+   "Mamy cztery dni urlopu."
+  ],
+  "examples_en": [
+   "We have four days off."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 5.36,
+  "share": 98.0,
+  "hint": "number 4",
+  "hint_context": "four days",
+  "example_marks": [
+   {
+    "text": "cztery",
+    "nth": 1
+   }
+  ],
+  "order": 684
  },
  {
   "id": "idealny",
@@ -14815,7 +17469,7 @@
     "nth": 1
    }
   ],
-  "order": 607
+  "order": 685
  },
  {
   "id": "las",
@@ -14850,7 +17504,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 608
+  "order": 686
  },
  {
   "id": "ogromny",
@@ -14884,7 +17538,43 @@
     "nth": 1
    }
   ],
-  "order": 609
+  "order": 687
+ },
+ {
+  "id": "uczyć się",
+  "front": "uczyć się",
+  "lemma": "uczyć się",
+  "back": "learn",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "study"
+  ],
+  "definition": "to learn, study ('uczyć' = to teach)",
+  "examples": [
+   "Uczę się polskiego od roku."
+  ],
+  "examples_en": [
+   "I've been learning Polish for a year."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.21,
+  "share": 98.0,
+  "hint": "study",
+  "hint_context": "learn Polish",
+  "example_marks": [
+   {
+    "text": "Uczę",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "nauczyć się",
+  "order": 688
  },
  {
   "id": "zrobić#2",
@@ -14924,7 +17614,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "robić",
-  "order": 610
+  "order": 689
  },
  {
   "id": "Niemcy",
@@ -14957,7 +17647,7 @@
    }
   ],
   "number": "pl",
-  "order": 611
+  "order": 690
  },
  {
   "id": "samolot",
@@ -14992,7 +17682,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 612
+  "order": 691
  },
  {
   "id": "dom#2",
@@ -15029,7 +17719,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 613
+  "order": 692
  },
  {
   "id": "razem",
@@ -15061,7 +17751,7 @@
     "nth": 1
    }
   ],
-  "order": 614
+  "order": 693
  },
  {
   "id": "a~noun",
@@ -15095,7 +17785,113 @@
     "nth": 1
    }
   ],
-  "order": 615
+  "order": 694
+ },
+ {
+  "id": "noga",
+  "front": "noga",
+  "lemma": "noga",
+  "back": "leg",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "foot"
+  ],
+  "definition": "a leg; also foot",
+  "examples": [
+   "Po tańcach bolą mnie nogi."
+  ],
+  "examples_en": [
+   "After the dancing my legs hurt."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.17,
+  "share": 98.0,
+  "hint": "body part",
+  "hint_context": "my leg hurts",
+  "example_marks": [
+   {
+    "text": "nogi",
+    "nth": 1
+   }
+  ],
+  "order": 695
+ },
+ {
+  "id": "zrozumieć",
+  "front": "zrozumieć",
+  "lemma": "zrozumieć",
+  "back": "understand",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "get"
+  ],
+  "definition": "to understand (once, to grasp)",
+  "examples": [
+   "Nie zrozumiałem, możesz powtórzyć?"
+  ],
+  "examples_en": [
+   "I didn't get that, can you repeat it?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.17,
+  "share": 98.0,
+  "hint": "grasp, once",
+  "hint_context": "finally understand",
+  "example_marks": [
+   {
+    "text": "zrozumiałem",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "rozumieć",
+  "order": 696
+ },
+ {
+  "id": "zdanie",
+  "front": "zdanie",
+  "lemma": "zdanie",
+  "back": "opinion",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "opinion ('moim zdaniem' = in my opinion)",
+  "examples": [
+   "Moim zdaniem to dobry pomysł."
+  ],
+  "examples_en": [
+   "In my opinion it's a good idea."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.42,
+  "lemma_id": "zdanie",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Moim zdaniem to dobry pomysł.",
+  "share": 55.0,
+  "hint": "what you think",
+  "hint_context": "in my opinion",
+  "example_marks": [
+   {
+    "text": "zdaniem",
+    "nth": 1
+   }
+  ],
+  "order": 697
  },
  {
   "id": "siostra",
@@ -15127,7 +17923,7 @@
     "nth": 1
    }
   ],
-  "order": 616
+  "order": 698
  },
  {
   "id": "ładny",
@@ -15162,7 +17958,7 @@
     "nth": 1
    }
   ],
-  "order": 617
+  "order": 699
  },
  {
   "id": "odpowiadać",
@@ -15202,7 +17998,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odpowiedzieć",
-  "order": 618
+  "order": 700
  },
  {
   "id": "dzięki~interjection",
@@ -15234,7 +18030,7 @@
     "nth": 1
    }
   ],
-  "order": 619
+  "order": 701
  },
  {
   "id": "pole",
@@ -15266,7 +18062,7 @@
     "nth": 1
    }
   ],
-  "order": 620
+  "order": 702
  },
  {
   "id": "można#2",
@@ -15305,7 +18101,7 @@
     "nth": 1
    }
   ],
-  "order": 621
+  "order": 703
  },
  {
   "id": "krok",
@@ -15338,7 +18134,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 622
+  "order": 704
  },
  {
   "id": "mąż",
@@ -15371,7 +18167,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 623
+  "order": 705
  },
  {
   "id": "wieczór",
@@ -15406,7 +18202,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 624
+  "order": 706
  },
  {
   "id": "zapraszać",
@@ -15440,7 +18236,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaprosić",
-  "order": 625
+  "order": 707
  },
  {
   "id": "leżeć",
@@ -15475,7 +18271,111 @@
    }
   ],
   "aspect": "impf",
-  "order": 626
+  "order": 708
+ },
+ {
+  "id": "niski",
+  "front": "niski",
+  "lemma": "niski",
+  "back": "short (person)",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "low"
+  ],
+  "definition": "short (person); low",
+  "examples": [
+   "Mój brat jest niski, ale silny."
+  ],
+  "examples_en": [
+   "My brother is short but strong."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.11,
+  "share": 98.0,
+  "hint": "not tall",
+  "hint_context": "low price",
+  "example_marks": [
+   {
+    "text": "niski",
+    "nth": 1
+   }
+  ],
+  "order": 709
+ },
+ {
+  "id": "włosy",
+  "front": "włosy",
+  "lemma": "włosy",
+  "back": "hair",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "hair (plural; 'włos' = a single hair)",
+  "examples": [
+   "Panna młoda ma długie włosy."
+  ],
+  "examples_en": [
+   "The bride has long hair."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "",
+  "zipf": 5.11,
+  "share": 98.0,
+  "hint": "on the head",
+  "hint_context": "long hair",
+  "example_marks": [
+   {
+    "text": "włosy",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 710
+ },
+ {
+  "id": "zamknąć",
+  "front": "zamknąć",
+  "lemma": "zamknąć",
+  "back": "close",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "shut",
+   "lock"
+  ],
+  "definition": "to close, shut; lock",
+  "examples": [
+   "Zamknij drzwi, proszę."
+  ],
+  "examples_en": [
+   "Close the door, please."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.11,
+  "share": 98.0,
+  "hint": "shut",
+  "hint_context": "close the window",
+  "example_marks": [
+   {
+    "text": "Zamknij",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "zamykać",
+  "order": 711
  },
  {
   "id": "zostawać",
@@ -15511,7 +18411,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zostać",
-  "order": 627
+  "order": 712
  },
  {
   "id": "reszta",
@@ -15549,7 +18449,7 @@
     "nth": 1
    }
   ],
-  "order": 628
+  "order": 713
  },
  {
   "id": "jutro",
@@ -15581,7 +18481,42 @@
     "nth": 1
    }
   ],
-  "order": 629
+  "order": 714
+ },
+ {
+  "id": "szkoda",
+  "front": "szkoda",
+  "lemma": "szkoda",
+  "back": "what a pity",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "too bad",
+   "shame"
+  ],
+  "definition": "'Szkoda!' = What a pity!; 'szkoda, że…' = it's a pity that…",
+  "examples": [
+   "Szkoda, że już wyjeżdżasz."
+  ],
+  "examples_en": [
+   "It's a pity you're leaving already."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Expression",
+  "gender": "",
+  "zipf": 5.25,
+  "share": 98.0,
+  "hint": "regret",
+  "hint_context": "what a pity",
+  "example_marks": [
+   {
+    "text": "Szkoda",
+    "nth": 1
+   }
+  ],
+  "order": 715
  },
  {
   "id": "słońce",
@@ -15615,7 +18550,41 @@
     "nth": 1
    }
   ],
-  "order": 630
+  "order": 716
+ },
+ {
+  "id": "wieś",
+  "front": "wieś",
+  "lemma": "wieś",
+  "back": "village",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "countryside"
+  ],
+  "definition": "a village; the countryside ('na wsi' = in the country)",
+  "examples": [
+   "Dziadkowie mieszkają na wsi."
+  ],
+  "examples_en": [
+   "My grandparents live in the country."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.1,
+  "share": 98.0,
+  "hint": "rural",
+  "hint_context": "in the village",
+  "example_marks": [
+   {
+    "text": "wsi",
+    "nth": 1
+   }
+  ],
+  "order": 717
  },
  {
   "id": "zawód",
@@ -15651,7 +18620,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 631
+  "order": 718
  },
  {
   "id": "szczęśliwy",
@@ -15683,7 +18652,7 @@
     "nth": 1
    }
   ],
-  "order": 632
+  "order": 719
  },
  {
   "id": "powietrze",
@@ -15715,7 +18684,7 @@
     "nth": 1
    }
   ],
-  "order": 633
+  "order": 720
  },
  {
   "id": "przedstawiać",
@@ -15749,7 +18718,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przedstawić",
-  "order": 634
+  "order": 721
  },
  {
   "id": "jeden~adjective#2",
@@ -15787,7 +18756,7 @@
     "nth": 1
    }
   ],
-  "order": 635
+  "order": 722
  },
  {
   "id": "drogi",
@@ -15825,7 +18794,7 @@
     "nth": 1
    }
   ],
-  "order": 636
+  "order": 723
  },
  {
   "id": "blisko",
@@ -15860,7 +18829,7 @@
     "nth": 1
    }
   ],
-  "order": 637
+  "order": 724
  },
  {
   "id": "pięć",
@@ -15892,7 +18861,7 @@
     "nth": 1
    }
   ],
-  "order": 638
+  "order": 725
  },
  {
   "id": "jeszcze#2",
@@ -15928,7 +18897,7 @@
     "nth": 1
    }
   ],
-  "order": 639
+  "order": 726
  },
  {
   "id": "drugi#2",
@@ -15966,7 +18935,43 @@
     "nth": 1
    }
   ],
-  "order": 640
+  "order": 727
+ },
+ {
+  "id": "odpowiedzieć",
+  "front": "odpowiedzieć",
+  "lemma": "odpowiedzieć",
+  "back": "answer",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "reply"
+  ],
+  "definition": "to answer, reply (once)",
+  "examples": [
+   "Odpowiem ci jutro."
+  ],
+  "examples_en": [
+   "I'll answer you tomorrow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.04,
+  "share": 98.0,
+  "hint": "verb, once",
+  "hint_context": "answer a question",
+  "example_marks": [
+   {
+    "text": "Odpowiem",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "odpowiadać",
+  "order": 728
  },
  {
   "id": "okno",
@@ -15998,7 +19003,7 @@
     "nth": 1
    }
   ],
-  "order": 641
+  "order": 729
  },
  {
   "id": "wybierać",
@@ -16035,7 +19040,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wybrać",
-  "order": 642
+  "order": 730
  },
  {
   "id": "zostawić",
@@ -16071,7 +19076,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "zostawiać",
-  "order": 643
+  "order": 731
  },
  {
   "id": "najpierw",
@@ -16105,7 +19110,7 @@
     "nth": 1
    }
   ],
-  "order": 644
+  "order": 732
  },
  {
   "id": "skąd",
@@ -16139,7 +19144,7 @@
     "nth": 1
    }
   ],
-  "order": 645
+  "order": 733
  },
  {
   "id": "dobry wieczór",
@@ -16171,7 +19176,7 @@
     "nth": 1
    }
   ],
-  "order": 646
+  "order": 734
  },
  {
   "id": "szczęście",
@@ -16209,7 +19214,7 @@
     "nth": 1
    }
   ],
-  "order": 647
+  "order": 735
  },
  {
   "id": "rano",
@@ -16243,7 +19248,40 @@
     "nth": 1
    }
   ],
-  "order": 648
+  "order": 736
+ },
+ {
+  "id": "kot",
+  "front": "kot",
+  "lemma": "kot",
+  "back": "cat",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a cat",
+  "examples": [
+   "Kot śpi na kanapie."
+  ],
+  "examples_en": [
+   "The cat is sleeping on the sofa."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.01,
+  "share": 98.0,
+  "hint": "pet",
+  "hint_context": "a black cat",
+  "example_marks": [
+   {
+    "text": "Kot",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 737
  },
  {
   "id": "pół",
@@ -16275,7 +19313,7 @@
     "nth": 1
    }
   ],
-  "order": 655
+  "order": 746
  },
  {
   "id": "źle",
@@ -16310,7 +19348,7 @@
     "nth": 1
    }
   ],
-  "order": 656
+  "order": 747
  },
  {
   "id": "droga#2",
@@ -16348,7 +19386,7 @@
     "nth": 1
    }
   ],
-  "order": 657
+  "order": 748
  },
  {
   "id": "przepraszam",
@@ -16382,7 +19420,7 @@
     "nth": 1
    }
   ],
-  "order": 659
+  "order": 751
  },
  {
   "id": "para młoda",
@@ -16416,7 +19454,7 @@
     "nth": 1
    }
   ],
-  "order": 664
+  "order": 757
  },
  {
   "id": "chodzić#2",
@@ -16456,7 +19494,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pójść",
-  "order": 665
+  "order": 758
  },
  {
   "id": "spokojnie",
@@ -16491,7 +19529,7 @@
     "nth": 1
    }
   ],
-  "order": 671
+  "order": 765
  },
  {
   "id": "miejsce#2",
@@ -16527,7 +19565,7 @@
     "nth": 1
    }
   ],
-  "order": 672
+  "order": 766
  },
  {
   "id": "stać#2",
@@ -16565,7 +19603,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "stanąć",
-  "order": 673
+  "order": 767
  },
  {
   "id": "człowiek#3",
@@ -16604,41 +19642,120 @@
    }
   ],
   "animacy": "pers",
-  "order": 682
+  "order": 776
  },
  {
-  "id": "wychodzić za mąż",
-  "front": "wychodzić za mąż",
-  "lemma": "wychodzić za mąż",
-  "back": "marry",
+  "id": "historia#2",
+  "front": "historia",
+  "lemma": "historia",
+  "back": "story",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a story",
+  "examples": [
+   "Wujek opowiada śmieszną historię."
+  ],
+  "examples_en": [
+   "Uncle is telling a funny story."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.61,
+  "lemma_id": "historia",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Wujek opowiada śmieszną historię.",
+  "share": 43.0,
+  "hint": "something told",
+  "hint_context": "a true story",
+  "example_marks": [
+   {
+    "text": "historię",
+    "nth": 1
+   }
+  ],
+  "order": 783
+ },
+ {
+  "id": "uważać#2",
+  "front": "uważać",
+  "lemma": "uważać",
+  "back": "be careful",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "get married (woman)"
+   "watch out"
   ],
-  "definition": "(of a woman) to get married ('wyjść za mąż' = once)",
+  "definition": "to be careful ('Uważaj!' = Be careful!)",
   "examples": [
-   "Ola wychodzi za mąż w sobotę."
+   "Uważaj, jest ślisko!"
   ],
   "examples_en": [
-   "Ola is getting married on Saturday."
+   "Be careful, it's slippery!"
   ],
   "claude": true,
-  "topic": "family",
-  "pos": "Expression",
+  "topic": "",
+  "pos": "Verb",
   "gender": "",
-  "zipf": 5.01,
-  "share": 98.0,
-  "hint": "said of the bride",
-  "hint_context": "she's getting married",
+  "zipf": 5.66,
+  "lemma_id": "uważać",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Uważaj, jest ślisko!",
+  "share": 38.0,
+  "hint": "pay attention",
+  "hint_context": "be careful",
   "example_marks": [
    {
-    "text": "wychodzi",
+    "text": "Uważaj",
     "nth": 1
    }
   ],
-  "order": 689
+  "aspect": "impf",
+  "order": 785
+ },
+ {
+  "id": "zły#2",
+  "front": "zły",
+  "lemma": "zły",
+  "back": "angry",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cross"
+  ],
+  "definition": "angry ('być złym na kogoś')",
+  "examples": [
+   "Jesteś na mnie zła?"
+  ],
+  "examples_en": [
+   "Are you angry with me?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.65,
+  "lemma_id": "zły",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Jesteś na mnie zła?",
+  "share": 38.0,
+  "hint": "annoyed",
+  "hint_context": "angry at me",
+  "example_marks": [
+   {
+    "text": "zła",
+    "nth": 1
+   }
+  ],
+  "order": 790
  },
  {
   "id": "ale~noun#2",
@@ -16677,7 +19794,7 @@
     "nth": 1
    }
   ],
-  "order": 695
+  "order": 791
  },
  {
   "id": "zostać#3",
@@ -16715,7 +19832,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "zostawać",
-  "order": 697
+  "order": 794
  },
  {
   "id": "wiek#2",
@@ -16752,7 +19869,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 698
+  "order": 795
  },
  {
   "id": "sprawa#2",
@@ -16788,7 +19905,7 @@
     "nth": 1
    }
   ],
-  "order": 701
+  "order": 798
  },
  {
   "id": "dalej#2",
@@ -16827,7 +19944,7 @@
     "nth": 1
    }
   ],
-  "order": 702
+  "order": 799
  },
  {
   "id": "dać#2",
@@ -16867,7 +19984,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "dawać",
-  "order": 706
+  "order": 805
  },
  {
   "id": "dobry#2",
@@ -16905,7 +20022,43 @@
     "nth": 1
    }
   ],
-  "order": 710
+  "order": 809
+ },
+ {
+  "id": "dziewczyna#2",
+  "front": "dziewczyna",
+  "lemma": "dziewczyna",
+  "back": "girlfriend",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a girlfriend",
+  "examples": [
+   "Przyjechał z dziewczyną."
+  ],
+  "examples_en": [
+   "He came with his girlfriend."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.54,
+  "lemma_id": "dziewczyna",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Przyjechał z dziewczyną.",
+  "share": 38.0,
+  "hint": "partner",
+  "hint_context": "his girlfriend",
+  "example_marks": [
+   {
+    "text": "dziewczyną",
+    "nth": 1
+   }
+  ],
+  "order": 813
  },
  {
   "id": "jeszcze#3",
@@ -16944,7 +20097,7 @@
     "nth": 1
    }
   ],
-  "order": 715
+  "order": 815
  },
  {
   "id": "czuć#2",
@@ -16982,7 +20135,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "poczuć",
-  "order": 718
+  "order": 818
  },
  {
   "id": "strona#3",
@@ -17020,7 +20173,79 @@
     "nth": 1
    }
   ],
-  "order": 719
+  "order": 820
+ },
+ {
+  "id": "prawo#2",
+  "front": "prawo",
+  "lemma": "prawo",
+  "back": "right (side)",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "'w prawo' / 'na prawo' = to the right",
+  "examples": [
+   "Sala jest na prawo od kościoła."
+  ],
+  "examples_en": [
+   "The hall is to the right of the church."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.81,
+  "lemma_id": "prawo",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Sala jest na prawo od kościoła.",
+  "share": 18.0,
+  "hint": "direction",
+  "hint_context": "on the right",
+  "example_marks": [
+   {
+    "text": "prawo",
+    "nth": 1
+   }
+  ],
+  "order": 821
+ },
+ {
+  "id": "zdanie#2",
+  "front": "zdanie",
+  "lemma": "zdanie",
+  "back": "sentence",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a sentence",
+  "examples": [
+   "Napisz jedno zdanie po polsku."
+  ],
+  "examples_en": [
+   "Write one sentence in Polish."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.42,
+  "lemma_id": "zdanie",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Napisz jedno zdanie po polsku.",
+  "share": 43.0,
+  "hint": "grammar",
+  "hint_context": "a long sentence",
+  "example_marks": [
+   {
+    "text": "zdanie",
+    "nth": 1
+   }
+  ],
+  "order": 824
  },
  {
   "id": "pan#2",
@@ -17057,7 +20282,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 725
+  "order": 829
  },
  {
   "id": "jeden~adjective#3",
@@ -17095,7 +20320,7 @@
     "nth": 1
    }
   ],
-  "order": 729
+  "order": 833
  },
  {
   "id": "inny#3",
@@ -17133,7 +20358,7 @@
     "nth": 1
    }
   ],
-  "order": 740
+  "order": 844
  },
  {
   "id": "chodzić#3",
@@ -17173,7 +20398,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pójść",
-  "order": 787
+  "order": 895
  },
  {
   "id": "miejsce#3",
@@ -17211,7 +20436,7 @@
     "nth": 1
    }
   ],
-  "order": 795
+  "order": 903
  },
  {
   "id": "zostać#4",
@@ -17251,7 +20476,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "zostawać",
-  "order": 800
+  "order": 908
  },
  {
   "id": "człowiek#4",
@@ -17290,7 +20515,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 806
+  "order": 914
  },
  {
   "id": "człowiek#5",
@@ -17329,7 +20554,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 855
+  "order": 963
  },
  {
   "id": "człowiek#6",
@@ -17366,6 +20591,6 @@
    }
   ],
   "animacy": "pers",
-  "order": 876
+  "order": 984
  }
 ]
