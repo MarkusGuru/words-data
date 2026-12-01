@@ -32,7 +32,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 66
+  "order": 67
  },
  {
   "id": "gorzko",
@@ -64,7 +64,7 @@
     "nth": 1
    }
   ],
-  "order": 79
+  "order": 80
  },
  {
   "id": "recepcjonistka",
@@ -96,7 +96,7 @@
     "nth": 1
    }
   ],
-  "order": 106
+  "order": 107
  },
  {
   "id": "lody",
@@ -129,7 +129,7 @@
    }
   ],
   "number": "pl",
-  "order": 113
+  "order": 114
  },
  {
   "id": "bać się",
@@ -168,7 +168,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 119
+  "order": 120
  },
  {
   "id": "sprzedawczyni",
@@ -202,7 +202,7 @@
     "nth": 1
    }
   ],
-  "order": 222
+  "order": 223
  },
  {
   "id": "kaszleć",
@@ -236,7 +236,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "kaszlnąć",
-  "order": 236
+  "order": 238
  },
  {
   "id": "bombka",
@@ -270,7 +270,7 @@
     "nth": 1
    }
   ],
-  "order": 305
+  "order": 306
  },
  {
   "id": "ozdabiać",
@@ -306,7 +306,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ozdobić",
-  "order": 336
+  "order": 337
  },
  {
   "id": "wałkować",
@@ -340,7 +340,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozwałkować",
-  "order": 342
+  "order": 343
  },
  {
   "id": "uszka",
@@ -375,7 +375,7 @@
    }
   ],
   "number": "pl",
-  "order": 359
+  "order": 360
  },
  {
   "id": "Pasterka",
@@ -407,7 +407,7 @@
     "nth": 1
    }
   ],
-  "order": 364
+  "order": 365
  },
  {
   "id": "drożdżówka",
@@ -441,7 +441,7 @@
     "nth": 1
    }
   ],
-  "order": 816
+  "order": 886
  },
  {
   "id": "szwagierka",
@@ -473,7 +473,7 @@
     "nth": 1
    }
   ],
-  "order": 817
+  "order": 887
  },
  {
   "id": "nalewać",
@@ -507,7 +507,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "nalać",
-  "order": 818
+  "order": 888
+ },
+ {
+  "id": "Niemka",
+  "front": "Niemka",
+  "lemma": "Niemka",
+  "back": "German",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "German woman"
+  ],
+  "definition": "a German woman",
+  "examples": [
+   "Jego żona jest Niemką."
+  ],
+  "examples_en": [
+   "His wife is German."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 2.61,
+  "share": 98.0,
+  "hint": "person, female",
+  "hint_context": "a German woman",
+  "example_marks": [
+   {
+    "text": "Niemką",
+    "nth": 1
+   }
+  ],
+  "order": 889
  },
  {
   "id": "poprawiny",
@@ -542,7 +576,7 @@
    }
   ],
   "number": "pl",
-  "order": 819
+  "order": 890
  },
  {
   "id": "suchar#2",
@@ -581,7 +615,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 820
+  "order": 891
  },
  {
   "id": "wzruszony",
@@ -615,7 +649,7 @@
     "nth": 1
    }
   ],
-  "order": 821
+  "order": 892
  },
  {
   "id": "oczepiny",
@@ -648,7 +682,7 @@
    }
   ],
   "number": "pl",
-  "order": 822
+  "order": 893
  },
  {
   "id": "świadkowa",
@@ -682,7 +716,7 @@
     "nth": 1
    }
   ],
-  "order": 823
+  "order": 894
  },
  {
   "id": "ludzie",
@@ -715,7 +749,41 @@
    }
   ],
   "number": "pl",
-  "order": 824
+  "order": 895
+ },
+ {
+  "id": "podobać się",
+  "front": "podobać się",
+  "lemma": "podobać się",
+  "back": "like",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "'podoba mi się' = I like it (lit. it pleases me)",
+  "examples": [
+   "Bardzo mi się tu podoba."
+  ],
+  "examples_en": [
+   "I really like it here."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": -0.4,
+  "share": 98.0,
+  "hint": "it pleases me",
+  "hint_context": "do you like it?",
+  "example_marks": [
+   {
+    "text": "podoba",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "spodobać się",
+  "order": 896
  },
  {
   "id": "kłaść się",
@@ -755,7 +823,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "położyć się",
-  "order": 825
+  "order": 897
  },
  {
   "id": "bawić się",
@@ -792,6 +860,6 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pobawić się",
-  "order": 826
+  "order": 898
  }
 ]

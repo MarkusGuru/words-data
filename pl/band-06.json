@@ -64,7 +64,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 121
+  "order": 122
  },
  {
   "id": "bigos",
@@ -99,7 +99,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 142
+  "order": 143
  },
  {
   "id": "żurek",
@@ -134,7 +134,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 150
+  "order": 151
  },
  {
   "id": "grzecznie",
@@ -169,7 +169,7 @@
     "nth": 1
    }
   ],
-  "order": 160
+  "order": 161
  },
  {
   "id": "zaopiekować się",
@@ -209,7 +209,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "opiekować się",
-  "order": 168
+  "order": 169
  },
  {
   "id": "dmuchać",
@@ -243,7 +243,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "dmuchnąć",
-  "order": 179
+  "order": 180
  },
  {
   "id": "kasjerka",
@@ -277,7 +277,7 @@
     "nth": 1
    }
   ],
-  "order": 190
+  "order": 191
  },
  {
   "id": "przymierzać",
@@ -311,7 +311,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przymierzyć",
-  "order": 220
+  "order": 221
  },
  {
   "id": "szalik",
@@ -344,7 +344,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 223
+  "order": 224
  },
  {
   "id": "bałwan",
@@ -377,7 +377,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 244
+  "order": 245
  },
  {
   "id": "Mikołajki",
@@ -410,7 +410,7 @@
    }
   ],
   "number": "pl",
-  "order": 288
+  "order": 289
  },
  {
   "id": "mandarynka",
@@ -444,7 +444,7 @@
     "nth": 1
    }
   ],
-  "order": 299
+  "order": 300
  },
  {
   "id": "piernik",
@@ -479,7 +479,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 308
+  "order": 310
  },
  {
   "id": "cynamon",
@@ -512,7 +512,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 331
+  "order": 332
  },
  {
   "id": "barszcz",
@@ -547,7 +547,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 350
+  "order": 352
  },
  {
   "id": "siano",
@@ -579,7 +579,7 @@
     "nth": 1
    }
   ],
-  "order": 358
+  "order": 359
  },
  {
   "id": "zwrotka",
@@ -613,7 +613,42 @@
     "nth": 1
    }
   ],
-  "order": 378
+  "order": 379
+ },
+ {
+  "id": "bankomat",
+  "front": "bankomat",
+  "lemma": "bankomat",
+  "back": "ATM",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cash machine"
+  ],
+  "definition": "an ATM, cash machine",
+  "examples": [
+   "Gdzie jest najbliższy bankomat?"
+  ],
+  "examples_en": [
+   "Where's the nearest ATM?"
+  ],
+  "claude": true,
+  "topic": "money",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.58,
+  "share": 98.0,
+  "hint": "get cash",
+  "hint_context": "find an ATM",
+  "example_marks": [
+   {
+    "text": "bankomat",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 861
  },
  {
   "id": "rosół",
@@ -648,7 +683,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 795
+  "order": 862
  },
  {
   "id": "obcinać",
@@ -684,7 +719,42 @@
   ],
   "aspect": "impf",
   "aspect_pair": "obciąć",
-  "order": 796
+  "order": 863
+ },
+ {
+  "id": "kantor",
+  "front": "kantor",
+  "lemma": "kantor",
+  "back": "exchange office",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bureau de change"
+  ],
+  "definition": "a currency exchange office",
+  "examples": [
+   "W kantorze wymieniam euro na złote."
+  ],
+  "examples_en": [
+   "At the exchange office I change euros into złoty."
+  ],
+  "claude": true,
+  "topic": "money",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.43,
+  "share": 98.0,
+  "hint": "change money",
+  "hint_context": "a currency exchange",
+  "example_marks": [
+   {
+    "text": "kantorze",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 864
  },
  {
   "id": "schabowy",
@@ -719,7 +789,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 797
+  "order": 865
  },
  {
   "id": "wycierać",
@@ -755,7 +825,39 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wytrzeć",
-  "order": 798
+  "order": 866
+ },
+ {
+  "id": "spragniony",
+  "front": "spragniony",
+  "lemma": "spragniony",
+  "back": "thirsty",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "thirsty",
+  "examples": [
+   "Jestem spragniony po tańcu."
+  ],
+  "examples_en": [
+   "I'm thirsty after dancing."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.42,
+  "share": 98.0,
+  "hint": "need a drink",
+  "hint_context": "very thirsty",
+  "example_marks": [
+   {
+    "text": "spragniony",
+    "nth": 1
+   }
+  ],
+  "order": 867
  },
  {
   "id": "trzysta",
@@ -787,7 +889,7 @@
     "nth": 1
    }
   ],
-  "order": 799
+  "order": 868
  },
  {
   "id": "smacznego",
@@ -821,7 +923,7 @@
     "nth": 1
    }
   ],
-  "order": 801
+  "order": 870
  },
  {
   "id": "klaskać",
@@ -857,7 +959,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "klasnąć",
-  "order": 802
+  "order": 871
  },
  {
   "id": "smutno",
@@ -891,7 +993,7 @@
     "nth": 1
    }
   ],
-  "order": 804
+  "order": 873
  },
  {
   "id": "wspaniale",
@@ -926,6 +1028,6 @@
     "nth": 1
    }
   ],
-  "order": 806
+  "order": 875
  }
 ]
