@@ -1,5 +1,41 @@
 [
  {
+  "id": "vērus",
+  "front": "vērus, vēra, vērum",
+  "lemma": "vērus",
+  "back": "true",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "real"
+  ],
+  "definition": "true, real ('vērō' = indeed)",
+  "examples": [
+   "Vērus amīcus rārus est."
+  ],
+  "examples_en": [
+   "A true friend is rare."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "not false",
+  "hint_context": "a true story",
+  "example_marks": [
+   {
+    "text": "Vērus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it vero · en very, verify · pl —",
+  "order": 259
+ },
+ {
   "id": "volō",
   "front": "volō, velle, voluī",
   "lemma": "volō",
@@ -34,7 +70,7 @@
   ],
   "inflection": "irr.",
   "cognates": "it volere · en volition, voluntary · pl wola",
-  "order": 196
+  "order": 260
  },
  {
   "id": "rēgīna",
@@ -68,7 +104,41 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it regina · en Regina, regal · pl —",
-  "order": 198
+  "order": 263
+ },
+ {
+  "id": "prōmittō",
+  "front": "prōmittō, prōmittere, prōmīsī, prōmissum",
+  "lemma": "prōmittō",
+  "back": "promise",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to promise",
+  "examples": [
+   "Prōmittō mē crās ventūrum esse."
+  ],
+  "examples_en": [
+   "I promise that I'll come tomorrow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.07,
+  "share": 98.0,
+  "hint": "give your word",
+  "hint_context": "I promise",
+  "example_marks": [
+   {
+    "text": "Prōmittō",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it promettere · en promise · pl —",
+  "order": 264
  },
  {
   "id": "respondeō",
@@ -104,6 +174,6 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it rispondere · en respond · pl —",
-  "order": 199
+  "order": 265
  }
 ]

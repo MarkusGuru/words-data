@@ -29,7 +29,105 @@
     "nth": 1
    }
   ],
-  "order": 305
+  "order": 383
+ },
+ {
+  "id": "μεσημεριανό",
+  "front": "το μεσημεριανό",
+  "lemma": "μεσημεριανό",
+  "back": "lunch",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "lunch (usually late, around 2–3 pm)",
+  "examples": [
+   "Το μεσημεριανό τρώμε στις τρεις."
+  ],
+  "examples_en": [
+   "We have lunch at three."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.84,
+  "share": 98.0,
+  "hint": "midday meal",
+  "hint_context": "for lunch",
+  "example_marks": [
+   {
+    "text": "μεσημεριανό",
+    "nth": 1
+   }
+  ],
+  "order": 384
+ },
+ {
+  "id": "βραδινό",
+  "front": "το βραδινό",
+  "lemma": "βραδινό",
+  "back": "dinner",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "supper"
+  ],
+  "definition": "dinner, the evening meal (often after 9 pm)",
+  "examples": [
+   "Τι θα φάμε για βραδινό;"
+  ],
+  "examples_en": [
+   "What shall we have for dinner?"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.83,
+  "share": 98.0,
+  "hint": "evening meal",
+  "hint_context": "for dinner",
+  "example_marks": [
+   {
+    "text": "βραδινό",
+    "nth": 1
+   }
+  ],
+  "order": 385
+ },
+ {
+  "id": "πατάτα",
+  "front": "η πατάτα",
+  "lemma": "πατάτα",
+  "back": "potato",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a potato; 'πατάτες τηγανητές' = French fries",
+  "examples": [
+   "Μια μερίδα πατάτες τηγανητές, παρακαλώ."
+  ],
+  "examples_en": [
+   "A portion of fries, please."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "vegetable",
+  "hint_context": "French fries",
+  "example_marks": [
+   {
+    "text": "πατάτες",
+    "nth": 1
+   }
+  ],
+  "order": 389
  },
  {
   "id": "καλά",
@@ -65,7 +163,41 @@
     "nth": 1
    }
   ],
-  "order": 311
+  "order": 391
+ },
+ {
+  "id": "γιαγιά",
+  "front": "η γιαγιά",
+  "lemma": "γιαγιά",
+  "back": "grandmother",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grandma"
+  ],
+  "definition": "grandmother",
+  "examples": [
+   "Η γιαγιά μου φτιάχνει την καλύτερη μουσακά."
+  ],
+  "examples_en": [
+   "My grandma makes the best moussaka."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.69,
+  "share": 98.0,
+  "hint": "parent's mother",
+  "hint_context": "my grandma",
+  "example_marks": [
+   {
+    "text": "γιαγιά",
+    "nth": 1
+   }
+  ],
+  "order": 392
  },
  {
   "id": "κρέας",
@@ -97,7 +229,7 @@
     "nth": 1
    }
   ],
-  "order": 313
+  "order": 394
  },
  {
   "id": "καλά#2",
@@ -135,6 +267,6 @@
     "nth": 1
    }
   ],
-  "order": 322
+  "order": 403
  }
 ]

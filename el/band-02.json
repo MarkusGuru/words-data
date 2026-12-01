@@ -1,5 +1,104 @@
 [
  {
+  "id": "ερώτηση",
+  "front": "η ερώτηση",
+  "lemma": "ερώτηση",
+  "back": "question",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a question",
+  "examples": [
+   "Μπορώ να κάνω μια ερώτηση;"
+  ],
+  "examples_en": [
+   "Can I ask a question?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.99,
+  "share": 98.0,
+  "hint": "something you ask",
+  "hint_context": "a good question",
+  "example_marks": [
+   {
+    "text": "ερώτηση",
+    "nth": 1
+   }
+  ],
+  "order": 230
+ },
+ {
+  "id": "ρούχα",
+  "front": "τα ρούχα",
+  "lemma": "ρούχα",
+  "back": "clothes",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "clothes (plural)",
+  "examples": [
+   "Πρέπει να πλύνω τα ρούχα μου."
+  ],
+  "examples_en": [
+   "I need to wash my clothes."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.98,
+  "share": 98.0,
+  "hint": "what you wear",
+  "hint_context": "summer clothes",
+  "example_marks": [
+   {
+    "text": "ρούχα",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 233
+ },
+ {
+  "id": "ψηλός",
+  "front": "ψηλός",
+  "lemma": "ψηλός",
+  "back": "tall",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "high"
+  ],
+  "definition": "tall; high ('ψηλά' = up high)",
+  "examples": [
+   "Ο αδερφός μου είναι πολύ ψηλός."
+  ],
+  "examples_en": [
+   "My brother is very tall."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.96,
+  "share": 98.0,
+  "hint": "height",
+  "hint_context": "a tall man",
+  "example_marks": [
+   {
+    "text": "ψηλός",
+    "nth": 1
+   }
+  ],
+  "order": 236
+ },
+ {
   "id": "δοκιμάζω",
   "front": "δοκιμάζω",
   "lemma": "δοκιμάζω",
@@ -33,7 +132,39 @@
    }
   ],
   "aspect_pair": "δοκιμάσω",
-  "order": 190
+  "order": 238
+ },
+ {
+  "id": "τραπέζι",
+  "front": "το τραπέζι",
+  "lemma": "τραπέζι",
+  "back": "table",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a table; 'κάνω τραπέζι' = to have people over for a meal",
+  "examples": [
+   "Ένα τραπέζι για τέσσερις, παρακαλώ."
+  ],
+  "examples_en": [
+   "A table for four, please."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.94,
+  "share": 98.0,
+  "hint": "furniture",
+  "hint_context": "a table for two",
+  "example_marks": [
+   {
+    "text": "τραπέζι",
+    "nth": 1
+   }
+  ],
+  "order": 239
  },
  {
   "id": "άδειος",
@@ -65,7 +196,7 @@
     "nth": 1
    }
   ],
-  "order": 191
+  "order": 240
  },
  {
   "id": "λιμάνι",
@@ -99,7 +230,7 @@
     "nth": 1
    }
   ],
-  "order": 193
+  "order": 242
  },
  {
   "id": "στάση",
@@ -133,7 +264,7 @@
     "nth": 1
    }
   ],
-  "order": 194
+  "order": 244
  },
  {
   "id": "γιατί~noun",
@@ -168,7 +299,7 @@
    }
   ],
   "inflection": "indeclinable",
-  "order": 196
+  "order": 245
  },
  {
   "id": "καλός~noun",
@@ -207,7 +338,7 @@
     "nth": 1
    }
   ],
-  "order": 199
+  "order": 248
  },
  {
   "id": "αεροδρόμιο",
@@ -239,7 +370,7 @@
     "nth": 1
    }
   ],
-  "order": 200
+  "order": 250
  },
  {
   "id": "βουνό",
@@ -271,7 +402,41 @@
     "nth": 1
    }
   ],
-  "order": 202
+  "order": 251
+ },
+ {
+  "id": "παππούς",
+  "front": "ο παππούς",
+  "lemma": "παππούς",
+  "back": "grandfather",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grandpa"
+  ],
+  "definition": "grandfather",
+  "examples": [
+   "Ο παππούς κάθεται στο καφενείο όλη μέρα."
+  ],
+  "examples_en": [
+   "Grandpa sits in the café all day."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.9,
+  "share": 98.0,
+  "hint": "parent's father",
+  "hint_context": "my grandpa",
+  "example_marks": [
+   {
+    "text": "παππούς",
+    "nth": 1
+   }
+  ],
+  "order": 252
  },
  {
   "id": "φαγητό",
@@ -307,7 +472,7 @@
     "nth": 1
    }
   ],
-  "order": 203
+  "order": 253
  },
  {
   "id": "λογαριασμός",
@@ -341,7 +506,41 @@
     "nth": 1
    }
   ],
-  "order": 204
+  "order": 254
+ },
+ {
+  "id": "πόνος",
+  "front": "ο πόνος",
+  "lemma": "πόνος",
+  "back": "pain",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "ache"
+  ],
+  "definition": "pain",
+  "examples": [
+   "Έχω πόνο στο δόντι."
+  ],
+  "examples_en": [
+   "I have toothache."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.88,
+  "share": 98.0,
+  "hint": "it hurts",
+  "hint_context": "a sharp pain",
+  "example_marks": [
+   {
+    "text": "πόνο",
+    "nth": 1
+   }
+  ],
+  "order": 256
  },
  {
   "id": "κλειστός",
@@ -375,7 +574,7 @@
     "nth": 1
    }
   ],
-  "order": 206
+  "order": 258
  },
  {
   "id": "παραλία",
@@ -407,7 +606,7 @@
     "nth": 1
    }
   ],
-  "order": 208
+  "order": 259
  },
  {
   "id": "εισιτήριο",
@@ -439,7 +638,7 @@
     "nth": 1
    }
   ],
-  "order": 209
+  "order": 260
  },
  {
   "id": "καινούργιος",
@@ -473,7 +672,7 @@
     "nth": 1
    }
   ],
-  "order": 210
+  "order": 262
  },
  {
   "id": "κρασί",
@@ -505,7 +704,104 @@
     "nth": 1
    }
   ],
-  "order": 211
+  "order": 263
+ },
+ {
+  "id": "πράσινος",
+  "front": "πράσινος",
+  "lemma": "πράσινος",
+  "back": "green",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "green",
+  "examples": [
+   "Ο κήπος είναι πράσινος όλο τον χρόνο."
+  ],
+  "examples_en": [
+   "The garden is green all year."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.86,
+  "share": 98.0,
+  "hint": "color",
+  "hint_context": "green olives",
+  "example_marks": [
+   {
+    "text": "πράσινος",
+    "nth": 1
+   }
+  ],
+  "order": 264
+ },
+ {
+  "id": "μπλε",
+  "front": "μπλε",
+  "lemma": "μπλε",
+  "back": "blue",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "blue (doesn't change its form)",
+  "examples": [
+   "Η εκκλησία έχει μπλε πόρτα."
+  ],
+  "examples_en": [
+   "The church has a blue door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.85,
+  "share": 98.0,
+  "hint": "color",
+  "hint_context": "the blue sea",
+  "example_marks": [
+   {
+    "text": "μπλε",
+    "nth": 1
+   }
+  ],
+  "order": 266
+ },
+ {
+  "id": "παπούτσια",
+  "front": "τα παπούτσια",
+  "lemma": "παπούτσια",
+  "back": "shoes",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "shoes ('το παπούτσι' = a shoe)",
+  "examples": [
+   "Αυτά τα παπούτσια με χτυπάνε."
+  ],
+  "examples_en": [
+   "These shoes are pinching me."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.85,
+  "share": 98.0,
+  "hint": "on your feet",
+  "hint_context": "new shoes",
+  "example_marks": [
+   {
+    "text": "παπούτσια",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 268
  },
  {
   "id": "σιγά",
@@ -540,7 +836,7 @@
     "nth": 1
    }
   ],
-  "order": 214
+  "order": 269
  },
  {
   "id": "μαγαζί",
@@ -574,7 +870,7 @@
     "nth": 1
    }
   ],
-  "order": 216
+  "order": 271
  },
  {
   "id": "λεωφορείο",
@@ -606,7 +902,7 @@
     "nth": 1
    }
   ],
-  "order": 218
+  "order": 274
  },
  {
   "id": "όχι~noun",
@@ -640,7 +936,39 @@
     "nth": 1
    }
   ],
-  "order": 222
+  "order": 277
+ },
+ {
+  "id": "Τετάρτη",
+  "front": "η Τετάρτη",
+  "lemma": "Τετάρτη",
+  "back": "Wednesday",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "Wednesday",
+  "examples": [
+   "Την Τετάρτη έχει λαϊκή."
+  ],
+  "examples_en": [
+   "On Wednesday there's a street market."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.81,
+  "share": 98.0,
+  "hint": "day 3",
+  "hint_context": "on Wednesday",
+  "example_marks": [
+   {
+    "text": "Τετάρτη",
+    "nth": 1
+   }
+  ],
+  "order": 278
  },
  {
   "id": "λάθος",
@@ -674,7 +1002,41 @@
     "nth": 1
    }
   ],
-  "order": 223
+  "order": 280
+ },
+ {
+  "id": "πιάτο",
+  "front": "το πιάτο",
+  "lemma": "πιάτο",
+  "back": "plate",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "dish"
+  ],
+  "definition": "a plate; a dish (of food)",
+  "examples": [
+   "Αυτό το πιάτο είναι πολύ μεγάλο για μένα."
+  ],
+  "examples_en": [
+   "This dish is too big for me."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.78,
+  "share": 98.0,
+  "hint": "for food, a course",
+  "hint_context": "a full plate",
+  "example_marks": [
+   {
+    "text": "πιάτο",
+    "nth": 1
+   }
+  ],
+  "order": 281
  },
  {
   "id": "ψάρι",
@@ -706,7 +1068,7 @@
     "nth": 1
    }
   ],
-  "order": 224
+  "order": 282
  },
  {
   "id": "κλειδί",
@@ -738,7 +1100,7 @@
     "nth": 1
    }
   ],
-  "order": 226
+  "order": 283
  },
  {
   "id": "άντρας",
@@ -774,7 +1136,71 @@
     "nth": 1
    }
   ],
-  "order": 228
+  "order": 286
+ },
+ {
+  "id": "Κυριακή",
+  "front": "η Κυριακή",
+  "lemma": "Κυριακή",
+  "back": "Sunday",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "Sunday",
+  "examples": [
+   "Την Κυριακή τρώμε όλοι μαζί."
+  ],
+  "examples_en": [
+   "On Sunday we all eat together."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.76,
+  "share": 98.0,
+  "hint": "day 7",
+  "hint_context": "on Sunday",
+  "example_marks": [
+   {
+    "text": "Κυριακή",
+    "nth": 1
+   }
+  ],
+  "order": 288
+ },
+ {
+  "id": "ουρανός",
+  "front": "ο ουρανός",
+  "lemma": "ουρανός",
+  "back": "sky",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the sky",
+  "examples": [
+   "Ο ουρανός είναι καταγάλανος."
+  ],
+  "examples_en": [
+   "The sky is deep blue."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.75,
+  "share": 98.0,
+  "hint": "up above",
+  "hint_context": "a blue sky",
+  "example_marks": [
+   {
+    "text": "ουρανός",
+    "nth": 1
+   }
+  ],
+  "order": 289
  },
  {
   "id": "ζεστός",
@@ -808,7 +1234,39 @@
     "nth": 1
    }
   ],
-  "order": 230
+  "order": 290
+ },
+ {
+  "id": "Παρασκευή",
+  "front": "η Παρασκευή",
+  "lemma": "Παρασκευή",
+  "back": "Friday",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "Friday",
+  "examples": [
+   "Την Παρασκευή βγαίνουμε για φαγητό."
+  ],
+  "examples_en": [
+   "On Friday we're going out to eat."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.73,
+  "share": 98.0,
+  "hint": "day 5",
+  "hint_context": "on Friday",
+  "example_marks": [
+   {
+    "text": "Παρασκευή",
+    "nth": 1
+   }
+  ],
+  "order": 294
  },
  {
   "id": "ακριβός",
@@ -840,7 +1298,7 @@
     "nth": 1
    }
   ],
-  "order": 234
+  "order": 295
  },
  {
   "id": "χειμώνας",
@@ -872,7 +1330,7 @@
     "nth": 1
    }
   ],
-  "order": 235
+  "order": 296
  },
  {
   "id": "λεφτά",
@@ -905,7 +1363,104 @@
    }
   ],
   "number": "pl",
-  "order": 236
+  "order": 298
+ },
+ {
+  "id": "αδερφός",
+  "front": "ο αδερφός",
+  "lemma": "αδερφός",
+  "back": "brother",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a brother ('τα αδέρφια' = siblings)",
+  "examples": [
+   "Ο αδερφός μου ζει στη Θεσσαλονίκη."
+  ],
+  "examples_en": [
+   "My brother lives in Thessaloniki."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.71,
+  "share": 98.0,
+  "hint": "male sibling",
+  "hint_context": "my brother",
+  "example_marks": [
+   {
+    "text": "αδερφός",
+    "nth": 1
+   }
+  ],
+  "order": 299
+ },
+ {
+  "id": "γελάω",
+  "front": "γελάω",
+  "lemma": "γελάω",
+  "back": "laugh",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to laugh",
+  "examples": [
+   "Γελάμε πολύ με τον θείο μου."
+  ],
+  "examples_en": [
+   "We laugh a lot with my uncle."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.71,
+  "share": 98.0,
+  "hint": "ha ha",
+  "hint_context": "laugh a lot",
+  "example_marks": [
+   {
+    "text": "Γελάμε",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "γελάσω",
+  "order": 300
+ },
+ {
+  "id": "θείος",
+  "front": "ο θείος",
+  "lemma": "θείος",
+  "back": "uncle",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an uncle",
+  "examples": [
+   "Ο θείος μου έχει ένα σπίτι στη Νάξο."
+  ],
+  "examples_en": [
+   "My uncle has a house on Naxos."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.71,
+  "share": 98.0,
+  "hint": "parent's brother",
+  "hint_context": "my uncle",
+  "example_marks": [
+   {
+    "text": "θείος",
+    "nth": 1
+   }
+  ],
+  "order": 301
  },
  {
   "id": "χαρούμενος",
@@ -940,7 +1495,104 @@
     "nth": 1
    }
   ],
-  "order": 238
+  "order": 302
+ },
+ {
+  "id": "γάλα",
+  "front": "το γάλα",
+  "lemma": "γάλα",
+  "back": "milk",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "milk",
+  "examples": [
+   "Θέλετε γάλα στον καφέ;"
+  ],
+  "examples_en": [
+   "Would you like milk in your coffee?"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.69,
+  "share": 98.0,
+  "hint": "white drink",
+  "hint_context": "with milk",
+  "example_marks": [
+   {
+    "text": "γάλα",
+    "nth": 1
+   }
+  ],
+  "order": 305
+ },
+ {
+  "id": "περπατάω",
+  "front": "περπατάω",
+  "lemma": "περπατάω",
+  "back": "walk",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to walk",
+  "examples": [
+   "Περπατάμε στην παραλία κάθε βράδυ."
+  ],
+  "examples_en": [
+   "We walk on the beach every evening."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.69,
+  "share": 98.0,
+  "hint": "on foot",
+  "hint_context": "go for a walk",
+  "example_marks": [
+   {
+    "text": "Περπατάμε",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "περπατήσω",
+  "order": 306
+ },
+ {
+  "id": "ποτήρι",
+  "front": "το ποτήρι",
+  "lemma": "ποτήρι",
+  "back": "glass",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a (drinking) glass",
+  "examples": [
+   "Ένα ποτήρι νερό, παρακαλώ."
+  ],
+  "examples_en": [
+   "A glass of water, please."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.68,
+  "share": 98.0,
+  "hint": "for drinks",
+  "hint_context": "a glass of wine",
+  "example_marks": [
+   {
+    "text": "ποτήρι",
+    "nth": 1
+   }
+  ],
+  "order": 307
  },
  {
   "id": "συγγνώμη",
@@ -976,7 +1628,7 @@
     "nth": 1
    }
   ],
-  "order": 240
+  "order": 308
  },
  {
   "id": "παρακαλώ",
@@ -1012,7 +1664,7 @@
     "nth": 1
    }
   ],
-  "order": 241
+  "order": 310
  },
  {
   "id": "Χριστούγεννα",
@@ -1045,7 +1697,7 @@
    }
   ],
   "number": "pl",
-  "order": 242
+  "order": 311
  },
  {
   "id": "λίγο",
@@ -1080,7 +1732,40 @@
     "nth": 1
    }
   ],
-  "order": 244
+  "order": 312
+ },
+ {
+  "id": "χορεύω",
+  "front": "χορεύω",
+  "lemma": "χορεύω",
+  "back": "dance",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to dance",
+  "examples": [
+   "Στο πανηγύρι όλοι χορεύουν."
+  ],
+  "examples_en": [
+   "At the village festival everyone dances."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.63,
+  "share": 98.0,
+  "hint": "to music",
+  "hint_context": "dance all night",
+  "example_marks": [
+   {
+    "text": "χορεύουν",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "χορέψω",
+  "order": 313
  },
  {
   "id": "ψωμί",
@@ -1112,7 +1797,73 @@
     "nth": 1
    }
   ],
-  "order": 245
+  "order": 314
+ },
+ {
+  "id": "τσάντα",
+  "front": "η τσάντα",
+  "lemma": "τσάντα",
+  "back": "bag",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "handbag"
+  ],
+  "definition": "a bag, handbag",
+  "examples": [
+   "Ξέχασα την τσάντα μου στην ταβέρνα!"
+  ],
+  "examples_en": [
+   "I left my bag at the taverna!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.61,
+  "share": 98.0,
+  "hint": "carry things",
+  "hint_context": "a beach bag",
+  "example_marks": [
+   {
+    "text": "τσάντα",
+    "nth": 1
+   }
+  ],
+  "order": 315
+ },
+ {
+  "id": "αυγό",
+  "front": "το αυγό",
+  "lemma": "αυγό",
+  "back": "egg",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an egg",
+  "examples": [
+   "Για πρωινό τρώω δύο αυγά."
+  ],
+  "examples_en": [
+   "For breakfast I eat two eggs."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.57,
+  "share": 98.0,
+  "hint": "from a hen",
+  "hint_context": "boiled eggs",
+  "example_marks": [
+   {
+    "text": "αυγά",
+    "nth": 1
+   }
+  ],
+  "order": 317
  },
  {
   "id": "φτάνω#2",
@@ -1149,7 +1900,7 @@
    }
   ],
   "aspect_pair": "φτάσω",
-  "order": 247
+  "order": 318
  },
  {
   "id": "δρόμος#2",
@@ -1187,7 +1938,7 @@
     "nth": 1
    }
   ],
-  "order": 257
+  "order": 330
  },
  {
   "id": "κλείνω#2",
@@ -1226,7 +1977,7 @@
    }
   ],
   "aspect_pair": "κλείσω",
-  "order": 264
+  "order": 337
  },
  {
   "id": "φίλος#2",
@@ -1262,7 +2013,7 @@
     "nth": 1
    }
   ],
-  "order": 265
+  "order": 338
  },
  {
   "id": "καλός~noun#2",
@@ -1301,7 +2052,7 @@
     "nth": 1
    }
   ],
-  "order": 271
+  "order": 347
  },
  {
   "id": "φαγητό#2",
@@ -1340,7 +2091,7 @@
     "nth": 1
    }
   ],
-  "order": 277
+  "order": 355
  },
  {
   "id": "δουλειά#2",
@@ -1378,7 +2129,7 @@
     "nth": 1
    }
   ],
-  "order": 283
+  "order": 360
  },
  {
   "id": "συγγνώμη#2",
@@ -1414,7 +2165,7 @@
     "nth": 1
    }
   ],
-  "order": 284
+  "order": 363
  },
  {
   "id": "άντρας#2",
@@ -1450,7 +2201,7 @@
     "nth": 1
    }
   ],
-  "order": 286
+  "order": 364
  },
  {
   "id": "γίνομαι#3",
@@ -1488,7 +2239,7 @@
     "nth": 1
    }
   ],
-  "order": 287
+  "order": 365
  },
  {
   "id": "πρώτος#3",
@@ -1527,7 +2278,7 @@
     "nth": 1
    }
   ],
-  "order": 289
+  "order": 367
  },
  {
   "id": "βλέπω#4",
@@ -1568,7 +2319,7 @@
   ],
   "aspect": "imperfective",
   "aspect_pair": "δω",
-  "order": 306
+  "order": 386
  },
  {
   "id": "κάνω#4",
@@ -1604,7 +2355,7 @@
     "nth": 1
    }
   ],
-  "order": 307
+  "order": 387
  },
  {
   "id": "πηγαίνω#4",
@@ -1643,7 +2394,7 @@
     "nth": 1
    }
   ],
-  "order": 310
+  "order": 390
  },
  {
   "id": "άλλος#5",
@@ -1681,7 +2432,7 @@
     "nth": 1
    }
   ],
-  "order": 318
+  "order": 399
  },
  {
   "id": "βλέπω#5",
@@ -1721,7 +2472,7 @@
   ],
   "aspect": "imperfective",
   "aspect_pair": "δω",
-  "order": 319
+  "order": 400
  },
  {
   "id": "γίνομαι#5",
@@ -1760,7 +2511,7 @@
     "nth": 1
    }
   ],
-  "order": 320
+  "order": 401
  },
  {
   "id": "μεγάλος#6",
@@ -1798,7 +2549,7 @@
     "nth": 1
    }
   ],
-  "order": 324
+  "order": 405
  },
  {
   "id": "άλλος#6",
@@ -1836,6 +2587,6 @@
     "nth": 1
    }
   ],
-  "order": 325
+  "order": 406
  }
 ]

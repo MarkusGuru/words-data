@@ -29,7 +29,73 @@
     "nth": 1
    }
   ],
-  "order": 281
+  "order": 358
+ },
+ {
+  "id": "άσπρος",
+  "front": "άσπρος",
+  "lemma": "άσπρος",
+  "back": "white",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "white",
+  "examples": [
+   "Τα σπίτια στα νησιά είναι άσπρα."
+  ],
+  "examples_en": [
+   "The houses on the islands are white."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.19,
+  "share": 98.0,
+  "hint": "color",
+  "hint_context": "white houses",
+  "example_marks": [
+   {
+    "text": "άσπρα",
+    "nth": 1
+   }
+  ],
+  "order": 361
+ },
+ {
+  "id": "φτηνός",
+  "front": "φτηνός",
+  "lemma": "φτηνός",
+  "back": "cheap",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "inexpensive"
+  ],
+  "definition": "cheap",
+  "examples": [
+   "Η ταβέρνα είναι καλή και φτηνή."
+  ],
+  "examples_en": [
+   "The taverna is good and cheap."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "low price",
+  "hint_context": "a cheap room",
+  "example_marks": [
+   {
+    "text": "φτηνή",
+    "nth": 1
+   }
+  ],
+  "order": 362
  },
  {
   "id": "κουρασμένος",
@@ -61,7 +127,7 @@
     "nth": 1
    }
   ],
-  "order": 292
+  "order": 369
  },
  {
   "id": "κολυμπάω",
@@ -94,7 +160,106 @@
    }
   ],
   "aspect_pair": "κολυμπήσω",
-  "order": 296
+  "order": 373
+ },
+ {
+  "id": "τηλεφωνώ",
+  "front": "τηλεφωνώ",
+  "lemma": "τηλεφωνώ",
+  "back": "call",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "phone"
+  ],
+  "definition": "to phone, call",
+  "examples": [
+   "Θα σου τηλεφωνήσω αύριο."
+  ],
+  "examples_en": [
+   "I'll call you tomorrow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "on the phone",
+  "hint_context": "call me",
+  "example_marks": [
+   {
+    "text": "τηλεφωνήσω",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "τηλεφωνήσω",
+  "order": 375
+ },
+ {
+  "id": "αρνί",
+  "front": "το αρνί",
+  "lemma": "αρνί",
+  "back": "lamb",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "lamb",
+  "examples": [
+   "Το Πάσχα ψήνουμε αρνί στη σούβλα."
+  ],
+  "examples_en": [
+   "At Easter we roast lamb on the spit."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "meat, young sheep",
+  "hint_context": "roast lamb",
+  "example_marks": [
+   {
+    "text": "αρνί",
+    "nth": 1
+   }
+  ],
+  "order": 377
+ },
+ {
+  "id": "ντομάτα",
+  "front": "η ντομάτα",
+  "lemma": "ντομάτα",
+  "back": "tomato",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a tomato",
+  "examples": [
+   "Οι ελληνικές ντομάτες είναι πολύ γλυκές."
+  ],
+  "examples_en": [
+   "Greek tomatoes are very sweet."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "red vegetable",
+  "hint_context": "fresh tomatoes",
+  "example_marks": [
+   {
+    "text": "ντομάτες",
+    "nth": 1
+   }
+  ],
+  "order": 378
  },
  {
   "id": "ταβέρνα",
@@ -128,7 +293,7 @@
     "nth": 1
    }
   ],
-  "order": 300
+  "order": 379
  },
  {
   "id": "ευθεία",
@@ -160,7 +325,7 @@
     "nth": 1
    }
   ],
-  "order": 304
+  "order": 382
  },
  {
   "id": "πάντα",
@@ -192,7 +357,7 @@
     "nth": 1
    }
   ],
-  "order": 308
+  "order": 388
  },
  {
   "id": "γεια#2",
@@ -230,6 +395,6 @@
     "nth": 1
    }
   ],
-  "order": 312
+  "order": 393
  }
 ]
