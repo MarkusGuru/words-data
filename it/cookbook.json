@@ -1,0 +1,644 @@
+{
+ "schema": 1,
+ "lang": "it",
+ "title": "Il ricettario di Brzuchi",
+ "cook": "brzuchi",
+ "dishes": [
+  {
+   "id": "it-carbonara",
+   "name": "Spaghetti alla carbonara",
+   "name_en": "Spaghetti carbonara",
+   "season": null,
+   "intro": {
+    "text": "La carbonara vera non ha la panna. Parola di Brzuchi!",
+    "en": "Real carbonara has no cream. Brzuchi's word on it!"
+   },
+   "steps": [
+    {
+     "text": "Taglio il guanciale a striscioline e lo rosolo.",
+     "en": "I cut the guanciale into strips and brown it."
+    },
+    {
+     "text": "Sbatto i tuorli con il pecorino e il pepe.",
+     "en": "I whisk the egg yolks with pecorino and pepper."
+    },
+    {
+     "text": "Cuocio gli spaghetti in acqua salata.",
+     "en": "I cook the spaghetti in salted water."
+    },
+    {
+     "text": "Mescolo tutto fuori dal fuoco, con un po' d'acqua di cottura.",
+     "en": "I mix everything off the heat, with a little pasta water."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "tagliare",
+     "en": "to cut"
+    },
+    {
+     "lemma": "tuorlo",
+     "en": "egg yolk"
+    },
+    {
+     "lemma": "pepe",
+     "en": "pepper"
+    },
+    {
+     "lemma": "cuocere",
+     "en": "to cook"
+    },
+    {
+     "lemma": "mescolare",
+     "en": "to mix"
+    }
+   ],
+   "fact_en": "Roman carbonara uses guanciale (cured pork cheek), pecorino romano, egg and pepper – no cream, no garlic.",
+   "order": 1,
+   "image": "dish_it_carbonara"
+  },
+  {
+   "id": "it-margherita",
+   "name": "Pizza margherita",
+   "name_en": "Pizza margherita",
+   "season": null,
+   "intro": {
+    "text": "Rossa, bianca e verde: i colori dell'Italia!",
+    "en": "Red, white and green: the colors of Italy!"
+   },
+   "steps": [
+    {
+     "text": "Preparo l'impasto con farina, acqua, lievito e sale.",
+     "en": "I make the dough with flour, water, yeast and salt."
+    },
+    {
+     "text": "Lascio lievitare l'impasto per molte ore.",
+     "en": "I let the dough rise for many hours."
+    },
+    {
+     "text": "Stendo la pizza e metto pomodoro e mozzarella.",
+     "en": "I stretch the pizza and add tomato and mozzarella."
+    },
+    {
+     "text": "La cuocio nel forno molto caldo e aggiungo il basilico.",
+     "en": "I bake it in a very hot oven and add basil."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "impasto",
+     "en": "dough"
+    },
+    {
+     "lemma": "farina",
+     "en": "flour"
+    },
+    {
+     "lemma": "lievito",
+     "en": "yeast"
+    },
+    {
+     "lemma": "forno",
+     "en": "oven"
+    },
+    {
+     "lemma": "basilico",
+     "en": "basil"
+    }
+   ],
+   "fact_en": "Legend says the pizza was named in 1889 after Queen Margherita, because it shows the colors of the Italian flag.",
+   "order": 2,
+   "image": "dish_it_margherita"
+  },
+  {
+   "id": "it-risotto",
+   "name": "Risotto alla milanese",
+   "name_en": "Saffron risotto",
+   "season": null,
+   "intro": {
+    "text": "Il risotto giallo di Milano: un piatto d'oro!",
+    "en": "Milan's yellow risotto: a golden dish!"
+   },
+   "steps": [
+    {
+     "text": "Faccio soffriggere la cipolla nel burro.",
+     "en": "I gently fry the onion in butter."
+    },
+    {
+     "text": "Tosto il riso e aggiungo un po' di vino bianco.",
+     "en": "I toast the rice and add a little white wine."
+    },
+    {
+     "text": "Aggiungo il brodo poco alla volta e mescolo.",
+     "en": "I add the stock a little at a time and stir."
+    },
+    {
+     "text": "Alla fine metto lo zafferano e il parmigiano.",
+     "en": "At the end I add saffron and parmesan."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "cipolla",
+     "en": "onion"
+    },
+    {
+     "lemma": "burro",
+     "en": "butter"
+    },
+    {
+     "lemma": "riso",
+     "en": "rice"
+    },
+    {
+     "lemma": "brodo",
+     "en": "stock, broth"
+    },
+    {
+     "lemma": "zafferano",
+     "en": "saffron"
+    }
+   ],
+   "fact_en": "Saffron gives the risotto its golden color – and saffron is the most expensive spice in the world.",
+   "order": 3,
+   "image": "dish_it_risotto"
+  },
+  {
+   "id": "it-lasagne",
+   "name": "Lasagne alla bolognese",
+   "name_en": "Lasagna",
+   "season": null,
+   "intro": {
+    "text": "Le lasagne della domenica: strato dopo strato!",
+    "en": "Sunday lasagna: layer after layer!"
+   },
+   "steps": [
+    {
+     "text": "Preparo il ragù con carne, pomodoro e verdure.",
+     "en": "I make the ragù with meat, tomato and vegetables."
+    },
+    {
+     "text": "Faccio la besciamella con latte, burro e farina.",
+     "en": "I make the béchamel with milk, butter and flour."
+    },
+    {
+     "text": "Alterno sfoglia, ragù e besciamella.",
+     "en": "I alternate pasta sheets, ragù and béchamel."
+    },
+    {
+     "text": "Cuocio le lasagne in forno per quaranta minuti.",
+     "en": "I bake the lasagna for forty minutes."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "carne",
+     "en": "meat"
+    },
+    {
+     "lemma": "pomodoro",
+     "en": "tomato"
+    },
+    {
+     "lemma": "latte",
+     "en": "milk"
+    },
+    {
+     "lemma": "strato",
+     "en": "layer"
+    },
+    {
+     "lemma": "domenica",
+     "en": "Sunday"
+    }
+   ],
+   "fact_en": "In Bologna the pasta for lasagne is often green – made with spinach.",
+   "order": 4,
+   "image": "dish_it_lasagne"
+  },
+  {
+   "id": "it-pesto",
+   "name": "Trofie al pesto genovese",
+   "name_en": "Pasta with Genoese pesto",
+   "season": null,
+   "intro": {
+    "text": "Il pesto è verde come l'estate.",
+    "en": "Pesto is as green as summer."
+   },
+   "steps": [
+    {
+     "text": "Metto il basilico e l'aglio nel mortaio.",
+     "en": "I put the basil and garlic in the mortar."
+    },
+    {
+     "text": "Aggiungo i pinoli e il formaggio.",
+     "en": "I add the pine nuts and the cheese."
+    },
+    {
+     "text": "Pesto tutto e verso l'olio d'oliva.",
+     "en": "I pound everything and pour in the olive oil."
+    },
+    {
+     "text": "Condisco la pasta con il pesto.",
+     "en": "I dress the pasta with the pesto."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "aglio",
+     "en": "garlic"
+    },
+    {
+     "lemma": "formaggio",
+     "en": "cheese"
+    },
+    {
+     "lemma": "olio",
+     "en": "oil"
+    },
+    {
+     "lemma": "verde",
+     "en": "green"
+    },
+    {
+     "lemma": "estate",
+     "en": "summer"
+    }
+   ],
+   "fact_en": "'Pesto' comes from 'pestare' – to pound: traditionally it is made in a marble mortar.",
+   "order": 5,
+   "image": "dish_it_pesto"
+  },
+  {
+   "id": "it-tiramisu",
+   "name": "Tiramisù",
+   "name_en": "Tiramisu",
+   "season": null,
+   "intro": {
+    "text": "Tiramisù vuol dire 'tirami su'. Funziona sempre!",
+    "en": "Tiramisù means 'pick me up'. It always works!"
+   },
+   "steps": [
+    {
+     "text": "Preparo il caffè e lo lascio raffreddare.",
+     "en": "I make coffee and let it cool."
+    },
+    {
+     "text": "Mescolo il mascarpone con le uova e lo zucchero.",
+     "en": "I mix mascarpone with eggs and sugar."
+    },
+    {
+     "text": "Bagno i savoiardi nel caffè.",
+     "en": "I dip the ladyfingers in the coffee."
+    },
+    {
+     "text": "Faccio gli strati e metto il cacao sopra.",
+     "en": "I make the layers and put cocoa on top."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "caffè",
+     "en": "coffee"
+    },
+    {
+     "lemma": "uovo",
+     "en": "egg"
+    },
+    {
+     "lemma": "zucchero",
+     "en": "sugar"
+    },
+    {
+     "lemma": "bagnare",
+     "en": "to dip, wet"
+    },
+    {
+     "lemma": "sopra",
+     "en": "on top"
+    }
+   ],
+   "fact_en": "Veneto and Friuli both claim to have invented tiramisù – it only appeared in the second half of the 20th century.",
+   "order": 6,
+   "image": "dish_it_tiramisu"
+  },
+  {
+   "id": "it-caprese",
+   "name": "Insalata caprese",
+   "name_en": "Caprese salad",
+   "season": null,
+   "intro": {
+    "text": "Un piatto semplice e perfetto per l'estate.",
+    "en": "A simple dish, perfect for summer."
+   },
+   "steps": [
+    {
+     "text": "Taglio i pomodori a fette.",
+     "en": "I slice the tomatoes."
+    },
+    {
+     "text": "Taglio la mozzarella a fette.",
+     "en": "I slice the mozzarella."
+    },
+    {
+     "text": "Alterno pomodoro e mozzarella sul piatto.",
+     "en": "I alternate tomato and mozzarella on the plate."
+    },
+    {
+     "text": "Aggiungo basilico, sale e olio d'oliva.",
+     "en": "I add basil, salt and olive oil."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "fetta",
+     "en": "slice"
+    },
+    {
+     "lemma": "piatto",
+     "en": "plate, dish"
+    },
+    {
+     "lemma": "sale",
+     "en": "salt"
+    },
+    {
+     "lemma": "semplice",
+     "en": "simple"
+    },
+    {
+     "lemma": "perfetto",
+     "en": "perfect"
+    }
+   ],
+   "fact_en": "The salad comes from the island of Capri – and, like the margherita, shows the colors of the flag.",
+   "order": 7,
+   "image": "dish_it_caprese"
+  },
+  {
+   "id": "it-minestrone",
+   "name": "Minestrone",
+   "name_en": "Vegetable soup",
+   "season": null,
+   "intro": {
+    "text": "Nel minestrone ci va tutto quello che c'è nell'orto.",
+    "en": "Everything from the vegetable garden goes into minestrone."
+   },
+   "steps": [
+    {
+     "text": "Taglio le verdure a pezzetti.",
+     "en": "I cut the vegetables into small pieces."
+    },
+    {
+     "text": "Le faccio cuocere nell'acqua con un po' di sale.",
+     "en": "I cook them in water with a little salt."
+    },
+    {
+     "text": "Aggiungo i fagioli e un po' di pasta.",
+     "en": "I add beans and a little pasta."
+    },
+    {
+     "text": "Servo la minestra con il parmigiano.",
+     "en": "I serve the soup with parmesan."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "verdura",
+     "en": "vegetable"
+    },
+    {
+     "lemma": "pezzo",
+     "en": "piece"
+    },
+    {
+     "lemma": "fagiolo",
+     "en": "bean"
+    },
+    {
+     "lemma": "minestra",
+     "en": "soup"
+    },
+    {
+     "lemma": "orto",
+     "en": "vegetable garden"
+    }
+   ],
+   "fact_en": "There is no single recipe: every region, every season and every grandmother makes a different minestrone.",
+   "order": 8,
+   "image": "dish_it_minestrone"
+  },
+  {
+   "id": "it-pannacotta",
+   "name": "Panna cotta",
+   "name_en": "Panna cotta",
+   "season": null,
+   "intro": {
+    "text": "Panna cotta: morbida, bianca e golosa.",
+    "en": "Panna cotta: soft, white and delicious."
+   },
+   "steps": [
+    {
+     "text": "Scaldo la panna con lo zucchero e la vaniglia.",
+     "en": "I heat the cream with sugar and vanilla."
+    },
+    {
+     "text": "Aggiungo la gelatina.",
+     "en": "I add the gelatin."
+    },
+    {
+     "text": "Verso tutto negli stampini.",
+     "en": "I pour everything into small molds."
+    },
+    {
+     "text": "La lascio in frigo per sei ore e la servo con i frutti di bosco.",
+     "en": "I leave it in the fridge for six hours and serve it with berries."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "panna",
+     "en": "cream"
+    },
+    {
+     "lemma": "scaldare",
+     "en": "to heat"
+    },
+    {
+     "lemma": "frigo",
+     "en": "fridge"
+    },
+    {
+     "lemma": "morbido",
+     "en": "soft"
+    },
+    {
+     "lemma": "goloso",
+     "en": "delicious, greedy"
+    }
+   ],
+   "fact_en": "Panna cotta – 'cooked cream' – comes from Piedmont in the north-west.",
+   "order": 9,
+   "image": "dish_it_pannacotta"
+  },
+  {
+   "id": "it-arancini",
+   "name": "Arancini",
+   "name_en": "Fried rice balls",
+   "season": null,
+   "intro": {
+    "text": "Gli arancini sembrano piccole arance!",
+    "en": "Arancini look like little oranges!"
+   },
+   "steps": [
+    {
+     "text": "Cuocio il riso con lo zafferano e lo lascio raffreddare.",
+     "en": "I cook rice with saffron and let it cool."
+    },
+    {
+     "text": "Faccio delle palline e metto il ragù dentro.",
+     "en": "I make little balls and put ragù inside."
+    },
+    {
+     "text": "Le passo nel pangrattato.",
+     "en": "I roll them in breadcrumbs."
+    },
+    {
+     "text": "Le friggo finché sono dorate.",
+     "en": "I fry them until they're golden."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "pallina",
+     "en": "little ball"
+    },
+    {
+     "lemma": "dentro",
+     "en": "inside"
+    },
+    {
+     "lemma": "friggere",
+     "en": "to fry"
+    },
+    {
+     "lemma": "dorato",
+     "en": "golden"
+    },
+    {
+     "lemma": "arancia",
+     "en": "orange"
+    }
+   ],
+   "fact_en": "In Palermo they're 'arancine' (feminine), in Catania 'arancini' – Sicilians argue about it to this day.",
+   "order": 10,
+   "image": "dish_it_arancini"
+  },
+  {
+   "id": "it-panettone",
+   "name": "Panettone",
+   "name_en": "Panettone",
+   "season": "christmas",
+   "intro": {
+    "text": "A Natale Brzuchi mangia panettone a colazione, pranzo e cena.",
+    "en": "At Christmas Brzuchi eats panettone for breakfast, lunch and dinner."
+   },
+   "steps": [
+    {
+     "text": "Preparo un impasto dolce con lievito, uova e burro.",
+     "en": "I make a sweet dough with yeast, eggs and butter."
+    },
+    {
+     "text": "Aggiungo uvetta e canditi.",
+     "en": "I add raisins and candied peel."
+    },
+    {
+     "text": "Lascio lievitare l'impasto per un giorno intero.",
+     "en": "I let the dough rise for a whole day."
+    },
+    {
+     "text": "Cuocio il panettone e lo lascio raffreddare a testa in giù.",
+     "en": "I bake the panettone and let it cool upside down."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "dolce",
+     "en": "sweet"
+    },
+    {
+     "lemma": "uvetta",
+     "en": "raisins"
+    },
+    {
+     "lemma": "giorno",
+     "en": "day"
+    },
+    {
+     "lemma": "intero",
+     "en": "whole"
+    },
+    {
+     "lemma": "Natale",
+     "en": "Christmas"
+    }
+   ],
+   "fact_en": "Panettone is from Milan; it is cooled hanging upside down so that the tall, airy dome doesn't collapse.",
+   "order": 11,
+   "image": "dish_it_panettone"
+  },
+  {
+   "id": "it-struffoli",
+   "name": "Struffoli",
+   "name_en": "Honey balls from Naples",
+   "season": "christmas",
+   "intro": {
+    "text": "Gli struffoli sono la dolcezza del Natale napoletano.",
+    "en": "Struffoli are the sweetness of a Neapolitan Christmas."
+   },
+   "steps": [
+    {
+     "text": "Impasto farina, uova, zucchero e un po' di liquore.",
+     "en": "I knead flour, eggs, sugar and a little liqueur."
+    },
+    {
+     "text": "Faccio tante palline piccolissime.",
+     "en": "I make lots of tiny balls."
+    },
+    {
+     "text": "Le friggo nell'olio caldo.",
+     "en": "I fry them in hot oil."
+    },
+    {
+     "text": "Le mescolo con il miele e i confettini colorati.",
+     "en": "I mix them with honey and colored sprinkles."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "miele",
+     "en": "honey"
+    },
+    {
+     "lemma": "piccolissimo",
+     "en": "tiny"
+    },
+    {
+     "lemma": "caldo",
+     "en": "hot"
+    },
+    {
+     "lemma": "colorato",
+     "en": "colorful"
+    },
+    {
+     "lemma": "dolcezza",
+     "en": "sweetness"
+    }
+   ],
+   "fact_en": "Struffoli are piled into a ring or a little mountain and are a must on every Christmas table in Naples.",
+   "order": 12,
+   "image": "dish_it_struffoli"
+  }
+ ]
+}

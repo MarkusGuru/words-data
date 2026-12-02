@@ -1,0 +1,648 @@
+{
+ "schema": 1,
+ "lang": "pl",
+ "title": "Książka kucharska Brzuchiego",
+ "cook": "brzuchi",
+ "dishes": [
+  {
+   "id": "pl-pierogi",
+   "name": "Pierogi ruskie",
+   "name_en": "Pierogi with potato and cheese",
+   "season": null,
+   "intro": {
+    "text": "Pierogi to moje ulubione danie. Dzisiaj robię pierogi ruskie!",
+    "en": "Pierogi are my favorite dish. Today I'm making pierogi ruskie!"
+   },
+   "steps": [
+    {
+     "text": "Gotuję ziemniaki i kroję cebulę.",
+     "en": "I boil potatoes and chop an onion."
+    },
+    {
+     "text": "Mieszam ziemniaki z twarogiem i smażoną cebulą.",
+     "en": "I mix the potatoes with curd cheese and fried onion."
+    },
+    {
+     "text": "Robię ciasto z mąki, wody i jajka.",
+     "en": "I make dough from flour, water and an egg."
+    },
+    {
+     "text": "Lepię pierogi i gotuję je w wodzie z solą.",
+     "en": "I shape the pierogi and boil them in salted water."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "ziemniak",
+     "en": "potato"
+    },
+    {
+     "lemma": "cebula",
+     "en": "onion"
+    },
+    {
+     "lemma": "twaróg",
+     "en": "curd cheese"
+    },
+    {
+     "lemma": "ciasto",
+     "en": "dough"
+    },
+    {
+     "lemma": "lepić",
+     "en": "to shape, mold"
+    },
+    {
+     "lemma": "gotować",
+     "en": "to boil, cook"
+    }
+   ],
+   "fact_en": "'Ruskie' doesn't mean Russian: it refers to Red Ruthenia, a historical region in today's south-east Poland and western Ukraine.",
+   "order": 1,
+   "image": "dish_pl_pierogi"
+  },
+  {
+   "id": "pl-rosol",
+   "name": "Rosół",
+   "name_en": "Chicken soup",
+   "season": null,
+   "intro": {
+    "text": "W niedzielę w Polsce zawsze jest rosół.",
+    "en": "On Sunday in Poland there's always chicken soup."
+   },
+   "steps": [
+    {
+     "text": "Wkładam kurczaka do garnka z zimną wodą.",
+     "en": "I put the chicken into a pot with cold water."
+    },
+    {
+     "text": "Dodaję marchewkę, pietruszkę i cebulę.",
+     "en": "I add a carrot, parsley root and an onion."
+    },
+    {
+     "text": "Rosół gotuje się powoli przez trzy godziny.",
+     "en": "The soup simmers slowly for three hours."
+    },
+    {
+     "text": "Podaję go z makaronem i natką pietruszki.",
+     "en": "I serve it with noodles and chopped parsley."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "kurczak",
+     "en": "chicken"
+    },
+    {
+     "lemma": "garnek",
+     "en": "pot"
+    },
+    {
+     "lemma": "marchewka",
+     "en": "carrot"
+    },
+    {
+     "lemma": "makaron",
+     "en": "noodles, pasta"
+    },
+    {
+     "lemma": "powoli",
+     "en": "slowly"
+    }
+   ],
+   "fact_en": "Rosół is the classic first course of a Polish Sunday lunch – and the standard cure for a cold.",
+   "order": 2,
+   "image": "dish_pl_rosol"
+  },
+  {
+   "id": "pl-schabowy",
+   "name": "Kotlet schabowy",
+   "name_en": "Breaded pork cutlet",
+   "season": null,
+   "intro": {
+    "text": "Schabowy z ziemniakami to obiad jak u babci.",
+    "en": "A pork cutlet with potatoes is lunch like at grandma's."
+   },
+   "steps": [
+    {
+     "text": "Rozbijam mięso tłuczkiem.",
+     "en": "I pound the meat with a mallet."
+    },
+    {
+     "text": "Obtaczam kotlety w mące, jajku i bułce tartej.",
+     "en": "I coat the cutlets in flour, egg and breadcrumbs."
+    },
+    {
+     "text": "Smażę je na złoty kolor.",
+     "en": "I fry them until golden."
+    },
+    {
+     "text": "Podaję z ziemniakami i kapustą.",
+     "en": "I serve them with potatoes and cabbage."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "mięso",
+     "en": "meat"
+    },
+    {
+     "lemma": "jajko",
+     "en": "egg"
+    },
+    {
+     "lemma": "smażyć",
+     "en": "to fry"
+    },
+    {
+     "lemma": "złoty",
+     "en": "golden"
+    },
+    {
+     "lemma": "kapusta",
+     "en": "cabbage"
+    }
+   ],
+   "fact_en": "The schabowy is Poland's answer to the Wiener Schnitzel – made with pork loin (schab).",
+   "order": 3,
+   "image": "dish_pl_schabowy"
+  },
+  {
+   "id": "pl-bigos",
+   "name": "Bigos",
+   "name_en": "Hunter's stew",
+   "season": null,
+   "intro": {
+    "text": "Bigos jest najlepszy na trzeci dzień. Mam cierpliwość… prawie.",
+    "en": "Bigos is best on the third day. I'm patient… almost."
+   },
+   "steps": [
+    {
+     "text": "Kroję kapustę kiszoną i świeżą.",
+     "en": "I chop sauerkraut and fresh cabbage."
+    },
+    {
+     "text": "Dodaję mięso, kiełbasę i grzyby.",
+     "en": "I add meat, sausage and mushrooms."
+    },
+    {
+     "text": "Bigos gotuje się długo, kilka godzin.",
+     "en": "The bigos cooks for a long time, several hours."
+    },
+    {
+     "text": "Odgrzewam go jutro i pojutrze.",
+     "en": "I reheat it tomorrow and the day after."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "kiełbasa",
+     "en": "sausage"
+    },
+    {
+     "lemma": "grzyb",
+     "en": "mushroom"
+    },
+    {
+     "lemma": "długo",
+     "en": "for a long time"
+    },
+    {
+     "lemma": "jutro",
+     "en": "tomorrow"
+    },
+    {
+     "lemma": "pojutrze",
+     "en": "the day after tomorrow"
+    }
+   ],
+   "fact_en": "Bigos, the 'hunter's stew', gets better each time it is reheated – many families make it days in advance.",
+   "order": 4,
+   "image": "dish_pl_bigos"
+  },
+  {
+   "id": "pl-zurek",
+   "name": "Żurek",
+   "name_en": "Sour rye soup",
+   "season": null,
+   "intro": {
+    "text": "Żurek jest kwaśny, ale pyszny!",
+    "en": "Żurek is sour, but delicious!"
+   },
+   "steps": [
+    {
+     "text": "Gotuję wywar z kiełbasą.",
+     "en": "I make a broth with sausage."
+    },
+    {
+     "text": "Dodaję zakwas z mąki żytniej.",
+     "en": "I add the sour rye starter."
+    },
+    {
+     "text": "Doprawiam czosnkiem i majerankiem.",
+     "en": "I season it with garlic and marjoram."
+    },
+    {
+     "text": "Podaję z jajkiem, czasem w chlebie.",
+     "en": "I serve it with an egg, sometimes in a bread bowl."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "kwaśny",
+     "en": "sour"
+    },
+    {
+     "lemma": "pyszny",
+     "en": "delicious"
+    },
+    {
+     "lemma": "czosnek",
+     "en": "garlic"
+    },
+    {
+     "lemma": "chleb",
+     "en": "bread"
+    },
+    {
+     "lemma": "czasem",
+     "en": "sometimes"
+    }
+   ],
+   "fact_en": "Żurek is the traditional Easter soup – and served in a hollowed-out loaf of bread it's a favorite in Kraków's restaurants.",
+   "order": 5,
+   "image": "dish_pl_zurek"
+  },
+  {
+   "id": "pl-golabki",
+   "name": "Gołąbki",
+   "name_en": "Cabbage rolls",
+   "season": null,
+   "intro": {
+    "text": "Gołąbki to 'małe gołębie', ale bez gołębi!",
+    "en": "Gołąbki means 'little pigeons', but without pigeons!"
+   },
+   "steps": [
+    {
+     "text": "Gotuję liście kapusty, żeby były miękkie.",
+     "en": "I blanch cabbage leaves so they're soft."
+    },
+    {
+     "text": "Mieszam mięso mielone z ryżem.",
+     "en": "I mix minced meat with rice."
+    },
+    {
+     "text": "Zawijam farsz w liście.",
+     "en": "I wrap the filling in the leaves."
+    },
+    {
+     "text": "Piekę je w sosie pomidorowym.",
+     "en": "I bake them in tomato sauce."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "liść",
+     "en": "leaf"
+    },
+    {
+     "lemma": "miękki",
+     "en": "soft"
+    },
+    {
+     "lemma": "ryż",
+     "en": "rice"
+    },
+    {
+     "lemma": "zawijać",
+     "en": "to wrap"
+    },
+    {
+     "lemma": "sos",
+     "en": "sauce"
+    }
+   ],
+   "fact_en": "Nobody is quite sure why cabbage rolls are called 'little pigeons' – perhaps because of their plump shape.",
+   "order": 6,
+   "image": "dish_pl_golabki"
+  },
+  {
+   "id": "pl-placki",
+   "name": "Placki ziemniaczane",
+   "name_en": "Potato pancakes",
+   "season": null,
+   "intro": {
+    "text": "Placki ziemniaczane – chrupiące z zewnątrz, miękkie w środku.",
+    "en": "Potato pancakes – crispy outside, soft inside."
+   },
+   "steps": [
+    {
+     "text": "Trę ziemniaki i cebulę na tarce.",
+     "en": "I grate potatoes and an onion."
+    },
+    {
+     "text": "Dodaję jajko, mąkę i sól.",
+     "en": "I add an egg, flour and salt."
+    },
+    {
+     "text": "Smażę małe placki na gorącym oleju.",
+     "en": "I fry small pancakes in hot oil."
+    },
+    {
+     "text": "Jem je ze śmietaną albo z cukrem.",
+     "en": "I eat them with sour cream or with sugar."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "trzeć",
+     "en": "to grate"
+    },
+    {
+     "lemma": "chrupiący",
+     "en": "crispy"
+    },
+    {
+     "lemma": "olej",
+     "en": "oil"
+    },
+    {
+     "lemma": "śmietana",
+     "en": "sour cream"
+    },
+    {
+     "lemma": "cukier",
+     "en": "sugar"
+    }
+   ],
+   "fact_en": "Sour cream or sugar? Poles are split – and some eat them with goulash ('placek po węgiersku').",
+   "order": 7,
+   "image": "dish_pl_placki"
+  },
+  {
+   "id": "pl-sernik",
+   "name": "Sernik",
+   "name_en": "Polish cheesecake",
+   "season": null,
+   "intro": {
+    "text": "Sernik babci Zosi jest najlepszy na świecie.",
+    "en": "Grandma Zosia's cheesecake is the best in the world."
+   },
+   "steps": [
+    {
+     "text": "Mieszam twaróg z jajkami i cukrem.",
+     "en": "I mix curd cheese with eggs and sugar."
+    },
+    {
+     "text": "Dodaję trochę masła i wanilii.",
+     "en": "I add a little butter and vanilla."
+    },
+    {
+     "text": "Wylewam masę na kruche ciasto.",
+     "en": "I pour the mixture onto shortcrust pastry."
+    },
+    {
+     "text": "Piekę sernik godzinę w piekarniku.",
+     "en": "I bake the cheesecake for an hour in the oven."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "masło",
+     "en": "butter"
+    },
+    {
+     "lemma": "piec",
+     "en": "to bake"
+    },
+    {
+     "lemma": "piekarnik",
+     "en": "oven"
+    },
+    {
+     "lemma": "godzina",
+     "en": "hour"
+    },
+    {
+     "lemma": "najlepszy",
+     "en": "the best"
+    }
+   ],
+   "fact_en": "Polish sernik is made with twaróg, a fresh curd cheese – not cream cheese like the American kind.",
+   "order": 8,
+   "image": "dish_pl_sernik"
+  },
+  {
+   "id": "pl-paczki",
+   "name": "Pączki",
+   "name_en": "Polish doughnuts",
+   "season": null,
+   "intro": {
+    "text": "Tłusty Czwartek to moje ulubione święto!",
+    "en": "Fat Thursday is my favorite holiday!"
+   },
+   "steps": [
+    {
+     "text": "Robię ciasto drożdżowe.",
+     "en": "I make a yeast dough."
+    },
+    {
+     "text": "Ciasto rośnie w ciepłym miejscu.",
+     "en": "The dough rises in a warm place."
+    },
+    {
+     "text": "Smażę pączki w głębokim tłuszczu.",
+     "en": "I deep-fry the doughnuts."
+    },
+    {
+     "text": "Nadziewam je dżemem z róży i posypuję cukrem pudrem.",
+     "en": "I fill them with rose jam and dust them with powdered sugar."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "drożdże",
+     "en": "yeast"
+    },
+    {
+     "lemma": "rosnąć",
+     "en": "to rise, grow"
+    },
+    {
+     "lemma": "ciepły",
+     "en": "warm"
+    },
+    {
+     "lemma": "dżem",
+     "en": "jam"
+    },
+    {
+     "lemma": "róża",
+     "en": "rose"
+    }
+   ],
+   "fact_en": "On Tłusty Czwartek, the last Thursday before Lent, Poles eat millions of pączki – the classic filling is rose jam.",
+   "order": 9,
+   "image": "dish_pl_paczki"
+  },
+  {
+   "id": "pl-barszcz",
+   "name": "Barszcz z uszkami",
+   "name_en": "Beet soup with little dumplings",
+   "season": "christmas",
+   "intro": {
+    "text": "Na Wigilię musi być czerwony barszcz z uszkami.",
+    "en": "On Christmas Eve there has to be red beet soup with little dumplings."
+   },
+   "steps": [
+    {
+     "text": "Gotuję buraki z warzywami.",
+     "en": "I cook beets with vegetables."
+    },
+    {
+     "text": "Dodaję zakwas buraczany, czosnek i majeranek.",
+     "en": "I add fermented beet juice, garlic and marjoram."
+    },
+    {
+     "text": "Lepię małe uszka z grzybami.",
+     "en": "I shape little dumplings with mushrooms."
+    },
+    {
+     "text": "Podaję barszcz z kilkoma uszkami w talerzu.",
+     "en": "I serve the soup with a few dumplings in each plate."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "burak",
+     "en": "beet"
+    },
+    {
+     "lemma": "czerwony",
+     "en": "red"
+    },
+    {
+     "lemma": "warzywo",
+     "en": "vegetable"
+    },
+    {
+     "lemma": "uszka",
+     "en": "little dumplings"
+    },
+    {
+     "lemma": "talerz",
+     "en": "plate"
+    }
+   ],
+   "fact_en": "Uszka means 'little ears' – folded around a mushroom filling, they are one of the 12 dishes of Wigilia.",
+   "order": 10,
+   "image": "dish_pl_barszcz"
+  },
+  {
+   "id": "pl-makowiec",
+   "name": "Makowiec",
+   "name_en": "Poppy seed roll",
+   "season": "christmas",
+   "intro": {
+    "text": "Makowiec to świąteczne ciasto z makiem.",
+    "en": "Makowiec is a Christmas cake with poppy seeds."
+   },
+   "steps": [
+    {
+     "text": "Mielę mak i mieszam go z miodem.",
+     "en": "I grind the poppy seeds and mix them with honey."
+    },
+    {
+     "text": "Dodaję rodzynki i orzechy.",
+     "en": "I add raisins and nuts."
+    },
+    {
+     "text": "Rozwałkowuję ciasto i zawijam masę makową.",
+     "en": "I roll out the dough and roll the poppy filling inside."
+    },
+    {
+     "text": "Piekę makowiec i polewam go lukrem.",
+     "en": "I bake the roll and pour icing over it."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "mak",
+     "en": "poppy seeds"
+    },
+    {
+     "lemma": "miód",
+     "en": "honey"
+    },
+    {
+     "lemma": "rodzynki",
+     "en": "raisins"
+    },
+    {
+     "lemma": "orzech",
+     "en": "nut"
+    },
+    {
+     "lemma": "lukier",
+     "en": "icing"
+    }
+   ],
+   "fact_en": "Poppy seeds are a symbol of abundance – that's why they appear in so many Polish Christmas dishes.",
+   "order": 11,
+   "image": "dish_pl_makowiec"
+  },
+  {
+   "id": "pl-pierniki",
+   "name": "Pierniki toruńskie",
+   "name_en": "Toruń gingerbread",
+   "season": "christmas",
+   "intro": {
+    "text": "Pierniki pachną cynamonem i świętami.",
+    "en": "Gingerbread smells of cinnamon and Christmas."
+   },
+   "steps": [
+    {
+     "text": "Mieszam miód, mąkę, jajka i przyprawy.",
+     "en": "I mix honey, flour, eggs and spices."
+    },
+    {
+     "text": "Wałkuję ciasto i wycinam gwiazdki.",
+     "en": "I roll out the dough and cut out stars."
+    },
+    {
+     "text": "Piekę pierniki dziesięć minut.",
+     "en": "I bake the gingerbread for ten minutes."
+    },
+    {
+     "text": "Ozdabiam je lukrem… i od razu jem jednego.",
+     "en": "I decorate them with icing… and eat one right away."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "przyprawa",
+     "en": "spice"
+    },
+    {
+     "lemma": "cynamon",
+     "en": "cinnamon"
+    },
+    {
+     "lemma": "gwiazdka",
+     "en": "little star"
+    },
+    {
+     "lemma": "wycinać",
+     "en": "to cut out"
+    },
+    {
+     "lemma": "ozdabiać",
+     "en": "to decorate"
+    }
+   ],
+   "fact_en": "Toruń, Copernicus's hometown, has been famous for its gingerbread since the Middle Ages.",
+   "order": 12,
+   "image": "dish_pl_pierniki"
+  }
+ ]
+}

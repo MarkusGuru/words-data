@@ -1,0 +1,644 @@
+{
+ "schema": 1,
+ "lang": "el",
+ "title": "Οι συνταγές του Brzuchi",
+ "cook": "brzuchi",
+ "dishes": [
+  {
+   "id": "el-choriatiki",
+   "name": "Χωριάτικη σαλάτα",
+   "name_en": "Greek salad",
+   "season": null,
+   "intro": {
+    "text": "Η χωριάτικη: ο ήλιος της Ελλάδας στο πιάτο!",
+    "en": "The village salad: Greek sunshine on a plate!"
+   },
+   "steps": [
+    {
+     "text": "Κόβω ντομάτες, αγγούρι και κρεμμύδι.",
+     "en": "I cut tomatoes, cucumber and onion."
+    },
+    {
+     "text": "Προσθέτω πιπεριά και ελιές.",
+     "en": "I add green pepper and olives."
+    },
+    {
+     "text": "Βάζω από πάνω ένα κομμάτι φέτα.",
+     "en": "I put a piece of feta on top."
+    },
+    {
+     "text": "Ρίχνω λάδι και ρίγανη.",
+     "en": "I pour on olive oil and sprinkle oregano."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "ντομάτα",
+     "en": "tomato"
+    },
+    {
+     "lemma": "αγγούρι",
+     "en": "cucumber"
+    },
+    {
+     "lemma": "κρεμμύδι",
+     "en": "onion"
+    },
+    {
+     "lemma": "ελιά",
+     "en": "olive"
+    },
+    {
+     "lemma": "λάδι",
+     "en": "olive oil"
+    }
+   ],
+   "fact_en": "'Choriatiki' means 'village salad' – and a real one has no lettuce.",
+   "order": 1,
+   "image": "dish_el_choriatiki"
+  },
+  {
+   "id": "el-tzatziki",
+   "name": "Τζατζίκι",
+   "name_en": "Tzatziki",
+   "season": null,
+   "intro": {
+    "text": "Τζατζίκι με ψωμί: τέλειο για αρχή.",
+    "en": "Tzatziki with bread: perfect for a start."
+   },
+   "steps": [
+    {
+     "text": "Τρίβω το αγγούρι και το στύβω καλά.",
+     "en": "I grate the cucumber and squeeze it well."
+    },
+    {
+     "text": "Το ανακατεύω με στραγγιστό γιαούρτι.",
+     "en": "I mix it with strained yogurt."
+    },
+    {
+     "text": "Προσθέτω σκόρδο, αλάτι και λίγο ξίδι.",
+     "en": "I add garlic, salt and a little vinegar."
+    },
+    {
+     "text": "Ρίχνω λάδι και άνηθο από πάνω.",
+     "en": "I pour olive oil and dill on top."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "γιαούρτι",
+     "en": "yogurt"
+    },
+    {
+     "lemma": "σκόρδο",
+     "en": "garlic"
+    },
+    {
+     "lemma": "αλάτι",
+     "en": "salt"
+    },
+    {
+     "lemma": "ψωμί",
+     "en": "bread"
+    },
+    {
+     "lemma": "ανακατεύω",
+     "en": "to mix"
+    }
+   ],
+   "fact_en": "Squeezing the water out of the cucumber is the secret: that's what keeps tzatziki thick.",
+   "order": 2,
+   "image": "dish_el_tzatziki"
+  },
+  {
+   "id": "el-mousakas",
+   "name": "Μουσακάς",
+   "name_en": "Moussaka",
+   "season": null,
+   "intro": {
+    "text": "Ο μουσακάς θέλει χρόνο, αλλά αξίζει!",
+    "en": "Moussaka takes time, but it's worth it!"
+   },
+   "steps": [
+    {
+     "text": "Τηγανίζω τις μελιτζάνες σε φέτες.",
+     "en": "I fry the aubergines in slices."
+    },
+    {
+     "text": "Μαγειρεύω κιμά με ντομάτα και κανέλα.",
+     "en": "I cook minced meat with tomato and cinnamon."
+    },
+    {
+     "text": "Βάζω στρώσεις: μελιτζάνες, κιμά και μπεσαμέλ.",
+     "en": "I make layers: aubergines, mince and béchamel."
+    },
+    {
+     "text": "Ψήνω τον μουσακά στον φούρνο για μία ώρα.",
+     "en": "I bake the moussaka in the oven for an hour."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "μελιτζάνα",
+     "en": "aubergine"
+    },
+    {
+     "lemma": "κιμάς",
+     "en": "minced meat"
+    },
+    {
+     "lemma": "κανέλα",
+     "en": "cinnamon"
+    },
+    {
+     "lemma": "ψήνω",
+     "en": "to bake, roast"
+    },
+    {
+     "lemma": "φούρνος",
+     "en": "oven"
+    }
+   ],
+   "fact_en": "The moussaka with béchamel we know today was made popular in the 1920s by the chef Nikolaos Tselementes.",
+   "order": 3,
+   "image": "dish_el_mousakas"
+  },
+  {
+   "id": "el-souvlaki",
+   "name": "Σουβλάκι",
+   "name_en": "Souvlaki",
+   "season": null,
+   "intro": {
+    "text": "Σουβλάκι: το γρήγορο φαγητό της Ελλάδας.",
+    "en": "Souvlaki: Greece's fast food."
+   },
+   "steps": [
+    {
+     "text": "Κόβω το χοιρινό σε κομματάκια.",
+     "en": "I cut the pork into small pieces."
+    },
+    {
+     "text": "Το αφήνω με λάδι, λεμόνι και ρίγανη.",
+     "en": "I marinate it with olive oil, lemon and oregano."
+    },
+    {
+     "text": "Περνάω το κρέας στα ξυλάκια.",
+     "en": "I thread the meat onto skewers."
+    },
+    {
+     "text": "Το ψήνω στα κάρβουνα και το τρώω με πίτα.",
+     "en": "I grill it over charcoal and eat it with pita."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "χοιρινό",
+     "en": "pork"
+    },
+    {
+     "lemma": "λεμόνι",
+     "en": "lemon"
+    },
+    {
+     "lemma": "κρέας",
+     "en": "meat"
+    },
+    {
+     "lemma": "ξυλάκι",
+     "en": "skewer"
+    },
+    {
+     "lemma": "τρώω",
+     "en": "to eat"
+    }
+   ],
+   "fact_en": "'Souvlaki' means 'little skewer' (from 'souvla', spit). In Athens a 'souvlaki' often means a pita wrap.",
+   "order": 4,
+   "image": "dish_el_souvlaki"
+  },
+  {
+   "id": "el-gemista",
+   "name": "Γεμιστά",
+   "name_en": "Stuffed vegetables",
+   "season": null,
+   "intro": {
+    "text": "Τα γεμιστά είναι το καλοκαίρι στον φούρνο.",
+    "en": "Gemista are summer in the oven."
+   },
+   "steps": [
+    {
+     "text": "Αδειάζω τις ντομάτες και τις πιπεριές.",
+     "en": "I hollow out the tomatoes and peppers."
+    },
+    {
+     "text": "Ανακατεύω ρύζι με τη ντομάτα και τα μυρωδικά.",
+     "en": "I mix rice with the tomato pulp and herbs."
+    },
+    {
+     "text": "Γεμίζω τα λαχανικά.",
+     "en": "I fill the vegetables."
+    },
+    {
+     "text": "Τα ψήνω με πατάτες στο ταψί.",
+     "en": "I bake them with potatoes in a baking tray."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "πιπεριά",
+     "en": "pepper"
+    },
+    {
+     "lemma": "ρύζι",
+     "en": "rice"
+    },
+    {
+     "lemma": "γεμίζω",
+     "en": "to fill"
+    },
+    {
+     "lemma": "λαχανικά",
+     "en": "vegetables"
+    },
+    {
+     "lemma": "πατάτα",
+     "en": "potato"
+    }
+   ],
+   "fact_en": "Gemista ('stuffed ones') are the classic summer dish – they taste even better the next day, at room temperature.",
+   "order": 5,
+   "image": "dish_el_gemista"
+  },
+  {
+   "id": "el-fasolada",
+   "name": "Φασολάδα",
+   "name_en": "Bean soup",
+   "season": null,
+   "intro": {
+    "text": "Η φασολάδα ζεσταίνει τον χειμώνα.",
+    "en": "Bean soup warms you up in winter."
+   },
+   "steps": [
+    {
+     "text": "Αφήνω τα φασόλια στο νερό όλη τη νύχτα.",
+     "en": "I soak the beans in water overnight."
+    },
+    {
+     "text": "Τα βράζω με καρότο, σέλινο και κρεμμύδι.",
+     "en": "I boil them with carrot, celery and onion."
+    },
+    {
+     "text": "Προσθέτω ντομάτα.",
+     "en": "I add tomato."
+    },
+    {
+     "text": "Στο τέλος ρίχνω πολύ λάδι.",
+     "en": "At the end I pour in plenty of olive oil."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "φασόλι",
+     "en": "bean"
+    },
+    {
+     "lemma": "νύχτα",
+     "en": "night"
+    },
+    {
+     "lemma": "βράζω",
+     "en": "to boil"
+    },
+    {
+     "lemma": "καρότο",
+     "en": "carrot"
+    },
+    {
+     "lemma": "χειμώνας",
+     "en": "winter"
+    }
+   ],
+   "fact_en": "Fasolada is often jokingly called Greece's 'national dish' – simple, cheap and in every home.",
+   "order": 6,
+   "image": "dish_el_fasolada"
+  },
+  {
+   "id": "el-spanakopita",
+   "name": "Σπανακόπιτα",
+   "name_en": "Spinach pie",
+   "season": null,
+   "intro": {
+    "text": "Η σπανακόπιτα της γιαγιάς: τραγανή και ζεστή.",
+    "en": "Grandma's spinach pie: crispy and warm."
+   },
+   "steps": [
+    {
+     "text": "Πλένω και κόβω το σπανάκι.",
+     "en": "I wash and chop the spinach."
+    },
+    {
+     "text": "Το ανακατεύω με φέτα, αυγά και άνηθο.",
+     "en": "I mix it with feta, eggs and dill."
+    },
+    {
+     "text": "Στρώνω φύλλα με λάδι στο ταψί.",
+     "en": "I lay sheets of filo with oil in the tray."
+    },
+    {
+     "text": "Βάζω τη γέμιση, σκεπάζω με φύλλα και ψήνω.",
+     "en": "I add the filling, cover with filo and bake."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "σπανάκι",
+     "en": "spinach"
+    },
+    {
+     "lemma": "αυγό",
+     "en": "egg"
+    },
+    {
+     "lemma": "φύλλο",
+     "en": "leaf; filo pastry"
+    },
+    {
+     "lemma": "γέμιση",
+     "en": "filling"
+    },
+    {
+     "lemma": "τραγανός",
+     "en": "crispy"
+    }
+   ],
+   "fact_en": "'Fyllo' means 'leaf' – the dough is rolled so thin you can read a newspaper through it.",
+   "order": 7,
+   "image": "dish_el_spanakopita"
+  },
+  {
+   "id": "el-keftedakia",
+   "name": "Κεφτεδάκια",
+   "name_en": "Little meatballs",
+   "season": null,
+   "intro": {
+    "text": "Κεφτεδάκια: μικρά, αλλά τρώω πολλά!",
+    "en": "Keftedakia: small, but I eat lots!"
+   },
+   "steps": [
+    {
+     "text": "Ανακατεύω κιμά με ψωμί και κρεμμύδι.",
+     "en": "I mix minced meat with bread and onion."
+    },
+    {
+     "text": "Προσθέτω δυόσμο και ρίγανη.",
+     "en": "I add mint and oregano."
+    },
+    {
+     "text": "Κάνω μικρά μπαλάκια.",
+     "en": "I make little balls."
+    },
+    {
+     "text": "Τα τηγανίζω και τα τρώω με λεμόνι.",
+     "en": "I fry them and eat them with lemon."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "μικρός",
+     "en": "small"
+    },
+    {
+     "lemma": "πολλά",
+     "en": "many, lots"
+    },
+    {
+     "lemma": "δυόσμος",
+     "en": "mint"
+    },
+    {
+     "lemma": "τηγανίζω",
+     "en": "to fry"
+    },
+    {
+     "lemma": "μπαλάκι",
+     "en": "little ball"
+    }
+   ],
+   "fact_en": "Mint is the secret ingredient of Greek meatballs – it makes them taste fresh.",
+   "order": 8,
+   "image": "dish_el_keftedakia"
+  },
+  {
+   "id": "el-giaourti",
+   "name": "Γιαούρτι με μέλι",
+   "name_en": "Yogurt with honey",
+   "season": null,
+   "intro": {
+    "text": "Το πιο εύκολο γλυκό της Ελλάδας.",
+    "en": "The easiest dessert in Greece."
+   },
+   "steps": [
+    {
+     "text": "Βάζω στραγγιστό γιαούρτι σε ένα μπολ.",
+     "en": "I put strained yogurt in a bowl."
+    },
+    {
+     "text": "Ρίχνω από πάνω θυμαρίσιο μέλι.",
+     "en": "I pour thyme honey on top."
+    },
+    {
+     "text": "Προσθέτω καρύδια.",
+     "en": "I add walnuts."
+    },
+    {
+     "text": "Το τρώω αμέσως!",
+     "en": "I eat it straight away!"
+    }
+   ],
+   "words": [
+    {
+     "lemma": "μέλι",
+     "en": "honey"
+    },
+    {
+     "lemma": "καρύδι",
+     "en": "walnut"
+    },
+    {
+     "lemma": "εύκολος",
+     "en": "easy"
+    },
+    {
+     "lemma": "γλυκό",
+     "en": "dessert, sweet"
+    },
+    {
+     "lemma": "αμέσως",
+     "en": "immediately"
+    }
+   ],
+   "fact_en": "Greek thyme honey from the islands is famous – bees collect it from wild thyme on the hills.",
+   "order": 9,
+   "image": "dish_el_giaourti"
+  },
+  {
+   "id": "el-loukoumades",
+   "name": "Λουκουμάδες",
+   "name_en": "Honey doughnuts",
+   "season": null,
+   "intro": {
+    "text": "Λουκουμάδες: ζεστοί, γλυκοί και κολλώδεις!",
+    "en": "Loukoumades: hot, sweet and sticky!"
+   },
+   "steps": [
+    {
+     "text": "Κάνω ένα ελαφρύ ζυμάρι με μαγιά.",
+     "en": "I make a light batter with yeast."
+    },
+    {
+     "text": "Το αφήνω να φουσκώσει.",
+     "en": "I let it rise."
+    },
+    {
+     "text": "Ρίχνω κουταλιές στο καυτό λάδι.",
+     "en": "I drop spoonfuls into the hot oil."
+    },
+    {
+     "text": "Τους περιχύνω με μέλι και κανέλα.",
+     "en": "I pour honey and cinnamon over them."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "ζυμάρι",
+     "en": "dough, batter"
+    },
+    {
+     "lemma": "μαγιά",
+     "en": "yeast"
+    },
+    {
+     "lemma": "κουτάλι",
+     "en": "spoon"
+    },
+    {
+     "lemma": "καυτός",
+     "en": "very hot"
+    },
+    {
+     "lemma": "κολλώδης",
+     "en": "sticky"
+    }
+   ],
+   "fact_en": "Loukoumades are sold hot at festivals and in special shops – often with ice cream or chocolate today.",
+   "order": 10,
+   "image": "dish_el_loukoumades"
+  },
+  {
+   "id": "el-melomakarona",
+   "name": "Μελομακάρονα",
+   "name_en": "Christmas honey cookies",
+   "season": "christmas",
+   "intro": {
+    "text": "Τα Χριστούγεννα μυρίζουν μελομακάρονα!",
+    "en": "Christmas smells of melomakarona!"
+   },
+   "steps": [
+    {
+     "text": "Ανακατεύω λάδι, πορτοκάλι, ζάχαρη και αλεύρι.",
+     "en": "I mix olive oil, orange, sugar and flour."
+    },
+    {
+     "text": "Πλάθω μακρόστενα μπισκότα.",
+     "en": "I shape oblong cookies."
+    },
+    {
+     "text": "Τα ψήνω και τα βουτάω σε σιρόπι με μέλι.",
+     "en": "I bake them and dip them in honey syrup."
+    },
+    {
+     "text": "Πασπαλίζω καρύδια από πάνω.",
+     "en": "I sprinkle walnuts on top."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "πορτοκάλι",
+     "en": "orange"
+    },
+    {
+     "lemma": "αλεύρι",
+     "en": "flour"
+    },
+    {
+     "lemma": "μπισκότο",
+     "en": "cookie"
+    },
+    {
+     "lemma": "σιρόπι",
+     "en": "syrup"
+    },
+    {
+     "lemma": "Χριστούγεννα",
+     "en": "Christmas"
+    }
+   ],
+   "fact_en": "No Greek Christmas without melomakarona – together with kourabiedes, the powdered-sugar butter cookies.",
+   "order": 11,
+   "image": "dish_el_melomakarona"
+  },
+  {
+   "id": "el-vasilopita",
+   "name": "Βασιλόπιτα",
+   "name_en": "New Year's cake",
+   "season": "christmas",
+   "intro": {
+    "text": "Ποιος θα βρει το φλουρί φέτος;",
+    "en": "Who will find the lucky coin this year?"
+   },
+   "steps": [
+    {
+     "text": "Κάνω ένα αφράτο κέικ με πορτοκάλι.",
+     "en": "I make a fluffy orange cake."
+    },
+    {
+     "text": "Κρύβω ένα νόμισμα, το φλουρί, μέσα.",
+     "en": "I hide a coin, the 'flouri', inside."
+    },
+    {
+     "text": "Γράφω τη νέα χρονιά με ζάχαρη άχνη.",
+     "en": "I write the new year on top with powdered sugar."
+    },
+    {
+     "text": "Την Πρωτοχρονιά κόβουμε την πίτα.",
+     "en": "On New Year's Day we cut the cake."
+    }
+   ],
+   "words": [
+    {
+     "lemma": "κρύβω",
+     "en": "to hide"
+    },
+    {
+     "lemma": "νόμισμα",
+     "en": "coin"
+    },
+    {
+     "lemma": "μέσα",
+     "en": "inside"
+    },
+    {
+     "lemma": "χρονιά",
+     "en": "year"
+    },
+    {
+     "lemma": "κόβω",
+     "en": "to cut"
+    }
+   ],
+   "fact_en": "The cake is cut at midnight or on 1 January, St Basil's Day; whoever finds the coin has luck all year.",
+   "order": 12,
+   "image": "dish_el_vasilopita"
+  }
+ ]
+}
