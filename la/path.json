@@ -1,0 +1,346 @@
+{
+ "schema": 1,
+ "pair": "la-en",
+ "title": "Iter",
+ "sections": [
+  {
+   "level": 1,
+   "title": "Gradus I",
+   "units": [
+    "u-la-L1-01",
+    "u-la-L1-02",
+    "u-la-L1-03",
+    "u-la-L1-04",
+    "u-la-L1-05",
+    "cp-la-L1-1"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "u-la-L1-01",
+   "level": 1,
+   "index": 1,
+   "title": "In Forō",
+   "title_en": "In the Forum",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-01:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-01",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-01:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-01"
+    },
+    {
+     "id": "la-L1-01:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-01",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-01:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "hotel",
+     "targets": [
+      "salvē",
+      "nōmen, nōminis",
+      "sum, esse, fuī, futūrus"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-01:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-01",
+     "prompt_en": "Introduce yourself in Latin: your name and where you are from (2–3 sentences).",
+     "use": [
+      "sum, esse, fuī, futūrus",
+      "nōmen, nōminis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-02",
+   "level": 1,
+   "index": 2,
+   "title": "In Popīnā",
+   "title_en": "At the snack bar",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-02:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-02",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-02:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-02"
+    },
+    {
+     "id": "la-L1-02:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-02",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-02:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "cafe",
+     "targets": [
+      "pānis, pānis",
+      "quaesō",
+      "volō, velle, voluī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-02:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-02",
+     "prompt_en": "Order food at a Roman snack bar in 2–3 Latin sentences.",
+     "use": [
+      "volō, velle, voluī",
+      "quaesō"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-03",
+   "level": 1,
+   "index": 3,
+   "title": "In Thermīs",
+   "title_en": "At the baths",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-03:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-03",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-03:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-03"
+    },
+    {
+     "id": "la-L1-03:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-03",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-03:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "beach",
+     "targets": [
+      "aqua, aquae",
+      "calidus, calida, calidum",
+      "frīgidus, frīgida, frīgidum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-03:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-03",
+     "prompt_en": "Describe a bath or a swim in 2–3 Latin sentences: hot or cold?",
+     "use": [
+      "aqua, aquae",
+      "calidus, calida, calidum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-04",
+   "level": 1,
+   "index": 4,
+   "title": "In Circō Maximō",
+   "title_en": "At the Circus Maximus",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-04:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-04",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-04:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-04"
+    },
+    {
+     "id": "la-L1-04:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-04",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-04:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "park",
+     "targets": [
+      "equus, equī",
+      "vincō, vincere, vīcī, victum",
+      "color, colōris"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-04:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-04",
+     "prompt_en": "Write 2–3 Latin sentences about a game or race: who wins?",
+     "use": [
+      "vincō, vincere, vīcī, victum",
+      "laetus, laeta, laetum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-05",
+   "level": 1,
+   "index": 5,
+   "title": "Cēna apud Mārcum",
+   "title_en": "Dinner at Marcus's",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-05:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-05",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-05:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-05"
+    },
+    {
+     "id": "la-L1-05:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-05",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-05:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "restaurant",
+     "targets": [
+      "cēna, cēnae",
+      "bonus, bona, bonum",
+      "grātiās agō"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-05:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-05",
+     "prompt_en": "Describe your favourite dinner in 2–3 Latin sentences.",
+     "use": [
+      "cēna, cēnae",
+      "bonus, bona, bonum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-la-L1-1",
+   "level": 1,
+   "index": 6,
+   "title": "Repetītiō",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-la-L1-1:test",
+     "type": "checkpoint",
+     "title": "Repetītiō",
+     "units": [
+      "u-la-L1-01",
+      "u-la-L1-02",
+      "u-la-L1-03",
+      "u-la-L1-04",
+      "u-la-L1-05"
+     ],
+     "count": 15
+    }
+   ]
+  }
+ ]
+}

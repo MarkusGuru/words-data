@@ -1,141 +1,39 @@
 [
  {
-  "id": "stella",
-  "front": "stella, stellae",
-  "lemma": "stella",
-  "back": "star",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a star",
-  "examples": [
-   "Nocte stellae lūcent."
-  ],
-  "examples_en": [
-   "At night the stars shine."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.55,
-  "share": 98.0,
-  "hint": "in the night sky",
-  "hint_context": "the evening star",
-  "example_marks": [
-   {
-    "text": "stellae",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it stella · en stellar · pl —",
-  "order": 233
- },
- {
-  "id": "schola",
-  "front": "schola, scholae",
-  "lemma": "schola",
-  "back": "school",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a school; (originally) leisure for study",
-  "examples": [
-   "Puerī in scholā Latīnē discunt."
-  ],
-  "examples_en": [
-   "The boys learn Latin at school."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.49,
-  "share": 98.0,
-  "hint": "place of learning",
-  "hint_context": "go to school",
-  "example_marks": [
-   {
-    "text": "scholā",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it scuola · en school · pl szkoła",
-  "order": 238
- },
- {
-  "id": "cēna",
-  "front": "cēna, cēnae",
-  "lemma": "cēna",
-  "back": "dinner",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "dinner, the main meal",
-  "examples": [
-   "Hodiē amīcōs ad cēnam invītō."
-  ],
-  "examples_en": [
-   "Today I'm inviting friends to dinner."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.46,
-  "share": 98.0,
-  "hint": "evening meal",
-  "hint_context": "come to dinner",
-  "example_marks": [
-   {
-    "text": "cēnam",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it cena · en cenacle · pl —",
-  "order": 241
- },
- {
-  "id": "antīquus",
-  "front": "antīquus, antīqua, antīquum",
-  "lemma": "antīquus",
-  "back": "ancient",
+  "id": "salvē",
+  "front": "salvē",
+  "lemma": "salvē",
+  "back": "hello",
   "band": 3,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "old"
+   "hi",
+   "greetings"
   ],
-  "definition": "ancient, of old times",
+  "definition": "hello! (to one person; 'salvēte' to several)",
   "examples": [
-   "Templum antīquum in colle stat."
+   "Salvē, Mārce! Quid agis?"
   ],
   "examples_en": [
-   "An ancient temple stands on the hill."
+   "Hello, Marcus! How are you?"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adjective",
+  "pos": "Interjection",
   "gender": "",
-  "zipf": 4.43,
+  "zipf": 4.54,
   "share": 98.0,
-  "hint": "from long ago",
-  "hint_context": "ancient times",
+  "hint": "greeting",
+  "hint_context": "say hello",
   "example_marks": [
    {
-    "text": "antīquum",
+    "text": "Salvē",
     "nth": 1
    }
   ],
-  "inflection": "adjective",
-  "cognates": "it antico · en antique · pl antyczny",
-  "order": 244
+  "cognates": "it salve · en salvation · pl —",
+  "order": 4
  },
  {
   "id": "mēnsa",
@@ -169,7 +67,114 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it mensa · en mensa · pl —",
-  "order": 246
+  "order": 18
+ },
+ {
+  "id": "pānis",
+  "front": "pānis, pānis",
+  "lemma": "pānis",
+  "back": "bread",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "loaf"
+  ],
+  "definition": "bread; a loaf",
+  "examples": [
+   "Pānem et circēnsēs!"
+  ],
+  "examples_en": [
+   "Bread and circuses!"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.34,
+  "share": 98.0,
+  "hint": "baked from flour",
+  "hint_context": "bread and circuses",
+  "example_marks": [
+   {
+    "text": "Pānem",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it pane · en pantry, companion · pl —",
+  "source": "Juv. 10.81",
+  "order": 20
+ },
+ {
+  "id": "caseus",
+  "front": "caseus, caseī",
+  "lemma": "caseus",
+  "back": "cheese",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "cheese",
+  "examples": [
+   "Pānem cum caseō edō."
+  ],
+  "examples_en": [
+   "I eat bread with cheese."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.25,
+  "share": 98.0,
+  "hint": "made from milk",
+  "hint_context": "bread and cheese",
+  "example_marks": [
+   {
+    "text": "caseō",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it cacio · en casein · pl kazeina",
+  "order": 25
+ },
+ {
+  "id": "faba",
+  "front": "faba, fabae",
+  "lemma": "faba",
+  "back": "bean",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "broad bean"
+  ],
+  "definition": "a bean (broad bean)",
+  "examples": [
+   "Fabās cum oleō comedimus."
+  ],
+  "examples_en": [
+   "We eat beans with oil."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.53,
+  "share": 98.0,
+  "hint": "legume",
+  "hint_context": "a pot of beans",
+  "example_marks": [
+   {
+    "text": "Fabās",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it fava · en fava bean · pl fasola",
+  "order": 29
  },
  {
   "id": "clāmō",
@@ -205,7 +210,536 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it clamore · en clamor, exclaim · pl reklama",
-  "order": 247
+  "order": 44
+ },
+ {
+  "id": "dūcō",
+  "front": "dūcō, dūcere, dūxī, ductum",
+  "lemma": "dūcō",
+  "back": "lead",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "guide"
+  ],
+  "definition": "to lead, guide",
+  "examples": [
+   "Dux exercitum dūcit."
+  ],
+  "examples_en": [
+   "The general leads the army."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.29,
+  "share": 98.0,
+  "hint": "guide, command",
+  "hint_context": "lead the way",
+  "example_marks": [
+   {
+    "text": "dūcit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it condurre · en duct, produce · pl —",
+  "order": 46
+ },
+ {
+  "id": "lavō",
+  "front": "lavō, lavāre, lāvī, lautum",
+  "lemma": "lavō",
+  "back": "wash",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bathe"
+  ],
+  "definition": "to wash; (passive 'lavor') to bathe",
+  "examples": [
+   "Manūs ante cēnam lavō."
+  ],
+  "examples_en": [
+   "I wash my hands before dinner."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.44,
+  "share": 98.0,
+  "hint": "clean with water",
+  "hint_context": "wash your hands",
+  "example_marks": [
+   {
+    "text": "lavō",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it lavare · en lavatory, lava · pl —",
+  "order": 48
+ },
+ {
+  "id": "īrātus",
+  "front": "īrātus, īrāta, īrātum",
+  "lemma": "īrātus",
+  "back": "angry",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "angry",
+  "examples": [
+   "Pater īrātus est."
+  ],
+  "examples_en": [
+   "Father is angry."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.49,
+  "share": 98.0,
+  "hint": "full of rage",
+  "hint_context": "an angry man",
+  "example_marks": [
+   {
+    "text": "īrātus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it irato · en irate · pl —",
+  "order": 56
+ },
+ {
+  "id": "caeruleus",
+  "front": "caeruleus, caerulea, caeruleum",
+  "lemma": "caeruleus",
+  "back": "blue",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "sky-blue"
+  ],
+  "definition": "blue, sky-blue, sea-blue",
+  "examples": [
+   "Mare caeruleum est."
+  ],
+  "examples_en": [
+   "The sea is blue."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.48,
+  "share": 98.0,
+  "hint": "colour of the sky",
+  "hint_context": "the blue sea",
+  "example_marks": [
+   {
+    "text": "caeruleum",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it ceruleo · en cerulean · pl —",
+  "order": 65
+ },
+ {
+  "id": "nux",
+  "front": "nux, nucis",
+  "lemma": "nux",
+  "back": "nut",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "walnut"
+  ],
+  "definition": "a nut, walnut",
+  "examples": [
+   "Puerī nucibus lūdunt."
+  ],
+  "examples_en": [
+   "The boys play with nuts."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.55,
+  "share": 98.0,
+  "hint": "hard shell",
+  "hint_context": "a bag of nuts",
+  "example_marks": [
+   {
+    "text": "nucibus",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it noce · en nucleus · pl —",
+  "order": 70
+ },
+ {
+  "id": "iaceō",
+  "front": "iaceō, iacēre, iacuī",
+  "lemma": "iaceō",
+  "back": "lie",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be lying"
+  ],
+  "definition": "to lie (down), be lying",
+  "examples": [
+   "Canis ante iānuam iacet."
+  ],
+  "examples_en": [
+   "The dog is lying in front of the door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.35,
+  "share": 98.0,
+  "hint": "be lying down",
+  "hint_context": "lie on the ground",
+  "example_marks": [
+   {
+    "text": "iacet",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj.",
+  "cognates": "it giacere · en adjacent · pl —",
+  "order": 83
+ },
+ {
+  "id": "claudō",
+  "front": "claudō, claudere, clausī, clausum",
+  "lemma": "claudō",
+  "back": "close",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "shut"
+  ],
+  "definition": "to close, shut",
+  "examples": [
+   "Claude iānuam, quaesō!"
+  ],
+  "examples_en": [
+   "Close the door, please!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.5,
+  "share": 98.0,
+  "hint": "the opposite of opening",
+  "hint_context": "close your eyes",
+  "example_marks": [
+   {
+    "text": "Claude",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it chiudere · en close, clause · pl klauzula",
+  "order": 88
+ },
+ {
+  "id": "cēnō",
+  "front": "cēnō, cēnāre, cēnāvī, cēnātum",
+  "lemma": "cēnō",
+  "back": "dine",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "have dinner"
+  ],
+  "definition": "to dine, have dinner",
+  "examples": [
+   "Hodiē apud amīcōs cēnāmus."
+  ],
+  "examples_en": [
+   "Today we dine with friends."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.42,
+  "share": 98.0,
+  "hint": "eat the evening meal",
+  "hint_context": "dine together",
+  "example_marks": [
+   {
+    "text": "cēnāmus",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it cenare · en cenacle · pl —",
+  "order": 89
+ },
+ {
+  "id": "porcus",
+  "front": "porcus, porcī",
+  "lemma": "porcus",
+  "back": "pig",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "pork",
+   "hog"
+  ],
+  "definition": "a pig, hog; pork",
+  "examples": [
+   "Porcus in lutō iacet."
+  ],
+  "examples_en": [
+   "The pig lies in the mud."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.33,
+  "share": 98.0,
+  "hint": "oink",
+  "hint_context": "roast pork",
+  "example_marks": [
+   {
+    "text": "Porcus",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it porco · en pork · pl prosię",
+  "order": 97
+ },
+ {
+  "id": "vesper",
+  "front": "vesper, vesperī",
+  "lemma": "vesper",
+  "back": "evening",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "evening ('vesperī' = in the evening)",
+  "examples": [
+   "Vesperī cum familiā cēnāmus."
+  ],
+  "examples_en": [
+   "In the evening we dine with the family."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.41,
+  "share": 98.0,
+  "hint": "end of the day",
+  "hint_context": "in the evening",
+  "example_marks": [
+   {
+    "text": "Vesperī",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it vespro · en vespers · pl —",
+  "order": 102
+ },
+ {
+  "id": "stella",
+  "front": "stella, stellae",
+  "lemma": "stella",
+  "back": "star",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a star",
+  "examples": [
+   "Nocte stellae lūcent."
+  ],
+  "examples_en": [
+   "At night the stars shine."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.55,
+  "share": 98.0,
+  "hint": "in the night sky",
+  "hint_context": "the evening star",
+  "example_marks": [
+   {
+    "text": "stellae",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it stella · en stellar · pl —",
+  "order": 334
+ },
+ {
+  "id": "schola",
+  "front": "schola, scholae",
+  "lemma": "schola",
+  "back": "school",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a school; (originally) leisure for study",
+  "examples": [
+   "Puerī in scholā Latīnē discunt."
+  ],
+  "examples_en": [
+   "The boys learn Latin at school."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.49,
+  "share": 98.0,
+  "hint": "place of learning",
+  "hint_context": "go to school",
+  "example_marks": [
+   {
+    "text": "scholā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it scuola · en school · pl szkoła",
+  "order": 338
+ },
+ {
+  "id": "cēna",
+  "front": "cēna, cēnae",
+  "lemma": "cēna",
+  "back": "dinner",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "dinner, the main meal",
+  "examples": [
+   "Hodiē amīcōs ad cēnam invītō."
+  ],
+  "examples_en": [
+   "Today I'm inviting friends to dinner."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.46,
+  "share": 98.0,
+  "hint": "evening meal",
+  "hint_context": "come to dinner",
+  "example_marks": [
+   {
+    "text": "cēnam",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it cena · en cenacle · pl —",
+  "order": 342
+ },
+ {
+  "id": "pallidus",
+  "front": "pallidus, pallida, pallidum",
+  "lemma": "pallidus",
+  "back": "pale",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "pale",
+  "examples": [
+   "Cūr tam pallidus es?"
+  ],
+  "examples_en": [
+   "Why are you so pale?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.45,
+  "share": 98.0,
+  "hint": "white in the face",
+  "hint_context": "turn pale",
+  "example_marks": [
+   {
+    "text": "pallidus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it pallido · en pallid, pale · pl —",
+  "order": 343
+ },
+ {
+  "id": "antīquus",
+  "front": "antīquus, antīqua, antīquum",
+  "lemma": "antīquus",
+  "back": "ancient",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "old"
+  ],
+  "definition": "ancient, of old times",
+  "examples": [
+   "Templum antīquum in colle stat."
+  ],
+  "examples_en": [
+   "An ancient temple stands on the hill."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.43,
+  "share": 98.0,
+  "hint": "from long ago",
+  "hint_context": "ancient times",
+  "example_marks": [
+   {
+    "text": "antīquum",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it antico · en antique · pl antyczny",
+  "order": 345
  },
  {
   "id": "nūntius",
@@ -242,43 +776,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it nunzio · en announce · pl nuncjusz",
-  "order": 248
- },
- {
-  "id": "iaceō",
-  "front": "iaceō, iacēre, iacuī",
-  "lemma": "iaceō",
-  "back": "lie",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "be lying"
-  ],
-  "definition": "to lie (down), be lying",
-  "examples": [
-   "Canis ante iānuam iacet."
-  ],
-  "examples_en": [
-   "The dog is lying in front of the door."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.35,
-  "share": 98.0,
-  "hint": "be lying down",
-  "hint_context": "lie on the ground",
-  "example_marks": [
-   {
-    "text": "iacet",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd conj.",
-  "cognates": "it giacere · en adjacent · pl —",
-  "order": 251
+  "order": 347
  },
  {
   "id": "lūna",
@@ -312,42 +810,39 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it luna · en lunar · pl —",
-  "order": 252
+  "order": 349
  },
  {
-  "id": "dūcō",
-  "front": "dūcō, dūcere, dūxī, ductum",
-  "lemma": "dūcō",
-  "back": "lead",
+  "id": "crās",
+  "front": "crās",
+  "lemma": "crās",
+  "back": "tomorrow",
   "band": 3,
   "kind": "word",
   "register": "neutral",
-  "alts": [
-   "guide"
-  ],
-  "definition": "to lead, guide",
+  "alts": [],
+  "definition": "tomorrow",
   "examples": [
-   "Dux exercitum dūcit."
+   "Crās in circum īmus."
   ],
   "examples_en": [
-   "The general leads the army."
+   "Tomorrow we're going to the circus."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Verb",
+  "pos": "Adverb",
   "gender": "",
-  "zipf": 4.29,
+  "zipf": 4.35,
   "share": 98.0,
-  "hint": "guide, command",
-  "hint_context": "lead the way",
+  "hint": "the day after today",
+  "hint_context": "see you tomorrow",
   "example_marks": [
    {
-    "text": "dūcit",
+    "text": "Crās",
     "nth": 1
    }
   ],
-  "inflection": "3rd conj.",
-  "cognates": "it condurre · en duct, produce · pl —",
-  "order": 254
+  "cognates": "it — · en procrastinate · pl —",
+  "order": 360
  }
 ]

@@ -1,39 +1,5 @@
 [
  {
-  "id": "tū",
-  "front": "tū, tuī",
-  "lemma": "tū",
-  "back": "you",
-  "band": 5,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "you (singular)"
-  ],
-  "definition": "second-person singular pronoun: you (one person)",
-  "examples": [
-   "Tū es amīcus meus."
-  ],
-  "examples_en": [
-   "You are my friend."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 3.81,
-  "share": 100.0,
-  "hint": "one person, not plural",
-  "hint_context": "you and I",
-  "example_marks": [
-   {
-    "text": "Tū",
-    "nth": 1
-   }
-  ],
-  "order": 267
- },
- {
   "id": "dormiō",
   "front": "dormiō, dormīre, dormīvī, dormītum",
   "lemma": "dormiō",
@@ -65,6 +31,109 @@
   ],
   "inflection": "4th conj.",
   "cognates": "it dormire · en dormitory, dormant · pl —",
-  "order": 271
+  "order": 2
+ },
+ {
+  "id": "mīlle",
+  "front": "mīlle",
+  "lemma": "mīlle",
+  "back": "thousand",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a thousand ('duo mīlia' = two thousand)",
+  "examples": [
+   "Multa mīlia hominum spectant."
+  ],
+  "examples_en": [
+   "Many thousands of people are watching."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "1000",
+  "hint_context": "thousands of people",
+  "example_marks": [
+   {
+    "text": "mīlia",
+    "nth": 1
+   }
+  ],
+  "cognates": "it mille · en mile, millennium · pl mila",
+  "order": 68
+ },
+ {
+  "id": "gustō",
+  "front": "gustō, gustāre, gustāvī, gustātum",
+  "lemma": "gustō",
+  "back": "taste",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "try"
+  ],
+  "definition": "to taste, try (food)",
+  "examples": [
+   "Gustā hoc vīnum, amīce!"
+  ],
+  "examples_en": [
+   "Taste this wine, my friend!"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.89,
+  "share": 98.0,
+  "hint": "try with your tongue",
+  "hint_context": "taste the sauce",
+  "example_marks": [
+   {
+    "text": "Gustā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it gustare · en gusto, disgust · pl gust",
+  "order": 90
+ },
+ {
+  "id": "tū",
+  "front": "tū, tuī",
+  "lemma": "tū",
+  "back": "you",
+  "band": 5,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "you (singular)"
+  ],
+  "definition": "second-person singular pronoun: you (one person)",
+  "examples": [
+   "Tū es amīcus meus."
+  ],
+  "examples_en": [
+   "You are my friend."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 3.81,
+  "share": 100.0,
+  "hint": "one person, not plural",
+  "hint_context": "you and I",
+  "example_marks": [
+   {
+    "text": "Tū",
+    "nth": 1
+   }
+  ],
+  "order": 279
  }
 ]

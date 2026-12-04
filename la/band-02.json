@@ -1,42 +1,5 @@
 [
  {
-  "id": "cūra",
-  "front": "cūra, cūrae",
-  "lemma": "cūra",
-  "back": "care",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "worry",
-   "concern"
-  ],
-  "definition": "care, attention; worry",
-  "examples": [
-   "Māter magnā cūrā fīlium cūrat."
-  ],
-  "examples_en": [
-   "The mother looks after her son with great care."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.0,
-  "share": 98.0,
-  "hint": "attention, worry",
-  "hint_context": "with care",
-  "example_marks": [
-   {
-    "text": "cūrā",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it cura · en cure, curious · pl kuracja",
-  "order": 185
- },
- {
   "id": "mūtō",
   "front": "mūtō, mūtāre, mūtāvī, mūtātum",
   "lemma": "mūtō",
@@ -72,7 +35,428 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it mutare · en mutate, mutual · pl mutacja",
-  "order": 186
+  "order": 9
+ },
+ {
+  "id": "significō",
+  "front": "significō, significāre, significāvī, significātum",
+  "lemma": "significō",
+  "back": "mean",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "signify",
+   "indicate"
+  ],
+  "definition": "to mean, signify; to indicate",
+  "examples": [
+   "Quid hoc verbum significat? Nōn intellegō."
+  ],
+  "examples_en": [
+   "What does this word mean? I don't understand."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "have the sense of",
+  "hint_context": "what does it mean?",
+  "example_marks": [
+   {
+    "text": "significat",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it significare · en signify · pl —",
+  "order": 13
+ },
+ {
+  "id": "toga",
+  "front": "toga, togae",
+  "lemma": "toga",
+  "back": "toga",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the toga, the formal woollen garment of a Roman citizen",
+  "examples": [
+   "Senātor togam albam gerit."
+  ],
+  "examples_en": [
+   "The senator wears a white toga."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.8,
+  "share": 98.0,
+  "hint": "Roman garment",
+  "hint_context": "wear a toga",
+  "example_marks": [
+   {
+    "text": "togam",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it toga · en toga · pl toga",
+  "order": 15
+ },
+ {
+  "id": "as",
+  "front": "as, assis",
+  "lemma": "as",
+  "back": "as",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "copper coin"
+  ],
+  "definition": "the as, a small copper coin ('nōn assis' = worthless)",
+  "examples": [
+   "Pānis duōbus assibus cōnstat."
+  ],
+  "examples_en": [
+   "The bread costs two asses."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.56,
+  "share": 98.0,
+  "hint": "small Roman coin",
+  "hint_context": "pay ten asses",
+  "example_marks": [
+   {
+    "text": "assibus",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it asso · en ace · pl as",
+  "order": 24
+ },
+ {
+  "id": "nummus",
+  "front": "nummus, nummī",
+  "lemma": "nummus",
+  "back": "coin",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "money"
+  ],
+  "definition": "a coin; (pl.) money, cash",
+  "examples": [
+   "In sacculō nummōs habeō."
+  ],
+  "examples_en": [
+   "I have coins in my purse."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.91,
+  "share": 98.0,
+  "hint": "round money",
+  "hint_context": "a gold coin",
+  "example_marks": [
+   {
+    "text": "nummōs",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it — · en numismatics · pl —",
+  "order": 31
+ },
+ {
+  "id": "senātor",
+  "front": "senātor, senātōris",
+  "lemma": "senātor",
+  "back": "senator",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a senator, member of the Roman Senate",
+  "examples": [
+   "Senātor in Cūriā dīcit."
+  ],
+  "examples_en": [
+   "The senator speaks in the Senate house."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.61,
+  "share": 98.0,
+  "hint": "member of the Senate",
+  "hint_context": "a Roman senator",
+  "example_marks": [
+   {
+    "text": "Senātor",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it senatore · en senator · pl senator",
+  "order": 50
+ },
+ {
+  "id": "ubīque",
+  "front": "ubīque",
+  "lemma": "ubīque",
+  "back": "everywhere",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "everywhere",
+  "examples": [
+   "Ubīque sunt hominēs."
+  ],
+  "examples_en": [
+   "There are people everywhere."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "in every place",
+  "hint_context": "everywhere in Rome",
+  "example_marks": [
+   {
+    "text": "Ubīque",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en ubiquitous · pl —",
+  "order": 54
+ },
+ {
+  "id": "celeriter",
+  "front": "celeriter",
+  "lemma": "celeriter",
+  "back": "quickly",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fast"
+  ],
+  "definition": "quickly, fast (superl. 'celerrimē' = very fast)",
+  "examples": [
+   "Equī celeriter currunt."
+  ],
+  "examples_en": [
+   "The horses run fast."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.95,
+  "share": 98.0,
+  "hint": "at speed",
+  "hint_context": "run quickly",
+  "example_marks": [
+   {
+    "text": "celeriter",
+    "nth": 1
+   }
+  ],
+  "cognates": "it celere · en accelerate · pl —",
+  "order": 66
+ },
+ {
+  "id": "pulvis",
+  "front": "pulvis, pulveris",
+  "lemma": "pulvis",
+  "back": "dust",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "powder"
+  ],
+  "definition": "dust; powder",
+  "examples": [
+   "Pulvis et umbra sumus."
+  ],
+  "examples_en": [
+   "We are dust and shadow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.89,
+  "share": 98.0,
+  "hint": "fine dirt",
+  "hint_context": "a cloud of dust",
+  "example_marks": [
+   {
+    "text": "Pulvis",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it polvere · en pulverize · pl —",
+  "source": "Hor. Carm. 4.7.16",
+  "order": 72
+ },
+ {
+  "id": "ruber",
+  "front": "ruber, rubra, rubrum",
+  "lemma": "ruber",
+  "back": "red",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "red",
+  "examples": [
+   "Vīnum rubrum bibimus."
+  ],
+  "examples_en": [
+   "We drink red wine."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.61,
+  "share": 98.0,
+  "hint": "colour of blood",
+  "hint_context": "red wine",
+  "example_marks": [
+   {
+    "text": "rubrum",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it rosso · en ruby · pl rubin",
+  "order": 73
+ },
+ {
+  "id": "viridis",
+  "front": "viridis, viride",
+  "lemma": "viridis",
+  "back": "green",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "green",
+  "examples": [
+   "Herba viridis est."
+  ],
+  "examples_en": [
+   "The grass is green."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.92,
+  "share": 98.0,
+  "hint": "colour of grass",
+  "hint_context": "green leaves",
+  "example_marks": [
+   {
+    "text": "viridis",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it verde · en verdant · pl —",
+  "order": 77
+ },
+ {
+  "id": "albus",
+  "front": "albus, alba, album",
+  "lemma": "albus",
+  "back": "white",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "white (dull white)",
+  "examples": [
+   "Templa Rōmāna alba sunt."
+  ],
+  "examples_en": [
+   "The Roman temples are white."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "colour of snow",
+  "hint_context": "a white toga",
+  "example_marks": [
+   {
+    "text": "alba",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it albume · en albino, album · pl —",
+  "order": 291
+ },
+ {
+  "id": "cūra",
+  "front": "cūra, cūrae",
+  "lemma": "cūra",
+  "back": "care",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "worry",
+   "concern"
+  ],
+  "definition": "care, attention; worry",
+  "examples": [
+   "Māter magnā cūrā fīlium cūrat."
+  ],
+  "examples_en": [
+   "The mother looks after her son with great care."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "attention, worry",
+  "hint_context": "with care",
+  "example_marks": [
+   {
+    "text": "cūrā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it cura · en cure, curious · pl kuracja",
+  "order": 292
  },
  {
   "id": "parō",
@@ -108,7 +492,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it preparare · en prepare · pl preparat",
-  "order": 187
+  "order": 293
  },
  {
   "id": "fāma",
@@ -148,7 +532,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it fama · en fame · pl —",
-  "order": 188
+  "order": 294
  },
  {
   "id": "discō",
@@ -185,7 +569,7 @@
   "inflection": "3rd conj.",
   "cognates": "it discepolo · en disciple · pl dyscyplina",
   "source": "after Sen. Ep. 106.12",
-  "order": 194
+  "order": 299
  },
  {
   "id": "amō",
@@ -221,7 +605,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it amare · en amateur, amiable · pl amator",
-  "order": 196
+  "order": 300
  },
  {
   "id": "vīvō",
@@ -261,7 +645,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it vivere · en vivid, survive · pl —",
-  "order": 198
+  "order": 302
  },
  {
   "id": "dea",
@@ -295,7 +679,7 @@
   ],
   "inflection": "1st decl. (dat./abl. pl. deābus)",
   "cognates": "it dea · en deity · pl —",
-  "order": 200
+  "order": 304
  },
  {
   "id": "cadō",
@@ -329,7 +713,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it cadere · en cadence, case · pl kazus",
-  "order": 202
+  "order": 305
  },
  {
   "id": "patria",
@@ -367,7 +751,7 @@
   "inflection": "1st decl.",
   "cognates": "it patria · en patriot · pl patriota",
   "source": "Hor. Carm. 3.2.13",
-  "order": 203
+  "order": 306
  },
  {
   "id": "umbra",
@@ -404,7 +788,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it ombra · en umbrella · pl —",
-  "order": 209
+  "order": 313
  },
  {
   "id": "vēritās",
@@ -439,7 +823,7 @@
   "inflection": "3rd decl.",
   "cognates": "it verità · en verity · pl —",
   "source": "Vulg. Ioh. 8.32",
-  "order": 210
+  "order": 314
  },
  {
   "id": "mōnstrō",
@@ -475,7 +859,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it mostrare · en demonstrate · pl demonstracja",
-  "order": 211
+  "order": 315
  },
  {
   "id": "fēmina",
@@ -509,7 +893,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it femmina · en female, feminine · pl feminizm",
-  "order": 212
+  "order": 316
  },
  {
   "id": "lupus",
@@ -543,7 +927,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it lupo · en lupine · pl —",
-  "order": 214
+  "order": 317
  },
  {
   "id": "nāvigō",
@@ -577,7 +961,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it navigare · en navigate · pl nawigować",
-  "order": 216
+  "order": 319
  },
  {
   "id": "pulcher",
@@ -614,7 +998,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it — · en pulchritude · pl —",
-  "order": 218
+  "order": 321
  },
  {
   "id": "hortus",
@@ -648,7 +1032,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it orto · en horticulture · pl —",
-  "order": 220
+  "order": 322
  },
  {
   "id": "somnium",
@@ -682,7 +1066,40 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it sogno · en — · pl —",
-  "order": 224
+  "order": 326
+ },
+ {
+  "id": "octō",
+  "front": "octō",
+  "lemma": "octō",
+  "back": "eight",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "eight",
+  "examples": [
+   "Octō hospitēs veniunt."
+  ],
+  "examples_en": [
+   "Eight guests are coming."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.78,
+  "share": 98.0,
+  "hint": "8",
+  "hint_context": "eight guests",
+  "example_marks": [
+   {
+    "text": "Octō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it otto · en October, octopus · pl osiem",
+  "order": 327
  },
  {
   "id": "habitō",
@@ -723,7 +1140,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it abitare · en inhabit, habitat · pl —",
-  "order": 228
+  "order": 330
  },
  {
   "id": "lūdō",
@@ -757,7 +1174,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it illudere · en ludicrous, prelude · pl —",
-  "order": 229
+  "order": 331
  },
  {
   "id": "nauta",
@@ -791,7 +1208,7 @@
   ],
   "inflection": "1st decl. (masculine!)",
   "cognates": "it nautico · en nautical · pl —",
-  "order": 230
+  "order": 332
  },
  {
   "id": "fāma#2",
@@ -831,7 +1248,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it fama · en fame · pl —",
-  "order": 232
+  "order": 333
  },
  {
   "id": "lingua#2",
@@ -869,7 +1286,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it lingua · en language, linguistic · pl lingwistyka",
-  "order": 235
+  "order": 336
  },
  {
   "id": "altus#2",
@@ -907,7 +1324,40 @@
   ],
   "inflection": "adjective",
   "cognates": "it alto · en altitude · pl alt",
-  "order": 239
+  "order": 339
+ },
+ {
+  "id": "novem",
+  "front": "novem",
+  "lemma": "novem",
+  "back": "nine",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "nine",
+  "examples": [
+   "Novem Mūsae sunt."
+  ],
+  "examples_en": [
+   "There are nine Muses."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.63,
+  "share": 98.0,
+  "hint": "9",
+  "hint_context": "nine Muses",
+  "example_marks": [
+   {
+    "text": "Novem",
+    "nth": 1
+   }
+  ],
+  "cognates": "it nove · en November · pl dziewięć",
+  "order": 340
  },
  {
   "id": "dēleō",
@@ -945,6 +1395,6 @@
   "inflection": "2nd conj.",
   "cognates": "it — · en delete · pl —",
   "source": "after Cato (Plin. NH 15.74)",
-  "order": 245
+  "order": 346
  }
 ]
