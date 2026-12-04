@@ -1,5 +1,171 @@
 [
  {
+  "id": "κουλουράκι",
+  "front": "το κουλουράκι",
+  "lemma": "κουλουράκι",
+  "back": "biscuit",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cookie"
+  ],
+  "definition": "a twisted butter biscuit (often for Easter)",
+  "examples": [
+   "Η γιαγιά φτιάχνει κουλουράκια για το Πάσχα."
+  ],
+  "examples_en": [
+   "Grandma makes biscuits for Easter."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.64,
+  "share": 98.0,
+  "hint": "small cookie",
+  "hint_context": "biscuits with coffee",
+  "example_marks": [
+   {
+    "text": "κουλουράκια",
+    "nth": 1
+   }
+  ],
+  "order": 2
+ },
+ {
+  "id": "αγγούρι",
+  "front": "το αγγούρι",
+  "lemma": "αγγούρι",
+  "back": "cucumber",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a cucumber",
+  "examples": [
+   "Για το τζατζίκι χρειάζομαι ένα αγγούρι."
+  ],
+  "examples_en": [
+   "For tzatziki I need a cucumber."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.62,
+  "share": 98.0,
+  "hint": "green vegetable",
+  "hint_context": "a cucumber",
+  "example_marks": [
+   {
+    "text": "αγγούρι",
+    "nth": 1
+   }
+  ],
+  "order": 16
+ },
+ {
+  "id": "κατάστρωμα",
+  "front": "το κατάστρωμα",
+  "lemma": "κατάστρωμα",
+  "back": "deck",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the deck of a ship",
+  "examples": [
+   "Καθόμαστε στο κατάστρωμα και βλέπουμε τη θάλασσα."
+  ],
+  "examples_en": [
+   "We sit on deck and look at the sea."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.68,
+  "share": 98.0,
+  "hint": "outside on a ship",
+  "hint_context": "on deck",
+  "example_marks": [
+   {
+    "text": "κατάστρωμα",
+    "nth": 1
+   }
+  ],
+  "order": 44
+ },
+ {
+  "id": "φυσάω",
+  "front": "φυσάω",
+  "lemma": "φυσάω",
+  "back": "blow",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to blow ('φυσάει' = it's windy)",
+  "examples": [
+   "Σήμερα φυσάει πολύ, τα πλοία δεν φεύγουν."
+  ],
+  "examples_en": [
+   "It's very windy today, the ferries aren't leaving."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.81,
+  "share": 98.0,
+  "hint": "wind",
+  "hint_context": "the wind blows",
+  "example_marks": [
+   {
+    "text": "φυσάει",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "φυσήξω",
+  "order": 48
+ },
+ {
+  "id": "ομπρέλα",
+  "front": "η ομπρέλα",
+  "lemma": "ομπρέλα",
+  "back": "umbrella",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "sunshade",
+   "parasol"
+  ],
+  "definition": "an umbrella; a beach umbrella",
+  "examples": [
+   "Νοικιάζουμε δύο ξαπλώστρες και μια ομπρέλα."
+  ],
+  "examples_en": [
+   "We rent two sunbeds and an umbrella."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.81,
+  "share": 98.0,
+  "hint": "rain or sun",
+  "hint_context": "a beach umbrella",
+  "example_marks": [
+   {
+    "text": "ομπρέλα",
+    "nth": 1
+   }
+  ],
+  "order": 71
+ },
+ {
   "id": "ελιά",
   "front": "η ελιά",
   "lemma": "ελιά",
@@ -29,7 +195,7 @@
     "nth": 1
    }
   ],
-  "order": 383
+  "order": 460
  },
  {
   "id": "μεσημεριανό",
@@ -61,7 +227,7 @@
     "nth": 1
    }
   ],
-  "order": 384
+  "order": 461
  },
  {
   "id": "βραδινό",
@@ -95,7 +261,7 @@
     "nth": 1
    }
   ],
-  "order": 385
+  "order": 462
  },
  {
   "id": "πατάτα",
@@ -127,7 +293,7 @@
     "nth": 1
    }
   ],
-  "order": 389
+  "order": 466
  },
  {
   "id": "καλά",
@@ -163,7 +329,7 @@
     "nth": 1
    }
   ],
-  "order": 391
+  "order": 468
  },
  {
   "id": "γιαγιά",
@@ -197,7 +363,7 @@
     "nth": 1
    }
   ],
-  "order": 392
+  "order": 469
  },
  {
   "id": "κρέας",
@@ -229,7 +395,7 @@
     "nth": 1
    }
   ],
-  "order": 394
+  "order": 471
  },
  {
   "id": "καλά#2",
@@ -267,6 +433,6 @@
     "nth": 1
    }
   ],
-  "order": 403
+  "order": 480
  }
 ]

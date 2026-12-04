@@ -1,0 +1,346 @@
+{
+ "schema": 1,
+ "pair": "el-en",
+ "title": "Ταξίδι",
+ "sections": [
+  {
+   "level": 1,
+   "title": "Επίπεδο 1",
+   "units": [
+    "u-el-L1-01",
+    "u-el-L1-02",
+    "u-el-L1-03",
+    "u-el-L1-04",
+    "u-el-L1-05",
+    "cp-el-L1-1"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "u-el-L1-01",
+   "level": 1,
+   "index": 1,
+   "title": "Στο καφενείο",
+   "title_en": "At the café",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-01:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-01",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-01:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-01"
+    },
+    {
+     "id": "el-L1-01:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-01",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-01:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "cafe",
+     "targets": [
+      "ο καφές",
+      "η ζάχαρη",
+      "παρακαλώ"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-01:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-01",
+     "prompt_en": "Order a coffee and something to eat in 2–3 Greek sentences.",
+     "use": [
+      "ο καφές",
+      "θέλω"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-02",
+   "level": 1,
+   "index": 2,
+   "title": "Στη λαϊκή",
+   "title_en": "At the street market",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-02:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-02",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-02:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-02"
+    },
+    {
+     "id": "el-L1-02:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-02",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-02:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "market",
+     "targets": [
+      "πόσο",
+      "το κιλό",
+      "το ευρώ"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-02:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-02",
+     "prompt_en": "Write a short shopping list in Greek and ask for one price.",
+     "use": [
+      "θέλω",
+      "πόσο"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-03",
+   "level": 1,
+   "index": 3,
+   "title": "Με το πλοίο",
+   "title_en": "On the ferry",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-03:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-03",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-03:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-03"
+    },
+    {
+     "id": "el-L1-03:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-03",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-03:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "train",
+     "targets": [
+      "το εισιτήριο",
+      "το πλοίο",
+      "πότε"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-03:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-03",
+     "prompt_en": "Describe a trip by ferry or train in 2–3 Greek sentences.",
+     "use": [
+      "το πλοίο",
+      "φεύγει"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-04",
+   "level": 1,
+   "index": 4,
+   "title": "Στην ταβέρνα",
+   "title_en": "At the taverna",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-04:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-04",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-04:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-04"
+    },
+    {
+     "id": "el-L1-04:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-04",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-04:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "restaurant",
+     "targets": [
+      "παραγγέλνω",
+      "ο λογαριασμός",
+      "νόστιμος"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-04:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-04",
+     "prompt_en": "Order a meal at a taverna in 2–3 Greek sentences.",
+     "use": [
+      "θέλω",
+      "ο λογαριασμός"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-05",
+   "level": 1,
+   "index": 5,
+   "title": "Στην παραλία",
+   "title_en": "At the beach",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-05:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-05",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-05:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-05"
+    },
+    {
+     "id": "el-L1-05:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-05",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-05:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "beach",
+     "targets": [
+      "η ζέστη",
+      "η θάλασσα",
+      "κολυμπάω"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-05:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-05",
+     "prompt_en": "Describe a day at the beach in 2–3 Greek sentences.",
+     "use": [
+      "η παραλία",
+      "η θάλασσα"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-el-L1-1",
+   "level": 1,
+   "index": 6,
+   "title": "Επανάληψη",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-el-L1-1:test",
+     "type": "checkpoint",
+     "title": "Επανάληψη",
+     "units": [
+      "u-el-L1-01",
+      "u-el-L1-02",
+      "u-el-L1-03",
+      "u-el-L1-04",
+      "u-el-L1-05"
+     ],
+     "count": 15
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,335 @@
 [
  {
+  "id": "φραπές",
+  "front": "ο φραπές",
+  "lemma": "φραπές",
+  "back": "frappé",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "iced coffee"
+  ],
+  "definition": "frothy iced instant coffee, a Greek summer classic",
+  "examples": [
+   "Έναν φραπέ μέτριο με γάλα, παρακαλώ."
+  ],
+  "examples_en": [
+   "A frappé, medium sweet, with milk, please."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 2.76,
+  "share": 98.0,
+  "hint": "iced coffee",
+  "hint_context": "a cold frappé",
+  "example_marks": [
+   {
+    "text": "φραπέ",
+    "nth": 1
+   }
+  ],
+  "order": 15
+ },
+ {
+  "id": "λαϊκή",
+  "front": "η λαϊκή",
+  "lemma": "λαϊκή",
+  "back": "street market",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "farmers' market"
+  ],
+  "definition": "the weekly street market ('λαϊκή αγορά')",
+  "examples": [
+   "Κάθε Τετάρτη έχει λαϊκή στη γειτονιά μας."
+  ],
+  "examples_en": [
+   "Every Wednesday there's a street market in our neighborhood."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 0.13,
+  "share": 98.0,
+  "hint": "weekly, outdoor",
+  "hint_context": "go to the market",
+  "example_marks": [
+   {
+    "text": "λαϊκή",
+    "nth": 1
+   }
+  ],
+  "order": 19
+ },
+ {
+  "id": "μανάβης",
+  "front": "ο μανάβης",
+  "lemma": "μανάβης",
+  "back": "greengrocer",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a greengrocer (fruit and vegetable seller)",
+  "examples": [
+   "Ο μανάβης έχει φρέσκες ντομάτες."
+  ],
+  "examples_en": [
+   "The greengrocer has fresh tomatoes."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "sells vegetables",
+  "hint_context": "at the greengrocer's",
+  "example_marks": [
+   {
+    "text": "μανάβης",
+    "nth": 1
+   }
+  ],
+  "order": 20
+ },
+ {
+  "id": "γλάρος",
+  "front": "ο γλάρος",
+  "lemma": "γλάρος",
+  "back": "seagull",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "gull"
+  ],
+  "definition": "a seagull",
+  "examples": [
+   "Οι γλάροι ακολουθούν το πλοίο."
+  ],
+  "examples_en": [
+   "The seagulls follow the ship."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "sea bird",
+  "hint_context": "a seagull",
+  "example_marks": [
+   {
+    "text": "γλάροι",
+    "nth": 1
+   }
+  ],
+  "order": 35
+ },
+ {
+  "id": "σάντουιτς",
+  "front": "το σάντουιτς",
+  "lemma": "σάντουιτς",
+  "back": "sandwich",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a sandwich (doesn't change its form)",
+  "examples": [
+   "Για το πλοίο παίρνουμε σάντουιτς."
+  ],
+  "examples_en": [
+   "We're taking sandwiches for the ferry."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "snack",
+  "hint_context": "a cheese sandwich",
+  "example_marks": [
+   {
+    "text": "σάντουιτς",
+    "nth": 1
+   }
+  ],
+  "order": 40
+ },
+ {
+  "id": "πάω",
+  "front": "πάω",
+  "lemma": "πάω",
+  "back": "go",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to go (everyday short form of 'πηγαίνω'); 'Πάμε!' = Let's go!",
+  "examples": [
+   "Πάμε για μπάνιο;"
+  ],
+  "examples_en": [
+   "Shall we go for a swim?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 0.68,
+  "share": 98.0,
+  "hint": "short everyday form",
+  "hint_context": "let's go",
+  "example_marks": [
+   {
+    "text": "Πάμε",
+    "nth": 1
+   }
+  ],
+  "order": 46
+ },
+ {
+  "id": "χειροκροτώ",
+  "front": "χειροκροτώ",
+  "lemma": "χειροκροτώ",
+  "back": "applaud",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "clap"
+  ],
+  "definition": "to applaud",
+  "examples": [
+   "Όλοι χειροκροτούν τη νύφη."
+  ],
+  "examples_en": [
+   "Everyone applauds the bride."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "clap hands",
+  "hint_context": "applaud loudly",
+  "example_marks": [
+   {
+    "text": "χειροκροτούν",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "χειροκροτήσω",
+  "order": 49
+ },
+ {
+  "id": "μουσακάς",
+  "front": "ο μουσακάς",
+  "lemma": "μουσακάς",
+  "back": "moussaka",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "moussaka – baked aubergine and minced meat with béchamel",
+  "examples": [
+   "Ο μουσακάς της γιαγιάς είναι ο καλύτερος."
+  ],
+  "examples_en": [
+   "Grandma's moussaka is the best."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "baked dish",
+  "hint_context": "a portion of moussaka",
+  "example_marks": [
+   {
+    "text": "μουσακάς",
+    "nth": 1
+   }
+  ],
+  "order": 53
+ },
+ {
+  "id": "παραγγέλνω",
+  "front": "παραγγέλνω",
+  "lemma": "παραγγέλνω",
+  "back": "order",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to order (food, goods)",
+  "examples": [
+   "Τι θα παραγγείλουμε;"
+  ],
+  "examples_en": [
+   "What shall we order?"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": -1.35,
+  "share": 98.0,
+  "hint": "at a restaurant",
+  "hint_context": "order food",
+  "example_marks": [
+   {
+    "text": "παραγγείλουμε",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "παραγγείλω",
+  "order": 54
+ },
+ {
+  "id": "ξαφνικά",
+  "front": "ξαφνικά",
+  "lemma": "ξαφνικά",
+  "back": "suddenly",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "suddenly",
+  "examples": [
+   "Ξαφνικά άρχισε να βρέχει."
+  ],
+  "examples_en": [
+   "Suddenly it started to rain."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 0.79,
+  "share": 98.0,
+  "hint": "all at once",
+  "hint_context": "suddenly",
+  "example_marks": [
+   {
+    "text": "Ξαφνικά",
+    "nth": 1
+   }
+  ],
+  "order": 70
+ },
+ {
   "id": "αυτός",
   "front": "αυτός",
   "lemma": "αυτός",
@@ -169,6 +499,40 @@
   "order": 285
  },
  {
+  "id": "προς",
+  "front": "προς",
+  "lemma": "προς",
+  "back": "towards",
+  "band": 8,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "to"
+  ],
+  "definition": "towards (also in signs: 'Προς Πειραιά' = to Piraeus)",
+  "examples": [
+   "Το λεωφορείο πηγαίνει προς το κέντρο."
+  ],
+  "examples_en": [
+   "The bus goes towards the center."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Preposition",
+  "gender": "",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "direction",
+  "hint_context": "towards the sea",
+  "example_marks": [
+   {
+    "text": "προς",
+    "nth": 1
+   }
+  ],
+  "order": 291
+ },
+ {
   "id": "χωρίς",
   "front": "χωρίς",
   "lemma": "χωρίς",
@@ -198,7 +562,7 @@
     "nth": 1
    }
   ],
-  "order": 291
+  "order": 297
  },
  {
   "id": "όμως",
@@ -233,7 +597,7 @@
     "nth": 1
    }
   ],
-  "order": 297
+  "order": 303
  },
  {
   "id": "όπως",
@@ -268,7 +632,7 @@
     "nth": 1
    }
   ],
-  "order": 303
+  "order": 309
  },
  {
   "id": "εσείς",
@@ -302,7 +666,7 @@
     "nth": 1
    }
   ],
-  "order": 309
+  "order": 315
  },
  {
   "id": "μέσα",
@@ -340,7 +704,7 @@
     "nth": 1
    }
   ],
-  "order": 407
+  "order": 484
  },
  {
   "id": "Τρίτη",
@@ -372,7 +736,7 @@
     "nth": 1
    }
   ],
-  "order": 408
+  "order": 485
  },
  {
   "id": "μέσα#2",
@@ -410,7 +774,7 @@
     "nth": 1
    }
   ],
-  "order": 409
+  "order": 486
  },
  {
   "id": "γλυκό",
@@ -445,7 +809,7 @@
     "nth": 1
    }
   ],
-  "order": 410
+  "order": 487
  },
  {
   "id": "λεπτό",
@@ -477,7 +841,7 @@
     "nth": 1
    }
   ],
-  "order": 411
+  "order": 488
  },
  {
   "id": "κοντά",
@@ -512,7 +876,7 @@
     "nth": 1
    }
   ],
-  "order": 412
+  "order": 489
  },
  {
   "id": "πολύ",
@@ -544,7 +908,7 @@
     "nth": 1
    }
   ],
-  "order": 413
+  "order": 490
  },
  {
   "id": "μπύρα",
@@ -576,7 +940,7 @@
     "nth": 1
    }
   ],
-  "order": 414
+  "order": 491
  },
  {
   "id": "Πέμπτη",
@@ -608,7 +972,7 @@
     "nth": 1
    }
   ],
-  "order": 415
+  "order": 492
  },
  {
   "id": "πρωινό",
@@ -640,7 +1004,7 @@
     "nth": 1
    }
   ],
-  "order": 416
+  "order": 493
  },
  {
   "id": "μόνο",
@@ -674,7 +1038,7 @@
     "nth": 1
    }
   ],
-  "order": 417
+  "order": 494
  },
  {
   "id": "μακριά",
@@ -708,7 +1072,7 @@
     "nth": 1
    }
   ],
-  "order": 418
+  "order": 495
  },
  {
   "id": "δεξιά",
@@ -742,7 +1106,7 @@
     "nth": 1
    }
   ],
-  "order": 419
+  "order": 496
  },
  {
   "id": "μουσική",
@@ -774,7 +1138,7 @@
     "nth": 1
    }
   ],
-  "order": 420
+  "order": 497
  },
  {
   "id": "αργά",
@@ -806,7 +1170,7 @@
     "nth": 1
    }
   ],
-  "order": 421
+  "order": 498
  },
  {
   "id": "πόσο",
@@ -841,7 +1205,7 @@
     "nth": 1
    }
   ],
-  "order": 422
+  "order": 499
  },
  {
   "id": "γρήγορα",
@@ -875,7 +1239,7 @@
     "nth": 1
    }
   ],
-  "order": 423
+  "order": 500
  },
  {
   "id": "μητέρα",
@@ -909,7 +1273,7 @@
     "nth": 1
    }
   ],
-  "order": 424
+  "order": 501
  },
  {
   "id": "αριστερά",
@@ -943,7 +1307,7 @@
     "nth": 1
    }
   ],
-  "order": 425
+  "order": 502
  },
  {
   "id": "ίσως",
@@ -977,7 +1341,7 @@
     "nth": 1
    }
   ],
-  "order": 426
+  "order": 503
  },
  {
   "id": "νωρίς",
@@ -1009,7 +1373,7 @@
     "nth": 1
    }
   ],
-  "order": 427
+  "order": 504
  },
  {
   "id": "χθες",
@@ -1041,7 +1405,7 @@
     "nth": 1
    }
   ],
-  "order": 428
+  "order": 505
  },
  {
   "id": "Δευτέρα",
@@ -1073,7 +1437,7 @@
     "nth": 1
    }
   ],
-  "order": 429
+  "order": 506
  },
  {
   "id": "πώς",
@@ -1105,7 +1469,7 @@
     "nth": 1
    }
   ],
-  "order": 430
+  "order": 507
  },
  {
   "id": "ελληνικά",
@@ -1140,7 +1504,7 @@
    }
   ],
   "number": "pl",
-  "order": 431
+  "order": 508
  },
  {
   "id": "μέρα",
@@ -1172,7 +1536,7 @@
     "nth": 1
    }
   ],
-  "order": 432
+  "order": 509
  },
  {
   "id": "αδερφή",
@@ -1204,6 +1568,6 @@
     "nth": 1
    }
   ],
-  "order": 433
+  "order": 510
  }
 ]

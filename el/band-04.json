@@ -1,5 +1,469 @@
 [
  {
+  "id": "καφενείο",
+  "front": "το καφενείο",
+  "lemma": "καφενείο",
+  "back": "café",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "coffee house"
+  ],
+  "definition": "a traditional Greek café, where older men drink coffee and play backgammon",
+  "examples": [
+   "Ο παππούς πηγαίνει κάθε πρωί στο καφενείο."
+  ],
+  "examples_en": [
+   "Grandpa goes to the café every morning."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.12,
+  "share": 98.0,
+  "hint": "traditional, village",
+  "hint_context": "the village café",
+  "example_marks": [
+   {
+    "text": "καφενείο",
+    "nth": 1
+   }
+  ],
+  "order": 1
+ },
+ {
+  "id": "σερβιτόρος",
+  "front": "ο σερβιτόρος",
+  "lemma": "σερβιτόρος",
+  "back": "waiter",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a waiter ('η σερβιτόρα' = waitress)",
+  "examples": [
+   "Ο σερβιτόρος φέρνει τον λογαριασμό."
+  ],
+  "examples_en": [
+   "The waiter brings the bill."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.98,
+  "share": 98.0,
+  "hint": "serves food",
+  "hint_context": "call the waiter",
+  "example_marks": [
+   {
+    "text": "σερβιτόρος",
+    "nth": 1
+   }
+  ],
+  "order": 4
+ },
+ {
+  "id": "διπλανός",
+  "front": "διπλανός",
+  "lemma": "διπλανός",
+  "back": "next",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "next-door",
+   "neighboring"
+  ],
+  "definition": "next, next-door ('ο διπλανός' = the neighbor)",
+  "examples": [
+   "Ο διπλανός μου στο πλοίο μιλάει γερμανικά."
+  ],
+  "examples_en": [
+   "The person next to me on the ferry speaks German."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.07,
+  "share": 98.0,
+  "hint": "beside, next-door",
+  "hint_context": "the next table",
+  "example_marks": [
+   {
+    "text": "διπλανός",
+    "nth": 1
+   }
+  ],
+  "order": 7
+ },
+ {
+  "id": "κερνάω",
+  "front": "κερνάω",
+  "lemma": "κερνάω",
+  "back": "treat",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "buy a drink"
+  ],
+  "definition": "to treat someone (to a drink, a coffee); 'κερνάω εγώ' = it's on me",
+  "examples": [
+   "Σήμερα κερνάω εγώ!"
+  ],
+  "examples_en": [
+   "Today it's on me!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.24,
+  "share": 98.0,
+  "hint": "pay for others",
+  "hint_context": "it's my treat",
+  "example_marks": [
+   {
+    "text": "κερνάω",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "κεράσω",
+  "order": 9
+ },
+ {
+  "id": "λάμπω",
+  "front": "λάμπω",
+  "lemma": "λάμπω",
+  "back": "shine",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to shine",
+  "examples": [
+   "Ο ήλιος λάμπει όλη μέρα."
+  ],
+  "examples_en": [
+   "The sun shines all day."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.15,
+  "share": 98.0,
+  "hint": "give light",
+  "hint_context": "the sun shines",
+  "example_marks": [
+   {
+    "text": "λάμπει",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "λάμψω",
+  "order": 10
+ },
+ {
+  "id": "σταφύλι",
+  "front": "το σταφύλι",
+  "lemma": "σταφύλι",
+  "back": "grape",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grapes"
+  ],
+  "definition": "grapes ('ένα σταφύλι' = a bunch or a grape)",
+  "examples": [
+   "Τον Αύγουστο τα σταφύλια είναι γλυκά."
+  ],
+  "examples_en": [
+   "In August the grapes are sweet."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.98,
+  "share": 98.0,
+  "hint": "for wine",
+  "hint_context": "a bunch of grapes",
+  "example_marks": [
+   {
+    "text": "σταφύλια",
+    "nth": 1
+   }
+  ],
+  "order": 22
+ },
+ {
+  "id": "πορτοκάλι",
+  "front": "το πορτοκάλι",
+  "lemma": "πορτοκάλι",
+  "back": "orange",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an orange (the fruit)",
+  "examples": [
+   "Ένας χυμός πορτοκάλι, παρακαλώ."
+  ],
+  "examples_en": [
+   "An orange juice, please."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.09,
+  "share": 98.0,
+  "hint": "citrus fruit",
+  "hint_context": "orange juice",
+  "example_marks": [
+   {
+    "text": "πορτοκάλι",
+    "nth": 1
+   }
+  ],
+  "order": 30
+ },
+ {
+  "id": "βαλίτσα",
+  "front": "η βαλίτσα",
+  "lemma": "βαλίτσα",
+  "back": "suitcase",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a suitcase",
+  "examples": [
+   "Η βαλίτσα μου είναι ακόμα στο αυτοκίνητο."
+  ],
+  "examples_en": [
+   "My suitcase is still in the car."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "for travel",
+  "hint_context": "pack a suitcase",
+  "example_marks": [
+   {
+    "text": "βαλίτσα",
+    "nth": 1
+   }
+  ],
+  "order": 34
+ },
+ {
+  "id": "απλώνω",
+  "front": "απλώνω",
+  "lemma": "απλώνω",
+  "back": "spread",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stretch out",
+   "hang out"
+  ],
+  "definition": "to spread, stretch out; hang out (laundry); 'απλώνω το χέρι' = reach out",
+  "examples": [
+   "Απλώνω την πετσέτα στην άμμο."
+  ],
+  "examples_en": [
+   "I spread the towel on the sand."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.19,
+  "share": 98.0,
+  "hint": "lay out",
+  "hint_context": "reach out",
+  "example_marks": [
+   {
+    "text": "Απλώνω",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "απλώσω",
+  "order": 42
+ },
+ {
+  "id": "επιβάτης",
+  "front": "ο επιβάτης",
+  "lemma": "επιβάτης",
+  "back": "passenger",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a passenger",
+  "examples": [
+   "Οι επιβάτες για τη Νάξο, παρακαλώ στο πλοίο!"
+  ],
+  "examples_en": [
+   "Passengers for Naxos, please board the ship!"
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.09,
+  "share": 98.0,
+  "hint": "travels on a vehicle",
+  "hint_context": "passengers",
+  "example_marks": [
+   {
+    "text": "επιβάτες",
+    "nth": 1
+   }
+  ],
+  "order": 43
+ },
+ {
+  "id": "μενού",
+  "front": "το μενού",
+  "lemma": "μενού",
+  "back": "menu",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a menu (doesn't change its form)",
+  "examples": [
+   "Μας φέρνετε το μενού, παρακαλώ;"
+  ],
+  "examples_en": [
+   "Could you bring us the menu, please?"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "list of dishes",
+  "hint_context": "the menu",
+  "example_marks": [
+   {
+    "text": "μενού",
+    "nth": 1
+   }
+  ],
+  "order": 61
+ },
+ {
+  "id": "περίπτερο",
+  "front": "το περίπτερο",
+  "lemma": "περίπτερο",
+  "back": "kiosk",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a street kiosk (drinks, ice cream, newspapers)",
+  "examples": [
+   "Αγοράζω νερό από το περίπτερο."
+  ],
+  "examples_en": [
+   "I buy water from the kiosk."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.24,
+  "share": 98.0,
+  "hint": "small street shop",
+  "hint_context": "at the kiosk",
+  "example_marks": [
+   {
+    "text": "περίπτερο",
+    "nth": 1
+   }
+  ],
+  "order": 72
+ },
+ {
+  "id": "πετσέτα",
+  "front": "η πετσέτα",
+  "lemma": "πετσέτα",
+  "back": "towel",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a towel",
+  "examples": [
+   "Ξέχασα την πετσέτα στο δωμάτιο."
+  ],
+  "examples_en": [
+   "I forgot the towel in the room."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.99,
+  "share": 98.0,
+  "hint": "for drying",
+  "hint_context": "a beach towel",
+  "example_marks": [
+   {
+    "text": "πετσέτα",
+    "nth": 1
+   }
+  ],
+  "order": 73
+ },
+ {
+  "id": "ξαπλώνω",
+  "front": "ξαπλώνω",
+  "lemma": "ξαπλώνω",
+  "back": "lie down",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to lie down",
+  "examples": [
+   "Μετά το φαγητό ξαπλώνω λίγο."
+  ],
+  "examples_en": [
+   "After the meal I lie down for a bit."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.98,
+  "share": 98.0,
+  "hint": "rest",
+  "hint_context": "lie on the beach",
+  "example_marks": [
+   {
+    "text": "ξαπλώνω",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "ξαπλώσω",
+  "order": 79
+ },
+ {
   "id": "σαλάτα",
   "front": "η σαλάτα",
   "lemma": "σαλάτα",
@@ -29,7 +493,7 @@
     "nth": 1
    }
   ],
-  "order": 358
+  "order": 435
  },
  {
   "id": "άσπρος",
@@ -61,7 +525,7 @@
     "nth": 1
    }
   ],
-  "order": 361
+  "order": 438
  },
  {
   "id": "φτηνός",
@@ -95,7 +559,7 @@
     "nth": 1
    }
   ],
-  "order": 362
+  "order": 439
  },
  {
   "id": "κουρασμένος",
@@ -127,7 +591,7 @@
     "nth": 1
    }
   ],
-  "order": 369
+  "order": 446
  },
  {
   "id": "κολυμπάω",
@@ -160,7 +624,7 @@
    }
   ],
   "aspect_pair": "κολυμπήσω",
-  "order": 373
+  "order": 450
  },
  {
   "id": "τηλεφωνώ",
@@ -195,7 +659,7 @@
    }
   ],
   "aspect_pair": "τηλεφωνήσω",
-  "order": 375
+  "order": 452
  },
  {
   "id": "αρνί",
@@ -227,7 +691,7 @@
     "nth": 1
    }
   ],
-  "order": 377
+  "order": 454
  },
  {
   "id": "ντομάτα",
@@ -259,7 +723,7 @@
     "nth": 1
    }
   ],
-  "order": 378
+  "order": 455
  },
  {
   "id": "ταβέρνα",
@@ -293,7 +757,7 @@
     "nth": 1
    }
   ],
-  "order": 379
+  "order": 456
  },
  {
   "id": "ευθεία",
@@ -325,7 +789,7 @@
     "nth": 1
    }
   ],
-  "order": 382
+  "order": 459
  },
  {
   "id": "πάντα",
@@ -357,7 +821,7 @@
     "nth": 1
    }
   ],
-  "order": 388
+  "order": 465
  },
  {
   "id": "γεια#2",
@@ -395,6 +859,6 @@
     "nth": 1
    }
   ],
-  "order": 393
+  "order": 470
  }
 ]
