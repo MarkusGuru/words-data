@@ -18,7 +18,13 @@
     "u-el-L1-08",
     "u-el-L1-09",
     "u-el-L1-10",
-    "cp-el-L1-2"
+    "cp-el-L1-2",
+    "u-el-L1-11",
+    "u-el-L1-12",
+    "u-el-L1-13",
+    "u-el-L1-14",
+    "u-el-L1-15",
+    "cp-el-L1-3"
    ]
   }
  ],
@@ -668,6 +674,331 @@
       "u-el-L1-08",
       "u-el-L1-09",
       "u-el-L1-10"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-11",
+   "level": 1,
+   "index": 13,
+   "title": "Στην Κρήτη",
+   "title_en": "On Crete",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-11:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-11",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-11:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-11"
+    },
+    {
+     "id": "el-L1-11:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-11",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-11:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "hotel",
+     "targets": [
+      "πού",
+      "η έξοδος",
+      "το ταξί"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-11:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-11",
+     "prompt_en": "Describe a famous place you visited in 2–3 Greek sentences.",
+     "use": [
+      "παλιός",
+      "βλέπω"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-12",
+   "level": 1,
+   "index": 14,
+   "title": "Στον γιατρό",
+   "title_en": "At the doctor's",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-12:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-12",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-12:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-12"
+    },
+    {
+     "id": "el-L1-12:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-12",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-12:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "doctor",
+     "targets": [
+      "πονάει",
+      "ο πυρετός",
+      "το φάρμακο"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-12:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-12",
+     "prompt_en": "Tell a doctor in Greek what hurts and since when (2–3 sentences).",
+     "use": [
+      "πονάει",
+      "έχω"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-13",
+   "level": 1,
+   "index": 15,
+   "title": "Η φουρτούνα",
+   "title_en": "The storm",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-13:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-13",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-13:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-13"
+    },
+    {
+     "id": "el-L1-13:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-13",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-13:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "train",
+     "targets": [
+      "ο καιρός",
+      "το πλοίο",
+      "φτάνει"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-13:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-13",
+     "prompt_en": "Describe today's weather in 2–3 Greek sentences.",
+     "use": [
+      "ο καιρός",
+      "φυσάει"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-14",
+   "level": 1,
+   "index": 16,
+   "title": "Χριστούγεννα στην Αθήνα",
+   "title_en": "Christmas in Athens",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-14:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-14",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-14:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-14"
+    },
+    {
+     "id": "el-L1-14:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-14",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-14:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "winter",
+     "targets": [
+      "τα Χριστούγεννα",
+      "τα κάλαντα",
+      "γλυκά"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-14:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-14",
+     "prompt_en": "Write a Christmas greeting in Greek for a friend.",
+     "use": [
+      "τα Χριστούγεννα",
+      "Χρόνια πολλά!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L1-15",
+   "level": 1,
+   "index": 17,
+   "title": "Καλή Χρονιά!",
+   "title_en": "Happy New Year!",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L1-15:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L1-15",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L1-15:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-15"
+    },
+    {
+     "id": "el-L1-15:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L1-15",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L1-15:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "moving",
+     "targets": [
+      "ευχαριστώ",
+      "ξανάρχομαι",
+      "καλό ταξίδι"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L1-15:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L1-15",
+     "prompt_en": "Write a short thank-you and goodbye message in Greek.",
+     "use": [
+      "ευχαριστώ",
+      "σύντομα"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-el-L1-3",
+   "level": 1,
+   "index": 18,
+   "title": "Επανάληψη",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-el-L1-3:test",
+     "type": "checkpoint",
+     "title": "Επανάληψη",
+     "units": [
+      "u-el-L1-11",
+      "u-el-L1-12",
+      "u-el-L1-13",
+      "u-el-L1-14",
+      "u-el-L1-15"
      ],
      "count": 15
     }
