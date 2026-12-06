@@ -2003,72 +2003,214 @@
   "order": 388
  },
  {
-  "id": "Mikołaj",
-  "front": "Mikołaj",
-  "lemma": "Mikołaj",
-  "back": "Santa Claus",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "St. Nicholas"
-  ],
-  "definition": "Santa Claus, St. Nicholas (also a first name)",
-  "examples": [
-   "Dzieci piszą listy do Mikołaja."
-  ],
-  "examples_en": [
-   "Children write letters to Santa."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.49,
-  "share": 98.0,
-  "hint": "brings presents",
-  "hint_context": "a letter to Santa",
-  "example_marks": [
-   {
-    "text": "Mikołaja",
-    "nth": 1
-   }
-  ],
-  "animacy": "pers",
-  "order": 394
- },
- {
-  "id": "worek",
-  "front": "worek",
-  "lemma": "worek",
-  "back": "sack",
+  "id": "lustro",
+  "front": "lustro",
+  "lemma": "lustro",
+  "back": "mirror",
   "band": 3,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "a sack, a big bag",
+  "definition": "a mirror",
   "examples": [
-   "Mikołaj ma worek pełen prezentów."
+   "Patrzę w lustro i się uśmiecham."
   ],
   "examples_en": [
-   "Santa has a sack full of presents."
+   "I look in the mirror and smile."
   ],
   "claude": true,
-  "topic": "christmas",
+  "topic": "",
   "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.41,
+  "gender": "n",
+  "zipf": 4.47,
   "share": 98.0,
-  "hint": "big bag",
-  "hint_context": "a sack of presents",
+  "hint": "shows your face",
+  "hint_context": "look in the mirror",
   "example_marks": [
    {
-    "text": "worek",
+    "text": "lustro",
+    "nth": 1
+   }
+  ],
+  "order": 395
+ },
+ {
+  "id": "dotykać",
+  "front": "dotykać",
+  "lemma": "dotykać",
+  "back": "touch",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to touch",
+  "examples": [
+   "Nie dotykaj, to gorące!"
+  ],
+  "examples_en": [
+   "Don't touch, it's hot!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.52,
+  "share": 98.0,
+  "hint": "with the hand",
+  "hint_context": "don't touch",
+  "example_marks": [
+   {
+    "text": "dotykaj",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "dotknąć",
+  "order": 402
+ },
+ {
+  "id": "fotel",
+  "front": "fotel",
+  "lemma": "fotel",
+  "back": "armchair",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "chair",
+   "seat"
+  ],
+  "definition": "an armchair; a (car, hairdresser's) seat",
+  "examples": [
+   "Dziadek siedzi w fotelu i czyta."
+  ],
+  "examples_en": [
+   "Grandpa sits in the armchair reading."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.3,
+  "share": 98.0,
+  "hint": "comfy chair with arms",
+  "hint_context": "a comfortable armchair",
+  "example_marks": [
+   {
+    "text": "fotelu",
     "nth": 1
    }
   ],
   "animacy": "inan",
-  "order": 400
+  "order": 403
+ },
+ {
+  "id": "lew",
+  "front": "lew",
+  "lemma": "lew",
+  "back": "lion",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a lion",
+  "examples": [
+   "Lew jest królem zwierząt."
+  ],
+  "examples_en": [
+   "The lion is king of the animals."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.44,
+  "share": 98.0,
+  "hint": "big cat with a mane",
+  "hint_context": "brave as a lion",
+  "example_marks": [
+   {
+    "text": "Lew",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 406
+ },
+ {
+  "id": "myć",
+  "front": "myć",
+  "lemma": "myć",
+  "back": "wash",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "clean"
+  ],
+  "definition": "to wash ('myć się' = to wash oneself)",
+  "examples": [
+   "Myję ręce przed obiadem."
+  ],
+  "examples_en": [
+   "I wash my hands before lunch."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.27,
+  "share": 98.0,
+  "hint": "with water",
+  "hint_context": "wash your hands",
+  "example_marks": [
+   {
+    "text": "Myję",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "umyć",
+  "order": 407
+ },
+ {
+  "id": "przepis#2",
+  "front": "przepis",
+  "lemma": "przepis",
+  "back": "regulation",
+  "band": 3,
+  "kind": "word",
+  "register": "formal",
+  "alts": [
+   "rule"
+  ],
+  "definition": "a rule, regulation ('przepisy')",
+  "examples": [
+   "Takie są przepisy."
+  ],
+  "examples_en": [
+   "Those are the rules."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.15,
+  "lemma_id": "przepis",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Takie są przepisy.",
+  "share": 23.0,
+  "hint": "official rules",
+  "hint_context": "traffic rules",
+  "example_marks": [
+   {
+    "text": "przepisy",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 416
  },
  {
   "id": "cicho",
@@ -2102,7 +2244,515 @@
     "nth": 1
    }
   ],
-  "order": 401
+  "order": 424
+ },
+ {
+  "id": "komedia",
+  "front": "komedia",
+  "lemma": "komedia",
+  "back": "comedy",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a comedy",
+  "examples": [
+   "Lubię komedie romantyczne."
+  ],
+  "examples_en": [
+   "I like romantic comedies."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.27,
+  "share": 98.0,
+  "hint": "funny film or play",
+  "hint_context": "a romantic comedy",
+  "example_marks": [
+   {
+    "text": "komedie",
+    "nth": 1
+   }
+  ],
+  "order": 426
+ },
+ {
+  "id": "grzyb",
+  "front": "grzyb",
+  "lemma": "grzyb",
+  "back": "mushroom",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a mushroom",
+  "examples": [
+   "Jesienią zbieramy grzyby w lesie."
+  ],
+  "examples_en": [
+   "In the autumn we pick mushrooms in the forest."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.4,
+  "share": 98.0,
+  "hint": "in the forest",
+  "hint_context": "pick mushrooms",
+  "example_marks": [
+   {
+    "text": "grzyby",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 438
+ },
+ {
+  "id": "kropka",
+  "front": "kropka",
+  "lemma": "kropka",
+  "back": "dot",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "spot",
+   "full stop"
+  ],
+  "definition": "a dot, spot; a full stop",
+  "examples": [
+   "Sukienka w białe kropki."
+  ],
+  "examples_en": [
+   "A dress with white polka dots."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.27,
+  "share": 98.0,
+  "hint": "small round mark",
+  "hint_context": "polka dots",
+  "example_marks": [
+   {
+    "text": "kropki",
+    "nth": 1
+   }
+  ],
+  "order": 445
+ },
+ {
+  "id": "liść",
+  "front": "liść",
+  "lemma": "liść",
+  "back": "leaf",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a leaf",
+  "examples": [
+   "Jesienią liście są żółte."
+  ],
+  "examples_en": [
+   "In autumn the leaves are yellow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.5,
+  "share": 98.0,
+  "hint": "green part of a tree",
+  "hint_context": "autumn leaves",
+  "example_marks": [
+   {
+    "text": "liście",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 448
+ },
+ {
+  "id": "nieść",
+  "front": "nieść",
+  "lemma": "nieść",
+  "back": "carry",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to carry (now, in one direction)",
+  "examples": [
+   "Max niesie walizki na górę."
+  ],
+  "examples_en": [
+   "Max is carrying the suitcases upstairs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.47,
+  "share": 98.0,
+  "hint": "right now",
+  "hint_context": "carry a bag",
+  "example_marks": [
+   {
+    "text": "niesie",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "zanieść",
+  "order": 450
+ },
+ {
+  "id": "nisko",
+  "front": "nisko",
+  "lemma": "nisko",
+  "back": "low",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "low down"
+  ],
+  "definition": "low, low down",
+  "examples": [
+   "Samolot leci bardzo nisko."
+  ],
+  "examples_en": [
+   "The plane is flying very low."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.46,
+  "share": 98.0,
+  "hint": "not high",
+  "hint_context": "bend down low",
+  "example_marks": [
+   {
+    "text": "nisko",
+    "nth": 1
+   }
+  ],
+  "order": 451
+ },
+ {
+  "id": "wstawać",
+  "front": "wstawać",
+  "lemma": "wstawać",
+  "back": "get up",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stand up"
+  ],
+  "definition": "to get up; to stand up",
+  "examples": [
+   "W niedzielę wstaję późno."
+  ],
+  "examples_en": [
+   "On Sunday I get up late."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.51,
+  "share": 98.0,
+  "hint": "out of bed",
+  "hint_context": "get up early",
+  "example_marks": [
+   {
+    "text": "wstaję",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "wstać",
+  "order": 458
+ },
+ {
+  "id": "mokry",
+  "front": "mokry",
+  "lemma": "mokry",
+  "back": "wet",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "wet",
+  "examples": [
+   "Mam mokre buty."
+  ],
+  "examples_en": [
+   "My shoes are wet."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.41,
+  "share": 98.0,
+  "hint": "not dry",
+  "hint_context": "wet hair",
+  "example_marks": [
+   {
+    "text": "mokre",
+    "nth": 1
+   }
+  ],
+  "order": 462
+ },
+ {
+  "id": "malować",
+  "front": "malować",
+  "lemma": "malować",
+  "back": "paint",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to paint",
+  "examples": [
+   "W weekend malujemy kuchnię."
+  ],
+  "examples_en": [
+   "At the weekend we're painting the kitchen."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.44,
+  "share": 98.0,
+  "hint": "use a brush",
+  "hint_context": "paint a picture",
+  "example_marks": [
+   {
+    "text": "malujemy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "pomalować",
+  "order": 470
+ },
+ {
+  "id": "drewno",
+  "front": "drewno",
+  "lemma": "drewno",
+  "back": "wood",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "firewood",
+   "timber"
+  ],
+  "definition": "wood, firewood",
+  "examples": [
+   "Ten stół jest z drewna."
+  ],
+  "examples_en": [
+   "This table is made of wood."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.51,
+  "share": 98.0,
+  "hint": "material from trees",
+  "hint_context": "chop wood",
+  "example_marks": [
+   {
+    "text": "drewna",
+    "nth": 1
+   }
+  ],
+  "order": 490
+ },
+ {
+  "id": "gitara",
+  "front": "gitara",
+  "lemma": "gitara",
+  "back": "guitar",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a guitar ('grać na gitarze')",
+  "examples": [
+   "Mój brat gra na gitarze."
+  ],
+  "examples_en": [
+   "My brother plays the guitar."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.46,
+  "share": 98.0,
+  "hint": "six strings",
+  "hint_context": "play the guitar",
+  "example_marks": [
+   {
+    "text": "gitarze",
+    "nth": 1
+   }
+  ],
+  "order": 492
+ },
+ {
+  "id": "namiot",
+  "front": "namiot",
+  "lemma": "namiot",
+  "back": "tent",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a tent ('rozbić namiot' = to pitch a tent)",
+  "examples": [
+   "Śpimy w namiocie."
+  ],
+  "examples_en": [
+   "We sleep in a tent."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.27,
+  "share": 98.0,
+  "hint": "for camping",
+  "hint_context": "pitch a tent",
+  "example_marks": [
+   {
+    "text": "namiocie",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 498
+ },
+ {
+  "id": "przestawać",
+  "front": "przestawać",
+  "lemma": "przestawać",
+  "back": "stop",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cease",
+   "quit"
+  ],
+  "definition": "to stop (doing something)",
+  "examples": [
+   "Deszcz przestaje padać."
+  ],
+  "examples_en": [
+   "The rain is stopping."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.54,
+  "share": 98.0,
+  "hint": "+ infinitive: no longer do",
+  "hint_context": "stop talking",
+  "example_marks": [
+   {
+    "text": "przestaje",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "przestać",
+  "order": 502
+ },
+ {
+  "id": "Mikołaj",
+  "front": "Mikołaj",
+  "lemma": "Mikołaj",
+  "back": "Santa Claus",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "St. Nicholas"
+  ],
+  "definition": "Santa Claus, St. Nicholas (also a first name)",
+  "examples": [
+   "Dzieci piszą listy do Mikołaja."
+  ],
+  "examples_en": [
+   "Children write letters to Santa."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.49,
+  "share": 98.0,
+  "hint": "brings presents",
+  "hint_context": "a letter to Santa",
+  "example_marks": [
+   {
+    "text": "Mikołaja",
+    "nth": 1
+   }
+  ],
+  "animacy": "pers",
+  "order": 509
+ },
+ {
+  "id": "worek",
+  "front": "worek",
+  "lemma": "worek",
+  "back": "sack",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a sack, a big bag",
+  "examples": [
+   "Mikołaj ma worek pełen prezentów."
+  ],
+  "examples_en": [
+   "Santa has a sack full of presents."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.41,
+  "share": 98.0,
+  "hint": "big bag",
+  "hint_context": "a sack of presents",
+  "example_marks": [
+   {
+    "text": "worek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 515
  },
  {
   "id": "stawiać#2",
@@ -2142,7 +2792,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "postawić",
-  "order": 410
+  "order": 523
  },
  {
   "id": "święta",
@@ -2177,7 +2827,7 @@
    }
   ],
   "number": "pl",
-  "order": 418
+  "order": 530
  },
  {
   "id": "łańcuch",
@@ -2212,7 +2862,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 425
+  "order": 538
  },
  {
   "id": "miód",
@@ -2245,46 +2895,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 428
- },
- {
-  "id": "przepis#2",
-  "front": "przepis",
-  "lemma": "przepis",
-  "back": "regulation",
-  "band": 3,
-  "kind": "word",
-  "register": "formal",
-  "alts": [
-   "rule"
-  ],
-  "definition": "a rule, regulation ('przepisy')",
-  "examples": [
-   "Takie są przepisy."
-  ],
-  "examples_en": [
-   "Those are the rules."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.15,
-  "lemma_id": "przepis",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Takie są przepisy.",
-  "share": 23.0,
-  "hint": "official rules",
-  "hint_context": "traffic rules",
-  "example_marks": [
-   {
-    "text": "przepisy",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 432
+  "order": 541
  },
  {
   "id": "puszka",
@@ -2318,7 +2929,7 @@
     "nth": 1
    }
   ],
-  "order": 442
+  "order": 552
  },
  {
   "id": "surowy",
@@ -2354,40 +2965,7 @@
     "nth": 1
    }
   ],
-  "order": 443
- },
- {
-  "id": "grzyb",
-  "front": "grzyb",
-  "lemma": "grzyb",
-  "back": "mushroom",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a mushroom",
-  "examples": [
-   "Jesienią zbieramy grzyby w lesie."
-  ],
-  "examples_en": [
-   "In the autumn we pick mushrooms in the forest."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.4,
-  "share": 98.0,
-  "hint": "in the forest",
-  "hint_context": "pick mushrooms",
-  "example_marks": [
-   {
-    "text": "grzyby",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 455
+  "order": 553
  },
  {
   "id": "Wesołych Świąt",
@@ -2421,7 +2999,7 @@
     "nth": 1
    }
   ],
-  "order": 468
+  "order": 577
  },
  {
   "id": "zmęczony",
@@ -2453,7 +3031,7 @@
     "nth": 1
    }
   ],
-  "order": 470
+  "order": 580
  },
  {
   "id": "organy",
@@ -2486,7 +3064,7 @@
    }
   ],
   "number": "pl",
-  "order": 476
+  "order": 584
  },
  {
   "id": "dookoła",
@@ -2520,7 +3098,7 @@
     "nth": 1
    }
   ],
-  "order": 741
+  "order": 747
  },
  {
   "id": "sukienka",
@@ -2552,7 +3130,7 @@
     "nth": 1
    }
   ],
-  "order": 1053
+  "order": 1131
  },
  {
   "id": "biegać",
@@ -2587,7 +3165,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1055
+  "order": 1133
  },
  {
   "id": "gotować",
@@ -2623,7 +3201,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ugotować",
-  "order": 1056
+  "order": 1134
  },
  {
   "id": "brzuch",
@@ -2659,7 +3237,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1059
+  "order": 1137
  },
  {
   "id": "wujek",
@@ -2692,41 +3270,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1060
- },
- {
-  "id": "dotykać",
-  "front": "dotykać",
-  "lemma": "dotykać",
-  "back": "touch",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to touch",
-  "examples": [
-   "Nie dotykaj, to gorące!"
-  ],
-  "examples_en": [
-   "Don't touch, it's hot!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.52,
-  "share": 98.0,
-  "hint": "with the hand",
-  "hint_context": "don't touch",
-  "example_marks": [
-   {
-    "text": "dotykaj",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "dotknąć",
-  "order": 1061
+  "order": 1138
  },
  {
   "id": "kolorowy",
@@ -2758,7 +3302,7 @@
     "nth": 1
    }
   ],
-  "order": 1062
+  "order": 1139
  },
  {
   "id": "rano~noun",
@@ -2790,7 +3334,7 @@
     "nth": 1
    }
   ],
-  "order": 1063
+  "order": 1140
  },
  {
   "id": "fotograf",
@@ -2823,7 +3367,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1065
+  "order": 1142
  },
  {
   "id": "powtórzyć",
@@ -2859,43 +3403,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "powtarzać",
-  "order": 1066
- },
- {
-  "id": "wstawać",
-  "front": "wstawać",
-  "lemma": "wstawać",
-  "back": "get up",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "stand up"
-  ],
-  "definition": "to get up; to stand up",
-  "examples": [
-   "W niedzielę wstaję późno."
-  ],
-  "examples_en": [
-   "On Sunday I get up late."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.51,
-  "share": 98.0,
-  "hint": "out of bed",
-  "hint_context": "get up early",
-  "example_marks": [
-   {
-    "text": "wstaję",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "wstać",
-  "order": 1067
+  "order": 1143
  },
  {
   "id": "podchodzić",
@@ -2932,7 +3440,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "podejść",
-  "order": 1069
+  "order": 1145
  },
  {
   "id": "podróżować",
@@ -2965,7 +3473,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1071
+  "order": 1147
  },
  {
   "id": "włączać",
@@ -3001,7 +3509,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "włączyć",
-  "order": 1072
+  "order": 1148
  },
  {
   "id": "kuzyn",
@@ -3034,41 +3542,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1073
- },
- {
-  "id": "nieść",
-  "front": "nieść",
-  "lemma": "nieść",
-  "back": "carry",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to carry (now, in one direction)",
-  "examples": [
-   "Max niesie walizki na górę."
-  ],
-  "examples_en": [
-   "Max is carrying the suitcases upstairs."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "right now",
-  "hint_context": "carry a bag",
-  "example_marks": [
-   {
-    "text": "niesie",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zanieść",
-  "order": 1074
+  "order": 1149
  },
  {
   "id": "wyciągać",
@@ -3104,7 +3578,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciągnąć",
-  "order": 1075
+  "order": 1150
  },
  {
   "id": "jesień",
@@ -3138,7 +3612,7 @@
     "nth": 1
    }
   ],
-  "order": 1076
+  "order": 1151
  },
  {
   "id": "gol",
@@ -3173,7 +3647,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1077
+  "order": 1152
  },
  {
   "id": "prysznic",
@@ -3206,7 +3680,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1078
+  "order": 1153
  },
  {
   "id": "przyjeżdżać",
@@ -3242,7 +3716,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjechać",
-  "order": 1079
+  "order": 1154
  },
  {
   "id": "para",
@@ -3278,7 +3752,7 @@
     "nth": 1
    }
   ],
-  "order": 1081
+  "order": 1156
  },
  {
   "id": "oddychać",
@@ -3312,7 +3786,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odetchnąć",
-  "order": 1082
+  "order": 1157
  },
  {
   "id": "szósty",
@@ -3344,7 +3818,7 @@
     "nth": 1
    }
   ],
-  "order": 1084
+  "order": 1159
  },
  {
   "id": "sok",
@@ -3377,7 +3851,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1085
+  "order": 1160
  },
  {
   "id": "dwadzieścia",
@@ -3409,7 +3883,7 @@
     "nth": 1
    }
   ],
-  "order": 1087
+  "order": 1162
  },
  {
   "id": "nawzajem",
@@ -3444,7 +3918,7 @@
     "nth": 1
    }
   ],
-  "order": 1088
+  "order": 1163
  },
  {
   "id": "woda gazowana",
@@ -3476,7 +3950,7 @@
     "nth": 1
    }
   ],
-  "order": 1089
+  "order": 1164
  },
  {
   "id": "toaleta",
@@ -3510,7 +3984,7 @@
     "nth": 1
    }
   ],
-  "order": 1091
+  "order": 1166
  },
  {
   "id": "wisieć",
@@ -3545,7 +4019,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1092
+  "order": 1167
  },
  {
   "id": "wódka",
@@ -3577,7 +4051,7 @@
     "nth": 1
    }
   ],
-  "order": 1093
+  "order": 1168
  },
  {
   "id": "zgubić",
@@ -3611,7 +4085,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "gubić",
-  "order": 1094
+  "order": 1169
  },
  {
   "id": "zupa",
@@ -3643,7 +4117,7 @@
     "nth": 1
    }
   ],
-  "order": 1095
+  "order": 1170
  },
  {
   "id": "prosto",
@@ -3677,7 +4151,7 @@
     "nth": 1
    }
   ],
-  "order": 1096
+  "order": 1171
  },
  {
   "id": "późno",
@@ -3709,7 +4183,7 @@
     "nth": 1
    }
   ],
-  "order": 1097
+  "order": 1172
  },
  {
   "id": "życzenia",
@@ -3744,7 +4218,7 @@
    }
   ],
   "number": "pl",
-  "order": 1099
+  "order": 1174
  },
  {
   "id": "całować",
@@ -3778,7 +4252,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pocałować",
-  "order": 1101
+  "order": 1176
  },
  {
   "id": "gotówka",
@@ -3810,7 +4284,7 @@
     "nth": 1
    }
   ],
-  "order": 1102
+  "order": 1177
  },
  {
   "id": "wnuk",
@@ -3845,7 +4319,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1103
+  "order": 1178
  },
  {
   "id": "skrzyżowanie",
@@ -3879,7 +4353,7 @@
     "nth": 1
    }
   ],
-  "order": 1104
+  "order": 1179
  },
  {
   "id": "zaproszenie",
@@ -3911,7 +4385,7 @@
     "nth": 1
    }
   ],
-  "order": 1105
+  "order": 1180
  },
  {
   "id": "wypić",
@@ -3947,43 +4421,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wypijać",
-  "order": 1106
- },
- {
-  "id": "myć",
-  "front": "myć",
-  "lemma": "myć",
-  "back": "wash",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "clean"
-  ],
-  "definition": "to wash ('myć się' = to wash oneself)",
-  "examples": [
-   "Myję ręce przed obiadem."
-  ],
-  "examples_en": [
-   "I wash my hands before lunch."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.27,
-  "share": 98.0,
-  "hint": "with water",
-  "hint_context": "wash your hands",
-  "example_marks": [
-   {
-    "text": "Myję",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "umyć",
-  "order": 1107
+  "order": 1181
  },
  {
   "id": "siódmy",
@@ -4015,7 +4453,7 @@
     "nth": 1
    }
   ],
-  "order": 1108
+  "order": 1182
  },
  {
   "id": "smaczny",
@@ -4049,7 +4487,7 @@
     "nth": 1
    }
   ],
-  "order": 1109
+  "order": 1183
  },
  {
   "id": "świecić",
@@ -4083,7 +4521,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaświecić",
-  "order": 1111
+  "order": 1185
  },
  {
   "id": "wino",
@@ -4115,7 +4553,7 @@
     "nth": 1
    }
   ],
-  "order": 1113
+  "order": 1187
  },
  {
   "id": "miło",
@@ -4149,7 +4587,7 @@
     "nth": 1
    }
   ],
-  "order": 1117
+  "order": 1191
  },
  {
   "id": "zimno",
@@ -4181,7 +4619,7 @@
     "nth": 1
    }
   ],
-  "order": 1129
+  "order": 1203
  },
  {
   "id": "dwanaście",
@@ -4213,7 +4651,7 @@
     "nth": 1
    }
   ],
-  "order": 1134
+  "order": 1208
  },
  {
   "id": "odpowiadać#2",
@@ -4253,7 +4691,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odpowiedzieć",
-  "order": 1157
+  "order": 1232
  },
  {
   "id": "zamek#2",
@@ -4290,7 +4728,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1159
+  "order": 1234
  },
  {
   "id": "para#2",
@@ -4326,6 +4764,6 @@
     "nth": 1
    }
   ],
-  "order": 1162
+  "order": 1237
  }
 ]

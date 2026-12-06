@@ -30,7 +30,13 @@
     "u-pl-L1-18",
     "u-pl-L1-19",
     "u-pl-L1-20",
-    "cp-pl-L1-4"
+    "cp-pl-L1-4",
+    "u-pl-L1-21",
+    "u-pl-L1-22",
+    "u-pl-L1-23",
+    "u-pl-L1-24",
+    "u-pl-L1-25",
+    "cp-pl-L1-5"
    ]
   },
   {
@@ -1369,9 +1375,339 @@
    ]
   },
   {
-   "id": "u-pl-XM-01",
+   "id": "u-pl-L1-21",
    "level": 1,
    "index": 25,
+   "title": "U fryzjera",
+   "title_en": "At the hairdresser's",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-21:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-21",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-21:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-21"
+    },
+    {
+     "id": "pl-L1-21:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-21",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-21:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "hotel",
+     "targets": [
+      "ostrzyc się",
+      "krótki",
+      "włosy",
+      "ile"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-21:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-21",
+     "prompt_en": "Retell \"U fryzjera\" in 2–3 Polish sentences.",
+     "use": [
+      "włosy",
+      "fryzjer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-22",
+   "level": 1,
+   "index": 26,
+   "title": "W kinie",
+   "title_en": "At the cinema",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-22:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-22",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-22:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-22"
+    },
+    {
+     "id": "pl-L1-22:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-22",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-22:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "cafe",
+     "targets": [
+      "bilet",
+      "film",
+      "miejsce",
+      "podobać się"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-22:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-22",
+     "prompt_en": "Write 2–3 Polish sentences about a film you saw.",
+     "use": [
+      "film",
+      "podobać się"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-23",
+   "level": 1,
+   "index": 27,
+   "title": "Grzybobranie",
+   "title_en": "Mushroom picking",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-23:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-23",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-23:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-23"
+    },
+    {
+     "id": "pl-L1-23:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-23",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-23:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "park",
+     "targets": [
+      "las",
+      "grzyb",
+      "znaleźć",
+      "koszyk"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-23:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-23",
+     "prompt_en": "Retell \"Grzybobranie\" in 2–3 Polish sentences.",
+     "use": [
+      "las",
+      "grzyb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-24",
+   "level": 1,
+   "index": 28,
+   "title": "Wielkanoc",
+   "title_en": "Easter",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-24:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-24",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-24:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-24"
+    },
+    {
+     "id": "pl-L1-24:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-24",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-24:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "birthday",
+     "targets": [
+      "Wielkanoc",
+      "jajko",
+      "zapraszać",
+      "Wesołych Świąt!"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-24:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-24",
+     "prompt_en": "Describe Easter (or another holiday) in your family in 2–3 Polish sentences.",
+     "use": [
+      "święta",
+      "rodzina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-25",
+   "level": 1,
+   "index": 29,
+   "title": "Majówka",
+   "title_en": "The May long weekend",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-25:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-25",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-25:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-25"
+    },
+    {
+     "id": "pl-L1-25:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-25",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-25:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "beach",
+     "targets": [
+      "jezioro",
+      "grill",
+      "deszcz",
+      "namiot"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-25:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-25",
+     "prompt_en": "Retell \"Majówka\" in 2–3 Polish sentences.",
+     "use": [
+      "grill",
+      "deszcz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-pl-L1-5",
+   "level": 1,
+   "index": 30,
+   "title": "Powtórka",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-pl-L1-5:test",
+     "type": "checkpoint",
+     "title": "Powtórka",
+     "units": [
+      "u-pl-L1-21",
+      "u-pl-L1-22",
+      "u-pl-L1-23",
+      "u-pl-L1-24",
+      "u-pl-L1-25"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-pl-XM-01",
+   "level": 1,
+   "index": 31,
    "title": "Mikołajki",
    "title_en": "St. Nicholas Day",
    "series": "swieta",
@@ -1432,7 +1768,7 @@
   {
    "id": "u-pl-XM-02",
    "level": 1,
-   "index": 26,
+   "index": 32,
    "title": "Choinka",
    "title_en": "The Christmas tree",
    "series": "swieta",
@@ -1493,7 +1829,7 @@
   {
    "id": "u-pl-XM-03",
    "level": 1,
-   "index": 27,
+   "index": 33,
    "title": "Pierniki",
    "title_en": "Gingerbread",
    "series": "swieta",
@@ -1554,7 +1890,7 @@
   {
    "id": "u-pl-XM-04",
    "level": 1,
-   "index": 28,
+   "index": 34,
    "title": "Wigilia",
    "title_en": "Christmas Eve",
    "series": "swieta",
@@ -1615,7 +1951,7 @@
   {
    "id": "u-pl-XM-05",
    "level": 1,
-   "index": 29,
+   "index": 35,
    "title": "Pasterka",
    "title_en": "Midnight Mass",
    "series": "swieta",
@@ -1676,7 +2012,7 @@
   {
    "id": "cp-pl-XM-1",
    "level": 1,
-   "index": 30,
+   "index": 36,
    "title": "Powtórka",
    "title_en": "Checkpoint",
    "series": "swieta",

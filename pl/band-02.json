@@ -3338,39 +3338,206 @@
   "order": 383
  },
  {
-  "id": "prezent",
-  "front": "prezent",
-  "lemma": "prezent",
-  "back": "present",
+  "id": "bok",
+  "front": "bok",
+  "lemma": "bok",
+  "back": "side",
   "band": 2,
   "kind": "word",
   "register": "neutral",
-  "alts": [
-   "gift"
-  ],
-  "definition": "a gift",
+  "alts": [],
+  "definition": "a side ('z boku' = at the side; 'obok' = next to)",
   "examples": [
-   "Prezenty leżą pod choinką."
+   "Śpię na boku."
   ],
   "examples_en": [
-   "The presents are under the tree."
+   "I sleep on my side."
   ],
   "claude": true,
-  "topic": "christmas",
+  "topic": "",
   "pos": "Noun",
   "gender": "m",
-  "zipf": 4.89,
+  "zipf": 4.82,
   "share": 98.0,
-  "hint": "gift",
-  "hint_context": "a Christmas present",
+  "hint": "left or right part",
+  "hint_context": "from the side",
   "example_marks": [
    {
-    "text": "Prezenty",
+    "text": "boku",
     "nth": 1
    }
   ],
   "animacy": "inan",
-  "order": 397
+  "order": 400
+ },
+ {
+  "id": "podłoga",
+  "front": "podłoga",
+  "lemma": "podłoga",
+  "back": "floor",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a floor (of a room)",
+  "examples": [
+   "Kot śpi na podłodze."
+  ],
+  "examples_en": [
+   "The cat sleeps on the floor."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.58,
+  "share": 98.0,
+  "hint": "you stand on it indoors",
+  "hint_context": "on the floor",
+  "example_marks": [
+   {
+    "text": "podłodze",
+    "nth": 1
+   }
+  ],
+  "order": 412
+ },
+ {
+  "id": "sen",
+  "front": "sen",
+  "lemma": "sen",
+  "back": "sleep",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "dream"
+  ],
+  "definition": "sleep; a dream",
+  "examples": [
+   "Miałem dziwny sen."
+  ],
+  "examples_en": [
+   "I had a strange dream."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.99,
+  "share": 98.0,
+  "hint": "rest at night; what you dream",
+  "hint_context": "a good night's sleep",
+  "example_marks": [
+   {
+    "text": "sen",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 414
+ },
+ {
+  "id": "kino",
+  "front": "kino",
+  "lemma": "kino",
+  "back": "cinema",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "movie theater",
+   "movies"
+  ],
+  "definition": "a cinema, movie theater ('iść do kina')",
+  "examples": [
+   "Idziemy dziś do kina?"
+  ],
+  "examples_en": [
+   "Shall we go to the cinema tonight?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.85,
+  "share": 98.0,
+  "hint": "where films are shown",
+  "hint_context": "go to the movies",
+  "example_marks": [
+   {
+    "text": "kina",
+    "nth": 1
+   }
+  ],
+  "order": 420
+ },
+ {
+  "id": "sala",
+  "front": "sala",
+  "lemma": "sala",
+  "back": "hall",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "room"
+  ],
+  "definition": "a large room for events, classes, etc.",
+  "examples": [
+   "Wesele będzie w dużej sali przy lesie."
+  ],
+  "examples_en": [
+   "The reception will be in a big hall by the forest."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.99,
+  "share": 98.0,
+  "hint": "large room for events",
+  "hint_context": "a wedding hall",
+  "example_marks": [
+   {
+    "text": "sali",
+    "nth": 1
+   }
+  ],
+  "order": 430
+ },
+ {
+  "id": "nóż",
+  "front": "nóż",
+  "lemma": "nóż",
+  "back": "knife",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a knife ('nożyk' = little knife)",
+  "examples": [
+   "Kroję chleb nożem."
+  ],
+  "examples_en": [
+   "I cut bread with a knife."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.63,
+  "share": 98.0,
+  "hint": "for cutting",
+  "hint_context": "a sharp knife",
+  "example_marks": [
+   {
+    "text": "nożem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 452
  },
  {
   "id": "dzielić się",
@@ -3404,7 +3571,288 @@
   ],
   "aspect": "impf",
   "aspect_pair": "podzielić się",
-  "order": 403
+  "order": 468
+ },
+ {
+  "id": "poświęcić",
+  "front": "poświęcić",
+  "lemma": "poświęcić",
+  "back": "bless",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "devote",
+   "sacrifice"
+  ],
+  "definition": "to bless; to devote (time), sacrifice",
+  "examples": [
+   "Ksiądz poświęci jedzenie w sobotę."
+  ],
+  "examples_en": [
+   "The priest will bless the food on Saturday."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.91,
+  "share": 98.0,
+  "hint": "make holy; give up",
+  "hint_context": "devote time",
+  "example_marks": [
+   {
+    "text": "poświęci",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "poświęcać",
+  "order": 475
+ },
+ {
+  "id": "szczęście#2",
+  "front": "szczęście",
+  "lemma": "szczęście",
+  "back": "happiness",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "joy"
+  ],
+  "definition": "the state of being happy",
+  "examples": [
+   "Życzymy wam dużo szczęścia na nowej drodze życia!"
+  ],
+  "examples_en": [
+   "We wish you lots of happiness in your new life together!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.31,
+  "lemma_id": "szczęście",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Życzymy wam dużo szczęścia na nowej drodze życia!",
+  "share": 48.0,
+  "hint": "joy",
+  "hint_context": "wish you happiness",
+  "example_marks": [
+   {
+    "text": "szczęścia",
+    "nth": 1
+   }
+  ],
+  "order": 481
+ },
+ {
+  "id": "jezioro",
+  "front": "jezioro",
+  "lemma": "jezioro",
+  "back": "lake",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a lake",
+  "examples": [
+   "Na Mazurach jest dużo jezior."
+  ],
+  "examples_en": [
+   "There are lots of lakes in Masuria."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.76,
+  "share": 98.0,
+  "hint": "water with land around",
+  "hint_context": "swim in the lake",
+  "example_marks": [
+   {
+    "text": "jezior",
+    "nth": 1
+   }
+  ],
+  "order": 484
+ },
+ {
+  "id": "padać",
+  "front": "padać",
+  "lemma": "padać",
+  "back": "rain",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fall",
+   "snow"
+  ],
+  "definition": "(of rain/snow) to fall: 'pada deszcz' = it's raining, 'pada śnieg' = it's snowing",
+  "examples": [
+   "Znowu pada deszcz."
+  ],
+  "examples_en": [
+   "It's raining again."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.64,
+  "share": 98.0,
+  "hint": "come down from the sky",
+  "hint_context": "it's raining",
+  "example_marks": [
+   {
+    "text": "pada",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "spaść",
+  "order": 487
+ },
+ {
+  "id": "dumny",
+  "front": "dumny",
+  "lemma": "dumny",
+  "back": "proud",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "proud",
+  "examples": [
+   "Jestem z ciebie dumny!"
+  ],
+  "examples_en": [
+   "I'm proud of you!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.9,
+  "share": 98.0,
+  "hint": "pleased with achievement",
+  "hint_context": "proud parents",
+  "example_marks": [
+   {
+    "text": "dumny",
+    "nth": 1
+   }
+  ],
+  "order": 491
+ },
+ {
+  "id": "maj",
+  "front": "maj",
+  "lemma": "maj",
+  "back": "May",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "May ('w maju' = in May)",
+  "examples": [
+   "Ich ślub był w maju."
+  ],
+  "examples_en": [
+   "Their wedding was in May."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.66,
+  "share": 98.0,
+  "hint": "month 5",
+  "hint_context": "in May",
+  "example_marks": [
+   {
+    "text": "maju",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 497
+ },
+ {
+  "id": "przeszkadzać",
+  "front": "przeszkadzać",
+  "lemma": "przeszkadzać",
+  "back": "bother",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "disturb",
+   "interrupt"
+  ],
+  "definition": "to bother, disturb ('nie przeszkadzaj!' = don't disturb!)",
+  "examples": [
+   "Czy muzyka ci przeszkadza?"
+  ],
+  "examples_en": [
+   "Does the music bother you?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.81,
+  "share": 98.0,
+  "hint": "get in the way",
+  "hint_context": "sorry to bother you",
+  "example_marks": [
+   {
+    "text": "przeszkadza",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "przeszkodzić",
+  "order": 503
+ },
+ {
+  "id": "prezent",
+  "front": "prezent",
+  "lemma": "prezent",
+  "back": "present",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "gift"
+  ],
+  "definition": "a gift",
+  "examples": [
+   "Prezenty leżą pod choinką."
+  ],
+  "examples_en": [
+   "The presents are under the tree."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.89,
+  "share": 98.0,
+  "hint": "gift",
+  "hint_context": "a Christmas present",
+  "example_marks": [
+   {
+    "text": "Prezenty",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 512
  },
  {
   "id": "stawiać",
@@ -3445,7 +3893,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "postawić",
-  "order": 409
+  "order": 522
  },
  {
   "id": "ramię",
@@ -3479,7 +3927,7 @@
     "nth": 1
    }
   ],
-  "order": 420
+  "order": 533
  },
  {
   "id": "sięgać",
@@ -3513,7 +3961,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "sięgnąć",
-  "order": 421
+  "order": 534
  },
  {
   "id": "kształt",
@@ -3548,7 +3996,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 437
+  "order": 547
  },
  {
   "id": "twardy",
@@ -3583,7 +4031,7 @@
     "nth": 1
    }
   ],
-  "order": 444
+  "order": 554
  },
  {
   "id": "przyszły",
@@ -3617,7 +4065,7 @@
     "nth": 1
    }
   ],
-  "order": 479
+  "order": 587
  },
  {
   "id": "bo~particle",
@@ -3652,7 +4100,7 @@
     "nth": 1
    }
   ],
-  "order": 735
+  "order": 741
  },
  {
   "id": "hasło",
@@ -3684,7 +4132,7 @@
     "nth": 1
    }
   ],
-  "order": 940
+  "order": 1022
  },
  {
   "id": "rzeka",
@@ -3716,7 +4164,7 @@
     "nth": 1
    }
   ],
-  "order": 941
+  "order": 1023
  },
  {
   "id": "pani",
@@ -3755,7 +4203,7 @@
     "nth": 1
    }
   ],
-  "order": 942
+  "order": 1024
  },
  {
   "id": "pić",
@@ -3789,41 +4237,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wypić",
-  "order": 943
- },
- {
-  "id": "sala",
-  "front": "sala",
-  "lemma": "sala",
-  "back": "hall",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "room"
-  ],
-  "definition": "a large room for events, classes, etc.",
-  "examples": [
-   "Wesele będzie w dużej sali przy lesie."
-  ],
-  "examples_en": [
-   "The reception will be in a big hall by the forest."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.99,
-  "share": 98.0,
-  "hint": "large room for events",
-  "hint_context": "a wedding hall",
-  "example_marks": [
-   {
-    "text": "sali",
-    "nth": 1
-   }
-  ],
-  "order": 944
+  "order": 1025
  },
  {
   "id": "smutny",
@@ -3855,7 +4269,7 @@
     "nth": 1
    }
   ],
-  "order": 945
+  "order": 1026
  },
  {
   "id": "łatwy",
@@ -3887,7 +4301,7 @@
     "nth": 1
    }
   ],
-  "order": 946
+  "order": 1027
  },
  {
   "id": "dodawać",
@@ -3921,7 +4335,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "dodać",
-  "order": 950
+  "order": 1031
  },
  {
   "id": "zdrowy",
@@ -3956,7 +4370,7 @@
     "nth": 1
    }
   ],
-  "order": 952
+  "order": 1033
  },
  {
   "id": "życzyć",
@@ -3989,7 +4403,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 953
+  "order": 1034
  },
  {
   "id": "kupować",
@@ -4023,7 +4437,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "kupić",
-  "order": 954
+  "order": 1035
  },
  {
   "id": "list",
@@ -4056,7 +4470,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 955
+  "order": 1036
  },
  {
   "id": "przychodzić",
@@ -4092,7 +4506,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjść",
-  "order": 956
+  "order": 1037
  },
  {
   "id": "zjeść",
@@ -4128,7 +4542,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "jeść",
-  "order": 957
+  "order": 1038
  },
  {
   "id": "autobus",
@@ -4161,7 +4575,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 960
+  "order": 1041
  },
  {
   "id": "sprzedać",
@@ -4195,7 +4609,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "sprzedawać",
-  "order": 961
+  "order": 1042
  },
  {
   "id": "strach",
@@ -4228,7 +4642,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 962
+  "order": 1043
  },
  {
   "id": "weekend",
@@ -4261,7 +4675,44 @@
    }
   ],
   "animacy": "inan",
-  "order": 963
+  "order": 1044
+ },
+ {
+  "id": "zbierać",
+  "front": "zbierać",
+  "lemma": "zbierać",
+  "back": "pick",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "collect",
+   "gather"
+  ],
+  "definition": "to pick, collect, gather",
+  "examples": [
+   "Latem zbieramy jagody w lesie."
+  ],
+  "examples_en": [
+   "In summer we pick blueberries in the forest."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "gather from the ground or plants",
+  "hint_context": "collect stamps",
+  "example_marks": [
+   {
+    "text": "zbieramy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "zebrać",
+  "order": 1045
  },
  {
   "id": "piątek",
@@ -4294,7 +4745,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 964
+  "order": 1046
  },
  {
   "id": "interesować się",
@@ -4328,7 +4779,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zainteresować się",
-  "order": 965
+  "order": 1047
  },
  {
   "id": "adres",
@@ -4361,7 +4812,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 969
+  "order": 1050
  },
  {
   "id": "gorący",
@@ -4393,7 +4844,7 @@
     "nth": 1
    }
   ],
-  "order": 970
+  "order": 1051
  },
  {
   "id": "kwiat",
@@ -4426,7 +4877,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 971
+  "order": 1052
  },
  {
   "id": "piwo",
@@ -4458,7 +4909,7 @@
     "nth": 1
    }
   ],
-  "order": 973
+  "order": 1054
  },
  {
   "id": "płakać",
@@ -4493,7 +4944,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 974
+  "order": 1055
  },
  {
   "id": "dochodzić",
@@ -4529,7 +4980,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "dojść",
-  "order": 975
+  "order": 1056
  },
  {
   "id": "witać",
@@ -4565,7 +5016,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przywitać",
-  "order": 976
+  "order": 1057
  },
  {
   "id": "świadek",
@@ -4600,7 +5051,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 977
+  "order": 1058
  },
  {
   "id": "mięso",
@@ -4632,7 +5083,7 @@
     "nth": 1
    }
   ],
-  "order": 979
+  "order": 1060
  },
  {
   "id": "sekunda",
@@ -4666,7 +5117,7 @@
     "nth": 1
    }
   ],
-  "order": 980
+  "order": 1061
  },
  {
   "id": "ślub",
@@ -4701,7 +5152,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 981
+  "order": 1062
  },
  {
   "id": "dziadek",
@@ -4736,7 +5187,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 982
+  "order": 1063
  },
  {
   "id": "stanąć",
@@ -4773,7 +5224,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "stawać",
-  "order": 983
+  "order": 1064
  },
  {
   "id": "stawać",
@@ -4810,7 +5261,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "stanąć",
-  "order": 984
+  "order": 1065
  },
  {
   "id": "tani",
@@ -4844,7 +5295,7 @@
     "nth": 1
    }
   ],
-  "order": 985
+  "order": 1066
  },
  {
   "id": "śpiewać",
@@ -4878,7 +5329,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaśpiewać",
-  "order": 987
+  "order": 1068
  },
  {
   "id": "cześć",
@@ -4913,7 +5364,7 @@
     "nth": 1
    }
   ],
-  "order": 990
+  "order": 1070
  },
  {
   "id": "krzyczeć",
@@ -4950,7 +5401,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "krzyknąć",
-  "order": 991
+  "order": 1071
  },
  {
   "id": "rower",
@@ -4985,7 +5436,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 992
+  "order": 1072
  },
  {
   "id": "sąsiad",
@@ -5018,7 +5469,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 993
+  "order": 1073
  },
  {
   "id": "tata",
@@ -5053,7 +5504,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 994
+  "order": 1074
  },
  {
   "id": "wiosna",
@@ -5085,7 +5536,7 @@
     "nth": 1
    }
   ],
-  "order": 997
+  "order": 1077
  },
  {
   "id": "czwarty",
@@ -5117,7 +5568,7 @@
     "nth": 1
    }
   ],
-  "order": 998
+  "order": 1078
  },
  {
   "id": "nos",
@@ -5150,7 +5601,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1001
+  "order": 1081
  },
  {
   "id": "otwierać",
@@ -5184,7 +5635,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "otworzyć",
-  "order": 1002
+  "order": 1082
  },
  {
   "id": "wysoko",
@@ -5218,7 +5669,7 @@
     "nth": 1
    }
   ],
-  "order": 1005
+  "order": 1085
  },
  {
   "id": "wychodzić za mąż",
@@ -5252,7 +5703,7 @@
     "nth": 1
    }
   ],
-  "order": 1006
+  "order": 1086
  },
  {
   "id": "klucz",
@@ -5285,7 +5736,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1007
+  "order": 1087
  },
  {
   "id": "zakupy",
@@ -5320,7 +5771,7 @@
    }
   ],
   "number": "pl",
-  "order": 1008
+  "order": 1088
  },
  {
   "id": "siedem",
@@ -5352,7 +5803,7 @@
     "nth": 1
    }
   ],
-  "order": 1009
+  "order": 1089
  },
  {
   "id": "przyjemność",
@@ -5384,7 +5835,7 @@
     "nth": 1
    }
   ],
-  "order": 1011
+  "order": 1091
  },
  {
   "id": "taniec",
@@ -5417,7 +5868,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1012
+  "order": 1092
  },
  {
   "id": "deszcz",
@@ -5450,7 +5901,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1013
+  "order": 1093
  },
  {
   "id": "zabierać",
@@ -5487,7 +5938,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zabrać",
-  "order": 1014
+  "order": 1094
  },
  {
   "id": "oddawać",
@@ -5523,7 +5974,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "oddać",
-  "order": 1016
+  "order": 1096
  },
  {
   "id": "pogoda",
@@ -5555,7 +6006,7 @@
     "nth": 1
    }
   ],
-  "order": 1017
+  "order": 1097
  },
  {
   "id": "wiatr",
@@ -5588,7 +6039,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1019
+  "order": 1099
  },
  {
   "id": "jasne",
@@ -5622,7 +6073,7 @@
     "nth": 1
    }
   ],
-  "order": 1021
+  "order": 1101
  },
  {
   "id": "piąty",
@@ -5654,7 +6105,7 @@
     "nth": 1
    }
   ],
-  "order": 1023
+  "order": 1103
  },
  {
   "id": "ciężko",
@@ -5688,7 +6139,7 @@
     "nth": 1
    }
   ],
-  "order": 1024
+  "order": 1104
  },
  {
   "id": "chętnie",
@@ -5723,7 +6174,7 @@
     "nth": 1
    }
   ],
-  "order": 1026
+  "order": 1106
  },
  {
   "id": "zero",
@@ -5758,7 +6209,7 @@
     "nth": 1
    }
   ],
-  "order": 1028
+  "order": 1108
  },
  {
   "id": "przynosić",
@@ -5792,7 +6243,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przynieść",
-  "order": 1031
+  "order": 1111
  },
  {
   "id": "uśmiech",
@@ -5825,40 +6276,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1032
- },
- {
-  "id": "maj",
-  "front": "maj",
-  "lemma": "maj",
-  "back": "May",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "May ('w maju' = in May)",
-  "examples": [
-   "Ich ślub był w maju."
-  ],
-  "examples_en": [
-   "Their wedding was in May."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.66,
-  "share": 98.0,
-  "hint": "month 5",
-  "hint_context": "in May",
-  "example_marks": [
-   {
-    "text": "maju",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 1034
+  "order": 1112
  },
  {
   "id": "osiem",
@@ -5890,7 +6308,7 @@
     "nth": 1
    }
   ],
-  "order": 1035
+  "order": 1114
  },
  {
   "id": "sto",
@@ -5924,7 +6342,7 @@
     "nth": 1
    }
   ],
-  "order": 1036
+  "order": 1115
  },
  {
   "id": "pizza",
@@ -5956,7 +6374,7 @@
     "nth": 1
    }
   ],
-  "order": 1037
+  "order": 1116
  },
  {
   "id": "łazienka",
@@ -5988,7 +6406,7 @@
     "nth": 1
    }
   ],
-  "order": 1038
+  "order": 1117
  },
  {
   "id": "chleb",
@@ -6021,7 +6439,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1040
+  "order": 1119
  },
  {
   "id": "dziesięć",
@@ -6053,45 +6471,7 @@
     "nth": 1
    }
   ],
-  "order": 1041
- },
- {
-  "id": "szczęście#2",
-  "front": "szczęście",
-  "lemma": "szczęście",
-  "back": "happiness",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "joy"
-  ],
-  "definition": "the state of being happy",
-  "examples": [
-   "Życzymy wam dużo szczęścia na nowej drodze życia!"
-  ],
-  "examples_en": [
-   "We wish you lots of happiness in your new life together!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.31,
-  "lemma_id": "szczęście",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Życzymy wam dużo szczęścia na nowej drodze życia!",
-  "share": 48.0,
-  "hint": "joy",
-  "hint_context": "wish you happiness",
-  "example_marks": [
-   {
-    "text": "szczęścia",
-    "nth": 1
-   }
-  ],
-  "order": 1043
+  "order": 1120
  },
  {
   "id": "wesoły",
@@ -6126,7 +6506,7 @@
     "nth": 1
    }
   ],
-  "order": 1044
+  "order": 1122
  },
  {
   "id": "gratulacje",
@@ -6159,7 +6539,7 @@
    }
   ],
   "number": "pl",
-  "order": 1045
+  "order": 1123
  },
  {
   "id": "turysta",
@@ -6192,7 +6572,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1046
+  "order": 1124
  },
  {
   "id": "gratulować",
@@ -6226,7 +6606,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pogratulować",
-  "order": 1047
+  "order": 1125
  },
  {
   "id": "piętro",
@@ -6260,7 +6640,7 @@
     "nth": 1
    }
   ],
-  "order": 1048
+  "order": 1126
  },
  {
   "id": "przystanek",
@@ -6295,7 +6675,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1049
+  "order": 1127
  },
  {
   "id": "zamek",
@@ -6332,7 +6712,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1050
+  "order": 1128
  },
  {
   "id": "dziura",
@@ -6364,7 +6744,7 @@
     "nth": 1
    }
   ],
-  "order": 1051
+  "order": 1129
  },
  {
   "id": "łamać",
@@ -6398,7 +6778,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "złamać",
-  "order": 1052
+  "order": 1130
  },
  {
   "id": "iść#2",
@@ -6438,7 +6818,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pójść",
-  "order": 1057
+  "order": 1135
  },
  {
   "id": "mały#2",
@@ -6476,7 +6856,7 @@
     "nth": 1
    }
   ],
-  "order": 1058
+  "order": 1136
  },
  {
   "id": "dobranoc",
@@ -6508,7 +6888,7 @@
     "nth": 1
    }
   ],
-  "order": 1064
+  "order": 1141
  },
  {
   "id": "język#2",
@@ -6545,7 +6925,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1068
+  "order": 1144
  },
  {
   "id": "ręka#2",
@@ -6581,7 +6961,7 @@
     "nth": 1
    }
   ],
-  "order": 1070
+  "order": 1146
  },
  {
   "id": "dziewięć",
@@ -6613,7 +6993,7 @@
     "nth": 1
    }
   ],
-  "order": 1080
+  "order": 1155
  },
  {
   "id": "pewnie#2",
@@ -6651,7 +7031,7 @@
     "nth": 1
    }
   ],
-  "order": 1083
+  "order": 1158
  },
  {
   "id": "duży#2",
@@ -6689,7 +7069,7 @@
     "nth": 1
    }
   ],
-  "order": 1086
+  "order": 1161
  },
  {
   "id": "zobaczyć#2",
@@ -6727,7 +7107,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "widzieć",
-  "order": 1090
+  "order": 1165
  },
  {
   "id": "klasa#2",
@@ -6765,7 +7145,7 @@
     "nth": 1
    }
   ],
-  "order": 1098
+  "order": 1173
  },
  {
   "id": "reszta#2",
@@ -6801,7 +7181,7 @@
     "nth": 1
    }
   ],
-  "order": 1100
+  "order": 1175
  },
  {
   "id": "pokój#2",
@@ -6838,7 +7218,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1112
+  "order": 1186
  },
  {
   "id": "pani#2",
@@ -6876,7 +7256,7 @@
     "nth": 1
    }
   ],
-  "order": 1114
+  "order": 1188
  },
  {
   "id": "drogi#2",
@@ -6912,7 +7292,7 @@
     "nth": 1
    }
   ],
-  "order": 1120
+  "order": 1194
  },
  {
   "id": "pan#3",
@@ -6951,7 +7331,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1133
+  "order": 1207
  },
  {
   "id": "pani#3",
@@ -6989,6 +7369,6 @@
     "nth": 1
    }
   ],
-  "order": 1161
+  "order": 1236
  }
 ]

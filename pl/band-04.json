@@ -1269,6 +1269,219 @@
   "order": 392
  },
  {
+  "id": "fryzjer",
+  "front": "fryzjer",
+  "lemma": "fryzjer",
+  "back": "hairdresser",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "barber"
+  ],
+  "definition": "a hairdresser, barber (female: fryzjerka); 'iść do fryzjera'",
+  "examples": [
+   "Jutro idę do fryzjera."
+  ],
+  "examples_en": [
+   "Tomorrow I'm going to the hairdresser's."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.98,
+  "share": 98.0,
+  "hint": "cuts hair",
+  "hint_context": "go to the hairdresser",
+  "example_marks": [
+   {
+    "text": "fryzjera",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 394
+ },
+ {
+  "id": "nieśmiały",
+  "front": "nieśmiały",
+  "lemma": "nieśmiały",
+  "back": "shy",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "timid"
+  ],
+  "definition": "shy, timid ('nieśmiało' = shyly)",
+  "examples": [
+   "Mój brat jest bardzo nieśmiały."
+  ],
+  "examples_en": [
+   "My brother is very shy."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "quiet with strangers",
+  "hint_context": "a shy smile",
+  "example_marks": [
+   {
+    "text": "nieśmiały",
+    "nth": 1
+   }
+  ],
+  "order": 409
+ },
+ {
+  "id": "młody#2",
+  "front": "młody",
+  "lemma": "młody",
+  "back": "newlywed",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "the bride and groom"
+  ],
+  "definition": "'młoda para' = the newlyweds; 'pan młody' = groom",
+  "examples": [
+   "Pan młody bardzo się denerwuje."
+  ],
+  "examples_en": [
+   "The groom is very nervous."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.3,
+  "lemma_id": "młody",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Pan młody bardzo się denerwuje.",
+  "share": 8.0,
+  "hint": "wedding: groom/bride",
+  "hint_context": "the bride and groom",
+  "example_marks": [
+   {
+    "text": "młody",
+    "nth": 1
+   }
+  ],
+  "order": 415
+ },
+ {
+  "id": "odkładać",
+  "front": "odkładać",
+  "lemma": "odkładać",
+  "back": "put down",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "put aside",
+   "save"
+  ],
+  "definition": "to put down/back; to put aside, save (money)",
+  "examples": [
+   "Odkładam pieniądze na wakacje."
+  ],
+  "examples_en": [
+   "I'm saving money for the holidays."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.05,
+  "share": 98.0,
+  "hint": "put back or set aside",
+  "hint_context": "put it back",
+  "example_marks": [
+   {
+    "text": "Odkładam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "odłożyć",
+  "order": 454
+ },
+ {
+  "id": "grill",
+  "front": "grill",
+  "lemma": "grill",
+  "back": "grill",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "barbecue"
+  ],
+  "definition": "a grill; 'z grilla' = grilled",
+  "examples": [
+   "W sobotę robimy grilla w ogrodzie."
+  ],
+  "examples_en": [
+   "On Saturday we're having a barbecue in the yard."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.04,
+  "share": 98.0,
+  "hint": "barbecue",
+  "hint_context": "grilled food",
+  "example_marks": [
+   {
+    "text": "grilla",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 482
+ },
+ {
+  "id": "ognisko",
+  "front": "ognisko",
+  "lemma": "ognisko",
+  "back": "campfire",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bonfire"
+  ],
+  "definition": "a campfire, bonfire",
+  "examples": [
+   "Pieczemy kiełbaski nad ogniskiem."
+  ],
+  "examples_en": [
+   "We roast sausages over the campfire."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.11,
+  "share": 98.0,
+  "hint": "fire outdoors",
+  "hint_context": "sit by the campfire",
+  "example_marks": [
+   {
+    "text": "ogniskiem",
+    "nth": 1
+   }
+  ],
+  "order": 486
+ },
+ {
   "id": "słodycze",
   "front": "słodycze",
   "lemma": "słodycze",
@@ -1301,7 +1514,7 @@
    }
   ],
   "number": "pl",
-  "order": 398
+  "order": 514
  },
  {
   "id": "niesprawiedliwy",
@@ -1335,7 +1548,7 @@
     "nth": 1
    }
   ],
-  "order": 407
+  "order": 520
  },
  {
   "id": "poduszka",
@@ -1369,7 +1582,7 @@
     "nth": 1
    }
   ],
-  "order": 408
+  "order": 521
  },
  {
   "id": "choinka",
@@ -1401,7 +1614,7 @@
     "nth": 1
    }
   ],
-  "order": 413
+  "order": 526
  },
  {
   "id": "ubierać",
@@ -1441,7 +1654,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ubrać",
-  "order": 416
+  "order": 529
  },
  {
   "id": "sufit",
@@ -1474,7 +1687,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 422
+  "order": 535
  },
  {
   "id": "chować",
@@ -1510,7 +1723,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "schować",
-  "order": 433
+  "order": 544
  },
  {
   "id": "gwiazdka",
@@ -1544,7 +1757,7 @@
     "nth": 1
    }
   ],
-  "order": 436
+  "order": 546
  },
  {
   "id": "przyprawa",
@@ -1578,7 +1791,7 @@
     "nth": 1
    }
   ],
-  "order": 440
+  "order": 551
  },
  {
   "id": "wycinać",
@@ -1612,7 +1825,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciąć",
-  "order": 446
+  "order": 557
  },
  {
   "id": "Wigilia",
@@ -1644,7 +1857,7 @@
     "nth": 1
    }
   ],
-  "order": 449
+  "order": 559
  },
  {
   "id": "potrawa",
@@ -1676,7 +1889,7 @@
     "nth": 1
    }
   ],
-  "order": 452
+  "order": 563
  },
  {
   "id": "niespodziewany",
@@ -1708,7 +1921,7 @@
     "nth": 1
    }
   ],
-  "order": 457
+  "order": 566
  },
  {
   "id": "delikatnie",
@@ -1742,7 +1955,7 @@
     "nth": 1
    }
   ],
-  "order": 473
+  "order": 581
  },
  {
   "id": "mróz",
@@ -1777,7 +1990,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 475
+  "order": 583
  },
  {
   "id": "puszczać",
@@ -1813,7 +2026,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "puścić",
-  "order": 1115
+  "order": 1189
  },
  {
   "id": "wyrzucać",
@@ -1849,7 +2062,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyrzucić",
-  "order": 1116
+  "order": 1190
+ },
+ {
+  "id": "umyć",
+  "front": "umyć",
+  "lemma": "umyć",
+  "back": "wash",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to wash (and finish)",
+  "examples": [
+   "Umyj ręce przed obiadem!"
+  ],
+  "examples_en": [
+   "Wash your hands before lunch!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.23,
+  "share": 98.0,
+  "hint": "make clean with water",
+  "hint_context": "wash the dishes",
+  "example_marks": [
+   {
+    "text": "Umyj",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "myć",
+  "order": 1192
  },
  {
   "id": "ciocia",
@@ -1883,7 +2130,7 @@
     "nth": 1
    }
   ],
-  "order": 1119
+  "order": 1193
  },
  {
   "id": "orkiestra",
@@ -1917,7 +2164,7 @@
     "nth": 1
    }
   ],
-  "order": 1121
+  "order": 1195
  },
  {
   "id": "rowerowy",
@@ -1952,7 +2199,7 @@
     "nth": 1
    }
   ],
-  "order": 1122
+  "order": 1196
  },
  {
   "id": "siadać",
@@ -1988,7 +2235,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "usiąść",
-  "order": 1124
+  "order": 1198
  },
  {
   "id": "hobby",
@@ -2020,7 +2267,7 @@
     "nth": 1
    }
   ],
-  "order": 1125
+  "order": 1199
  },
  {
   "id": "kilogram",
@@ -2055,7 +2302,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1126
+  "order": 1200
  },
  {
   "id": "szafka",
@@ -2090,7 +2337,7 @@
     "nth": 1
    }
   ],
-  "order": 1127
+  "order": 1201
  },
  {
   "id": "taksówka",
@@ -2124,7 +2371,7 @@
     "nth": 1
    }
   ],
-  "order": 1128
+  "order": 1202
  },
  {
   "id": "dziesiąty",
@@ -2156,7 +2403,7 @@
     "nth": 1
    }
   ],
-  "order": 1131
+  "order": 1205
  },
  {
   "id": "wagon",
@@ -2192,7 +2439,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1132
+  "order": 1206
  },
  {
   "id": "balkon",
@@ -2225,7 +2472,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1135
+  "order": 1209
  },
  {
   "id": "krzywy",
@@ -2259,7 +2506,7 @@
     "nth": 1
    }
   ],
-  "order": 1136
+  "order": 1210
  },
  {
   "id": "suknia",
@@ -2293,7 +2540,7 @@
     "nth": 1
    }
   ],
-  "order": 1137
+  "order": 1211
  },
  {
   "id": "kiełbasa",
@@ -2327,7 +2574,7 @@
     "nth": 1
    }
   ],
-  "order": 1138
+  "order": 1212
  },
  {
   "id": "garnitur",
@@ -2360,7 +2607,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1139
+  "order": 1213
  },
  {
   "id": "dziewiąty",
@@ -2392,7 +2639,7 @@
     "nth": 1
    }
   ],
-  "order": 1140
+  "order": 1214
  },
  {
   "id": "zwiedzać",
@@ -2428,7 +2675,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zwiedzić",
-  "order": 1141
+  "order": 1215
  },
  {
   "id": "bułka",
@@ -2463,42 +2710,7 @@
     "nth": 1
    }
   ],
-  "order": 1142
- },
- {
-  "id": "grill",
-  "front": "grill",
-  "lemma": "grill",
-  "back": "grill",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "barbecue"
-  ],
-  "definition": "a grill; 'z grilla' = grilled",
-  "examples": [
-   "W sobotę robimy grilla w ogrodzie."
-  ],
-  "examples_en": [
-   "On Saturday we're having a barbecue in the yard."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.04,
-  "share": 98.0,
-  "hint": "barbecue",
-  "hint_context": "grilled food",
-  "example_marks": [
-   {
-    "text": "grilla",
-    "nth": 1
-   }
-  ],
-  "animacy": "anim",
-  "order": 1143
+  "order": 1216
  },
  {
   "id": "na pewno",
@@ -2533,7 +2745,7 @@
     "nth": 1
    }
   ],
-  "order": 1144
+  "order": 1217
  },
  {
   "id": "sałatka",
@@ -2565,7 +2777,7 @@
     "nth": 1
    }
   ],
-  "order": 1145
+  "order": 1218
  },
  {
   "id": "elegancki",
@@ -2599,7 +2811,7 @@
     "nth": 1
    }
   ],
-  "order": 1146
+  "order": 1219
  },
  {
   "id": "trzydzieści",
@@ -2631,7 +2843,7 @@
     "nth": 1
    }
   ],
-  "order": 1147
+  "order": 1220
  },
  {
   "id": "deser",
@@ -2664,7 +2876,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1148
+  "order": 1221
  },
  {
   "id": "ręcznik",
@@ -2697,7 +2909,39 @@
    }
   ],
   "animacy": "inan",
-  "order": 1149
+  "order": 1222
+ },
+ {
+  "id": "sól",
+  "front": "sól",
+  "lemma": "sól",
+  "back": "salt",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "salt",
+  "examples": [
+   "Podasz mi sól?"
+  ],
+  "examples_en": [
+   "Could you pass the salt?"
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.0,
+  "share": 98.0,
+  "hint": "white and salty",
+  "hint_context": "salt and pepper",
+  "example_marks": [
+   {
+    "text": "sól",
+    "nth": 1
+   }
+  ],
+  "order": 1223
  },
  {
   "id": "przysięga",
@@ -2731,7 +2975,7 @@
     "nth": 1
    }
   ],
-  "order": 1150
+  "order": 1224
  },
  {
   "id": "fizyk",
@@ -2764,7 +3008,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1151
+  "order": 1225
  },
  {
   "id": "narzeczony",
@@ -2797,7 +3041,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1152
+  "order": 1226
  },
  {
   "id": "czekoladowy",
@@ -2829,7 +3073,39 @@
     "nth": 1
    }
   ],
-  "order": 1153
+  "order": 1227
+ },
+ {
+  "id": "wielkanocny",
+  "front": "wielkanocny",
+  "lemma": "wielkanocny",
+  "back": "Easter",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "Easter (adjective)",
+  "examples": [
+   "Robimy koszyczek wielkanocny."
+  ],
+  "examples_en": [
+   "We're making the Easter basket."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "for the spring holiday",
+  "hint_context": "Easter breakfast",
+  "example_marks": [
+   {
+    "text": "wielkanocny",
+    "nth": 1
+   }
+  ],
+  "order": 1228
  },
  {
   "id": "Polka",
@@ -2863,7 +3139,7 @@
     "nth": 1
    }
   ],
-  "order": 1154
+  "order": 1229
  },
  {
   "id": "cukierek",
@@ -2898,7 +3174,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1155
+  "order": 1230
  },
  {
   "id": "na razie",
@@ -2932,7 +3208,7 @@
     "nth": 1
    }
   ],
-  "order": 1156
+  "order": 1231
  },
  {
   "id": "wcześnie",
@@ -2964,7 +3240,7 @@
     "nth": 1
    }
   ],
-  "order": 1158
+  "order": 1233
  },
  {
   "id": "piętnaście",
@@ -2996,44 +3272,6 @@
     "nth": 1
    }
   ],
-  "order": 1163
- },
- {
-  "id": "młody#2",
-  "front": "młody",
-  "lemma": "młody",
-  "back": "newlywed",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "the bride and groom"
-  ],
-  "definition": "'młoda para' = the newlyweds; 'pan młody' = groom",
-  "examples": [
-   "Pan młody bardzo się denerwuje."
-  ],
-  "examples_en": [
-   "The groom is very nervous."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.3,
-  "lemma_id": "młody",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Pan młody bardzo się denerwuje.",
-  "share": 8.0,
-  "hint": "wedding: groom/bride",
-  "hint_context": "the bride and groom",
-  "example_marks": [
-   {
-    "text": "młody",
-    "nth": 1
-   }
-  ],
-  "order": 1166
+  "order": 1238
  }
 ]
