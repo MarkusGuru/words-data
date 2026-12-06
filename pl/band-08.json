@@ -239,6 +239,40 @@
   "order": 238
  },
  {
+  "id": "razowy",
+  "front": "razowy",
+  "lemma": "razowy",
+  "back": "wholemeal",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wholegrain"
+  ],
+  "definition": "wholemeal, wholegrain (of bread)",
+  "examples": [
+   "Kupuję tylko chleb razowy."
+  ],
+  "examples_en": [
+   "I only buy wholemeal bread."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 2.56,
+  "share": 98.0,
+  "hint": "dark, healthy flour",
+  "hint_context": "wholemeal bread",
+  "example_marks": [
+   {
+    "text": "razowy",
+    "nth": 1
+   }
+  ],
+  "order": 366
+ },
+ {
   "id": "bombka",
   "front": "bombka",
   "lemma": "bombka",
@@ -270,7 +304,7 @@
     "nth": 1
    }
   ],
-  "order": 306
+  "order": 412
  },
  {
   "id": "ozdabiać",
@@ -306,7 +340,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ozdobić",
-  "order": 337
+  "order": 439
  },
  {
   "id": "wałkować",
@@ -340,7 +374,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozwałkować",
-  "order": 343
+  "order": 445
  },
  {
   "id": "uszka",
@@ -375,7 +409,7 @@
    }
   ],
   "number": "pl",
-  "order": 360
+  "order": 462
  },
  {
   "id": "Pasterka",
@@ -407,7 +441,7 @@
     "nth": 1
    }
   ],
-  "order": 365
+  "order": 467
  },
  {
   "id": "drożdżówka",
@@ -441,7 +475,7 @@
     "nth": 1
    }
   ],
-  "order": 1121
+  "order": 1220
  },
  {
   "id": "szwagierka",
@@ -473,7 +507,7 @@
     "nth": 1
    }
   ],
-  "order": 1122
+  "order": 1221
  },
  {
   "id": "nalewać",
@@ -507,7 +541,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "nalać",
-  "order": 1123
+  "order": 1222
  },
  {
   "id": "Niemka",
@@ -541,7 +575,7 @@
     "nth": 1
    }
   ],
-  "order": 1124
+  "order": 1223
  },
  {
   "id": "poprawiny",
@@ -576,7 +610,7 @@
    }
   ],
   "number": "pl",
-  "order": 1125
+  "order": 1224
  },
  {
   "id": "suchar#2",
@@ -615,7 +649,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1126
+  "order": 1225
  },
  {
   "id": "wzruszony",
@@ -649,7 +683,41 @@
     "nth": 1
    }
   ],
-  "order": 1127
+  "order": 1226
+ },
+ {
+  "id": "stewardesa",
+  "front": "stewardesa",
+  "lemma": "stewardesa",
+  "back": "flight attendant",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stewardess"
+  ],
+  "definition": "a flight attendant (female)",
+  "examples": [
+   "Stewardesa podaje napoje."
+  ],
+  "examples_en": [
+   "The flight attendant serves drinks."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 2.11,
+  "share": 98.0,
+  "hint": "works on a plane",
+  "hint_context": "ask the flight attendant",
+  "example_marks": [
+   {
+    "text": "Stewardesa",
+    "nth": 1
+   }
+  ],
+  "order": 1227
  },
  {
   "id": "oczepiny",
@@ -682,7 +750,7 @@
    }
   ],
   "number": "pl",
-  "order": 1128
+  "order": 1228
  },
  {
   "id": "świadkowa",
@@ -716,7 +784,7 @@
     "nth": 1
    }
   ],
-  "order": 1129
+  "order": 1229
  },
  {
   "id": "ludzie",
@@ -749,7 +817,7 @@
    }
   ],
   "number": "pl",
-  "order": 1130
+  "order": 1230
  },
  {
   "id": "podobać się",
@@ -783,7 +851,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "spodobać się",
-  "order": 1131
+  "order": 1231
  },
  {
   "id": "kłaść się",
@@ -823,7 +891,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "położyć się",
-  "order": 1132
+  "order": 1232
  },
  {
   "id": "bawić się",
@@ -860,6 +928,6 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pobawić się",
-  "order": 1133
+  "order": 1233
  }
 ]

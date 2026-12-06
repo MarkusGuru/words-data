@@ -68,6 +68,78 @@
   "order": 228
  },
  {
+  "id": "numerek",
+  "front": "numerek",
+  "lemma": "numerek",
+  "back": "number ticket",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "ticket number"
+  ],
+  "definition": "a little number; a queue ticket",
+  "examples": [
+   "Proszę wziąć numerek."
+  ],
+  "examples_en": [
+   "Please take a number."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.26,
+  "share": 98.0,
+  "hint": "from a ticket machine",
+  "hint_context": "take a number",
+  "example_marks": [
+   {
+    "text": "numerek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 299
+ },
+ {
+  "id": "wypożyczać",
+  "front": "wypożyczać",
+  "lemma": "wypożyczać",
+  "back": "rent",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hire",
+   "borrow"
+  ],
+  "definition": "to rent, hire; (from a library) to borrow",
+  "examples": [
+   "Wypożyczamy samochód na lotnisku."
+  ],
+  "examples_en": [
+   "We rent a car at the airport."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.03,
+  "share": 98.0,
+  "hint": "use for a fee",
+  "hint_context": "rent a bike",
+  "example_marks": [
+   {
+    "text": "Wypożyczamy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "wypożyczyć",
+  "order": 332
+ },
+ {
   "id": "lukier",
   "front": "lukier",
   "lemma": "lukier",
@@ -100,7 +172,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 336
+  "order": 438
  },
  {
   "id": "opłatek",
@@ -135,7 +207,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 349
+  "order": 451
  },
  {
   "id": "obrus",
@@ -168,7 +240,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 356
+  "order": 458
  },
  {
   "id": "zaspa",
@@ -200,7 +272,7 @@
     "nth": 1
    }
   ],
-  "order": 362
+  "order": 464
  },
  {
   "id": "chrapać",
@@ -233,7 +305,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 370
+  "order": 472
  },
  {
   "id": "narzeczona",
@@ -265,7 +337,7 @@
     "nth": 1
    }
   ],
-  "order": 1107
+  "order": 1203
  },
  {
   "id": "toast",
@@ -298,7 +370,47 @@
    }
   ],
   "animacy": "inan",
-  "order": 1109
+  "order": 1206
+ },
+ {
+  "id": "opalać się",
+  "front": "opalać się",
+  "lemma": "opalać się",
+  "back": "sunbathe",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "get a tan"
+  ],
+  "definition": "to sunbathe, get a tan ('krem do opalania' = sun cream)",
+  "examples": [
+   "Na plaży opalamy się cały dzień."
+  ],
+  "examples_en": [
+   "On the beach we sunbathe all day."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.23,
+  "share": 98.0,
+  "hint": "lie in the sun",
+  "hint_context": "sun cream",
+  "example_marks": [
+   {
+    "text": "opalamy",
+    "nth": 1
+   },
+   {
+    "text": "się",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "opalić się",
+  "order": 1208
  },
  {
   "id": "wzdychać",
@@ -332,7 +444,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "westchnąć",
-  "order": 1112
+  "order": 1210
+ },
+ {
+  "id": "gwizdać",
+  "front": "gwizdać",
+  "lemma": "gwizdać",
+  "back": "whistle",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to whistle",
+  "examples": [
+   "Mój tata zawsze gwiżdże przy pracy."
+  ],
+  "examples_en": [
+   "My dad always whistles while he works."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.19,
+  "share": 98.0,
+  "hint": "make a high sound",
+  "hint_context": "whistle a tune",
+  "example_marks": [
+   {
+    "text": "gwiżdże",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "gwizdnąć",
+  "order": 1211
  },
  {
   "id": "kuzynka",
@@ -364,7 +510,7 @@
     "nth": 1
    }
   ],
-  "order": 1113
+  "order": 1212
  },
  {
   "id": "wegetariański",
@@ -396,7 +542,7 @@
     "nth": 1
    }
   ],
-  "order": 1114
+  "order": 1213
  },
  {
   "id": "lepić",
@@ -433,7 +579,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ulepić",
-  "order": 1116
+  "order": 1215
  },
  {
   "id": "kichać",
@@ -467,7 +613,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "kichnąć",
-  "order": 1117
+  "order": 1216
  },
  {
   "id": "welon",
@@ -500,7 +646,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1118
+  "order": 1217
  },
  {
   "id": "suchar",
@@ -540,6 +686,6 @@
    }
   ],
   "animacy": "anim",
-  "order": 1119
+  "order": 1218
  }
 ]

@@ -24,7 +24,13 @@
     "u-pl-L1-13",
     "u-pl-L1-14",
     "u-pl-L1-15",
-    "cp-pl-L1-3"
+    "cp-pl-L1-3",
+    "u-pl-L1-16",
+    "u-pl-L1-17",
+    "u-pl-L1-18",
+    "u-pl-L1-19",
+    "u-pl-L1-20",
+    "cp-pl-L1-4"
    ]
   },
   {
@@ -85,7 +91,7 @@
      "targets": [
       "kawa",
       "herbata",
-      "proszę",
+      "Proszę!",
       "dziękować"
      ],
      "turns": 5
@@ -146,7 +152,7 @@
      "targets": [
       "chleb",
       "ile",
-      "proszę",
+      "Proszę!",
       "kupić"
      ],
      "turns": 5
@@ -1033,9 +1039,339 @@
    ]
   },
   {
-   "id": "u-pl-XM-01",
+   "id": "u-pl-L1-16",
    "level": 1,
    "index": 19,
+   "title": "Na poczcie",
+   "title_en": "At the post office",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-16:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-16",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-16:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-16"
+    },
+    {
+     "id": "pl-L1-16:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-16",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-16:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "market",
+     "targets": [
+      "paczka",
+      "wysłać",
+      "znaczek",
+      "ile"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-16:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-16",
+     "prompt_en": "Retell \"Na poczcie\" in 2–3 Polish sentences.",
+     "use": [
+      "paczka",
+      "poczta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-17",
+   "level": 1,
+   "index": 20,
+   "title": "Mecz w parku",
+   "title_en": "A match in the park",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-17:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-17",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-17:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-17"
+    },
+    {
+     "id": "pl-L1-17:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-17",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-17:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "park",
+     "targets": [
+      "grać",
+      "piłka nożna",
+      "wynik",
+      "bramka"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-17:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-17",
+     "prompt_en": "Retell \"Mecz w parku\" in 2–3 Polish sentences.",
+     "use": [
+      "grać",
+      "piłka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-18",
+   "level": 1,
+   "index": 21,
+   "title": "Rowerem po Warszawie",
+   "title_en": "By bike around Warsaw",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-18:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-18",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-18:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-18"
+    },
+    {
+     "id": "pl-L1-18:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-18",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-18:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "park",
+     "targets": [
+      "rower",
+      "jechać",
+      "park",
+      "skręcać"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-18:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-18",
+     "prompt_en": "Retell \"Rowerem po Warszawie\" in 2–3 Polish sentences.",
+     "use": [
+      "rower",
+      "park"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-19",
+   "level": 1,
+   "index": 22,
+   "title": "Pierwszy dzień w pracy",
+   "title_en": "First day at work",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-19:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-19",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-19:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-19"
+    },
+    {
+     "id": "pl-L1-19:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-19",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-19:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "cafe",
+     "targets": [
+      "poprosić",
+      "chleb",
+      "polecać",
+      "ile"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-19:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-19",
+     "prompt_en": "Write 2–3 Polish sentences about a first day at a new job.",
+     "use": [
+      "praca",
+      "zaczynać"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-20",
+   "level": 1,
+   "index": 23,
+   "title": "Na lotnisku",
+   "title_en": "At the airport",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-20:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-20",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-20:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-20"
+    },
+    {
+     "id": "pl-L1-20:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-20",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-20:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "train",
+     "targets": [
+      "lecieć",
+      "walizka",
+      "bilet",
+      "lotnisko"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-20:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-20",
+     "prompt_en": "Retell \"Na lotnisku\" in 2–3 Polish sentences.",
+     "use": [
+      "walizka",
+      "lotnisko"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-pl-L1-4",
+   "level": 1,
+   "index": 24,
+   "title": "Powtórka",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-pl-L1-4:test",
+     "type": "checkpoint",
+     "title": "Powtórka",
+     "units": [
+      "u-pl-L1-16",
+      "u-pl-L1-17",
+      "u-pl-L1-18",
+      "u-pl-L1-19",
+      "u-pl-L1-20"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-pl-XM-01",
+   "level": 1,
+   "index": 25,
    "title": "Mikołajki",
    "title_en": "St. Nicholas Day",
    "series": "swieta",
@@ -1096,7 +1432,7 @@
   {
    "id": "u-pl-XM-02",
    "level": 1,
-   "index": 20,
+   "index": 26,
    "title": "Choinka",
    "title_en": "The Christmas tree",
    "series": "swieta",
@@ -1157,7 +1493,7 @@
   {
    "id": "u-pl-XM-03",
    "level": 1,
-   "index": 21,
+   "index": 27,
    "title": "Pierniki",
    "title_en": "Gingerbread",
    "series": "swieta",
@@ -1218,7 +1554,7 @@
   {
    "id": "u-pl-XM-04",
    "level": 1,
-   "index": 22,
+   "index": 28,
    "title": "Wigilia",
    "title_en": "Christmas Eve",
    "series": "swieta",
@@ -1279,7 +1615,7 @@
   {
    "id": "u-pl-XM-05",
    "level": 1,
-   "index": 23,
+   "index": 29,
    "title": "Pasterka",
    "title_en": "Midnight Mass",
    "series": "swieta",
@@ -1340,7 +1676,7 @@
   {
    "id": "cp-pl-XM-1",
    "level": 1,
-   "index": 24,
+   "index": 30,
    "title": "Powtórka",
    "title_en": "Checkpoint",
    "series": "swieta",
