@@ -24,7 +24,25 @@
     "u-la-L1-13",
     "u-la-L1-14",
     "u-la-L1-15",
-    "cp-la-L1-3"
+    "cp-la-L1-3",
+    "u-la-L1-16",
+    "u-la-L1-17",
+    "u-la-L1-18",
+    "u-la-L1-19",
+    "u-la-L1-20",
+    "cp-la-L1-4",
+    "u-la-L1-21",
+    "u-la-L1-22",
+    "u-la-L1-23",
+    "u-la-L1-24",
+    "u-la-L1-25",
+    "cp-la-L1-5",
+    "u-la-L1-26",
+    "u-la-L1-27",
+    "u-la-L1-28",
+    "u-la-L1-29",
+    "u-la-L1-30",
+    "cp-la-L1-6"
    ]
   }
  ],
@@ -999,6 +1017,981 @@
       "u-la-L1-13",
       "u-la-L1-14",
       "u-la-L1-15"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-16",
+   "level": 1,
+   "index": 19,
+   "title": "Iterum Rōmae",
+   "title_en": "Rome again",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-16:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-16",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-16:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-16"
+    },
+    {
+     "id": "la-L1-16:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-16",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-16:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "hotel",
+     "targets": [
+      "salvē",
+      "redeō, redīre, rediī, reditum",
+      "amīcus, amīcī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-16:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-16",
+     "prompt_en": "Write 2–3 Latin sentences greeting an old friend you haven't seen for a year.",
+     "use": [
+      "salvē",
+      "iterum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-17",
+   "level": 1,
+   "index": 20,
+   "title": "Novae Vestēs",
+   "title_en": "New clothes",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-17:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-17",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-17:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-17"
+    },
+    {
+     "id": "la-L1-17:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-17",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-17:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "market",
+     "targets": [
+      "tunica, tunicae",
+      "emō, emere, ēmī, ēmptum",
+      "quantī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-17:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-17",
+     "prompt_en": "Describe what you are wearing today in 2–3 Latin sentences.",
+     "use": [
+      "vestis, vestis",
+      "gerō, gerere, gessī, gestum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-18",
+   "level": 1,
+   "index": 21,
+   "title": "Apud Medicum",
+   "title_en": "At the doctor's",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-18:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-18",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-18:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-18"
+    },
+    {
+     "id": "la-L1-18:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-18",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-18:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "doctor",
+     "targets": [
+      "doleō, dolēre, doluī",
+      "medicus, medicī",
+      "venter, ventris"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-18:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-18",
+     "prompt_en": "Tell a doctor in Latin what hurts (2–3 sentences).",
+     "use": [
+      "doleō, dolēre, doluī",
+      "medicus, medicī"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-19",
+   "level": 1,
+   "index": 22,
+   "title": "In Bibliothēcā",
+   "title_en": "In the library",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-19:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-19",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-19:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-19"
+    },
+    {
+     "id": "la-L1-19:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-19",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-19:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "cafe",
+     "targets": [
+      "liber, librī",
+      "legō, legere, lēgī, lēctum",
+      "silentium, silentiī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-19:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-19",
+     "prompt_en": "Write 2–3 Latin sentences about a book you like.",
+     "use": [
+      "liber, librī",
+      "legō, legere, lēgī, lēctum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-20",
+   "level": 1,
+   "index": 23,
+   "title": "Epistula",
+   "title_en": "The letter",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-20:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-20",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-20:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-20"
+    },
+    {
+     "id": "la-L1-20:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-20",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-20:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "moving",
+     "targets": [
+      "epistula, epistulae",
+      "scrībō, scrībere, scrīpsī, scrīptum",
+      "mittō, mittere, mīsī, missum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-20:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-20",
+     "prompt_en": "Write a short Latin letter: 'X amīcō salūtem dīcit…' (3 sentences).",
+     "use": [
+      "salūs, salūtis",
+      "valeō, valēre, valuī"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-la-L1-4",
+   "level": 1,
+   "index": 24,
+   "title": "Repetītiō",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-la-L1-4:test",
+     "type": "checkpoint",
+     "title": "Repetītiō",
+     "units": [
+      "u-la-L1-16",
+      "u-la-L1-17",
+      "u-la-L1-18",
+      "u-la-L1-19",
+      "u-la-L1-20"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-21",
+   "level": 1,
+   "index": 25,
+   "title": "Bāiīs",
+   "title_en": "At Baiae",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-21:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-21",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-21:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-21"
+    },
+    {
+     "id": "la-L1-21:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-21",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-21:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "beach",
+     "targets": [
+      "mare, maris",
+      "natō, natāre, natāvī, natātum",
+      "sōl, sōlis"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-21:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-21",
+     "prompt_en": "Describe a day at the sea in 2–3 Latin sentences.",
+     "use": [
+      "mare, maris",
+      "sōl, sōlis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-22",
+   "level": 1,
+   "index": 26,
+   "title": "Pompēiīs",
+   "title_en": "In Pompeii",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-22:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-22",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-22:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-22"
+    },
+    {
+     "id": "la-L1-22:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-22",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-22:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "market",
+     "targets": [
+      "pānis, pānis",
+      "emō, emere, ēmī, ēmptum",
+      "pistor, pistōris"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-22:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-22",
+     "prompt_en": "Write a short Latin 'graffito' about yourself, then translate it.",
+     "use": [
+      "hīc",
+      "sum, esse, fuī, futūrus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-23",
+   "level": 1,
+   "index": 27,
+   "title": "Tempestās",
+   "title_en": "The storm",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-23:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-23",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-23:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-23"
+    },
+    {
+     "id": "la-L1-23:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-23",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-23:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "hotel",
+     "targets": [
+      "cubiculum, cubiculī",
+      "lectus, lectī",
+      "nox, noctis"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-23:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-23",
+     "prompt_en": "Describe a storm in 2–3 Latin sentences.",
+     "use": [
+      "pluvia, pluviae",
+      "caelum, caelī"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-24",
+   "level": 1,
+   "index": 28,
+   "title": "Nūptiae",
+   "title_en": "The wedding",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-24:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-24",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-24:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-24"
+    },
+    {
+     "id": "la-L1-24:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-24",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-24:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "wedding",
+     "targets": [
+      "nūptiae, nūptiārum",
+      "fēlīciter",
+      "cēna, cēnae"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-24:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-24",
+     "prompt_en": "Write a Latin wedding wish for a couple (2–3 sentences).",
+     "use": [
+      "fēlīciter",
+      "amor, amōris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-25",
+   "level": 1,
+   "index": 29,
+   "title": "Diēs Nātālis",
+   "title_en": "The birthday",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-25:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-25",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-25:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-25"
+    },
+    {
+     "id": "la-L1-25:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-25",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-25:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "birthday",
+     "targets": [
+      "diēs nātālis",
+      "dōnum, dōnī",
+      "laetus, laeta, laetum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-25:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-25",
+     "prompt_en": "Write a Latin birthday greeting (2–3 sentences).",
+     "use": [
+      "diēs nātālis",
+      "fēlīciter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-la-L1-5",
+   "level": 1,
+   "index": 30,
+   "title": "Repetītiō",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-la-L1-5:test",
+     "type": "checkpoint",
+     "title": "Repetītiō",
+     "units": [
+      "u-la-L1-21",
+      "u-la-L1-22",
+      "u-la-L1-23",
+      "u-la-L1-24",
+      "u-la-L1-25"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-26",
+   "level": 1,
+   "index": 31,
+   "title": "Aquaeductus",
+   "title_en": "The aqueduct",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-26:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-26",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-26:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-26"
+    },
+    {
+     "id": "la-L1-26:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-26",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-26:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "train",
+     "targets": [
+      "aqua, aquae",
+      "urbs, urbis",
+      "fluō, fluere, flūxī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-26:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-26",
+     "prompt_en": "Write 2–3 Latin sentences about water in your town.",
+     "use": [
+      "aqua, aquae",
+      "urbs, urbis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-27",
+   "level": 1,
+   "index": 32,
+   "title": "In Cūriā",
+   "title_en": "In the Senate",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-27:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-27",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-27:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-27"
+    },
+    {
+     "id": "la-L1-27:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-27",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-27:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "hotel",
+     "targets": [
+      "pretium, pretiī",
+      "populus, populī",
+      "dīcō, dīcere, dīxī, dictum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-27:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-27",
+     "prompt_en": "Write a two-sentence Latin speech beginning «Patrēs cōnscrīptī…».",
+     "use": [
+      "populus, populī",
+      "dēbeō, dēbēre, dēbuī, dēbitum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-28",
+   "level": 1,
+   "index": 33,
+   "title": "Nox Stellāta",
+   "title_en": "A starry night",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-28:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-28",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-28:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-28"
+    },
+    {
+     "id": "la-L1-28:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-28",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-28:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "park",
+     "targets": [
+      "stella, stellae",
+      "caelum, caelī",
+      "nox, noctis"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-28:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-28",
+     "prompt_en": "Describe the night sky in 2–3 Latin sentences.",
+     "use": [
+      "stella, stellae",
+      "lūna, lūnae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-29",
+   "level": 1,
+   "index": 34,
+   "title": "Prīma Nix",
+   "title_en": "The first snow",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-29:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-29",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-29:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-29"
+    },
+    {
+     "id": "la-L1-29:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-29",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-29:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "winter",
+     "targets": [
+      "nix, nivis",
+      "frīgidus, frīgida, frīgidum",
+      "hiems, hiemis"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-29:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-29",
+     "prompt_en": "Describe a winter day in 2–3 Latin sentences.",
+     "use": [
+      "hiems, hiemis",
+      "nix, nivis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-30",
+   "level": 1,
+   "index": 35,
+   "title": "Valē, Rōma!",
+   "title_en": "Goodbye, Rome!",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-30:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-30",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-30:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-30"
+    },
+    {
+     "id": "la-L1-30:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-30",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-30:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "moving",
+     "targets": [
+      "valē",
+      "amīcitia, amīcitiae",
+      "grātiās agō"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-30:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-30",
+     "prompt_en": "Write a short Latin toast thanking your friends (2–3 sentences).",
+     "use": [
+      "grātiās agō",
+      "amīcitia, amīcitiae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-la-L1-6",
+   "level": 1,
+   "index": 36,
+   "title": "Repetītiō",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-la-L1-6:test",
+     "type": "checkpoint",
+     "title": "Repetītiō",
+     "units": [
+      "u-la-L1-26",
+      "u-la-L1-27",
+      "u-la-L1-28",
+      "u-la-L1-29",
+      "u-la-L1-30"
      ],
      "count": 15
     }

@@ -463,6 +463,42 @@
   "order": 227
  },
  {
+  "id": "scindō",
+  "front": "scindō, scindere, scidī, scissum",
+  "lemma": "scindō",
+  "back": "tear",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "split"
+  ],
+  "definition": "to tear, split; (passive) to tear",
+  "examples": [
+   "Charta vetus facile scinditur, cavē!"
+  ],
+  "examples_en": [
+   "Old papyrus tears easily, careful!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.15,
+  "share": 98.0,
+  "hint": "rip apart",
+  "hint_context": "tear a page",
+  "example_marks": [
+   {
+    "text": "scinditur",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it scindere · en scissors · pl —",
+  "order": 329
+ },
+ {
   "id": "vērus",
   "front": "vērus, vēra, vērum",
   "lemma": "vērus",
@@ -496,7 +532,363 @@
   ],
   "inflection": "adjective",
   "cognates": "it vero · en very, verify · pl —",
-  "order": 501
+  "order": 331
+ },
+ {
+  "id": "lector",
+  "front": "lector, lectōris",
+  "lemma": "lector",
+  "back": "reader",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a reader",
+  "examples": [
+   "Lector librum aperit."
+  ],
+  "examples_en": [
+   "The reader opens the book."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.2,
+  "share": 98.0,
+  "hint": "someone reading",
+  "hint_context": "a careful reader",
+  "example_marks": [
+   {
+    "text": "Lector",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it lettore · en lecturer · pl lektor",
+  "order": 360
+ },
+ {
+  "id": "sorbeō",
+  "front": "sorbeō, sorbēre, sorbuī",
+  "lemma": "sorbeō",
+  "back": "slurp",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "suck",
+   "swallow"
+  ],
+  "definition": "to suck in, slurp, swallow",
+  "examples": [
+   "Puer ōvum crūdum sorbet."
+  ],
+  "examples_en": [
+   "The boy slurps a raw egg."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.98,
+  "share": 98.0,
+  "hint": "suck in",
+  "hint_context": "slurp soup",
+  "example_marks": [
+   {
+    "text": "sorbet",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj.",
+  "cognates": "it sorbire · en absorb · pl —",
+  "order": 390
+ },
+ {
+  "id": "pistor",
+  "front": "pistor, pistōris",
+  "lemma": "pistor",
+  "back": "baker",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a baker",
+  "examples": [
+   "Pistor māne pānem coquit."
+  ],
+  "examples_en": [
+   "The baker bakes bread in the morning."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.92,
+  "share": 98.0,
+  "hint": "bakes bread",
+  "hint_context": "the baker's shop",
+  "example_marks": [
+   {
+    "text": "Pistor",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it — · en pistil · pl —",
+  "order": 397
+ },
+ {
+  "id": "Pompēiānus",
+  "front": "Pompēiānus, Pompēiāna, Pompēiānum",
+  "lemma": "Pompēiānus",
+  "back": "Pompeian",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "of Pompeii; (as noun) a Pompeian",
+  "examples": [
+   "Pānēs Pompēiānī rotundī sunt."
+  ],
+  "examples_en": [
+   "Pompeian loaves are round."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.24,
+  "share": 98.0,
+  "hint": "from Pompeii",
+  "hint_context": "a Pompeian house",
+  "example_marks": [
+   {
+    "text": "Pompēiānī",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it pompeiano · en Pompeian · pl —",
+  "order": 399
+ },
+ {
+  "id": "fulget",
+  "front": "fulget, fulgēre, fulsit",
+  "lemma": "fulget",
+  "back": "there's lightning",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "lightning flashes"
+  ],
+  "definition": "(impersonal) lightning flashes; (of things) to shine",
+  "examples": [
+   "Tonat et fulget."
+  ],
+  "examples_en": [
+   "There's thunder and lightning."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.2,
+  "share": 98.0,
+  "hint": "flash in the sky",
+  "hint_context": "lightning flashes",
+  "example_marks": [
+   {
+    "text": "fulget",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj. (impersonal)",
+  "cognates": "it fulgore · en refulgent · pl —",
+  "order": 416
+ },
+ {
+  "id": "tonat",
+  "front": "tonat, tonāre, tonuit",
+  "lemma": "tonat",
+  "back": "it thunders",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "thunder"
+  ],
+  "definition": "(impersonal) it thunders",
+  "examples": [
+   "Tonat! Domum currimus."
+  ],
+  "examples_en": [
+   "It's thundering! We run home."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "noise of a storm",
+  "hint_context": "thunder and lightning",
+  "example_marks": [
+   {
+    "text": "Tonat",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj. (impersonal)",
+  "cognates": "it tuonare · en thunder · pl —",
+  "order": 419
+ },
+ {
+  "id": "frustum",
+  "front": "frustum, frustī",
+  "lemma": "frustum",
+  "back": "piece",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bit",
+   "morsel"
+  ],
+  "definition": "a piece, bit (of food)",
+  "examples": [
+   "Dā mihi frustum pānis."
+  ],
+  "examples_en": [
+   "Give me a piece of bread."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "small part of food",
+  "hint_context": "a piece of cake",
+  "example_marks": [
+   {
+    "text": "frustum",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it frusto · en frustum · pl —",
+  "order": 433
+ },
+ {
+  "id": "rubeō",
+  "front": "rubeō, rubēre, rubuī",
+  "lemma": "rubeō",
+  "back": "blush",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be red"
+  ],
+  "definition": "to be red; to blush",
+  "examples": [
+   "Puella rubet et rīdet."
+  ],
+  "examples_en": [
+   "The girl blushes and laughs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.19,
+  "share": 98.0,
+  "hint": "face turns red",
+  "hint_context": "blush with shame",
+  "example_marks": [
+   {
+    "text": "rubet",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj.",
+  "cognates": "it — · en rubicund · pl —",
+  "order": 438
+ },
+ {
+  "id": "coquus",
+  "front": "coquus, coquī",
+  "lemma": "coquus",
+  "back": "cook",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "chef"
+  ],
+  "definition": "a cook, chef",
+  "examples": [
+   "Coquus cēnam in culīnā parat."
+  ],
+  "examples_en": [
+   "The cook prepares dinner in the kitchen."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "works in the kitchen",
+  "hint_context": "a good cook",
+  "example_marks": [
+   {
+    "text": "Coquus",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it cuoco · en cook · pl kucharz",
+  "order": 448
+ },
+ {
+  "id": "genius",
+  "front": "genius, geniī",
+  "lemma": "genius",
+  "back": "guardian spirit",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "genius"
+  ],
+  "definition": "a guardian spirit (honoured on one's birthday); talent",
+  "examples": [
+   "Genium patris colimus."
+  ],
+  "examples_en": [
+   "We honour our father's guardian spirit."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.22,
+  "share": 98.0,
+  "hint": "personal protective spirit",
+  "hint_context": "honour the genius",
+  "example_marks": [
+   {
+    "text": "Genium",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it genio · en genius · pl geniusz",
+  "order": 453
  },
  {
   "id": "rēgīna",
@@ -564,7 +956,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it promettere · en promise · pl —",
-  "order": 504
+  "order": 674
  },
  {
   "id": "respondeō",
@@ -600,7 +992,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it rispondere · en respond · pl —",
-  "order": 505
+  "order": 675
  },
  {
   "id": "cērātus",
@@ -636,7 +1028,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it cerato · en — · pl —",
-  "order": 508
+  "order": 677
  },
  {
   "id": "heri",
@@ -669,6 +1061,6 @@
    }
   ],
   "cognates": "it ieri · en — · pl —",
-  "order": 509
+  "order": 678
  }
 ]
