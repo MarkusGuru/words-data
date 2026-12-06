@@ -3371,7 +3371,7 @@
     "nth": 1
    }
   ],
-  "order": 1209
+  "order": 1210
  },
  {
   "id": "biegać",
@@ -3406,7 +3406,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1211
+  "order": 1212
  },
  {
   "id": "gotować",
@@ -3442,7 +3442,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ugotować",
-  "order": 1212
+  "order": 1213
  },
  {
   "id": "wujek",
@@ -3475,7 +3475,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1215
+  "order": 1216
  },
  {
   "id": "kolorowy",
@@ -3507,7 +3507,7 @@
     "nth": 1
    }
   ],
-  "order": 1216
+  "order": 1217
  },
  {
   "id": "rano~noun",
@@ -3539,7 +3539,7 @@
     "nth": 1
    }
   ],
-  "order": 1217
+  "order": 1218
  },
  {
   "id": "fotograf",
@@ -3572,7 +3572,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1219
+  "order": 1220
  },
  {
   "id": "powtórzyć",
@@ -3608,7 +3608,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "powtarzać",
-  "order": 1220
+  "order": 1221
  },
  {
   "id": "podchodzić",
@@ -3645,7 +3645,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "podejść",
-  "order": 1222
+  "order": 1223
  },
  {
   "id": "podróżować",
@@ -3678,7 +3678,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1224
+  "order": 1225
  },
  {
   "id": "włączać",
@@ -3714,7 +3714,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "włączyć",
-  "order": 1225
+  "order": 1226
  },
  {
   "id": "kuzyn",
@@ -3747,7 +3747,42 @@
    }
   ],
   "animacy": "pers",
-  "order": 1226
+  "order": 1227
+ },
+ {
+  "id": "olej",
+  "front": "olej",
+  "lemma": "olej",
+  "back": "oil",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cooking oil"
+  ],
+  "definition": "(cooking) oil ('oliwa' = olive oil)",
+  "examples": [
+   "Smażę placki na oleju."
+  ],
+  "examples_en": [
+   "I fry the pancakes in oil."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.47,
+  "share": 98.0,
+  "hint": "for frying",
+  "hint_context": "sunflower oil",
+  "example_marks": [
+   {
+    "text": "oleju",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1228
  },
  {
   "id": "wyciągać",
@@ -3783,7 +3818,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciągnąć",
-  "order": 1227
+  "order": 1229
  },
  {
   "id": "jesień",
@@ -3817,7 +3852,40 @@
     "nth": 1
    }
   ],
-  "order": 1228
+  "order": 1230
+ },
+ {
+  "id": "kurczak",
+  "front": "kurczak",
+  "lemma": "kurczak",
+  "back": "chicken",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a chicken (as food)",
+  "examples": [
+   "Na obiad jest kurczak z ryżem."
+  ],
+  "examples_en": [
+   "For lunch there's chicken with rice."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.45,
+  "share": 98.0,
+  "hint": "white meat",
+  "hint_context": "roast chicken",
+  "example_marks": [
+   {
+    "text": "kurczak",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 1231
  },
  {
   "id": "gol",
@@ -3852,7 +3920,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1229
+  "order": 1232
  },
  {
   "id": "prysznic",
@@ -3885,7 +3953,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1230
+  "order": 1233
  },
  {
   "id": "przyjeżdżać",
@@ -3921,7 +3989,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjechać",
-  "order": 1231
+  "order": 1234
  },
  {
   "id": "para",
@@ -3957,7 +4025,7 @@
     "nth": 1
    }
   ],
-  "order": 1233
+  "order": 1236
  },
  {
   "id": "oddychać",
@@ -3991,7 +4059,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odetchnąć",
-  "order": 1234
+  "order": 1237
  },
  {
   "id": "szósty",
@@ -4023,7 +4091,7 @@
     "nth": 1
    }
   ],
-  "order": 1236
+  "order": 1239
  },
  {
   "id": "sok",
@@ -4056,7 +4124,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1237
+  "order": 1240
  },
  {
   "id": "dwadzieścia",
@@ -4088,7 +4156,7 @@
     "nth": 1
    }
   ],
-  "order": 1239
+  "order": 1242
  },
  {
   "id": "nawzajem",
@@ -4123,7 +4191,7 @@
     "nth": 1
    }
   ],
-  "order": 1240
+  "order": 1243
  },
  {
   "id": "woda gazowana",
@@ -4155,7 +4223,7 @@
     "nth": 1
    }
   ],
-  "order": 1241
+  "order": 1244
  },
  {
   "id": "toaleta",
@@ -4189,7 +4257,7 @@
     "nth": 1
    }
   ],
-  "order": 1243
+  "order": 1246
  },
  {
   "id": "wisieć",
@@ -4224,7 +4292,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1244
+  "order": 1247
  },
  {
   "id": "wódka",
@@ -4256,7 +4324,7 @@
     "nth": 1
    }
   ],
-  "order": 1245
+  "order": 1248
  },
  {
   "id": "zgubić",
@@ -4290,7 +4358,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "gubić",
-  "order": 1246
+  "order": 1249
  },
  {
   "id": "zupa",
@@ -4322,7 +4390,7 @@
     "nth": 1
    }
   ],
-  "order": 1247
+  "order": 1250
  },
  {
   "id": "prosto",
@@ -4356,7 +4424,7 @@
     "nth": 1
    }
   ],
-  "order": 1248
+  "order": 1251
  },
  {
   "id": "późno",
@@ -4388,7 +4456,7 @@
     "nth": 1
    }
   ],
-  "order": 1249
+  "order": 1252
  },
  {
   "id": "życzenia",
@@ -4423,7 +4491,7 @@
    }
   ],
   "number": "pl",
-  "order": 1251
+  "order": 1254
  },
  {
   "id": "całować",
@@ -4457,7 +4525,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pocałować",
-  "order": 1253
+  "order": 1256
  },
  {
   "id": "gotówka",
@@ -4489,7 +4557,7 @@
     "nth": 1
    }
   ],
-  "order": 1254
+  "order": 1257
  },
  {
   "id": "wnuk",
@@ -4524,7 +4592,40 @@
    }
   ],
   "animacy": "pers",
-  "order": 1255
+  "order": 1258
+ },
+ {
+  "id": "ryż",
+  "front": "ryż",
+  "lemma": "ryż",
+  "back": "rice",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "rice",
+  "examples": [
+   "Gołąbki mają w środku mięso i ryż."
+  ],
+  "examples_en": [
+   "Cabbage rolls have meat and rice inside."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.29,
+  "share": 98.0,
+  "hint": "small white grains",
+  "hint_context": "a bowl of rice",
+  "example_marks": [
+   {
+    "text": "ryż",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1259
  },
  {
   "id": "skrzyżowanie",
@@ -4558,7 +4659,7 @@
     "nth": 1
    }
   ],
-  "order": 1256
+  "order": 1260
  },
  {
   "id": "zaproszenie",
@@ -4590,7 +4691,7 @@
     "nth": 1
    }
   ],
-  "order": 1257
+  "order": 1261
  },
  {
   "id": "wypić",
@@ -4626,7 +4727,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wypijać",
-  "order": 1258
+  "order": 1262
  },
  {
   "id": "siódmy",
@@ -4658,7 +4759,7 @@
     "nth": 1
    }
   ],
-  "order": 1259
+  "order": 1263
  },
  {
   "id": "smaczny",
@@ -4692,7 +4793,7 @@
     "nth": 1
    }
   ],
-  "order": 1260
+  "order": 1264
  },
  {
   "id": "świecić",
@@ -4726,7 +4827,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaświecić",
-  "order": 1262
+  "order": 1266
  },
  {
   "id": "wino",
@@ -4758,7 +4859,7 @@
     "nth": 1
    }
   ],
-  "order": 1264
+  "order": 1268
  },
  {
   "id": "miło",
@@ -4792,7 +4893,7 @@
     "nth": 1
    }
   ],
-  "order": 1268
+  "order": 1272
  },
  {
   "id": "zimno",
@@ -4824,7 +4925,7 @@
     "nth": 1
    }
   ],
-  "order": 1280
+  "order": 1285
  },
  {
   "id": "dwanaście",
@@ -4856,7 +4957,7 @@
     "nth": 1
    }
   ],
-  "order": 1285
+  "order": 1291
  },
  {
   "id": "odpowiadać#2",
@@ -4896,7 +4997,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odpowiedzieć",
-  "order": 1309
+  "order": 1317
  },
  {
   "id": "zamek#2",
@@ -4933,7 +5034,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1311
+  "order": 1320
  },
  {
   "id": "para#2",
@@ -4969,6 +5070,6 @@
     "nth": 1
    }
   ],
-  "order": 1314
+  "order": 1323
  }
 ]
