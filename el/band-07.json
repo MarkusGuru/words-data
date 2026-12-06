@@ -66,6 +66,41 @@
   "order": 58
  },
  {
+  "id": "ξανάρχομαι",
+  "front": "ξανάρχομαι",
+  "lemma": "ξανάρχομαι",
+  "back": "come back",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "come again"
+  ],
+  "definition": "to come again, come back",
+  "examples": [
+   "Θα ξαναέρθουμε του χρόνου!"
+  ],
+  "examples_en": [
+   "We'll come back next year!"
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.18,
+  "share": 98.0,
+  "hint": "come once more",
+  "hint_context": "come again soon",
+  "example_marks": [
+   {
+    "text": "ξαναέρθουμε",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "ξαναέρθω",
+  "order": 64
+ },
+ {
   "id": "χωριάτικος",
   "front": "χωριάτικος",
   "lemma": "χωριάτικος",
@@ -97,6 +132,979 @@
     "nth": 1
    }
   ],
-  "order": 66
+  "order": 67
+ },
+ {
+  "id": "καλώς ήρθατε",
+  "front": "καλώς ήρθατε",
+  "lemma": "καλώς ήρθατε",
+  "back": "welcome!",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "welcome! ('καλώς ήρθες' to one person; reply: 'καλώς σας βρήκα')",
+  "examples": [
+   "Καλώς ήρθατε στη Νάξο!"
+  ],
+  "examples_en": [
+   "Welcome to Naxos!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Expression",
+  "gender": "",
+  "zipf": 3.01,
+  "share": 98.0,
+  "hint": "greeting guests",
+  "hint_context": "welcome home",
+  "example_marks": [
+   {
+    "text": "Καλώς ήρθατε",
+    "nth": 1
+   }
+  ],
+  "order": 102
+ },
+ {
+  "id": "τυρόπιτα",
+  "front": "η τυρόπιτα",
+  "lemma": "τυρόπιτα",
+  "back": "cheese pie",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a cheese pie in filo pastry – the classic Greek breakfast on the go",
+  "examples": [
+   "Το πρωί παίρνω μια τυρόπιτα από τον φούρνο."
+  ],
+  "examples_en": [
+   "In the morning I get a cheese pie from the bakery."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.01,
+  "share": 98.0,
+  "hint": "filo with feta",
+  "hint_context": "a warm cheese pie",
+  "example_marks": [
+   {
+    "text": "τυρόπιτα",
+    "nth": 1
+   }
+  ],
+  "order": 107
+ },
+ {
+  "id": "χορταίνω",
+  "front": "χορταίνω",
+  "lemma": "χορταίνω",
+  "back": "be full",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "have had enough"
+  ],
+  "definition": "to become full (of food); 'χόρτασα' = I'm full",
+  "examples": [
+   "Ευχαριστώ, χόρτασα!"
+  ],
+  "examples_en": [
+   "Thank you, I'm full!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.19,
+  "share": 98.0,
+  "hint": "after eating, verb",
+  "hint_context": "I'm full",
+  "example_marks": [
+   {
+    "text": "χόρτασα",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "χορτάσω",
+  "order": 125
+ },
+ {
+  "id": "μεζές",
+  "front": "ο μεζές",
+  "lemma": "μεζές",
+  "back": "meze",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "appetizer",
+   "small dish"
+  ],
+  "definition": "a small dish to share with drinks",
+  "examples": [
+   "Μια καράφα τσίπουρο και λίγους μεζέδες."
+  ],
+  "examples_en": [
+   "A carafe of tsipouro and a few small dishes."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.1,
+  "share": 98.0,
+  "hint": "small dish",
+  "hint_context": "ouzo and meze",
+  "example_marks": [
+   {
+    "text": "μεζέδες",
+    "nth": 1
+   }
+  ],
+  "order": 150
+ },
+ {
+  "id": "καλοδεχούμενος",
+  "front": "καλοδεχούμενος",
+  "lemma": "καλοδεχούμενος",
+  "back": "welcome",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "welcome (adjective)",
+  "examples": [
+   "Είστε πάντα καλοδεχούμενοι στο σπίτι μας."
+  ],
+  "examples_en": [
+   "You're always welcome at our house."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.01,
+  "share": 98.0,
+  "hint": "adjective",
+  "hint_context": "always welcome",
+  "example_marks": [
+   {
+    "text": "καλοδεχούμενοι",
+    "nth": 1
+   }
+  ],
+  "order": 155
+ },
+ {
+  "id": "σούβλα",
+  "front": "η σούβλα",
+  "lemma": "σούβλα",
+  "back": "spit",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "skewer"
+  ],
+  "definition": "a roasting spit ('αρνί στη σούβλα')",
+  "examples": [
+   "Το Πάσχα το αρνί γυρίζει στη σούβλα."
+  ],
+  "examples_en": [
+   "At Easter the lamb turns on the spit."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.03,
+  "share": 98.0,
+  "hint": "for roasting",
+  "hint_context": "lamb on the spit",
+  "example_marks": [
+   {
+    "text": "σούβλα",
+    "nth": 1
+   }
+  ],
+  "order": 168
+ },
+ {
+  "id": "φρυγανιά",
+  "front": "η φρυγανιά",
+  "lemma": "φρυγανιά",
+  "back": "rusk",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "toast",
+   "crispbread"
+  ],
+  "definition": "a rusk, piece of toast (dry twice-baked bread)",
+  "examples": [
+   "Το πρωί τρώω φρυγανιές με μέλι."
+  ],
+  "examples_en": [
+   "In the morning I eat rusks with honey."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.07,
+  "share": 98.0,
+  "hint": "dry toasted bread",
+  "hint_context": "tea and toast",
+  "example_marks": [
+   {
+    "text": "φρυγανιές",
+    "nth": 1
+   }
+  ],
+  "order": 208
+ },
+ {
+  "id": "κυλικείο",
+  "front": "το κυλικείο",
+  "lemma": "κυλικείο",
+  "back": "snack bar",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "canteen",
+   "cafeteria"
+  ],
+  "definition": "a snack bar, canteen (on a ship, at a school)",
+  "examples": [
+   "Παίρνουμε καφέ από το κυλικείο του πλοίου."
+  ],
+  "examples_en": [
+   "We get coffee from the ship's snack bar."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.23,
+  "share": 98.0,
+  "hint": "on-board café",
+  "hint_context": "the ship's canteen",
+  "example_marks": [
+   {
+    "text": "κυλικείο",
+    "nth": 1
+   }
+  ],
+  "order": 221
+ },
+ {
+  "id": "μελομακάρονο",
+  "front": "το μελομακάρονο",
+  "lemma": "μελομακάρονο",
+  "back": "melomakarono",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "honey cookie"
+  ],
+  "definition": "a Christmas cookie soaked in honey syrup with walnuts",
+  "examples": [
+   "Η μαμά ψήνει μελομακάρονα τον Δεκέμβριο."
+  ],
+  "examples_en": [
+   "Mum bakes melomakarona in December."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.11,
+  "share": 98.0,
+  "hint": "honey-soaked cookie",
+  "hint_context": "a plate of melomakarona",
+  "example_marks": [
+   {
+    "text": "μελομακάρονα",
+    "nth": 1
+   }
+  ],
+  "order": 241
+ },
+ {
+  "id": "βασιλόπιτα",
+  "front": "η βασιλόπιτα",
+  "lemma": "βασιλόπιτα",
+  "back": "vasilopita",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "New Year's cake"
+  ],
+  "definition": "the New Year's cake with a hidden coin",
+  "examples": [
+   "Η γιαγιά φτιάχνει βασιλόπιτα κάθε χρόνο."
+  ],
+  "examples_en": [
+   "Grandma makes a vasilopita every year."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.26,
+  "share": 98.0,
+  "hint": "cake with a coin",
+  "hint_context": "cut the New Year's cake",
+  "example_marks": [
+   {
+    "text": "βασιλόπιτα",
+    "nth": 1
+   }
+  ],
+  "order": 258
+ },
+ {
+  "id": "φλουρί",
+  "front": "το φλουρί",
+  "lemma": "φλουρί",
+  "back": "lucky coin",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "gold coin"
+  ],
+  "definition": "the lucky coin hidden in the vasilopita; a gold coin",
+  "examples": [
+   "Ποιος βρήκε το φλουρί;"
+  ],
+  "examples_en": [
+   "Who found the coin?"
+  ],
+  "claude": true,
+  "topic": "holidays",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.02,
+  "share": 98.0,
+  "hint": "hidden in the cake",
+  "hint_context": "find the lucky coin",
+  "example_marks": [
+   {
+    "text": "φλουρί",
+    "nth": 1
+   }
+  ],
+  "order": 263
+ },
+ {
+  "id": "τριακόσια",
+  "front": "τριακόσια",
+  "lemma": "τριακόσια",
+  "back": "three hundred",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "three hundred",
+  "examples": [
+   "Η Σπάρτη είχε τριακόσιους στρατιώτες."
+  ],
+  "examples_en": [
+   "Sparta had three hundred soldiers."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 3.06,
+  "share": 98.0,
+  "hint": "300",
+  "hint_context": "three hundred steps",
+  "example_marks": [
+   {
+    "text": "τριακόσιους",
+    "nth": 1
+   }
+  ],
+  "order": 353
+ },
+ {
+  "id": "μαντείο",
+  "front": "το μαντείο",
+  "lemma": "μαντείο",
+  "back": "oracle",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an oracle (the place of prophecy)",
+  "examples": [
+   "Το μαντείο των Δελφών ήταν διάσημο."
+  ],
+  "examples_en": [
+   "The oracle of Delphi was famous."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.25,
+  "share": 98.0,
+  "hint": "foretold the future",
+  "hint_context": "ask the oracle",
+  "example_marks": [
+   {
+    "text": "μαντείο",
+    "nth": 1
+   }
+  ],
+  "order": 361
+ },
+ {
+  "id": "πορτοκαλάδα",
+  "front": "η πορτοκαλάδα",
+  "lemma": "πορτοκαλάδα",
+  "back": "orangeade",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "orange soda"
+  ],
+  "definition": "orangeade, orange soda",
+  "examples": [
+   "Θέλω μια κρύα πορτοκαλάδα."
+  ],
+  "examples_en": [
+   "I'd like a cold orangeade."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.2,
+  "share": 98.0,
+  "hint": "fizzy orange drink",
+  "hint_context": "a can of orangeade",
+  "example_marks": [
+   {
+    "text": "πορτοκαλάδα",
+    "nth": 1
+   }
+  ],
+  "order": 393
+ },
+ {
+  "id": "μελιτζάνα",
+  "front": "η μελιτζάνα",
+  "lemma": "μελιτζάνα",
+  "back": "aubergine",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "eggplant"
+  ],
+  "definition": "an aubergine, eggplant",
+  "examples": [
+   "Ο μουσακάς έχει μελιτζάνες."
+  ],
+  "examples_en": [
+   "Moussaka has aubergines in it."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.19,
+  "share": 98.0,
+  "hint": "purple vegetable",
+  "hint_context": "fried aubergines",
+  "example_marks": [
+   {
+    "text": "μελιτζάνες",
+    "nth": 1
+   }
+  ],
+  "order": 399
+ },
+ {
+  "id": "μπεσαμέλ",
+  "front": "η μπεσαμέλ",
+  "lemma": "μπεσαμέλ",
+  "back": "béchamel",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "white sauce"
+  ],
+  "definition": "béchamel (white) sauce",
+  "examples": [
+   "Η μπεσαμέλ πάει από πάνω."
+  ],
+  "examples_en": [
+   "The béchamel goes on top."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.02,
+  "share": 98.0,
+  "hint": "creamy white sauce",
+  "hint_context": "a thick béchamel",
+  "example_marks": [
+   {
+    "text": "μπεσαμέλ",
+    "nth": 1
+   }
+  ],
+  "order": 405
+ },
+ {
+  "id": "στρώση",
+  "front": "η στρώση",
+  "lemma": "στρώση",
+  "back": "layer",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a layer",
+  "examples": [
+   "Μια στρώση πατάτες, μια στρώση κιμά."
+  ],
+  "examples_en": [
+   "A layer of potatoes, a layer of mince."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.27,
+  "share": 98.0,
+  "hint": "one level of many",
+  "hint_context": "layer by layer",
+  "example_marks": [
+   {
+    "text": "στρώση",
+    "nth": 1
+   }
+  ],
+  "order": 407
+ },
+ {
+  "id": "νοικιάζω",
+  "front": "νοικιάζω",
+  "lemma": "νοικιάζω",
+  "back": "rent",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hire"
+  ],
+  "definition": "to rent, hire",
+  "examples": [
+   "Νοικιάζουμε δωμάτιο κοντά στη θάλασσα."
+  ],
+  "examples_en": [
+   "We're renting a room near the sea."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.14,
+  "share": 98.0,
+  "hint": "pay to use",
+  "hint_context": "rent a car",
+  "example_marks": [
+   {
+    "text": "Νοικιάζουμε",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "νοικιάσω",
+  "order": 415
+ },
+ {
+  "id": "φάβα",
+  "front": "η φάβα",
+  "lemma": "φάβα",
+  "back": "fava",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "split-pea purée"
+  ],
+  "definition": "fava, a yellow split-pea purée",
+  "examples": [
+   "Η φάβα με κρεμμύδι είναι νοστιμότατη."
+  ],
+  "examples_en": [
+   "Fava with onion is delicious."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.14,
+  "share": 98.0,
+  "hint": "yellow purée",
+  "hint_context": "fava with capers",
+  "example_marks": [
+   {
+    "text": "φάβα",
+    "nth": 1
+   }
+  ],
+  "order": 440
+ },
+ {
+  "id": "ιδρώνω",
+  "front": "ιδρώνω",
+  "lemma": "ιδρώνω",
+  "back": "sweat",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to sweat",
+  "examples": [
+   "Στο γυμναστήριο ιδρώνω πολύ."
+  ],
+  "examples_en": [
+   "At the gym I sweat a lot."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.15,
+  "share": 98.0,
+  "hint": "skin gets wet",
+  "hint_context": "sweat in the sun",
+  "example_marks": [
+   {
+    "text": "ιδρώνω",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "ιδρώσω",
+  "order": 457
+ },
+ {
+  "id": "φωτάκι",
+  "front": "το φωτάκι",
+  "lemma": "φωτάκι",
+  "back": "little light",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fairy light"
+  ],
+  "definition": "a little light; ('φωτάκια') fairy lights",
+  "examples": [
+   "Βάζουμε φωτάκια στο μπαλκόνι."
+  ],
+  "examples_en": [
+   "We put fairy lights on the balcony."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.17,
+  "share": 98.0,
+  "hint": "small decorative lamp",
+  "hint_context": "Christmas lights",
+  "example_marks": [
+   {
+    "text": "φωτάκια",
+    "nth": 1
+   }
+  ],
+  "order": 476
+ },
+ {
+  "id": "φαρμακοποιός",
+  "front": "ο φαρμακοποιός",
+  "lemma": "φαρμακοποιός",
+  "back": "pharmacist",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "chemist"
+  ],
+  "definition": "a pharmacist (man or woman: ο/η)",
+  "examples": [
+   "Ρώτα τον φαρμακοποιό."
+  ],
+  "examples_en": [
+   "Ask the pharmacist."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.14,
+  "share": 98.0,
+  "hint": "works in a pharmacy",
+  "hint_context": "ask the pharmacist",
+  "example_marks": [
+   {
+    "text": "φαρμακοποιό",
+    "nth": 1
+   }
+  ],
+  "order": 501
+ },
+ {
+  "id": "σκουπίζω",
+  "front": "σκουπίζω",
+  "lemma": "σκουπίζω",
+  "back": "wipe",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "sweep",
+   "dry"
+  ],
+  "definition": "to wipe, dry; to sweep",
+  "examples": [
+   "Σκουπίζω το τραπέζι μετά το φαγητό."
+  ],
+  "examples_en": [
+   "I wipe the table after the meal."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.26,
+  "share": 98.0,
+  "hint": "make clean or dry",
+  "hint_context": "wipe your hands",
+  "example_marks": [
+   {
+    "text": "Σκουπίζω",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "σκουπίσω",
+  "order": 536
+ },
+ {
+  "id": "νοίκι",
+  "front": "το νοίκι",
+  "lemma": "νοίκι",
+  "back": "rent",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "rent ('ενοίκιο' formal)",
+  "examples": [
+   "Το νοίκι πληρώνεται στην αρχή του μήνα."
+  ],
+  "examples_en": [
+   "The rent is paid at the start of the month."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.27,
+  "share": 98.0,
+  "hint": "monthly payment for a flat",
+  "hint_context": "pay the rent",
+  "example_marks": [
+   {
+    "text": "νοίκι",
+    "nth": 1
+   }
+  ],
+  "order": 542
+ },
+ {
+  "id": "δυόσμος",
+  "front": "ο δυόσμος",
+  "lemma": "δυόσμος",
+  "back": "mint",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "spearmint"
+  ],
+  "definition": "mint (herb)",
+  "examples": [
+   "Βάζω δυόσμο στους κεφτέδες."
+  ],
+  "examples_en": [
+   "I put mint in the meatballs."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.24,
+  "share": 98.0,
+  "hint": "fresh green herb",
+  "hint_context": "fresh mint",
+  "example_marks": [
+   {
+    "text": "δυόσμο",
+    "nth": 1
+   }
+  ],
+  "order": 573
+ },
+ {
+  "id": "ενθουσιάζομαι",
+  "front": "ενθουσιάζομαι",
+  "lemma": "ενθουσιάζομαι",
+  "back": "be thrilled",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be excited"
+  ],
+  "definition": "to get excited, be thrilled",
+  "examples": [
+   "Τα παιδιά ενθουσιάστηκαν με τη θάλασσα."
+  ],
+  "examples_en": [
+   "The children were thrilled with the sea."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.17,
+  "share": 98.0,
+  "hint": "feel great excitement",
+  "hint_context": "really excited",
+  "example_marks": [
+   {
+    "text": "ενθουσιάστηκαν",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "ενθουσιαστώ",
+  "order": 575
+ },
+ {
+  "id": "αγελάδα",
+  "front": "η αγελάδα",
+  "lemma": "αγελάδα",
+  "back": "cow",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a cow",
+  "examples": [
+   "Η αγελάδα μάς δίνει γάλα."
+  ],
+  "examples_en": [
+   "The cow gives us milk."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.25,
+  "share": 98.0,
+  "hint": "gives milk, moos",
+  "hint_context": "a dairy cow",
+  "example_marks": [
+   {
+    "text": "αγελάδα",
+    "nth": 1
+   }
+  ],
+  "order": 1098
+ },
+ {
+  "id": "διψασμένος",
+  "front": "διψασμένος",
+  "lemma": "διψασμένος",
+  "back": "thirsty",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "thirsty ('διψάω' = I'm thirsty)",
+  "examples": [
+   "Είμαι πολύ διψασμένος, θέλω νερό."
+  ],
+  "examples_en": [
+   "I'm very thirsty, I want water."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.13,
+  "share": 98.0,
+  "hint": "need a drink",
+  "hint_context": "hot and thirsty",
+  "example_marks": [
+   {
+    "text": "διψασμένος",
+    "nth": 1
+   }
+  ],
+  "order": 1100
+ },
+ {
+  "id": "δεκαεννέα",
+  "front": "δεκαεννέα",
+  "lemma": "δεκαεννέα",
+  "back": "nineteen",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "nineteen (also 'δεκαεννιά')",
+  "examples": [
+   "Η αδερφή μου είναι δεκαεννιά."
+  ],
+  "examples_en": [
+   "My sister is nineteen."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 3.01,
+  "share": 98.0,
+  "hint": "19",
+  "hint_context": "nineteen years",
+  "example_marks": [
+   {
+    "text": "δεκαεννιά",
+    "nth": 1
+   }
+  ],
+  "order": 1105
  }
 ]

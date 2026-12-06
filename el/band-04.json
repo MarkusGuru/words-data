@@ -396,7 +396,7 @@
     "nth": 1
    }
   ],
-  "order": 72
+  "order": 73
  },
  {
   "id": "πετσέτα",
@@ -428,7 +428,7 @@
     "nth": 1
    }
   ],
-  "order": 73
+  "order": 74
  },
  {
   "id": "ξαπλώνω",
@@ -461,55 +461,753 @@
    }
   ],
   "aspect_pair": "ξαπλώσω",
-  "order": 79
+  "order": 80
  },
  {
-  "id": "σαλάτα",
-  "front": "η σαλάτα",
-  "lemma": "σαλάτα",
-  "back": "salad",
+  "id": "πίτα",
+  "front": "η πίτα",
+  "lemma": "πίτα",
+  "back": "pita",
   "band": 4,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "a salad; 'χωριάτικη' = Greek salad",
+  "alts": [
+   "pie"
+  ],
+  "definition": "pita bread; a pie (τυρόπιτα, σπανακόπιτα)",
   "examples": [
-   "Μια χωριάτικη σαλάτα για όλους."
+   "Το σουβλάκι έρχεται σε πίτα."
   ],
   "examples_en": [
-   "One Greek salad for everyone."
+   "The souvlaki comes in a pita."
   ],
   "claude": true,
   "topic": "food",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 4.24,
+  "zipf": 4.23,
   "share": 98.0,
-  "hint": "vegetables",
-  "hint_context": "a Greek salad",
+  "hint": "flatbread, pie",
+  "hint_context": "a pita wrap",
   "example_marks": [
    {
-    "text": "σαλάτα",
+    "text": "πίτα",
     "nth": 1
    }
   ],
-  "order": 435
+  "order": 94
  },
  {
-  "id": "άσπρος",
-  "front": "άσπρος",
-  "lemma": "άσπρος",
-  "back": "white",
+  "id": "χιλιάδα",
+  "front": "η χιλιάδα",
+  "lemma": "χιλιάδα",
+  "back": "thousand",
   "band": 4,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "white",
+  "definition": "a thousand ('χίλια' = 1000; 'δύο χιλιάδες' = 2000)",
   "examples": [
-   "Τα σπίτια στα νησιά είναι άσπρα."
+   "Χιλιάδες τουρίστες επισκέπτονται την Ακρόπολη."
   ],
   "examples_en": [
-   "The houses on the islands are white."
+   "Thousands of tourists visit the Acropolis."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.11,
+  "share": 98.0,
+  "hint": "1000",
+  "hint_context": "thousands of",
+  "example_marks": [
+   {
+    "text": "Χιλιάδες",
+    "nth": 1
+   }
+  ],
+  "order": 100
+ },
+ {
+  "id": "σακούλα",
+  "front": "η σακούλα",
+  "lemma": "σακούλα",
+  "back": "bag",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "plastic bag"
+  ],
+  "definition": "a (plastic or paper) bag",
+  "examples": [
+   "Θέλετε σακούλα;"
+  ],
+  "examples_en": [
+   "Would you like a bag?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.08,
+  "share": 98.0,
+  "hint": "shopping bag",
+  "hint_context": "a plastic bag",
+  "example_marks": [
+   {
+    "text": "σακούλα",
+    "nth": 1
+   }
+  ],
+  "order": 115
+ },
+ {
+  "id": "εγγονός",
+  "front": "ο εγγονός",
+  "lemma": "εγγονός",
+  "back": "grandson",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grandchild"
+  ],
+  "definition": "a grandson ('η εγγονή' = granddaughter, 'τα εγγόνια' = grandchildren)",
+  "examples": [
+   "Η γιαγιά έχει πέντε εγγόνια."
+  ],
+  "examples_en": [
+   "Grandma has five grandchildren."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.05,
+  "share": 98.0,
+  "hint": "child's son",
+  "hint_context": "her grandson",
+  "example_marks": [
+   {
+    "text": "εγγόνια",
+    "nth": 1
+   }
+  ],
+  "order": 124
+ },
+ {
+  "id": "βάζο",
+  "front": "το βάζο",
+  "lemma": "βάζο",
+  "back": "jar",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "vase"
+  ],
+  "definition": "a jar; a vase",
+  "examples": [
+   "Το μέλι είναι στο βάζο στο ντουλάπι."
+  ],
+  "examples_en": [
+   "The honey is in the jar in the cupboard."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.0,
+  "share": 98.0,
+  "hint": "glass container",
+  "hint_context": "a jar of honey",
+  "example_marks": [
+   {
+    "text": "βάζο",
+    "nth": 1
+   }
+  ],
+  "order": 126
+ },
+ {
+  "id": "πέτρινος",
+  "front": "πέτρινος",
+  "lemma": "πέτρινος",
+  "back": "stone",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "made of stone"
+  ],
+  "definition": "made of stone",
+  "examples": [
+   "Το χωριό έχει πέτρινα σπίτια."
+  ],
+  "examples_en": [
+   "The village has stone houses."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.94,
+  "share": 98.0,
+  "hint": "material",
+  "hint_context": "a stone wall",
+  "example_marks": [
+   {
+    "text": "πέτρινα",
+    "nth": 1
+   }
+  ],
+  "order": 136
+ },
+ {
+  "id": "φούρνος#2",
+  "front": "ο φούρνος",
+  "lemma": "φούρνος",
+  "back": "bakery",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a bakery",
+  "examples": [
+   "Πάω στον φούρνο για ψωμί."
+  ],
+  "examples_en": [
+   "I'm going to the bakery for bread."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.51,
+  "lemma_id": "φούρνος",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Πάω στον φούρνο για ψωμί.",
+  "share": 43.0,
+  "hint": "shop for bread",
+  "hint_context": "at the bakery",
+  "example_marks": [
+   {
+    "text": "φούρνο",
+    "nth": 1
+   }
+  ],
+  "order": 143
+ },
+ {
+  "id": "παπάς",
+  "front": "ο παπάς",
+  "lemma": "παπάς",
+  "back": "priest",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a (Greek Orthodox) priest",
+  "examples": [
+   "Ο παπάς του χωριού είναι πολύ γλυκός."
+  ],
+  "examples_en": [
+   "The village priest is very kind."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.97,
+  "share": 98.0,
+  "hint": "in church",
+  "hint_context": "the village priest",
+  "example_marks": [
+   {
+    "text": "παπάς",
+    "nth": 1
+   }
+  ],
+  "order": 178
+ },
+ {
+  "id": "σκάλα",
+  "front": "η σκάλα",
+  "lemma": "σκάλα",
+  "back": "stairs",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "staircase",
+   "ladder"
+  ],
+  "definition": "stairs, staircase; a ladder",
+  "examples": [
+   "Ανεβαίνουμε τη σκάλα μέχρι τον τρίτο όροφο."
+  ],
+  "examples_en": [
+   "We climb the stairs to the third floor."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.2,
+  "share": 98.0,
+  "hint": "steps up",
+  "hint_context": "take the stairs",
+  "example_marks": [
+   {
+    "text": "σκάλα",
+    "nth": 1
+   }
+  ],
+  "order": 198
+ },
+ {
+  "id": "φέτα",
+  "front": "η φέτα",
+  "lemma": "φέτα",
+  "back": "feta",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "slice"
+  ],
+  "definition": "feta cheese; a slice ('μια φέτα ψωμί')",
+  "examples": [
+   "Η χωριάτικη έχει ντομάτα, ελιές και φέτα."
+  ],
+  "examples_en": [
+   "Greek salad has tomato, olives and feta."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.95,
+  "share": 98.0,
+  "hint": "white cheese",
+  "hint_context": "a slice of feta",
+  "example_marks": [
+   {
+    "text": "φέτα",
+    "nth": 1
+   }
+  ],
+  "order": 199
+ },
+ {
+  "id": "πυρετός",
+  "front": "ο πυρετός",
+  "lemma": "πυρετός",
+  "back": "fever",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "temperature"
+  ],
+  "definition": "a fever, temperature",
+  "examples": [
+   "Το παιδί έχει πυρετό 38."
+  ],
+  "examples_en": [
+   "The child has a fever of 38."
+  ],
+  "claude": true,
+  "topic": "health",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.17,
+  "share": 98.0,
+  "hint": "high temperature",
+  "hint_context": "have a fever",
+  "example_marks": [
+   {
+    "text": "πυρετό",
+    "nth": 1
+   }
+  ],
+  "order": 205
+ },
+ {
+  "id": "ευχαρίστηση",
+  "front": "η ευχαρίστηση",
+  "lemma": "ευχαρίστηση",
+  "back": "pleasure",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "pleasure ('με ευχαρίστηση' = with pleasure, gladly)",
+  "examples": [
+   "— Θα έρθεις; — Με ευχαρίστηση!"
+  ],
+  "examples_en": [
+   "— Will you come? — With pleasure!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.99,
+  "share": 98.0,
+  "hint": "enjoyment",
+  "hint_context": "with pleasure",
+  "example_marks": [
+   {
+    "text": "ευχαρίστηση",
+    "nth": 1
+   }
+  ],
+  "order": 245
+ },
+ {
+  "id": "ζάχαρη άχνη",
+  "front": "η ζάχαρη άχνη",
+  "lemma": "ζάχαρη άχνη",
+  "back": "powdered sugar",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "icing sugar"
+  ],
+  "definition": "powdered (icing) sugar",
+  "examples": [
+   "Ρίχνουμε ζάχαρη άχνη πάνω στο κέικ."
+  ],
+  "examples_en": [
+   "We sprinkle powdered sugar on the cake."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.22,
+  "share": 98.0,
+  "hint": "fine white dust",
+  "hint_context": "dust with icing sugar",
+  "example_marks": [
+   {
+    "text": "ζάχαρη άχνη",
+    "nth": 1
+   }
+  ],
+  "order": 246
+ },
+ {
+  "id": "τρίγωνο",
+  "front": "το τρίγωνο",
+  "lemma": "τρίγωνο",
+  "back": "triangle",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a triangle (shape; the instrument played with the kalanta)",
+  "examples": [
+   "Τα παιδιά παίζουν τρίγωνο και λένε τα κάλαντα."
+  ],
+  "examples_en": [
+   "The children play the triangle and sing carols."
+  ],
+  "claude": true,
+  "topic": "holidays",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.24,
+  "share": 98.0,
+  "hint": "three corners",
+  "hint_context": "play the triangle",
+  "example_marks": [
+   {
+    "text": "τρίγωνο",
+    "nth": 1
+   }
+  ],
+  "order": 251
+ },
+ {
+  "id": "χριστουγεννιάτικος",
+  "front": "χριστουγεννιάτικος",
+  "lemma": "χριστουγεννιάτικος",
+  "back": "Christmas",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "Christmassy"
+  ],
+  "definition": "Christmas (adjective), Christmassy",
+  "examples": [
+   "Αγοράζουμε ένα χριστουγεννιάτικο δέντρο."
+  ],
+  "examples_en": [
+   "We're buying a Christmas tree."
+  ],
+  "claude": true,
+  "topic": "holidays",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "December 25th style",
+  "hint_context": "a Christmas tree",
+  "example_marks": [
+   {
+    "text": "χριστουγεννιάτικο",
+    "nth": 1
+   }
+  ],
+  "order": 254
+ },
+ {
+  "id": "κρεμμύδι",
+  "front": "το κρεμμύδι",
+  "lemma": "κρεμμύδι",
+  "back": "onion",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an onion",
+  "examples": [
+   "Κόβω το κρεμμύδι και κλαίω."
+  ],
+  "examples_en": [
+   "I cut the onion and cry."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.19,
+  "share": 98.0,
+  "hint": "makes you cry",
+  "hint_context": "red onion",
+  "example_marks": [
+   {
+    "text": "κρεμμύδι",
+    "nth": 1
+   }
+  ],
+  "order": 306
+ },
+ {
+  "id": "λιώνω",
+  "front": "λιώνω",
+  "lemma": "λιώνω",
+  "back": "melt",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to melt",
+  "examples": [
+   "Το χιόνι λιώνει την άνοιξη."
+  ],
+  "examples_en": [
+   "The snow melts in spring."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.2,
+  "share": 98.0,
+  "hint": "turn to liquid",
+  "hint_context": "the ice is melting",
+  "example_marks": [
+   {
+    "text": "λιώνει",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "λιώσω",
+  "order": 307
+ },
+ {
+  "id": "πάντα",
+  "front": "πάντα",
+  "lemma": "πάντα",
+  "back": "always",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "at all times",
+  "examples": [
+   "Το καλοκαίρι πάντα πάμε στην Κρήτη."
+  ],
+  "examples_en": [
+   "In the summer we always go to Crete."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "every time",
+  "hint_context": "as always",
+  "example_marks": [
+   {
+    "text": "πάντα",
+    "nth": 1
+   }
+  ],
+  "order": 329
+ },
+ {
+  "id": "ράφι",
+  "front": "το ράφι",
+  "lemma": "ράφι",
+  "back": "shelf",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a shelf",
+  "examples": [
+   "Τα βιβλία είναι στο ράφι."
+  ],
+  "examples_en": [
+   "The books are on the shelf."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "put things on it",
+  "hint_context": "the top shelf",
+  "example_marks": [
+   {
+    "text": "ράφι",
+    "nth": 1
+   }
+  ],
+  "order": 331
+ },
+ {
+  "id": "καλάθι",
+  "front": "το καλάθι",
+  "lemma": "καλάθι",
+  "back": "basket",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a basket",
+  "examples": [
+   "Η γιαγιά έχει ένα καλάθι με αυγά."
+  ],
+  "examples_en": [
+   "Grandma has a basket of eggs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.23,
+  "share": 98.0,
+  "hint": "woven container",
+  "hint_context": "a picnic basket",
+  "example_marks": [
+   {
+    "text": "καλάθι",
+    "nth": 1
+   }
+  ],
+  "order": 341
+ },
+ {
+  "id": "μοναχός",
+  "front": "ο μοναχός",
+  "lemma": "μοναχός",
+  "back": "monk",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a monk (also 'καλόγερος')",
+  "examples": [
+   "Ο μοναχός προσεύχεται κάθε πρωί."
+  ],
+  "examples_en": [
+   "The monk prays every morning."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.22,
+  "share": 98.0,
+  "hint": "lives in a monastery",
+  "hint_context": "an old monk",
+  "example_marks": [
+   {
+    "text": "μοναχός",
+    "nth": 1
+   }
+  ],
+  "order": 349
+ },
+ {
+  "id": "σχοινί",
+  "front": "το σχοινί",
+  "lemma": "σχοινί",
+  "back": "rope",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a rope",
+  "examples": [
+   "Κρατήσου από το σχοινί!"
+  ],
+  "examples_en": [
+   "Hold on to the rope!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.17,
+  "share": 98.0,
+  "hint": "thick string",
+  "hint_context": "a long rope",
+  "example_marks": [
+   {
+    "text": "σχοινί",
+    "nth": 1
+   }
+  ],
+  "order": 352
+ },
+ {
+  "id": "δημοφιλής",
+  "front": "δημοφιλής",
+  "lemma": "δημοφιλής",
+  "back": "popular",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "popular",
+  "examples": [
+   "Αυτό το τραγούδι είναι πολύ δημοφιλές."
+  ],
+  "examples_en": [
+   "This song is very popular."
   ],
   "claude": true,
   "topic": "",
@@ -517,114 +1215,146 @@
   "gender": "",
   "zipf": 4.19,
   "share": 98.0,
-  "hint": "color",
-  "hint_context": "white houses",
+  "hint": "liked by many",
+  "hint_context": "a popular place",
   "example_marks": [
    {
-    "text": "άσπρα",
+    "text": "δημοφιλές",
     "nth": 1
    }
   ],
-  "order": 438
+  "order": 384
  },
  {
-  "id": "φτηνός",
-  "front": "φτηνός",
-  "lemma": "φτηνός",
-  "back": "cheap",
+  "id": "αλεύρι",
+  "front": "το αλεύρι",
+  "lemma": "αλεύρι",
+  "back": "flour",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "flour",
+  "examples": [
+   "Για το ψωμί χρειάζομαι αλεύρι."
+  ],
+  "examples_en": [
+   "For the bread I need flour."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.92,
+  "share": 98.0,
+  "hint": "white powder for baking",
+  "hint_context": "a kilo of flour",
+  "example_marks": [
+   {
+    "text": "αλεύρι",
+    "nth": 1
+   }
+  ],
+  "order": 400
+ },
+ {
+  "id": "βούτυρο",
+  "front": "το βούτυρο",
+  "lemma": "βούτυρο",
+  "back": "butter",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "butter",
+  "examples": [
+   "Ψωμί με βούτυρο και μέλι."
+  ],
+  "examples_en": [
+   "Bread with butter and honey."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.07,
+  "share": 98.0,
+  "hint": "made from cream",
+  "hint_context": "bread and butter",
+  "example_marks": [
+   {
+    "text": "βούτυρο",
+    "nth": 1
+   }
+  ],
+  "order": 401
+ },
+ {
+  "id": "ελαιόλαδο",
+  "front": "το ελαιόλαδο",
+  "lemma": "ελαιόλαδο",
+  "back": "olive oil",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "olive oil",
+  "examples": [
+   "Το κρητικό ελαιόλαδο είναι εξαιρετικό."
+  ],
+  "examples_en": [
+   "Cretan olive oil is excellent."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "oil from olives",
+  "hint_context": "extra virgin olive oil",
+  "example_marks": [
+   {
+    "text": "ελαιόλαδο",
+    "nth": 1
+   }
+  ],
+  "order": 403
+ },
+ {
+  "id": "σπρώχνω",
+  "front": "σπρώχνω",
+  "lemma": "σπρώχνω",
+  "back": "push",
   "band": 4,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "inexpensive"
+   "shove"
   ],
-  "definition": "cheap",
+  "definition": "to push",
   "examples": [
-   "Η ταβέρνα είναι καλή και φτηνή."
+   "Σπρώξε την πόρτα, δεν τραβάς!"
   ],
   "examples_en": [
-   "The taverna is good and cheap."
+   "Push the door, don't pull!"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.18,
-  "share": 98.0,
-  "hint": "low price",
-  "hint_context": "a cheap room",
-  "example_marks": [
-   {
-    "text": "φτηνή",
-    "nth": 1
-   }
-  ],
-  "order": 439
- },
- {
-  "id": "κουρασμένος",
-  "front": "κουρασμένος",
-  "lemma": "κουρασμένος",
-  "back": "tired",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "tired",
-  "examples": [
-   "Είμαι πολύ κουρασμένη από το ταξίδι."
-  ],
-  "examples_en": [
-   "I'm very tired from the trip."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.03,
-  "share": 98.0,
-  "hint": "need rest",
-  "hint_context": "too tired",
-  "example_marks": [
-   {
-    "text": "κουρασμένη",
-    "nth": 1
-   }
-  ],
-  "order": 446
- },
- {
-  "id": "κολυμπάω",
-  "front": "κολυμπάω",
-  "lemma": "κολυμπάω",
-  "back": "swim",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to swim",
-  "examples": [
-   "Κάθε πρωί κολυμπάω πριν από το πρωινό."
-  ],
-  "examples_en": [
-   "Every morning I swim before breakfast."
-  ],
-  "claude": true,
-  "topic": "travel",
   "pos": "Verb",
   "gender": "",
-  "zipf": 3.99,
+  "zipf": 4.12,
   "share": 98.0,
-  "hint": "in the sea",
-  "hint_context": "go swimming",
+  "hint": "opposite of pull",
+  "hint_context": "push the car",
   "example_marks": [
    {
-    "text": "κολυμπάω",
+    "text": "Σπρώξε",
     "nth": 1
    }
   ],
-  "aspect_pair": "κολυμπήσω",
-  "order": 450
+  "aspect_pair": "σπρώξω",
+  "order": 417
  },
  {
   "id": "τηλεφωνώ",
@@ -659,39 +1389,307 @@
    }
   ],
   "aspect_pair": "τηλεφωνήσω",
-  "order": 452
+  "order": 422
  },
  {
-  "id": "αρνί",
-  "front": "το αρνί",
-  "lemma": "αρνί",
-  "back": "lamb",
+  "id": "ηλιοβασίλεμα",
+  "front": "το ηλιοβασίλεμα",
+  "lemma": "ηλιοβασίλεμα",
+  "back": "sunset",
   "band": 4,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "lamb",
+  "definition": "a sunset",
   "examples": [
-   "Το Πάσχα ψήνουμε αρνί στη σούβλα."
+   "Το ηλιοβασίλεμα στην Οία είναι διάσημο."
   ],
   "examples_en": [
-   "At Easter we roast lamb on the spit."
+   "The sunset in Oia is famous."
   ],
   "claude": true,
-  "topic": "food",
+  "topic": "",
   "pos": "Noun",
   "gender": "n",
-  "zipf": 3.93,
+  "zipf": 3.94,
   "share": 98.0,
-  "hint": "meat, young sheep",
-  "hint_context": "roast lamb",
+  "hint": "sun goes down",
+  "hint_context": "watch the sunset",
   "example_marks": [
    {
-    "text": "αρνί",
+    "text": "ηλιοβασίλεμα",
     "nth": 1
    }
   ],
-  "order": 454
+  "order": 425
+ },
+ {
+  "id": "ηφαίστειο",
+  "front": "το ηφαίστειο",
+  "lemma": "ηφαίστειο",
+  "back": "volcano",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a volcano",
+  "examples": [
+   "Το ηφαίστειο της Σαντορίνης είναι ακόμα ενεργό."
+  ],
+  "examples_en": [
+   "Santorini's volcano is still active."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.05,
+  "share": 98.0,
+  "hint": "mountain of fire",
+  "hint_context": "an active volcano",
+  "example_marks": [
+   {
+    "text": "ηφαίστειο",
+    "nth": 1
+   }
+  ],
+  "order": 426
+ },
+ {
+  "id": "άσπρος",
+  "front": "άσπρος",
+  "lemma": "άσπρος",
+  "back": "white",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "white",
+  "examples": [
+   "Τα σπίτια στα νησιά είναι άσπρα."
+  ],
+  "examples_en": [
+   "The houses on the islands are white."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.19,
+  "share": 98.0,
+  "hint": "color",
+  "hint_context": "white houses",
+  "example_marks": [
+   {
+    "text": "άσπρα",
+    "nth": 1
+   }
+  ],
+  "order": 430
+ },
+ {
+  "id": "ώμος",
+  "front": "ο ώμος",
+  "lemma": "ώμος",
+  "back": "shoulder",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a shoulder",
+  "examples": [
+   "Με πονάει ο ώμος."
+  ],
+  "examples_en": [
+   "My shoulder hurts."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.11,
+  "share": 98.0,
+  "hint": "where the arm joins",
+  "hint_context": "on his shoulders",
+  "example_marks": [
+   {
+    "text": "ώμος",
+    "nth": 1
+   }
+  ],
+  "order": 441
+ },
+ {
+  "id": "βρύση",
+  "front": "η βρύση",
+  "lemma": "βρύση",
+  "back": "tap",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "faucet",
+   "fountain"
+  ],
+  "definition": "a tap, faucet; a (village) fountain",
+  "examples": [
+   "Κλείσε τη βρύση!"
+  ],
+  "examples_en": [
+   "Turn off the tap!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.94,
+  "share": 98.0,
+  "hint": "water comes out of it",
+  "hint_context": "tap water",
+  "example_marks": [
+   {
+    "text": "βρύση",
+    "nth": 1
+   }
+  ],
+  "order": 452
+ },
+ {
+  "id": "δροσερός",
+  "front": "δροσερός",
+  "lemma": "δροσερός",
+  "back": "cool",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fresh"
+  ],
+  "definition": "cool, refreshing",
+  "examples": [
+   "Το βράδυ ο αέρας είναι δροσερός."
+  ],
+  "examples_en": [
+   "In the evening the air is cool."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "pleasantly cold",
+  "hint_context": "a cool drink",
+  "example_marks": [
+   {
+    "text": "δροσερός",
+    "nth": 1
+   }
+  ],
+  "order": 455
+ },
+ {
+  "id": "πανηγύρι",
+  "front": "το πανηγύρι",
+  "lemma": "πανηγύρι",
+  "back": "village festival",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fair",
+   "feast"
+  ],
+  "definition": "a village festival on a saint's day, with music and dancing",
+  "examples": [
+   "Στο πανηγύρι χορεύουμε μέχρι το πρωί."
+  ],
+  "examples_en": [
+   "At the festival we dance until morning."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.22,
+  "share": 98.0,
+  "hint": "village saint's-day party",
+  "hint_context": "go to the festival",
+  "example_marks": [
+   {
+    "text": "πανηγύρι",
+    "nth": 1
+   }
+  ],
+  "order": 465
+ },
+ {
+  "id": "ορχήστρα",
+  "front": "η ορχήστρα",
+  "lemma": "ορχήστρα",
+  "back": "band",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "orchestra"
+  ],
+  "definition": "a band, orchestra",
+  "examples": [
+   "Η ορχήστρα παίζει λαϊκά τραγούδια."
+  ],
+  "examples_en": [
+   "The band plays Greek popular songs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.14,
+  "share": 98.0,
+  "hint": "group of musicians",
+  "hint_context": "a live band",
+  "example_marks": [
+   {
+    "text": "ορχήστρα",
+    "nth": 1
+   }
+  ],
+  "order": 473
+ },
+ {
+  "id": "δίχτυ",
+  "front": "το δίχτυ",
+  "lemma": "δίχτυ",
+  "back": "net",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fishing net"
+  ],
+  "definition": "a net",
+  "examples": [
+   "Ο ψαράς φτιάχνει τα δίχτυα του."
+  ],
+  "examples_en": [
+   "The fisherman mends his nets."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.97,
+  "share": 98.0,
+  "hint": "catches fish",
+  "hint_context": "cast the nets",
+  "example_marks": [
+   {
+    "text": "δίχτυα",
+    "nth": 1
+   }
+  ],
+  "order": 479
  },
  {
   "id": "ντομάτα",
@@ -723,7 +1721,1289 @@
     "nth": 1
    }
   ],
-  "order": 455
+  "order": 505
+ },
+ {
+  "id": "κέρμα",
+  "front": "το κέρμα",
+  "lemma": "κέρμα",
+  "back": "coin",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a coin",
+  "examples": [
+   "Έχεις κέρματα για το μηχάνημα;"
+  ],
+  "examples_en": [
+   "Have you got coins for the machine?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "metal money",
+  "hint_context": "a two-euro coin",
+  "example_marks": [
+   {
+    "text": "κέρματα",
+    "nth": 1
+   }
+  ],
+  "order": 510
+ },
+ {
+  "id": "σιωπηλός",
+  "front": "σιωπηλός",
+  "lemma": "σιωπηλός",
+  "back": "silent",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "quiet"
+  ],
+  "definition": "silent, quiet",
+  "examples": [
+   "Ο δρόμος είναι σιωπηλός τη νύχτα."
+  ],
+  "examples_en": [
+   "The street is silent at night."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.99,
+  "share": 98.0,
+  "hint": "making no sound",
+  "hint_context": "a silent room",
+  "example_marks": [
+   {
+    "text": "σιωπηλός",
+    "nth": 1
+   }
+  ],
+  "order": 523
+ },
+ {
+  "id": "θαυμασμός",
+  "front": "ο θαυμασμός",
+  "lemma": "θαυμασμός",
+  "back": "admiration",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wonder"
+  ],
+  "definition": "admiration, wonder",
+  "examples": [
+   "Κοιτάζω τον Παρθενώνα με θαυμασμό."
+  ],
+  "examples_en": [
+   "I look at the Parthenon with admiration."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "feeling of wonder",
+  "hint_context": "full of admiration",
+  "example_marks": [
+   {
+    "text": "θαυμασμό",
+    "nth": 1
+   }
+  ],
+  "order": 549
+ },
+ {
+  "id": "ρήμα",
+  "front": "το ρήμα",
+  "lemma": "ρήμα",
+  "back": "verb",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a verb",
+  "examples": [
+   "Τα ελληνικά ρήματα είναι δύσκολα."
+  ],
+  "examples_en": [
+   "Greek verbs are difficult."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.0,
+  "share": 98.0,
+  "hint": "action word",
+  "hint_context": "irregular verbs",
+  "example_marks": [
+   {
+    "text": "ρήματα",
+    "nth": 1
+   }
+  ],
+  "order": 557
+ },
+ {
+  "id": "παζάρι",
+  "front": "το παζάρι",
+  "lemma": "παζάρι",
+  "back": "haggling",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bazaar",
+   "bargaining"
+  ],
+  "definition": "a bazaar, flea market; haggling",
+  "examples": [
+   "Χωρίς παζάρι δεν αγοράζω τίποτα."
+  ],
+  "examples_en": [
+   "I don't buy anything without haggling."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.98,
+  "share": 98.0,
+  "hint": "bargaining over price",
+  "hint_context": "a flea market",
+  "example_marks": [
+   {
+    "text": "παζάρι",
+    "nth": 1
+   }
+  ],
+  "order": 589
+ },
+ {
+  "id": "φτηνός",
+  "front": "φτηνός",
+  "lemma": "φτηνός",
+  "back": "cheap",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "inexpensive"
+  ],
+  "definition": "cheap",
+  "examples": [
+   "Η ταβέρνα είναι καλή και φτηνή."
+  ],
+  "examples_en": [
+   "The taverna is good and cheap."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "low price",
+  "hint_context": "a cheap room",
+  "example_marks": [
+   {
+    "text": "φτηνή",
+    "nth": 1
+   }
+  ],
+  "order": 592
+ },
+ {
+  "id": "διάλειμμα",
+  "front": "το διάλειμμα",
+  "lemma": "διάλειμμα",
+  "back": "break",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "interval"
+  ],
+  "definition": "a break, interval",
+  "examples": [
+   "Κάνουμε διάλειμμα δέκα λεπτά."
+  ],
+  "examples_en": [
+   "We're taking a ten-minute break."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.19,
+  "share": 98.0,
+  "hint": "short pause",
+  "hint_context": "a coffee break",
+  "example_marks": [
+   {
+    "text": "διάλειμμα",
+    "nth": 1
+   }
+  ],
+  "order": 595
+ },
+ {
+  "id": "εφορία",
+  "front": "η εφορία",
+  "lemma": "εφορία",
+  "back": "tax office",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the tax office",
+  "examples": [
+   "Πρέπει να πάω στην εφορία για τον ΑΦΜ."
+  ],
+  "examples_en": [
+   "I have to go to the tax office for my tax number."
+  ],
+  "claude": true,
+  "topic": "money",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.0,
+  "share": 98.0,
+  "hint": "deals with taxes",
+  "hint_context": "at the tax office",
+  "example_marks": [
+   {
+    "text": "εφορία",
+    "nth": 1
+   }
+  ],
+  "order": 596
+ },
+ {
+  "id": "σαλάτα",
+  "front": "η σαλάτα",
+  "lemma": "σαλάτα",
+  "back": "salad",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a salad; 'χωριάτικη' = Greek salad",
+  "examples": [
+   "Μια χωριάτικη σαλάτα για όλους."
+  ],
+  "examples_en": [
+   "One Greek salad for everyone."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.24,
+  "share": 98.0,
+  "hint": "vegetables",
+  "hint_context": "a Greek salad",
+  "example_marks": [
+   {
+    "text": "σαλάτα",
+    "nth": 1
+   }
+  ],
+  "order": 1001
+ },
+ {
+  "id": "ελαφρύς",
+  "front": "ελαφρύς",
+  "lemma": "ελαφρύς",
+  "back": "light",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "light (not heavy)",
+  "examples": [
+   "Η βαλίτσα μου είναι ελαφριά."
+  ],
+  "examples_en": [
+   "My suitcase is light."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.23,
+  "share": 98.0,
+  "hint": "opposite of heavy",
+  "hint_context": "a light meal",
+  "example_marks": [
+   {
+    "text": "ελαφριά",
+    "nth": 1
+   }
+  ],
+  "order": 1002
+ },
+ {
+  "id": "ταχυδρομείο",
+  "front": "το ταχυδρομείο",
+  "lemma": "ταχυδρομείο",
+  "back": "post office",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "mail"
+  ],
+  "definition": "the post office; the mail",
+  "examples": [
+   "Στέλνω ένα δέμα από το ταχυδρομείο."
+  ],
+  "examples_en": [
+   "I'm sending a parcel from the post office."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.23,
+  "share": 98.0,
+  "hint": "letters and stamps",
+  "hint_context": "at the post office",
+  "example_marks": [
+   {
+    "text": "ταχυδρομείο",
+    "nth": 1
+   }
+  ],
+  "order": 1003
+ },
+ {
+  "id": "θυμός",
+  "front": "ο θυμός",
+  "lemma": "θυμός",
+  "back": "anger",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "rage"
+  ],
+  "definition": "anger",
+  "examples": [
+   "Ο θυμός δεν βοηθάει."
+  ],
+  "examples_en": [
+   "Anger doesn't help."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.22,
+  "share": 98.0,
+  "hint": "strong bad feeling",
+  "hint_context": "calm your anger",
+  "example_marks": [
+   {
+    "text": "θυμός",
+    "nth": 1
+   }
+  ],
+  "order": 1004
+ },
+ {
+  "id": "μεσάνυχτα",
+  "front": "τα μεσάνυχτα",
+  "lemma": "μεσάνυχτα",
+  "back": "midnight",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "midnight (plural in Greek)",
+  "examples": [
+   "Γυρίσαμε σπίτι μετά τα μεσάνυχτα."
+  ],
+  "examples_en": [
+   "We got home after midnight."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.22,
+  "share": 98.0,
+  "hint": "12 at night",
+  "hint_context": "at midnight",
+  "example_marks": [
+   {
+    "text": "μεσάνυχτα",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 1005
+ },
+ {
+  "id": "Πάσχα",
+  "front": "το Πάσχα",
+  "lemma": "Πάσχα",
+  "back": "Easter",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "Easter – the biggest Greek holiday ('Καλό Πάσχα!')",
+  "examples": [
+   "Το Πάσχα τρώμε αρνί και κόκκινα αυγά."
+  ],
+  "examples_en": [
+   "At Easter we eat lamb and red eggs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.21,
+  "share": 98.0,
+  "hint": "spring feast",
+  "hint_context": "Happy Easter",
+  "example_marks": [
+   {
+    "text": "Πάσχα",
+    "nth": 1
+   }
+  ],
+  "order": 1006
+ },
+ {
+  "id": "λεμόνι",
+  "front": "το λεμόνι",
+  "lemma": "λεμόνι",
+  "back": "lemon",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a lemon",
+  "examples": [
+   "Βάλε λίγο λεμόνι στο ψάρι."
+  ],
+  "examples_en": [
+   "Put a little lemon on the fish."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.19,
+  "share": 98.0,
+  "hint": "sour yellow fruit",
+  "hint_context": "lemon juice",
+  "example_marks": [
+   {
+    "text": "λεμόνι",
+    "nth": 1
+   }
+  ],
+  "order": 1007
+ },
+ {
+  "id": "αδύναμος",
+  "front": "αδύναμος",
+  "lemma": "αδύναμος",
+  "back": "weak",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "slim"
+  ],
+  "definition": "weak; (colloquially) slim",
+  "examples": [
+   "Νιώθω αδύναμος μετά τον πυρετό."
+  ],
+  "examples_en": [
+   "I feel weak after the fever."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "not strong",
+  "hint_context": "a weak point",
+  "example_marks": [
+   {
+    "text": "αδύναμος",
+    "nth": 1
+   }
+  ],
+  "order": 1008
+ },
+ {
+  "id": "πορτοφόλι",
+  "front": "το πορτοφόλι",
+  "lemma": "πορτοφόλι",
+  "back": "wallet",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "purse"
+  ],
+  "definition": "a wallet, purse",
+  "examples": [
+   "Έχασα το πορτοφόλι μου!"
+  ],
+  "examples_en": [
+   "I've lost my wallet!"
+  ],
+  "claude": true,
+  "topic": "money",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "holds money and cards",
+  "hint_context": "a leather wallet",
+  "example_marks": [
+   {
+    "text": "πορτοφόλι",
+    "nth": 1
+   }
+  ],
+  "order": 1009
+ },
+ {
+  "id": "ντουλάπα",
+  "front": "η ντουλάπα",
+  "lemma": "ντουλάπα",
+  "back": "wardrobe",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "closet",
+   "cupboard"
+  ],
+  "definition": "a wardrobe, closet",
+  "examples": [
+   "Τα ρούχα είναι στη ντουλάπα."
+  ],
+  "examples_en": [
+   "The clothes are in the wardrobe."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.17,
+  "share": 98.0,
+  "hint": "clothes cupboard",
+  "hint_context": "a big wardrobe",
+  "example_marks": [
+   {
+    "text": "ντουλάπα",
+    "nth": 1
+   }
+  ],
+  "order": 1011
+ },
+ {
+  "id": "αγκαλιάζω",
+  "front": "αγκαλιάζω",
+  "lemma": "αγκαλιάζω",
+  "back": "hug",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "embrace"
+  ],
+  "definition": "to hug, embrace ('αγκαλιά' = a hug)",
+  "examples": [
+   "Η γιαγιά με αγκαλιάζει σφιχτά."
+  ],
+  "examples_en": [
+   "Grandma hugs me tight."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "hold in your arms",
+  "hint_context": "a big hug",
+  "example_marks": [
+   {
+    "text": "αγκαλιάζει",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "αγκαλιάσω",
+  "order": 1013
+ },
+ {
+  "id": "γιαούρτι",
+  "front": "το γιαούρτι",
+  "lemma": "γιαούρτι",
+  "back": "yogurt",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "yogurt ('ελληνικό γιαούρτι' = Greek yogurt)",
+  "examples": [
+   "Τρώω γιαούρτι με μέλι."
+  ],
+  "examples_en": [
+   "I eat yogurt with honey."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "thick and white",
+  "hint_context": "Greek yogurt",
+  "example_marks": [
+   {
+    "text": "γιαούρτι",
+    "nth": 1
+   }
+  ],
+  "order": 1014
+ },
+ {
+  "id": "γείτονας",
+  "front": "ο γείτονας",
+  "lemma": "γείτονας",
+  "back": "neighbor",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a neighbor ('η γειτόνισσα' = a woman neighbor)",
+  "examples": [
+   "Η γειτόνισσα μάς φέρνει γλυκά."
+  ],
+  "examples_en": [
+   "The neighbor brings us sweets."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.15,
+  "share": 98.0,
+  "hint": "lives next door",
+  "hint_context": "the neighbor upstairs",
+  "example_marks": [
+   {
+    "text": "γειτόνισσα",
+    "nth": 1
+   }
+  ],
+  "order": 1016
+ },
+ {
+  "id": "διαβατήριο",
+  "front": "το διαβατήριο",
+  "lemma": "διαβατήριο",
+  "back": "passport",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a passport",
+  "examples": [
+   "Μην ξεχάσεις το διαβατήριό σου!"
+  ],
+  "examples_en": [
+   "Don't forget your passport!"
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.12,
+  "share": 98.0,
+  "hint": "travel document",
+  "hint_context": "show your passport",
+  "example_marks": [
+   {
+    "text": "διαβατήριό",
+    "nth": 1
+   }
+  ],
+  "order": 1017
+ },
+ {
+  "id": "γονείς",
+  "front": "οι γονείς",
+  "lemma": "γονείς",
+  "back": "parents",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "parents (plural; 'ο γονιός' = a parent)",
+  "examples": [
+   "Οι γονείς μου μένουν στην Κρήτη."
+  ],
+  "examples_en": [
+   "My parents live on Crete."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.09,
+  "share": 98.0,
+  "hint": "mother and father",
+  "hint_context": "my parents",
+  "example_marks": [
+   {
+    "text": "γονείς",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 1018
+ },
+ {
+  "id": "σπηλιά",
+  "front": "η σπηλιά",
+  "lemma": "σπηλιά",
+  "back": "cave",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a cave",
+  "examples": [
+   "Στη Μάνη υπάρχουν μεγάλες σπηλιές."
+  ],
+  "examples_en": [
+   "In the Mani there are big caves."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.09,
+  "share": 98.0,
+  "hint": "hole in a rock",
+  "hint_context": "a dark cave",
+  "example_marks": [
+   {
+    "text": "σπηλιές",
+    "nth": 1
+   }
+  ],
+  "order": 1019
+ },
+ {
+  "id": "μπουφάν",
+  "front": "το μπουφάν",
+  "lemma": "μπουφάν",
+  "back": "jacket",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a (short, casual) jacket (indeclinable)",
+  "examples": [
+   "Πάρε το μπουφάν σου."
+  ],
+  "examples_en": [
+   "Take your jacket."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.05,
+  "share": 98.0,
+  "hint": "short and casual",
+  "hint_context": "a leather jacket",
+  "example_marks": [
+   {
+    "text": "μπουφάν",
+    "nth": 1
+   }
+  ],
+  "order": 1021
+ },
+ {
+  "id": "τριαντάφυλλο",
+  "front": "το τριαντάφυλλο",
+  "lemma": "τριαντάφυλλο",
+  "back": "rose",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a rose",
+  "examples": [
+   "Του έφερε κόκκινα τριαντάφυλλα."
+  ],
+  "examples_en": [
+   "She brought him red roses."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.05,
+  "share": 98.0,
+  "hint": "flower with thorns",
+  "hint_context": "a red rose",
+  "example_marks": [
+   {
+    "text": "τριαντάφυλλα",
+    "nth": 1
+   }
+  ],
+  "order": 1022
+ },
+ {
+  "id": "ασθενοφόρο",
+  "front": "το ασθενοφόρο",
+  "lemma": "ασθενοφόρο",
+  "back": "ambulance",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an ambulance",
+  "examples": [
+   "Καλέστε αμέσως ένα ασθενοφόρο!"
+  ],
+  "examples_en": [
+   "Call an ambulance at once!"
+  ],
+  "claude": true,
+  "topic": "health",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "takes patients to hospital",
+  "hint_context": "call an ambulance",
+  "example_marks": [
+   {
+    "text": "ασθενοφόρο",
+    "nth": 1
+   }
+  ],
+  "order": 1023
+ },
+ {
+  "id": "κουρασμένος",
+  "front": "κουρασμένος",
+  "lemma": "κουρασμένος",
+  "back": "tired",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "tired",
+  "examples": [
+   "Είμαι πολύ κουρασμένη από το ταξίδι."
+  ],
+  "examples_en": [
+   "I'm very tired from the trip."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "need rest",
+  "hint_context": "too tired",
+  "example_marks": [
+   {
+    "text": "κουρασμένη",
+    "nth": 1
+   }
+  ],
+  "order": 1024
+ },
+ {
+  "id": "κουτάλι",
+  "front": "το κουτάλι",
+  "lemma": "κουτάλι",
+  "back": "spoon",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a spoon ('γλυκό του κουταλιού' = spoon sweet)",
+  "examples": [
+   "Τρώω τη σούπα με κουτάλι."
+  ],
+  "examples_en": [
+   "I eat soup with a spoon."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "for soup",
+  "hint_context": "a teaspoon",
+  "example_marks": [
+   {
+    "text": "κουτάλι",
+    "nth": 1
+   }
+  ],
+  "order": 1025
+ },
+ {
+  "id": "δεκαπέντε",
+  "front": "δεκαπέντε",
+  "lemma": "δεκαπέντε",
+  "back": "fifteen",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "fifteen",
+  "examples": [
+   "Το μάθημα κρατάει δεκαπέντε λεπτά."
+  ],
+  "examples_en": [
+   "The lesson lasts fifteen minutes."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "15",
+  "hint_context": "fifteen euros",
+  "example_marks": [
+   {
+    "text": "δεκαπέντε",
+    "nth": 1
+   }
+  ],
+  "order": 1026
+ },
+ {
+  "id": "μολύβι",
+  "front": "το μολύβι",
+  "lemma": "μολύβι",
+  "back": "pencil",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a pencil",
+  "examples": [
+   "Γράφω με μολύβι για να σβήνω."
+  ],
+  "examples_en": [
+   "I write in pencil so I can erase."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.0,
+  "share": 98.0,
+  "hint": "writes in grey, can be erased",
+  "hint_context": "a sharp pencil",
+  "example_marks": [
+   {
+    "text": "μολύβι",
+    "nth": 1
+   }
+  ],
+  "order": 1027
+ },
+ {
+  "id": "κολυμπάω",
+  "front": "κολυμπάω",
+  "lemma": "κολυμπάω",
+  "back": "swim",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to swim",
+  "examples": [
+   "Κάθε πρωί κολυμπάω πριν από το πρωινό."
+  ],
+  "examples_en": [
+   "Every morning I swim before breakfast."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.99,
+  "share": 98.0,
+  "hint": "in the sea",
+  "hint_context": "go swimming",
+  "example_marks": [
+   {
+    "text": "κολυμπάω",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "κολυμπήσω",
+  "order": 1030
+ },
+ {
+  "id": "φλιτζάνι",
+  "front": "το φλιτζάνι",
+  "lemma": "φλιτζάνι",
+  "back": "cup",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a cup",
+  "examples": [
+   "Ένα φλιτζάνι τσάι, παρακαλώ."
+  ],
+  "examples_en": [
+   "A cup of tea, please."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.99,
+  "share": 98.0,
+  "hint": "for coffee or tea",
+  "hint_context": "a cup of coffee",
+  "example_marks": [
+   {
+    "text": "φλιτζάνι",
+    "nth": 1
+   }
+  ],
+  "order": 1031
+ },
+ {
+  "id": "κότα",
+  "front": "η κότα",
+  "lemma": "κότα",
+  "back": "hen",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "chicken"
+  ],
+  "definition": "a hen, chicken",
+  "examples": [
+   "Η κότα κάνει αυγά."
+  ],
+  "examples_en": [
+   "The hen lays eggs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "lays eggs",
+  "hint_context": "chicken soup",
+  "example_marks": [
+   {
+    "text": "κότα",
+    "nth": 1
+   }
+  ],
+  "order": 1033
+ },
+ {
+  "id": "θυμώνω",
+  "front": "θυμώνω",
+  "lemma": "θυμώνω",
+  "back": "get angry",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to get angry",
+  "examples": [
+   "Μη θυμώνεις, αστείο ήταν!"
+  ],
+  "examples_en": [
+   "Don't get angry, it was a joke!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.95,
+  "share": 98.0,
+  "hint": "lose your temper",
+  "hint_context": "get angry easily",
+  "example_marks": [
+   {
+    "text": "θυμώνεις",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "θυμώσω",
+  "order": 1034
+ },
+ {
+  "id": "στυλό",
+  "front": "το στυλό",
+  "lemma": "στυλό",
+  "back": "pen",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "ballpoint"
+  ],
+  "definition": "a pen (indeclinable)",
+  "examples": [
+   "Μπορώ να δανειστώ το στυλό σου;"
+  ],
+  "examples_en": [
+   "Can I borrow your pen?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.94,
+  "share": 98.0,
+  "hint": "writes in ink",
+  "hint_context": "a blue pen",
+  "example_marks": [
+   {
+    "text": "στυλό",
+    "nth": 1
+   }
+  ],
+  "order": 1035
+ },
+ {
+  "id": "έντεκα",
+  "front": "έντεκα",
+  "lemma": "έντεκα",
+  "back": "eleven",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "eleven",
+  "examples": [
+   "Η ομάδα έχει έντεκα παίκτες."
+  ],
+  "examples_en": [
+   "The team has eleven players."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.08,
+  "share": 98.0,
+  "hint": "11",
+  "hint_context": "eleven players",
+  "example_marks": [
+   {
+    "text": "έντεκα",
+    "nth": 1
+   }
+  ],
+  "order": 1037
+ },
+ {
+  "id": "αρνί",
+  "front": "το αρνί",
+  "lemma": "αρνί",
+  "back": "lamb",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "lamb",
+  "examples": [
+   "Το Πάσχα ψήνουμε αρνί στη σούβλα."
+  ],
+  "examples_en": [
+   "At Easter we roast lamb on the spit."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "meat, young sheep",
+  "hint_context": "roast lamb",
+  "example_marks": [
+   {
+    "text": "αρνί",
+    "nth": 1
+   }
+  ],
+  "order": 1038
+ },
+ {
+  "id": "ρέστα",
+  "front": "τα ρέστα",
+  "lemma": "ρέστα",
+  "back": "change",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "(money) change",
+  "examples": [
+   "Κρατήστε τα ρέστα."
+  ],
+  "examples_en": [
+   "Keep the change."
+  ],
+  "claude": true,
+  "topic": "money",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.93,
+  "share": 98.0,
+  "hint": "money you get back",
+  "hint_context": "keep the change",
+  "example_marks": [
+   {
+    "text": "ρέστα",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 1039
  },
  {
   "id": "ταβέρνα",
@@ -757,7 +3037,7 @@
     "nth": 1
    }
   ],
-  "order": 456
+  "order": 1040
  },
  {
   "id": "ευθεία",
@@ -789,39 +3069,39 @@
     "nth": 1
    }
   ],
-  "order": 459
+  "order": 1048
  },
  {
-  "id": "πάντα",
-  "front": "πάντα",
-  "lemma": "πάντα",
-  "back": "always",
+  "id": "εξήντα",
+  "front": "εξήντα",
+  "lemma": "εξήντα",
+  "back": "sixty",
   "band": 4,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "at all times",
+  "definition": "sixty",
   "examples": [
-   "Το καλοκαίρι πάντα πάμε στην Κρήτη."
+   "Μια ώρα έχει εξήντα λεπτά."
   ],
   "examples_en": [
-   "In the summer we always go to Crete."
+   "An hour has sixty minutes."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adverb",
+  "pos": "Numeral",
   "gender": "",
-  "zipf": 3.93,
+  "zipf": 3.92,
   "share": 98.0,
-  "hint": "every time",
-  "hint_context": "as always",
+  "hint": "60",
+  "hint_context": "sixty minutes",
   "example_marks": [
    {
-    "text": "πάντα",
+    "text": "εξήντα",
     "nth": 1
    }
   ],
-  "order": 465
+  "order": 1060
  },
  {
   "id": "γεια#2",
@@ -859,6 +3139,6 @@
     "nth": 1
    }
   ],
-  "order": 470
+  "order": 1071
  }
 ]
