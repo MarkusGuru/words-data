@@ -109,6 +109,41 @@
   "order": 15
  },
  {
+  "id": "grātiās agō",
+  "front": "grātiās agō",
+  "lemma": "grātiās agō",
+  "back": "thank you",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "I thank"
+  ],
+  "definition": "thank you (lit. 'I give thanks'; 'grātiās tibi agō' = thank you)",
+  "examples": [
+   "Grātiās tibi agō, amīce!"
+  ],
+  "examples_en": [
+   "Thank you, my friend!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Expression",
+  "gender": "",
+  "zipf": 4.84,
+  "share": 98.0,
+  "hint": "saying thanks",
+  "hint_context": "thank you very much",
+  "example_marks": [
+   {
+    "text": "Grātiās tibi agō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it grazie · en gratitude · pl —",
+  "order": 17
+ },
+ {
   "id": "as",
   "front": "as, assis",
   "lemma": "as",
@@ -1749,7 +1784,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it storia · en history · pl historia",
-  "order": 359
+  "order": 360
  },
  {
   "id": "stilus",
@@ -1785,7 +1820,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it stilo · en style, stylus · pl styl",
-  "order": 375
+  "order": 379
  },
  {
   "id": "umbra",
@@ -1822,7 +1857,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it ombra · en umbrella · pl —",
-  "order": 381
+  "order": 386
  },
  {
   "id": "īnsula",
@@ -1858,7 +1893,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it isola · en island, insular · pl —",
-  "order": 382
+  "order": 388
  },
  {
   "id": "vendō",
@@ -1892,7 +1927,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it vendere · en vendor · pl —",
-  "order": 391
+  "order": 398
  },
  {
   "id": "iocus",
@@ -1928,7 +1963,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it gioco · en joke · pl —",
-  "order": 400
+  "order": 409
  },
  {
   "id": "rotundus",
@@ -1962,7 +1997,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it rotondo · en round, rotund · pl —",
-  "order": 401
+  "order": 410
  },
  {
   "id": "cubiculum",
@@ -1996,7 +2031,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it — · en cubicle · pl —",
-  "order": 409
+  "order": 420
  },
  {
   "id": "nūptiae",
@@ -2032,7 +2067,7 @@
   ],
   "inflection": "1st decl. (pl.)",
   "cognates": "it nozze · en nuptials · pl —",
-  "order": 425
+  "order": 439
  },
  {
   "id": "bracchium",
@@ -2066,7 +2101,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it braccio · en brace · pl —",
-  "order": 429
+  "order": 444
  },
  {
   "id": "duodecim",
@@ -2098,7 +2133,42 @@
     "nth": 1
    }
   ],
-  "order": 441
+  "order": 458
+ },
+ {
+  "id": "tālis",
+  "front": "tālis, tāle",
+  "lemma": "tālis",
+  "back": "such",
+  "band": 2,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "of such a kind"
+  ],
+  "definition": "such, of such a kind",
+  "examples": [
+   "Tālem amīcum numquam habuī."
+  ],
+  "examples_en": [
+   "I've never had such a friend."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 4.92,
+  "share": 98.0,
+  "hint": "of this kind",
+  "hint_context": "such a man",
+  "example_marks": [
+   {
+    "text": "Tālem",
+    "nth": 1
+   }
+  ],
+  "cognates": "it tale · en — · pl —",
+  "order": 459
  },
  {
   "id": "colō",
@@ -2135,7 +2205,41 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it coltivare · en cultivate, culture · pl kultura",
-  "order": 447
+  "order": 466
+ },
+ {
+  "id": "at",
+  "front": "at",
+  "lemma": "at",
+  "back": "but",
+  "band": 2,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "yet"
+  ],
+  "definition": "but, yet (strong contrast, often in replies)",
+  "examples": [
+   "Parvus est, at fortis."
+  ],
+  "examples_en": [
+   "He is small, but brave."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 4.95,
+  "share": 98.0,
+  "hint": "sharp objection",
+  "hint_context": "but still",
+  "example_marks": [
+   {
+    "text": "at",
+    "nth": 1
+   }
+  ],
+  "order": 471
  },
  {
   "id": "nātus",
@@ -2171,7 +2275,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it nato · en native · pl —",
-  "order": 455
+  "order": 475
  },
  {
   "id": "tūs",
@@ -2207,7 +2311,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it — · en thurible · pl —",
-  "order": 458
+  "order": 479
  },
  {
   "id": "arcus",
@@ -2243,7 +2347,7 @@
   ],
   "inflection": "4th decl.",
   "cognates": "it arco · en arc, arch · pl —",
-  "order": 465
+  "order": 487
  },
  {
   "id": "columna",
@@ -2279,7 +2383,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it colonna · en column · pl kolumna",
-  "order": 466
+  "order": 488
  },
  {
   "id": "firmus",
@@ -2316,7 +2420,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it fermo · en firm · pl firma",
-  "order": 467
+  "order": 490
  },
  {
   "id": "fluō",
@@ -2352,7 +2456,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it fluire · en fluid, flow · pl —",
-  "order": 468
+  "order": 491
  },
  {
   "id": "umerus",
@@ -2386,7 +2490,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it omero · en humerus · pl —",
-  "order": 475
+  "order": 499
  },
  {
   "id": "ōrātor",
@@ -2422,7 +2526,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it oratore · en orator · pl orator",
-  "order": 481
+  "order": 505
  },
  {
   "id": "dea",
@@ -2456,7 +2560,7 @@
   ],
   "inflection": "1st decl. (dat./abl. pl. deābus)",
   "cognates": "it dea · en deity · pl —",
-  "order": 493
+  "order": 517
  },
  {
   "id": "mōnstrō",
@@ -2492,7 +2596,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it mostrare · en demonstrate · pl demonstracja",
-  "order": 501
+  "order": 525
  },
  {
   "id": "nix",
@@ -2526,7 +2630,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it neve · en — · pl —",
-  "order": 507
+  "order": 531
  },
  {
   "id": "dīlectus",
@@ -2563,7 +2667,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it diletto · en delight · pl —",
-  "order": 518
+  "order": 542
  },
  {
   "id": "fīniō",
@@ -2599,7 +2703,7 @@
   ],
   "inflection": "4th conj.",
   "cognates": "it finire · en finish · pl —",
-  "order": 519
+  "order": 543
  },
  {
   "id": "albus",
@@ -2633,7 +2737,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it albume · en albino, album · pl —",
-  "order": 632
+  "order": 731
  },
  {
   "id": "cūra",
@@ -2670,7 +2774,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it cura · en cure, curious · pl kuracja",
-  "order": 633
+  "order": 732
  },
  {
   "id": "fāma",
@@ -2710,7 +2814,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it fama · en fame · pl —",
-  "order": 634
+  "order": 733
  },
  {
   "id": "discō",
@@ -2747,7 +2851,43 @@
   "inflection": "3rd conj.",
   "cognates": "it discepolo · en disciple · pl dyscyplina",
   "source": "after Sen. Ep. 106.12",
-  "order": 637
+  "order": 737
+ },
+ {
+  "id": "doctus",
+  "front": "doctus, docta, doctum",
+  "lemma": "doctus",
+  "back": "learned",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "educated"
+  ],
+  "definition": "learned, educated, skilled",
+  "examples": [
+   "Magister doctus est."
+  ],
+  "examples_en": [
+   "The teacher is learned."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.96,
+  "share": 98.0,
+  "hint": "knows a lot",
+  "hint_context": "a learned man",
+  "example_marks": [
+   {
+    "text": "doctus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it dotto · en doctor · pl doktor",
+  "order": 738
  },
  {
   "id": "amō",
@@ -2783,7 +2923,43 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it amare · en amateur, amiable · pl amator",
-  "order": 638
+  "order": 739
+ },
+ {
+  "id": "stultus",
+  "front": "stultus, stulta, stultum",
+  "lemma": "stultus",
+  "back": "foolish",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stupid"
+  ],
+  "definition": "foolish, stupid",
+  "examples": [
+   "Nōlī esse stultus!"
+  ],
+  "examples_en": [
+   "Don't be foolish!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.95,
+  "share": 98.0,
+  "hint": "not wise",
+  "hint_context": "a foolish idea",
+  "example_marks": [
+   {
+    "text": "stultus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it stolto · en stultify · pl —",
+  "order": 740
  },
  {
   "id": "vīvō",
@@ -2823,7 +2999,190 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it vivere · en vivid, survive · pl —",
-  "order": 639
+  "order": 741
+ },
+ {
+  "id": "celer",
+  "front": "celer, celeris, celere",
+  "lemma": "celer",
+  "back": "swift",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fast",
+   "quick"
+  ],
+  "definition": "swift, fast, quick",
+  "examples": [
+   "Equus celer currit."
+  ],
+  "examples_en": [
+   "The swift horse runs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "very fast",
+  "hint_context": "a swift horse",
+  "example_marks": [
+   {
+    "text": "celer",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it celere · en accelerate · pl —",
+  "order": 743
+ },
+ {
+  "id": "offerō",
+  "front": "offerō, offerre, obtulī, oblātum",
+  "lemma": "offerō",
+  "back": "offer",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "present"
+  ],
+  "definition": "to offer, present",
+  "examples": [
+   "Hospitī vīnum offerō."
+  ],
+  "examples_en": [
+   "I offer the guest wine."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.92,
+  "share": 98.0,
+  "hint": "hold out to someone",
+  "hint_context": "offer help",
+  "example_marks": [
+   {
+    "text": "offerō",
+    "nth": 1
+   }
+  ],
+  "inflection": "irregular",
+  "cognates": "it offrire · en offer · pl ofiara",
+  "order": 744
+ },
+ {
+  "id": "dīvidō",
+  "front": "dīvidō, dīvidere, dīvīsī, dīvīsum",
+  "lemma": "dīvidō",
+  "back": "divide",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "separate"
+  ],
+  "definition": "to divide, separate",
+  "examples": [
+   "Gallia est omnis dīvīsa in partēs trēs."
+  ],
+  "examples_en": [
+   "All Gaul is divided into three parts."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.9,
+  "share": 98.0,
+  "hint": "split into parts",
+  "hint_context": "divide the bread",
+  "example_marks": [
+   {
+    "text": "dīvīsa",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it dividere · en divide · pl dywizja",
+  "order": 745
+ },
+ {
+  "id": "vacuus",
+  "front": "vacuus, vacua, vacuum",
+  "lemma": "vacuus",
+  "back": "empty",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "free",
+   "vacant"
+  ],
+  "definition": "empty, free, vacant",
+  "examples": [
+   "Pōculum vacuum est."
+  ],
+  "examples_en": [
+   "The cup is empty."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.89,
+  "share": 98.0,
+  "hint": "nothing in it",
+  "hint_context": "an empty house",
+  "example_marks": [
+   {
+    "text": "vacuum",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it vuoto · en vacuum, vacant · pl —",
+  "order": 746
+ },
+ {
+  "id": "coniūnx",
+  "front": "coniūnx, coniugis",
+  "lemma": "coniūnx",
+  "back": "spouse",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wife",
+   "husband"
+  ],
+  "definition": "a spouse (wife or husband)",
+  "examples": [
+   "Coniūnx mea Rōmāna est."
+  ],
+  "examples_en": [
+   "My wife is Roman."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.88,
+  "share": 98.0,
+  "hint": "married partner",
+  "hint_context": "a loving spouse",
+  "example_marks": [
+   {
+    "text": "Coniūnx",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it coniuge · en conjugal · pl —",
+  "order": 747
  },
  {
   "id": "patria",
@@ -2861,7 +3220,114 @@
   "inflection": "1st decl.",
   "cognates": "it patria · en patriot · pl patriota",
   "source": "Hor. Carm. 3.2.13",
-  "order": 641
+  "order": 749
+ },
+ {
+  "id": "fīlia",
+  "front": "fīlia, fīliae",
+  "lemma": "fīlia",
+  "back": "daughter",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a daughter",
+  "examples": [
+   "Fīlia mea in Graeciā studet."
+  ],
+  "examples_en": [
+   "My daughter is studying in Greece."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.81,
+  "share": 98.0,
+  "hint": "female child",
+  "hint_context": "my daughter",
+  "example_marks": [
+   {
+    "text": "Fīlia",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it figlia · en filial · pl —",
+  "order": 755
+ },
+ {
+  "id": "tardus",
+  "front": "tardus, tarda, tardum",
+  "lemma": "tardus",
+  "back": "slow",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "late"
+  ],
+  "definition": "slow; late",
+  "examples": [
+   "Asinus tardus est."
+  ],
+  "examples_en": [
+   "The donkey is slow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.8,
+  "share": 98.0,
+  "hint": "not quick",
+  "hint_context": "a slow walk",
+  "example_marks": [
+   {
+    "text": "tardus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it tardi · en tardy · pl —",
+  "order": 757
+ },
+ {
+  "id": "iūstus",
+  "front": "iūstus, iūsta, iūstum",
+  "lemma": "iūstus",
+  "back": "just",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fair",
+   "right"
+  ],
+  "definition": "just, fair, right",
+  "examples": [
+   "Rēx iūstus est."
+  ],
+  "examples_en": [
+   "The king is just."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.79,
+  "share": 98.0,
+  "hint": "fair to all",
+  "hint_context": "a just war",
+  "example_marks": [
+   {
+    "text": "iūstus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it giusto · en just · pl —",
+  "order": 758
  },
  {
   "id": "vēritās",
@@ -2896,7 +3362,44 @@
   "inflection": "3rd decl.",
   "cognates": "it verità · en verity · pl —",
   "source": "Vulg. Ioh. 8.32",
-  "order": 645
+  "order": 759
+ },
+ {
+  "id": "ōrō",
+  "front": "ōrō, ōrāre, ōrāvī, ōrātum",
+  "lemma": "ōrō",
+  "back": "beg",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "pray",
+   "plead"
+  ],
+  "definition": "to beg, plead; to pray",
+  "examples": [
+   "Ōrō tē, venī mēcum!"
+  ],
+  "examples_en": [
+   "I beg you, come with me!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.79,
+  "share": 98.0,
+  "hint": "ask earnestly",
+  "hint_context": "pray to the gods",
+  "example_marks": [
+   {
+    "text": "Ōrō",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it orare · en orator, oration · pl —",
+  "order": 760
  },
  {
   "id": "fēmina",
@@ -2930,7 +3433,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it femmina · en female, feminine · pl feminizm",
-  "order": 646
+  "order": 761
  },
  {
   "id": "lupus",
@@ -2964,7 +3467,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it lupo · en lupine · pl —",
-  "order": 647
+  "order": 762
  },
  {
   "id": "nāvigō",
@@ -2998,7 +3501,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it navigare · en navigate · pl nawigować",
-  "order": 649
+  "order": 764
  },
  {
   "id": "pulcher",
@@ -3035,7 +3538,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it — · en pulchritude · pl —",
-  "order": 651
+  "order": 766
  },
  {
   "id": "hortus",
@@ -3069,7 +3572,151 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it orto · en horticulture · pl —",
-  "order": 652
+  "order": 767
+ },
+ {
+  "id": "tangō",
+  "front": "tangō, tangere, tetigī, tāctum",
+  "lemma": "tangō",
+  "back": "touch",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to touch",
+  "examples": [
+   "Nōlī mē tangere!"
+  ],
+  "examples_en": [
+   "Don't touch me!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.74,
+  "share": 98.0,
+  "hint": "lay a hand on",
+  "hint_context": "touch the water",
+  "example_marks": [
+   {
+    "text": "tangere",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it toccare · en tangible, contact · pl —",
+  "order": 768
+ },
+ {
+  "id": "iniūria",
+  "front": "iniūria, iniūriae",
+  "lemma": "iniūria",
+  "back": "injustice",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wrong",
+   "insult"
+  ],
+  "definition": "an injustice, wrong, insult",
+  "examples": [
+   "Hanc iniūriam nōn ferō!"
+  ],
+  "examples_en": [
+   "I won't put up with this injustice!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.73,
+  "share": 98.0,
+  "hint": "unfair treatment",
+  "hint_context": "suffer a wrong",
+  "example_marks": [
+   {
+    "text": "iniūriam",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it ingiuria · en injury · pl —",
+  "order": 769
+ },
+ {
+  "id": "laetitia",
+  "front": "laetitia, laetitiae",
+  "lemma": "laetitia",
+  "back": "joy",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "happiness"
+  ],
+  "definition": "joy, happiness",
+  "examples": [
+   "Laetitia omnēs implet."
+  ],
+  "examples_en": [
+   "Joy fills everyone."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "feeling glad",
+  "hint_context": "great joy",
+  "example_marks": [
+   {
+    "text": "Laetitia",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it letizia · en — · pl —",
+  "order": 770
+ },
+ {
+  "id": "ingredior",
+  "front": "ingredior, ingredī, ingressus sum",
+  "lemma": "ingredior",
+  "back": "enter",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "go in",
+   "begin"
+  ],
+  "definition": "to enter, go in; to begin",
+  "examples": [
+   "In templum ingredimur."
+  ],
+  "examples_en": [
+   "We enter the temple."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.9,
+  "share": 98.0,
+  "hint": "walk into",
+  "hint_context": "enter the city",
+  "example_marks": [
+   {
+    "text": "ingredimur",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj. deponent (-iō)",
+  "cognates": "it — · en ingredient · pl —",
+  "order": 773
  },
  {
   "id": "caulis",
@@ -3105,7 +3752,223 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it cavolo · en cauliflower, kale · pl kalafior",
-  "order": 654
+  "order": 774
+ },
+ {
+  "id": "opprimō",
+  "front": "opprimō, opprimere, oppressī, oppressum",
+  "lemma": "opprimō",
+  "back": "overwhelm",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "crush",
+   "oppress"
+  ],
+  "definition": "to overwhelm, crush; to oppress",
+  "examples": [
+   "Tyrannus populum opprimit."
+  ],
+  "examples_en": [
+   "The tyrant oppresses the people."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.7,
+  "share": 98.0,
+  "hint": "press down by force",
+  "hint_context": "crush the enemy",
+  "example_marks": [
+   {
+    "text": "opprimit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it opprimere · en oppress · pl —",
+  "order": 775
+ },
+ {
+  "id": "terreō",
+  "front": "terreō, terrēre, terruī, territum",
+  "lemma": "terreō",
+  "back": "frighten",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "scare"
+  ],
+  "definition": "to frighten, scare",
+  "examples": [
+   "Tonitrus īnfantem terret."
+  ],
+  "examples_en": [
+   "The thunder frightens the baby."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.68,
+  "share": 98.0,
+  "hint": "make afraid",
+  "hint_context": "frighten away",
+  "example_marks": [
+   {
+    "text": "terret",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj.",
+  "cognates": "it atterrire · en terrify · pl —",
+  "order": 777
+ },
+ {
+  "id": "iungō",
+  "front": "iungō, iungere, iūnxī, iūnctum",
+  "lemma": "iungō",
+  "back": "join",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "unite",
+   "yoke"
+  ],
+  "definition": "to join, unite; to yoke",
+  "examples": [
+   "Pōns duās rīpās iungit."
+  ],
+  "examples_en": [
+   "The bridge joins the two banks."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.67,
+  "share": 98.0,
+  "hint": "bring together",
+  "hint_context": "join hands",
+  "example_marks": [
+   {
+    "text": "iungit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it giungere · en join, junction · pl —",
+  "order": 778
+ },
+ {
+  "id": "ēgregius",
+  "front": "ēgregius, ēgregia, ēgregium",
+  "lemma": "ēgregius",
+  "back": "outstanding",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "excellent"
+  ],
+  "definition": "outstanding, excellent",
+  "examples": [
+   "Vir ēgregius est."
+  ],
+  "examples_en": [
+   "He is an outstanding man."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.66,
+  "share": 98.0,
+  "hint": "stands out from the flock",
+  "hint_context": "an excellent idea",
+  "example_marks": [
+   {
+    "text": "ēgregius",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it egregio · en egregious · pl —",
+  "order": 779
+ },
+ {
+  "id": "ignōrō",
+  "front": "ignōrō, ignōrāre, ignōrāvī, ignōrātum",
+  "lemma": "ignōrō",
+  "back": "not know",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be unaware of"
+  ],
+  "definition": "not to know, be unaware of",
+  "examples": [
+   "Viam ad forum ignōrō."
+  ],
+  "examples_en": [
+   "I don't know the way to the forum."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.65,
+  "share": 98.0,
+  "hint": "have no knowledge of",
+  "hint_context": "unaware of the danger",
+  "example_marks": [
+   {
+    "text": "ignōrō",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it ignorare · en ignore, ignorant · pl ignorować",
+  "order": 780
+ },
+ {
+  "id": "polliceor",
+  "front": "polliceor, pollicērī, pollicitus sum",
+  "lemma": "polliceor",
+  "back": "promise",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to promise",
+  "examples": [
+   "Pollicēmur nōs reditūrōs esse."
+  ],
+  "examples_en": [
+   "We promise that we will return."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.99,
+  "share": 98.0,
+  "hint": "deponent: give your word",
+  "hint_context": "promise to help",
+  "example_marks": [
+   {
+    "text": "Pollicēmur",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj. deponent",
+  "cognates": "it — · en — · pl —",
+  "order": 781
  },
  {
   "id": "octō",
@@ -3138,7 +4001,7 @@
    }
   ],
   "cognates": "it otto · en October, octopus · pl osiem",
-  "order": 657
+  "order": 782
  },
  {
   "id": "fāma#2",
@@ -3178,7 +4041,81 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it fama · en fame · pl —",
-  "order": 660
+  "order": 786
+ },
+ {
+  "id": "iuvō",
+  "front": "iuvō, iuvāre, iūvī, iūtum",
+  "lemma": "iuvō",
+  "back": "help",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "please",
+   "delight"
+  ],
+  "definition": "to help; to please ('iuvat' = it delights)",
+  "examples": [
+   "Deus nōs iuvat."
+  ],
+  "examples_en": [
+   "God helps us."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.77,
+  "share": 98.0,
+  "hint": "give aid; delight",
+  "hint_context": "help a friend",
+  "example_marks": [
+   {
+    "text": "iuvat",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it — · en adjutant · pl —",
+  "order": 787
+ },
+ {
+  "id": "oppugnō",
+  "front": "oppugnō, oppugnāre, oppugnāvī, oppugnātum",
+  "lemma": "oppugnō",
+  "back": "attack",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "besiege",
+   "storm"
+  ],
+  "definition": "to attack, besiege, storm (a town)",
+  "examples": [
+   "Hostēs oppidum oppugnant."
+  ],
+  "examples_en": [
+   "The enemy attacks the town."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.7,
+  "share": 98.0,
+  "hint": "assault a place",
+  "hint_context": "storm the walls",
+  "example_marks": [
+   {
+    "text": "oppugnant",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it — · en impugn · pl —",
+  "order": 791
  },
  {
   "id": "novem",
@@ -3211,7 +4148,7 @@
    }
   ],
   "cognates": "it nove · en November · pl dziewięć",
-  "order": 663
+  "order": 794
  },
  {
   "id": "dēleō",
@@ -3249,6 +4186,112 @@
   "inflection": "2nd conj.",
   "cognates": "it — · en delete · pl —",
   "source": "after Cato (Plin. NH 15.74)",
-  "order": 668
+  "order": 800
+ },
+ {
+  "id": "interficiō",
+  "front": "interficiō, interficere, interfēcī, interfectum",
+  "lemma": "interficiō",
+  "back": "kill",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "put to death"
+  ],
+  "definition": "to kill, put to death",
+  "examples": [
+   "Brūtus Caesarem interfēcit."
+  ],
+  "examples_en": [
+   "Brutus killed Caesar."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.71,
+  "share": 98.0,
+  "hint": "cause to die",
+  "hint_context": "kill the tyrant",
+  "example_marks": [
+   {
+    "text": "interfēcit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj. (-iō)",
+  "cognates": "it — · en — · pl —",
+  "order": 801
+ },
+ {
+  "id": "condō",
+  "front": "condō, condere, condidī, conditum",
+  "lemma": "condō",
+  "back": "found",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "build; hide"
+  ],
+  "definition": "to found, build; to hide, store",
+  "examples": [
+   "Rōmulus Rōmam condidit."
+  ],
+  "examples_en": [
+   "Romulus founded Rome."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.68,
+  "share": 98.0,
+  "hint": "start a city",
+  "hint_context": "found a city",
+  "example_marks": [
+   {
+    "text": "condidit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it — · en — · pl —",
+  "order": 805
+ },
+ {
+  "id": "fortiter",
+  "front": "fortiter",
+  "lemma": "fortiter",
+  "back": "bravely",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "strongly"
+  ],
+  "definition": "bravely, strongly",
+  "examples": [
+   "Mīlitēs fortiter pugnant."
+  ],
+  "examples_en": [
+   "The soldiers fight bravely."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.72,
+  "share": 98.0,
+  "hint": "with courage",
+  "hint_context": "fight bravely",
+  "example_marks": [
+   {
+    "text": "fortiter",
+    "nth": 1
+   }
+  ],
+  "order": 809
  }
 ]

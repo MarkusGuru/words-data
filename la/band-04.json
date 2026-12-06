@@ -566,7 +566,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it lettore · en lecturer · pl lektor",
-  "order": 360
+  "order": 361
  },
  {
   "id": "sorbeō",
@@ -603,7 +603,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it sorbire · en absorb · pl —",
-  "order": 390
+  "order": 397
  },
  {
   "id": "pistor",
@@ -637,7 +637,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it — · en pistil · pl —",
-  "order": 397
+  "order": 406
  },
  {
   "id": "Pompēiānus",
@@ -671,7 +671,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it pompeiano · en Pompeian · pl —",
-  "order": 399
+  "order": 408
  },
  {
   "id": "fulget",
@@ -707,7 +707,7 @@
   ],
   "inflection": "2nd conj. (impersonal)",
   "cognates": "it fulgore · en refulgent · pl —",
-  "order": 416
+  "order": 428
  },
  {
   "id": "tonat",
@@ -743,7 +743,7 @@
   ],
   "inflection": "1st conj. (impersonal)",
   "cognates": "it tuonare · en thunder · pl —",
-  "order": 419
+  "order": 432
  },
  {
   "id": "frustum",
@@ -780,7 +780,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it frusto · en frustum · pl —",
-  "order": 433
+  "order": 449
  },
  {
   "id": "rubeō",
@@ -816,7 +816,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it — · en rubicund · pl —",
-  "order": 438
+  "order": 455
  },
  {
   "id": "coquus",
@@ -852,7 +852,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it cuoco · en cook · pl kucharz",
-  "order": 448
+  "order": 467
  },
  {
   "id": "genius",
@@ -888,7 +888,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it genio · en genius · pl geniusz",
-  "order": 453
+  "order": 473
  },
  {
   "id": "rēgīna",
@@ -922,7 +922,152 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it regina · en Regina, regal · pl —",
-  "order": 503
+  "order": 527
+ },
+ {
+  "id": "impediō",
+  "front": "impediō, impedīre, impedīvī, impedītum",
+  "lemma": "impediō",
+  "back": "hinder",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "obstruct",
+   "prevent"
+  ],
+  "definition": "to hinder, obstruct, prevent",
+  "examples": [
+   "Nix iter impedit."
+  ],
+  "examples_en": [
+   "The snow hinders the journey."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.14,
+  "share": 98.0,
+  "hint": "get in the way",
+  "hint_context": "block the road",
+  "example_marks": [
+   {
+    "text": "impedit",
+    "nth": 1
+   }
+  ],
+  "inflection": "4th conj.",
+  "cognates": "it impedire · en impede · pl —",
+  "order": 810
+ },
+ {
+  "id": "quiēs",
+  "front": "quiēs, quiētis",
+  "lemma": "quiēs",
+  "back": "rest",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "quiet",
+   "sleep"
+  ],
+  "definition": "rest, quiet; sleep",
+  "examples": [
+   "Post labōrem quiēs dulcis est."
+  ],
+  "examples_en": [
+   "After work, rest is sweet."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.14,
+  "share": 98.0,
+  "hint": "calm repose",
+  "hint_context": "peace and rest",
+  "example_marks": [
+   {
+    "text": "quiēs",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it quiete · en quiet · pl —",
+  "order": 811
+ },
+ {
+  "id": "trānseō",
+  "front": "trānseō, trānsīre, trānsiī, trānsitum",
+  "lemma": "trānseō",
+  "back": "cross",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "go across",
+   "pass over"
+  ],
+  "definition": "to cross, go across, pass over",
+  "examples": [
+   "Exercitus flūmen trānsit."
+  ],
+  "examples_en": [
+   "The army crosses the river."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.12,
+  "share": 98.0,
+  "hint": "go to the other side",
+  "hint_context": "cross the river",
+  "example_marks": [
+   {
+    "text": "trānsit",
+    "nth": 1
+   }
+  ],
+  "inflection": "irregular",
+  "cognates": "it transitare · en transit · pl —",
+  "order": 812
+ },
+ {
+  "id": "pāstor",
+  "front": "pāstor, pāstōris",
+  "lemma": "pāstor",
+  "back": "shepherd",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a shepherd",
+  "examples": [
+   "Pāstor ovēs in montibus servat."
+  ],
+  "examples_en": [
+   "The shepherd guards the sheep in the mountains."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.1,
+  "share": 98.0,
+  "hint": "looks after sheep",
+  "hint_context": "a young shepherd",
+  "example_marks": [
+   {
+    "text": "Pāstor",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it pastore · en pastor, pastoral · pl pastor",
+  "order": 813
  },
  {
   "id": "prōmittō",
@@ -956,7 +1101,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it promettere · en promise · pl —",
-  "order": 674
+  "order": 814
  },
  {
   "id": "respondeō",
@@ -992,7 +1137,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it rispondere · en respond · pl —",
-  "order": 675
+  "order": 815
  },
  {
   "id": "cērātus",
@@ -1028,7 +1173,44 @@
   ],
   "inflection": "adjective",
   "cognates": "it cerato · en — · pl —",
-  "order": 677
+  "order": 817
+ },
+ {
+  "id": "frūctus",
+  "front": "frūctus, frūctūs",
+  "lemma": "frūctus",
+  "back": "fruit",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "produce",
+   "profit"
+  ],
+  "definition": "fruit, produce; profit, enjoyment",
+  "examples": [
+   "Arbor multōs frūctūs dat."
+  ],
+  "examples_en": [
+   "The tree gives a lot of fruit."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.95,
+  "share": 98.0,
+  "hint": "what a tree gives",
+  "hint_context": "the fruits of labour",
+  "example_marks": [
+   {
+    "text": "frūctūs",
+    "nth": 1
+   }
+  ],
+  "inflection": "4th decl.",
+  "cognates": "it frutto · en fruit · pl —",
+  "order": 818
  },
  {
   "id": "heri",
@@ -1061,6 +1243,6 @@
    }
   ],
   "cognates": "it ieri · en — · pl —",
-  "order": 678
+  "order": 819
  }
 ]

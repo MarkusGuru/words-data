@@ -537,40 +537,6 @@
   "order": 319
  },
  {
-  "id": "tū",
-  "front": "tū, tuī",
-  "lemma": "tū",
-  "back": "you",
-  "band": 5,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "you (singular)"
-  ],
-  "definition": "second-person singular pronoun: you (one person)",
-  "examples": [
-   "Tū es amīcus meus."
-  ],
-  "examples_en": [
-   "You are my friend."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 3.81,
-  "share": 100.0,
-  "hint": "one person, not plural",
-  "hint_context": "you and I",
-  "example_marks": [
-   {
-    "text": "Tū",
-    "nth": 1
-   }
-  ],
-  "order": 351
- },
- {
   "id": "ōstrea",
   "front": "ōstrea, ōstreae",
   "lemma": "ōstrea",
@@ -602,7 +568,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it ostrica · en oyster · pl ostryga",
-  "order": 383
+  "order": 389
  },
  {
   "id": "pluvia",
@@ -636,7 +602,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it pioggia · en pluvial · pl —",
-  "order": 412
+  "order": 424
  },
  {
   "id": "viātor",
@@ -672,7 +638,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it viaggiatore · en — · pl —",
-  "order": 420
+  "order": 433
  },
  {
   "id": "fēlīciter",
@@ -706,7 +672,7 @@
     "nth": 1
    }
   ],
-  "order": 423
+  "order": 437
  },
  {
   "id": "placenta",
@@ -742,7 +708,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it — · en placenta · pl placek",
-  "order": 426
+  "order": 440
  },
  {
   "id": "spōnsa",
@@ -778,7 +744,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it sposa · en spouse · pl —",
-  "order": 427
+  "order": 442
  },
  {
   "id": "furnus",
@@ -812,6 +778,113 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it forno · en furnace · pl —",
-  "order": 451
+  "order": 470
+ },
+ {
+  "id": "tū",
+  "front": "tū, tuī",
+  "lemma": "tū",
+  "back": "you",
+  "band": 5,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "you (singular)"
+  ],
+  "definition": "second-person singular pronoun: you (one person)",
+  "examples": [
+   "Tū es amīcus meus."
+  ],
+  "examples_en": [
+   "You are my friend."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 3.81,
+  "share": 100.0,
+  "hint": "one person, not plural",
+  "hint_context": "you and I",
+  "example_marks": [
+   {
+    "text": "Tū",
+    "nth": 1
+   }
+  ],
+  "order": 477
+ },
+ {
+  "id": "īnfāns",
+  "front": "īnfāns, īnfantis",
+  "lemma": "īnfāns",
+  "back": "baby",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "infant"
+  ],
+  "definition": "a baby, infant (lit. 'not speaking')",
+  "examples": [
+   "Īnfāns in cūnīs dormit."
+  ],
+  "examples_en": [
+   "The baby sleeps in the cradle."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.8,
+  "share": 98.0,
+  "hint": "can't talk yet",
+  "hint_context": "a newborn baby",
+  "example_marks": [
+   {
+    "text": "Īnfāns",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it infante · en infant · pl —",
+  "order": 820
+ },
+ {
+  "id": "mūnus",
+  "front": "mūnus, mūneris",
+  "lemma": "mūnus",
+  "back": "gift",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "duty",
+   "public show"
+  ],
+  "definition": "a duty; a gift; a public show (gladiators)",
+  "examples": [
+   "Hoc mūnus tibi dō."
+  ],
+  "examples_en": [
+   "I give you this gift."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.87,
+  "share": 98.0,
+  "hint": "service or present",
+  "hint_context": "a gift for you",
+  "example_marks": [
+   {
+    "text": "mūnus",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it — · en munificent · pl —",
+  "order": 823
  }
 ]

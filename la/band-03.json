@@ -1392,7 +1392,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it carta · en chart, card · pl karta",
-  "order": 358
+  "order": 359
  },
  {
   "id": "natō",
@@ -1426,7 +1426,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it nuotare · en natatorium · pl —",
-  "order": 380
+  "order": 385
  },
  {
   "id": "cōnsentiō",
@@ -1460,7 +1460,7 @@
   ],
   "inflection": "4th conj.",
   "cognates": "it consentire · en consent · pl konsensus",
-  "order": 393
+  "order": 401
  },
  {
   "id": "lutum",
@@ -1496,7 +1496,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it — · en — · pl —",
-  "order": 411
+  "order": 422
  },
  {
   "id": "nūbō",
@@ -1532,7 +1532,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it — · en nuptial · pl —",
-  "order": 424
+  "order": 438
  },
  {
   "id": "iānua",
@@ -1568,7 +1568,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it — · en janitor, January · pl —",
-  "order": 434
+  "order": 450
  },
  {
   "id": "faber",
@@ -1605,7 +1605,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it fabbro · en fabricate · pl —",
-  "order": 461
+  "order": 482
  },
  {
   "id": "lūna",
@@ -1639,7 +1639,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it luna · en lunar · pl —",
-  "order": 495
+  "order": 519
  },
  {
   "id": "stella",
@@ -1673,7 +1673,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it stella · en stellar · pl —",
-  "order": 497
+  "order": 521
  },
  {
   "id": "antīquus",
@@ -1709,7 +1709,114 @@
   ],
   "inflection": "adjective",
   "cognates": "it antico · en antique · pl antyczny",
-  "order": 516
+  "order": 540
+ },
+ {
+  "id": "agricola",
+  "front": "agricola, agricolae",
+  "lemma": "agricola",
+  "back": "farmer",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a farmer (masculine although -a)",
+  "examples": [
+   "Agricola agrum arat."
+  ],
+  "examples_en": [
+   "The farmer ploughs the field."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.52,
+  "share": 98.0,
+  "hint": "works the land",
+  "hint_context": "a hard-working farmer",
+  "example_marks": [
+   {
+    "text": "Agricola",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it agricoltore · en agriculture · pl —",
+  "order": 788
+ },
+ {
+  "id": "beātus",
+  "front": "beātus, beāta, beātum",
+  "lemma": "beātus",
+  "back": "happy",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "blessed",
+   "wealthy"
+  ],
+  "definition": "happy, blessed; wealthy",
+  "examples": [
+   "Beātus ille quī procul negōtiīs…"
+  ],
+  "examples_en": [
+   "Happy the man who, far from business…"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.52,
+  "share": 98.0,
+  "hint": "truly happy",
+  "hint_context": "a happy life",
+  "example_marks": [
+   {
+    "text": "Beātus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it beato · en beatitude · pl —",
+  "order": 789
+ },
+ {
+  "id": "fātum",
+  "front": "fātum, fātī",
+  "lemma": "fātum",
+  "back": "fate",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "destiny"
+  ],
+  "definition": "fate, destiny",
+  "examples": [
+   "Fāta nōn mūtantur."
+  ],
+  "examples_en": [
+   "Fate cannot be changed."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.51,
+  "share": 98.0,
+  "hint": "destiny",
+  "hint_context": "by fate",
+  "example_marks": [
+   {
+    "text": "Fāta",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it fato · en fate, fatal · pl fatum",
+  "order": 790
  },
  {
   "id": "schola",
@@ -1743,7 +1850,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it scuola · en school · pl szkoła",
-  "order": 662
+  "order": 793
  },
  {
   "id": "cēna",
@@ -1777,7 +1884,44 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it cena · en cenacle · pl —",
-  "order": 665
+  "order": 796
+ },
+ {
+  "id": "dīvus",
+  "front": "dīvus, dīva, dīvum",
+  "lemma": "dīvus",
+  "back": "divine",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "deified",
+   "god"
+  ],
+  "definition": "divine; (as noun) a god, deified emperor ('dīvus Iūlius')",
+  "examples": [
+   "Dīvus Augustus in templō colitur."
+  ],
+  "examples_en": [
+   "The deified Augustus is worshipped in a temple."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.45,
+  "share": 98.0,
+  "hint": "made a god",
+  "hint_context": "the divine Julius",
+  "example_marks": [
+   {
+    "text": "Dīvus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it divo · en divine · pl —",
+  "order": 797
  },
  {
   "id": "pallidus",
@@ -1811,7 +1955,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it pallido · en pallid, pale · pl —",
-  "order": 666
+  "order": 798
  },
  {
   "id": "nūntius",
@@ -1848,7 +1992,43 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it nunzio · en announce · pl nuncjusz",
-  "order": 669
+  "order": 802
+ },
+ {
+  "id": "vulnerō",
+  "front": "vulnerō, vulnerāre, vulnerāvī, vulnerātum",
+  "lemma": "vulnerō",
+  "back": "wound",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "injure"
+  ],
+  "definition": "to wound, injure",
+  "examples": [
+   "Sagitta mīlitem vulnerat."
+  ],
+  "examples_en": [
+   "An arrow wounds the soldier."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.44,
+  "share": 98.0,
+  "hint": "hurt in battle",
+  "hint_context": "badly wounded",
+  "example_marks": [
+   {
+    "text": "vulnerat",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it — · en vulnerable · pl —",
+  "order": 808
  },
  {
   "id": "crās",
@@ -1881,6 +2061,6 @@
    }
   ],
   "cognates": "it — · en procrastinate · pl —",
-  "order": 676
+  "order": 816
  }
 ]
