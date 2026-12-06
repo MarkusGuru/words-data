@@ -12,7 +12,13 @@
     "u-la-L1-03",
     "u-la-L1-04",
     "u-la-L1-05",
-    "cp-la-L1-1"
+    "cp-la-L1-1",
+    "u-la-L1-06",
+    "u-la-L1-07",
+    "u-la-L1-08",
+    "u-la-L1-09",
+    "u-la-L1-10",
+    "cp-la-L1-2"
    ]
   }
  ],
@@ -337,6 +343,331 @@
       "u-la-L1-03",
       "u-la-L1-04",
       "u-la-L1-05"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-06",
+   "level": 1,
+   "index": 7,
+   "title": "In Macellō",
+   "title_en": "At the market",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-06:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-06",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-06:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-06"
+    },
+    {
+     "id": "la-L1-06:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-06",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-06:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "market",
+     "targets": [
+      "emō, emere, ēmī, ēmptum",
+      "quantī",
+      "pōmum, pōmī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-06:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-06",
+     "prompt_en": "Write a short Latin shopping list and say what you buy (2–3 sentences).",
+     "use": [
+      "emō, emere, ēmī, ēmptum",
+      "pānis, pānis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-07",
+   "level": 1,
+   "index": 8,
+   "title": "In Lūdō",
+   "title_en": "At school",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-07:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-07",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-07:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-07"
+    },
+    {
+     "id": "la-L1-07:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-07",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-07:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "hotel",
+     "targets": [
+      "discipulus, discipulī",
+      "scrībō, scrībere, scrīpsī, scrīptum",
+      "numerō, numerāre, numerāvī, numerātum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-07:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-07",
+     "prompt_en": "Write 2–3 Latin sentences about your school or your teacher.",
+     "use": [
+      "magister, magistrī",
+      "scrībō, scrībere, scrīpsī, scrīptum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-08",
+   "level": 1,
+   "index": 9,
+   "title": "Ōstiae",
+   "title_en": "In Ostia",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-08:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-08",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-08:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-08"
+    },
+    {
+     "id": "la-L1-08:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-08",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-08:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "train",
+     "targets": [
+      "nāvis, nāvis",
+      "unde",
+      "veniō, venīre, vēnī, ventum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-08:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-08",
+     "prompt_en": "Describe a harbour or a station in 2–3 Latin sentences.",
+     "use": [
+      "nāvis, nāvis",
+      "portō, portāre, portāvī, portātum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-09",
+   "level": 1,
+   "index": 10,
+   "title": "Iō, Sāturnālia!",
+   "title_en": "Hurray, Saturnalia!",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-09:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-09",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-09:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-09"
+    },
+    {
+     "id": "la-L1-09:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-09",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-09:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "birthday",
+     "targets": [
+      "Sāturnālia",
+      "laetus, laeta, laetum",
+      "cantō, cantāre, cantāvī, cantātum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-09:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-09",
+     "prompt_en": "If you were king of the Saturnalia, what would you command? (2–3 Latin sentences, start with «Imperō:»)",
+     "use": [
+      "imperō, imperāre, imperāvī, imperātum",
+      "omnēs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-10",
+   "level": 1,
+   "index": 11,
+   "title": "Dōna Sāturnālium",
+   "title_en": "Saturnalia gifts",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-10:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-10",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-10:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-10"
+    },
+    {
+     "id": "la-L1-10:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-10",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-10:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "winter",
+     "targets": [
+      "dōnum, dōnī",
+      "dō, dare, dedī, datum",
+      "grātiās agō"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-10:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-10",
+     "prompt_en": "Write a short Latin note to go with a present (2–3 sentences).",
+     "use": [
+      "dōnum, dōnī",
+      "dō, dare, dedī, datum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-la-L1-2",
+   "level": 1,
+   "index": 12,
+   "title": "Repetītiō",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-la-L1-2:test",
+     "type": "checkpoint",
+     "title": "Repetītiō",
+     "units": [
+      "u-la-L1-06",
+      "u-la-L1-07",
+      "u-la-L1-08",
+      "u-la-L1-09",
+      "u-la-L1-10"
      ],
      "count": 15
     }

@@ -181,6 +181,186 @@
   "order": 101
  },
  {
+  "id": "grātīs",
+  "front": "grātīs",
+  "lemma": "grātīs",
+  "back": "for free",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "free of charge"
+  ],
+  "definition": "for free, without payment",
+  "examples": [
+   "Aqua in thermīs grātīs nōn est."
+  ],
+  "examples_en": [
+   "The water in the baths is not free."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.2,
+  "share": 98.0,
+  "hint": "costs nothing",
+  "hint_context": "get it for free",
+  "example_marks": [
+   {
+    "text": "grātīs",
+    "nth": 1
+   }
+  ],
+  "cognates": "it gratis · en gratis · pl gratis",
+  "order": 106
+ },
+ {
+  "id": "amphora",
+  "front": "amphora, amphorae",
+  "lemma": "amphora",
+  "back": "amphora",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "jar"
+  ],
+  "definition": "an amphora, two-handled jar for wine or oil",
+  "examples": [
+   "Amphora plēna vīnī est."
+  ],
+  "examples_en": [
+   "The amphora is full of wine."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.14,
+  "share": 98.0,
+  "hint": "clay jar with two handles",
+  "hint_context": "an amphora of wine",
+  "example_marks": [
+   {
+    "text": "Amphora",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it anfora · en amphora · pl amfora",
+  "order": 143
+ },
+ {
+  "id": "iō",
+  "front": "iō",
+  "lemma": "iō",
+  "back": "hurray",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hooray",
+   "hey"
+  ],
+  "definition": "hurray! (shout of joy: 'Iō, Sāturnālia!')",
+  "examples": [
+   "Iō, Sāturnālia! clāmant omnēs."
+  ],
+  "examples_en": [
+   "\"Hurray, Saturnalia!\" everyone shouts."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Interjection",
+  "gender": "",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "joyful shout",
+  "hint_context": "hurray for the feast",
+  "example_marks": [
+   {
+    "text": "Iō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en — · pl —",
+  "order": 168
+ },
+ {
+  "id": "tessera",
+  "front": "tessera, tesserae",
+  "lemma": "tessera",
+  "back": "die",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "dice",
+   "token"
+  ],
+  "definition": "a die (pl. dice); a square token or tile",
+  "examples": [
+   "Mīlitēs tesserīs lūdunt."
+  ],
+  "examples_en": [
+   "The soldiers play with dice."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.11,
+  "share": 98.0,
+  "hint": "has six sides",
+  "hint_context": "throw the dice",
+  "example_marks": [
+   {
+    "text": "tesserīs",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it tessera · en tessellated · pl —",
+  "order": 170
+ },
+ {
+  "id": "lūceō",
+  "front": "lūceō, lūcēre, lūxī",
+  "lemma": "lūceō",
+  "back": "shine",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "glow"
+  ],
+  "definition": "to shine, glow, be bright",
+  "examples": [
+   "Stēllae in caelō lūcent."
+  ],
+  "examples_en": [
+   "The stars shine in the sky."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.15,
+  "share": 98.0,
+  "hint": "give off light",
+  "hint_context": "the moon shines",
+  "example_marks": [
+   {
+    "text": "lūcent",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj.",
+  "cognates": "it lucere · en lucid · pl —",
+  "order": 197
+ },
+ {
   "id": "vērus",
   "front": "vērus, vēra, vērum",
   "lemma": "vērus",
@@ -214,7 +394,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it vero · en very, verify · pl —",
-  "order": 354
+  "order": 425
  },
  {
   "id": "rēgīna",
@@ -248,7 +428,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it regina · en Regina, regal · pl —",
-  "order": 356
+  "order": 427
  },
  {
   "id": "prōmittō",
@@ -282,7 +462,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it promettere · en promise · pl —",
-  "order": 357
+  "order": 428
  },
  {
   "id": "respondeō",
@@ -318,7 +498,43 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it rispondere · en respond · pl —",
-  "order": 358
+  "order": 429
+ },
+ {
+  "id": "cērātus",
+  "front": "cērātus, cērāta, cērātum",
+  "lemma": "cērātus",
+  "back": "waxed",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wax-covered"
+  ],
+  "definition": "covered with wax ('tabula cērāta' = wax tablet)",
+  "examples": [
+   "Puerī tabulās cērātās portant."
+  ],
+  "examples_en": [
+   "The boys carry wax tablets."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.17,
+  "share": 98.0,
+  "hint": "with a layer of wax",
+  "hint_context": "waxed tablets",
+  "example_marks": [
+   {
+    "text": "cērātās",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it cerato · en — · pl —",
+  "order": 432
  },
  {
   "id": "heri",
@@ -351,6 +567,6 @@
    }
   ],
   "cognates": "it ieri · en — · pl —",
-  "order": 361
+  "order": 433
  }
 ]

@@ -250,6 +250,41 @@
   "order": 22
  },
  {
+  "id": "nēmō",
+  "front": "nēmō",
+  "lemma": "nēmō",
+  "back": "nobody",
+  "band": 8,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "no one"
+  ],
+  "definition": "nobody, no one",
+  "examples": [
+   "Nēmō in viā est."
+  ],
+  "examples_en": [
+   "Nobody is in the street."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 0.13,
+  "share": 98.0,
+  "hint": "not a single person",
+  "hint_context": "nobody knows",
+  "example_marks": [
+   {
+    "text": "Nēmō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it nessuno · en — · pl —",
+  "order": 27
+ },
+ {
   "id": "plēnus",
   "front": "plēnus, plēna, plēnum",
   "lemma": "plēnus",
@@ -897,126 +932,633 @@
   "order": 98
  },
  {
-  "id": "frīgidārium",
-  "front": "frīgidārium, frīgidāriī",
-  "lemma": "frīgidārium",
-  "back": "cold room",
+  "id": "emō",
+  "front": "emō, emere, ēmī, ēmptum",
+  "lemma": "emō",
+  "back": "buy",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to buy",
+  "examples": [
+   "In forō pānem emō."
+  ],
+  "examples_en": [
+   "I buy bread in the forum."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.56,
+  "share": 98.0,
+  "hint": "pay for",
+  "hint_context": "buy bread",
+  "example_marks": [
+   {
+    "text": "emō",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it — · en redeem, exempt · pl —",
+  "order": 104
+ },
+ {
+  "id": "ūva",
+  "front": "ūva, ūvae",
+  "lemma": "ūva",
+  "back": "grape",
   "band": 8,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "cold pool"
+   "bunch of grapes"
   ],
-  "definition": "the cold room / cold pool of the baths",
+  "definition": "a grape; a bunch of grapes",
   "examples": [
-   "Postrēmō in frīgidārium imus."
+   "Ex ūvīs vīnum facimus."
   ],
   "examples_en": [
-   "Finally we go into the cold pool."
+   "We make wine from grapes."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 0.27,
+  "share": 98.0,
+  "hint": "wine is made from it",
+  "hint_context": "a bunch of grapes",
+  "example_marks": [
+   {
+    "text": "ūvīs",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it uva · en — · pl —",
+  "order": 109
+ },
+ {
+  "id": "cēpa",
+  "front": "cēpa, cēpae",
+  "lemma": "cēpa",
+  "back": "onion",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an onion",
+  "examples": [
+   "Cēpa oculōs lacrimāre facit."
+  ],
+  "examples_en": [
+   "An onion makes your eyes water."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 1.09,
+  "share": 98.0,
+  "hint": "makes you cry",
+  "hint_context": "chop an onion",
+  "example_marks": [
+   {
+    "text": "Cēpa",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it cipolla · en chives · pl cebula",
+  "order": 110
+ },
+ {
+  "id": "fugiō",
+  "front": "fugiō, fugere, fūgī, fugitum",
+  "lemma": "fugiō",
+  "back": "flee",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "run away"
+  ],
+  "definition": "to flee, run away; to avoid",
+  "examples": [
+   "Tempus fugit."
+  ],
+  "examples_en": [
+   "Time flies."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.21,
+  "share": 98.0,
+  "hint": "run away",
+  "hint_context": "flee the city",
+  "example_marks": [
+   {
+    "text": "fugit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj. -iō",
+  "cognates": "it fuggire · en fugitive, refuge · pl —",
+  "order": 114
+ },
+ {
+  "id": "fīcus",
+  "front": "fīcus, fīcī",
+  "lemma": "fīcus",
+  "back": "fig",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fig tree"
+  ],
+  "definition": "a fig; a fig tree",
+  "examples": [
+   "Fīcī dulcēs ex Āfricā veniunt."
+  ],
+  "examples_en": [
+   "Sweet figs come from Africa."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 0.32,
+  "share": 98.0,
+  "hint": "sweet purple fruit",
+  "hint_context": "dried figs",
+  "example_marks": [
+   {
+    "text": "Fīcī",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it fico · en fig · pl figa",
+  "order": 115
+ },
+ {
+  "id": "recēns",
+  "front": "recēns, recentis",
+  "lemma": "recēns",
+  "back": "fresh",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "recent",
+   "new"
+  ],
+  "definition": "fresh; recent",
+  "examples": [
+   "Hic piscis recēns est."
+  ],
+  "examples_en": [
+   "This fish is fresh."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 0.28,
+  "share": 98.0,
+  "hint": "just made or caught",
+  "hint_context": "fresh bread",
+  "example_marks": [
+   {
+    "text": "recēns",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it recente · en recent · pl —",
+  "order": 121
+ },
+ {
+  "id": "solvō",
+  "front": "solvō, solvere, solvī, solūtum",
+  "lemma": "solvō",
+  "back": "pay",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "untie",
+   "loosen",
+   "solve"
+  ],
+  "definition": "to pay; to untie, loosen; to solve",
+  "examples": [
+   "Quis cēnam solvit?"
+  ],
+  "examples_en": [
+   "Who is paying for dinner?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.72,
+  "share": 98.0,
+  "hint": "settle the bill",
+  "hint_context": "pay the bill",
+  "example_marks": [
+   {
+    "text": "solvit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it sciogliere · en solve, dissolve · pl —",
+  "order": 124
+ },
+ {
+  "id": "vīvus",
+  "front": "vīvus, vīva, vīvum",
+  "lemma": "vīvus",
+  "back": "alive",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "living"
+  ],
+  "definition": "alive, living",
+  "examples": [
+   "Piscis adhūc vīvus est!"
+  ],
+  "examples_en": [
+   "The fish is still alive!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 0.86,
+  "share": 98.0,
+  "hint": "not dead",
+  "hint_context": "still alive",
+  "example_marks": [
+   {
+    "text": "vīvus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it vivo · en vivid, revive · pl —",
+  "order": 126
+ },
+ {
+  "id": "scrībō",
+  "front": "scrībō, scrībere, scrīpsī, scrīptum",
+  "lemma": "scrībō",
+  "back": "write",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to write",
+  "examples": [
+   "Mārcus epistulam ad patrem scrībit."
+  ],
+  "examples_en": [
+   "Marcus is writing a letter to his father."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.66,
+  "share": 98.0,
+  "hint": "with a pen",
+  "hint_context": "write a letter",
+  "example_marks": [
+   {
+    "text": "scrībit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it scrivere · en scribe, script · pl skrypt",
+  "order": 133
+ },
+ {
+  "id": "vōx",
+  "front": "vōx, vōcis",
+  "lemma": "vōx",
+  "back": "voice",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a voice",
+  "examples": [
+   "Vōcem amīcī audiō."
+  ],
+  "examples_en": [
+   "I hear my friend's voice."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 0.58,
+  "share": 98.0,
+  "hint": "speaking sound",
+  "hint_context": "in a loud voice",
+  "example_marks": [
+   {
+    "text": "Vōcem",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it voce · en voice, vocal · pl wokal",
+  "order": 142
+ },
+ {
+  "id": "frūmentum",
+  "front": "frūmentum, frūmentī",
+  "lemma": "frūmentum",
+  "back": "grain",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "corn",
+   "wheat"
+  ],
+  "definition": "grain, corn (wheat)",
+  "examples": [
+   "Nāvēs frūmentum ex Aegyptō portant."
+  ],
+  "examples_en": [
+   "Ships carry grain from Egypt."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "n",
-  "zipf": 2.47,
+  "zipf": 0.16,
   "share": 98.0,
-  "hint": "coldest room of the baths",
-  "hint_context": "jump into the cold pool",
+  "hint": "bread is made from it",
+  "hint_context": "a ship full of grain",
   "example_marks": [
    {
-    "text": "frīgidārium",
+    "text": "frūmentum",
     "nth": 1
    }
   ],
   "inflection": "2nd decl.",
-  "cognates": "it frigido · en frigid · pl —",
-  "order": 371
+  "cognates": "it frumento · en — · pl —",
+  "order": 145
  },
  {
-  "id": "moveō",
-  "front": "moveō, movēre, mōvī, mōtum",
-  "lemma": "moveō",
-  "back": "move",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to move; to move (emotionally)",
-  "examples": [
-   "Ventus arborēs movet."
-  ],
-  "examples_en": [
-   "The wind moves the trees."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.3,
-  "share": 98.0,
-  "hint": "set in motion",
-  "hint_context": "move a stone",
-  "example_marks": [
-   {
-    "text": "movet",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd conj.",
-  "cognates": "it muovere · en move, motion · pl —",
-  "order": 372
- },
- {
-  "id": "mittō",
-  "front": "mittō, mittere, mīsī, missum",
-  "lemma": "mittō",
-  "back": "send",
+  "id": "frangō",
+  "front": "frangō, frangere, frēgī, frāctum",
+  "lemma": "frangō",
+  "back": "break",
   "band": 8,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "let go"
+   "shatter"
   ],
-  "definition": "to send",
+  "definition": "to break, shatter",
   "examples": [
-   "Epistulam ad amīcum mittō."
+   "Puer pōculum frangit."
   ],
   "examples_en": [
-   "I'm sending a letter to my friend."
+   "The boy breaks the cup."
   ],
   "claude": true,
   "topic": "",
   "pos": "Verb",
   "gender": "",
-  "zipf": 2.28,
+  "zipf": 2.45,
   "share": 98.0,
-  "hint": "dispatch",
-  "hint_context": "send a letter",
+  "hint": "into pieces",
+  "hint_context": "break a glass",
   "example_marks": [
    {
-    "text": "mittō",
+    "text": "frangit",
     "nth": 1
    }
   ],
   "inflection": "3rd conj.",
-  "cognates": "it mettere, messa · en mission, transmit · pl misja",
-  "order": 373
+  "cognates": "it frangere · en fracture, fragile · pl frakcja",
+  "order": 150
  },
  {
-  "id": "bibō",
-  "front": "bibō, bibere, bibī",
-  "lemma": "bibō",
-  "back": "drink",
+  "id": "labōrō",
+  "front": "labōrō, labōrāre, labōrāvī, labōrātum",
+  "lemma": "labōrō",
+  "back": "work",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "toil"
+  ],
+  "definition": "to work, toil",
+  "examples": [
+   "Servī in agrīs labōrant."
+  ],
+  "examples_en": [
+   "The slaves work in the fields."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.1,
+  "share": 98.0,
+  "hint": "verb",
+  "hint_context": "work hard",
+  "example_marks": [
+   {
+    "text": "labōrant",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it lavorare · en laborious · pl —",
+  "order": 152
+ },
+ {
+  "id": "lābor",
+  "front": "lābor, lābī, lāpsus sum",
+  "lemma": "lābor",
+  "back": "slip",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "glide",
+   "fall"
+  ],
+  "definition": "to slip, glide; to fall",
+  "examples": [
+   "In glaciē lābimur."
+  ],
+  "examples_en": [
+   "We slip on the ice."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": -0.55,
+  "share": 98.0,
+  "hint": "lose your footing",
+  "hint_context": "slip and fall",
+  "example_marks": [
+   {
+    "text": "lābimur",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj. deponent",
+  "cognates": "it — · en lapse, landslide · pl —",
+  "order": 154
+ },
+ {
+  "id": "nūllus",
+  "front": "nūllus, nūlla, nūllum",
+  "lemma": "nūllus",
+  "back": "no",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "none",
+   "not any"
+  ],
+  "definition": "no, not any; (as noun) nobody",
+  "examples": [
+   "Nūlla diēs sine līneā."
+  ],
+  "examples_en": [
+   "No day without a line."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 0.87,
+  "share": 98.0,
+  "hint": "not a single one",
+  "hint_context": "no money at all",
+  "example_marks": [
+   {
+    "text": "Nūlla",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it nullo · en null · pl —",
+  "source": "Pliny NH 35.84",
+  "order": 155
+ },
+ {
+  "id": "portō",
+  "front": "portō, portāre, portāvī, portātum",
+  "lemma": "portō",
+  "back": "carry",
   "band": 8,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "to drink",
+  "definition": "to carry, bring",
   "examples": [
-   "Aquam frīgidam bibō."
+   "Servus cistam in vīllam portat."
   ],
   "examples_en": [
-   "I'm drinking cold water."
+   "The slave carries a chest into the villa."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.47,
+  "share": 98.0,
+  "hint": "carry a load",
+  "hint_context": "carry water",
+  "example_marks": [
+   {
+    "text": "portat",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it portare · en portable, transport · pl transport",
+  "order": 158
+ },
+ {
+  "id": "tollō",
+  "front": "tollō, tollere, sustulī, sublātum",
+  "lemma": "tollō",
+  "back": "lift",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "raise",
+   "remove"
+  ],
+  "definition": "to lift, raise; to take away, remove",
+  "examples": [
+   "Mārcus saccum gravem tollit."
+  ],
+  "examples_en": [
+   "Marcus lifts a heavy sack."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.43,
+  "share": 98.0,
+  "hint": "pick up high",
+  "hint_context": "lift a stone",
+  "example_marks": [
+   {
+    "text": "tollit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it togliere · en — · pl —",
+  "order": 161
+ },
+ {
+  "id": "trahō",
+  "front": "trahō, trahere, trāxī, tractum",
+  "lemma": "trahō",
+  "back": "pull",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "drag",
+   "draw"
+  ],
+  "definition": "to pull, drag, draw",
+  "examples": [
+   "Equī currum trahunt."
+  ],
+  "examples_en": [
+   "The horses pull the chariot."
   ],
   "claude": true,
   "topic": "",
@@ -1024,344 +1566,53 @@
   "gender": "",
   "zipf": 2.26,
   "share": 98.0,
-  "hint": "liquid",
-  "hint_context": "drink wine",
+  "hint": "the opposite of push",
+  "hint_context": "pull a cart",
   "example_marks": [
    {
-    "text": "bibō",
+    "text": "trahunt",
     "nth": 1
    }
   ],
   "inflection": "3rd conj.",
-  "cognates": "it bere, bibita · en imbibe, beverage · pl —",
-  "order": 374
+  "cognates": "it trarre · en tractor, attract · pl —",
+  "order": 162
  },
  {
-  "id": "stō",
-  "front": "stō, stāre, stetī, statum",
-  "lemma": "stō",
-  "back": "stand",
+  "id": "celebrō",
+  "front": "celebrō, celebrāre, celebrāvī, celebrātum",
+  "lemma": "celebrō",
+  "back": "celebrate",
   "band": 8,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "to stand",
+  "alts": [
+   "honour"
+  ],
+  "definition": "to celebrate; to honour; to visit often",
   "examples": [
-   "Puer ante iānuam stat."
+   "Diem nātālem celebrāmus."
   ],
   "examples_en": [
-   "The boy is standing in front of the door."
+   "We are celebrating a birthday."
   ],
   "claude": true,
   "topic": "",
   "pos": "Verb",
   "gender": "",
-  "zipf": 2.21,
+  "zipf": 2.27,
   "share": 98.0,
-  "hint": "upright",
-  "hint_context": "stand still",
+  "hint": "have a feast",
+  "hint_context": "celebrate a birthday",
   "example_marks": [
    {
-    "text": "stat",
+    "text": "celebrāmus",
     "nth": 1
    }
   ],
   "inflection": "1st conj.",
-  "cognates": "it stare · en stable, station · pl stacja",
-  "order": 375
- },
- {
-  "id": "surgō",
-  "front": "surgō, surgere, surrēxī, surrēctum",
-  "lemma": "surgō",
-  "back": "get up",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "rise"
-  ],
-  "definition": "to rise, get up",
-  "examples": [
-   "Prīmā lūce surgō."
-  ],
-  "examples_en": [
-   "I get up at first light."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.2,
-  "share": 98.0,
-  "hint": "stand up, rise",
-  "hint_context": "get up early",
-  "example_marks": [
-   {
-    "text": "surgō",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it sorgere · en surge, resurrection · pl —",
-  "order": 376
- },
- {
-  "id": "ostendō",
-  "front": "ostendō, ostendere, ostendī, ostentum",
-  "lemma": "ostendō",
-  "back": "show",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "display",
-   "reveal"
-  ],
-  "definition": "to show, display, make clear",
-  "examples": [
-   "Puella dōnum mātrī ostendit."
-  ],
-  "examples_en": [
-   "The girl shows the gift to her mother."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.05,
-  "share": 98.0,
-  "hint": "display",
-  "hint_context": "show clearly",
-  "example_marks": [
-   {
-    "text": "ostendit",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it ostentare · en ostensible · pl —",
-  "order": 377
- },
- {
-  "id": "trādō",
-  "front": "trādō, trādere, trādidī, trāditum",
-  "lemma": "trādō",
-  "back": "hand over",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "surrender",
-   "pass on"
-  ],
-  "definition": "to hand over, surrender; to pass on (tradition)",
-  "examples": [
-   "Hostēs arma trādidērunt."
-  ],
-  "examples_en": [
-   "The enemies handed over their weapons."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.03,
-  "share": 98.0,
-  "hint": "give over",
-  "hint_context": "hand over the keys",
-  "example_marks": [
-   {
-    "text": "trādidērunt",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it tradire, tradizione · en tradition, traitor · pl tradycja",
-  "order": 378
- },
- {
-  "id": "dīcō",
-  "front": "dīcō, dīcere, dīxī, dictum",
-  "lemma": "dīcō",
-  "back": "say",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "speak",
-   "utter"
-  ],
-  "definition": "to utter words; to speak or express in words",
-  "examples": [
-   "Nōn intellegō quid magister nunc dīcat."
-  ],
-  "examples_en": [
-   "I don't understand what the teacher is saying now."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.62,
-  "share": 55.0,
-  "hint": "utter words",
-  "hint_context": "say something aloud",
-  "example_marks": [
-   {
-    "text": "dīcat",
-    "nth": 1
-   }
-  ],
-  "inflection": "3",
-  "order": 379
- },
- {
-  "id": "capiō",
-  "front": "capiō, capere, cēpī, captum",
-  "lemma": "capiō",
-  "back": "take",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "capture",
-   "seize"
-  ],
-  "definition": "to take, seize, capture",
-  "examples": [
-   "Mīlitēs urbem cēpērunt."
-  ],
-  "examples_en": [
-   "The soldiers captured the city."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.98,
-  "share": 98.0,
-  "hint": "seize",
-  "hint_context": "capture a city",
-  "example_marks": [
-   {
-    "text": "cēpērunt",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj. -iō",
-  "cognates": "it capire, catturare · en capture, captive · pl —",
-  "order": 380
- },
- {
-  "id": "pōnō",
-  "front": "pōnō, pōnere, posuī, positum",
-  "lemma": "pōnō",
-  "back": "put",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "place",
-   "set"
-  ],
-  "definition": "to put, place",
-  "examples": [
-   "Librum in mēnsā pōnō."
-  ],
-  "examples_en": [
-   "I put the book on the table."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.88,
-  "share": 98.0,
-  "hint": "set down",
-  "hint_context": "put it here",
-  "example_marks": [
-   {
-    "text": "pōnō",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it porre, posizione · en position, deposit · pl pozycja",
-  "order": 381
- },
- {
-  "id": "cognōscō",
-  "front": "cognōscō, cognōscere, cognōvī, cognitum",
-  "lemma": "cognōscō",
-  "back": "learn",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "get to know",
-   "recognize"
-  ],
-  "definition": "to get to know, learn; perfect 'cognōvī' = I know",
-  "examples": [
-   "Tandem vēritātem cognōvī."
-  ],
-  "examples_en": [
-   "At last I learned the truth."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.85,
-  "share": 98.0,
-  "hint": "find out",
-  "hint_context": "get to know",
-  "example_marks": [
-   {
-    "text": "cognōvī",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it conoscere · en cognition · pl —",
-  "order": 382
- },
- {
-  "id": "maneō",
-  "front": "maneō, manēre, mānsī, mānsum",
-  "lemma": "maneō",
-  "back": "stay",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "remain"
-  ],
-  "definition": "to stay, remain",
-  "examples": [
-   "Manē hīc, amīce!"
-  ],
-  "examples_en": [
-   "Stay here, friend!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.8,
-  "share": 98.0,
-  "hint": "not leave",
-  "hint_context": "stay here",
-  "example_marks": [
-   {
-    "text": "Manē",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd conj.",
-  "cognates": "it rimanere · en remain, mansion · pl —",
-  "order": 383
+  "cognates": "it celebrare · en celebrate · pl celebrować",
+  "order": 167
  },
  {
   "id": "accipiō",
@@ -1398,7 +1649,759 @@
   ],
   "inflection": "3rd conj. -iō",
   "cognates": "it accettare · en accept · pl akceptować",
-  "order": 384
+  "order": 172
+ },
+ {
+  "id": "diēs",
+  "front": "diēs, diēī",
+  "lemma": "diēs",
+  "back": "day",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a day",
+  "examples": [
+   "Multōs diēs in urbe manēbāmus."
+  ],
+  "examples_en": [
+   "We stayed in the city for many days."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 0.43,
+  "share": 98.0,
+  "hint": "24 hours",
+  "hint_context": "every day",
+  "example_marks": [
+   {
+    "text": "diēs",
+    "nth": 1
+   }
+  ],
+  "inflection": "5th decl.",
+  "cognates": "it dì, diario · en diary, diurnal · pl —",
+  "order": 175
+ },
+ {
+  "id": "culīna",
+  "front": "culīna, culīnae",
+  "lemma": "culīna",
+  "back": "kitchen",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a kitchen",
+  "examples": [
+   "In culīnā odor bonus est."
+  ],
+  "examples_en": [
+   "There's a good smell in the kitchen."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 0.21,
+  "share": 98.0,
+  "hint": "room for cooking",
+  "hint_context": "in the kitchen",
+  "example_marks": [
+   {
+    "text": "culīnā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it cucina · en culinary · pl kulinarny",
+  "order": 186
+ },
+ {
+  "id": "cēreus",
+  "front": "cēreus, cēreī",
+  "lemma": "cēreus",
+  "back": "candle",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wax taper"
+  ],
+  "definition": "a wax candle (a typical Saturnalia gift)",
+  "examples": [
+   "Cēreum in mēnsā pōnō."
+  ],
+  "examples_en": [
+   "I put a candle on the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 0.9,
+  "share": 98.0,
+  "hint": "burns with a flame",
+  "hint_context": "light a candle",
+  "example_marks": [
+   {
+    "text": "Cēreum",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it cero · en cere · pl —",
+  "order": 187
+ },
+ {
+  "id": "dōnum",
+  "front": "dōnum, dōnī",
+  "lemma": "dōnum",
+  "back": "gift",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "present"
+  ],
+  "definition": "a gift",
+  "examples": [
+   "Hoc dōnum tibi dō."
+  ],
+  "examples_en": [
+   "I give you this gift."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 0.54,
+  "share": 98.0,
+  "hint": "something given",
+  "hint_context": "a gift for you",
+  "example_marks": [
+   {
+    "text": "dōnum",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it dono · en donation · pl donacja",
+  "order": 188
+ },
+ {
+  "id": "lūx",
+  "front": "lūx, lūcis",
+  "lemma": "lūx",
+  "back": "light",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "daylight"
+  ],
+  "definition": "light; daylight",
+  "examples": [
+   "Lūx in tenebrīs lūcet."
+  ],
+  "examples_en": [
+   "The light shines in the darkness."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 0.49,
+  "share": 98.0,
+  "hint": "brightness",
+  "hint_context": "first light",
+  "example_marks": [
+   {
+    "text": "Lūx",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it luce · en lucid · pl —",
+  "source": "Vulg. Ioh. 1.5",
+  "order": 191
+ },
+ {
+  "id": "coquīnārius",
+  "front": "coquīnārius, coquīnāria, coquīnārium",
+  "lemma": "coquīnārius",
+  "back": "of cooking",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "culinary"
+  ],
+  "definition": "of cooking, culinary ('dē rē coquīnāriā' = on cookery)",
+  "examples": [
+   "Apīcius librum dē rē coquīnāriā scrībit."
+  ],
+  "examples_en": [
+   "Apicius writes a book on cookery."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "about the kitchen",
+  "hint_context": "a culinary book",
+  "example_marks": [
+   {
+    "text": "coquīnāriā",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it cucina · en culinary · pl kuchnia",
+  "order": 192
+ },
+ {
+  "id": "thēsaurus",
+  "front": "thēsaurus, thēsaurī",
+  "lemma": "thēsaurus",
+  "back": "treasure",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "treasury"
+  ],
+  "definition": "a treasure; a treasury, store",
+  "examples": [
+   "Pīrātae thēsaurum quaerunt."
+  ],
+  "examples_en": [
+   "The pirates are looking for treasure."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 0.87,
+  "share": 98.0,
+  "hint": "hidden gold",
+  "hint_context": "buried treasure",
+  "example_marks": [
+   {
+    "text": "thēsaurum",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it tesoro · en thesaurus, treasure · pl —",
+  "order": 203
+ },
+ {
+  "id": "prō",
+  "front": "prō",
+  "lemma": "prō",
+  "back": "for",
+  "band": 8,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "in front of",
+   "instead of"
+  ],
+  "definition": "(+ abl.) for, on behalf of; in front of; instead of",
+  "examples": [
+   "Prō patriā pugnant."
+  ],
+  "examples_en": [
+   "They fight for their country."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Preposition",
+  "gender": "",
+  "zipf": -3.48,
+  "share": 98.0,
+  "hint": "on behalf of",
+  "hint_context": "for the family",
+  "example_marks": [
+   {
+    "text": "Prō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it per · en pro, for · pl pro-",
+  "order": 297
+ },
+ {
+  "id": "frīgidārium",
+  "front": "frīgidārium, frīgidāriī",
+  "lemma": "frīgidārium",
+  "back": "cold room",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cold pool"
+  ],
+  "definition": "the cold room / cold pool of the baths",
+  "examples": [
+   "Postrēmō in frīgidārium imus."
+  ],
+  "examples_en": [
+   "Finally we go into the cold pool."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 2.47,
+  "share": 98.0,
+  "hint": "coldest room of the baths",
+  "hint_context": "jump into the cold pool",
+  "example_marks": [
+   {
+    "text": "frīgidārium",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it frigido · en frigid · pl —",
+  "order": 443
+ },
+ {
+  "id": "moveō",
+  "front": "moveō, movēre, mōvī, mōtum",
+  "lemma": "moveō",
+  "back": "move",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to move; to move (emotionally)",
+  "examples": [
+   "Ventus arborēs movet."
+  ],
+  "examples_en": [
+   "The wind moves the trees."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.3,
+  "share": 98.0,
+  "hint": "set in motion",
+  "hint_context": "move a stone",
+  "example_marks": [
+   {
+    "text": "movet",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj.",
+  "cognates": "it muovere · en move, motion · pl —",
+  "order": 444
+ },
+ {
+  "id": "mittō",
+  "front": "mittō, mittere, mīsī, missum",
+  "lemma": "mittō",
+  "back": "send",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "let go"
+  ],
+  "definition": "to send",
+  "examples": [
+   "Epistulam ad amīcum mittō."
+  ],
+  "examples_en": [
+   "I'm sending a letter to my friend."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.28,
+  "share": 98.0,
+  "hint": "dispatch",
+  "hint_context": "send a letter",
+  "example_marks": [
+   {
+    "text": "mittō",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it mettere, messa · en mission, transmit · pl misja",
+  "order": 445
+ },
+ {
+  "id": "bibō",
+  "front": "bibō, bibere, bibī",
+  "lemma": "bibō",
+  "back": "drink",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to drink",
+  "examples": [
+   "Aquam frīgidam bibō."
+  ],
+  "examples_en": [
+   "I'm drinking cold water."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.26,
+  "share": 98.0,
+  "hint": "liquid",
+  "hint_context": "drink wine",
+  "example_marks": [
+   {
+    "text": "bibō",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it bere, bibita · en imbibe, beverage · pl —",
+  "order": 446
+ },
+ {
+  "id": "stō",
+  "front": "stō, stāre, stetī, statum",
+  "lemma": "stō",
+  "back": "stand",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to stand",
+  "examples": [
+   "Puer ante iānuam stat."
+  ],
+  "examples_en": [
+   "The boy is standing in front of the door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.21,
+  "share": 98.0,
+  "hint": "upright",
+  "hint_context": "stand still",
+  "example_marks": [
+   {
+    "text": "stat",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it stare · en stable, station · pl stacja",
+  "order": 447
+ },
+ {
+  "id": "surgō",
+  "front": "surgō, surgere, surrēxī, surrēctum",
+  "lemma": "surgō",
+  "back": "get up",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "rise"
+  ],
+  "definition": "to rise, get up",
+  "examples": [
+   "Prīmā lūce surgō."
+  ],
+  "examples_en": [
+   "I get up at first light."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.2,
+  "share": 98.0,
+  "hint": "stand up, rise",
+  "hint_context": "get up early",
+  "example_marks": [
+   {
+    "text": "surgō",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it sorgere · en surge, resurrection · pl —",
+  "order": 448
+ },
+ {
+  "id": "ostendō",
+  "front": "ostendō, ostendere, ostendī, ostentum",
+  "lemma": "ostendō",
+  "back": "show",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "display",
+   "reveal"
+  ],
+  "definition": "to show, display, make clear",
+  "examples": [
+   "Puella dōnum mātrī ostendit."
+  ],
+  "examples_en": [
+   "The girl shows the gift to her mother."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.05,
+  "share": 98.0,
+  "hint": "display",
+  "hint_context": "show clearly",
+  "example_marks": [
+   {
+    "text": "ostendit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it ostentare · en ostensible · pl —",
+  "order": 449
+ },
+ {
+  "id": "trādō",
+  "front": "trādō, trādere, trādidī, trāditum",
+  "lemma": "trādō",
+  "back": "hand over",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "surrender",
+   "pass on"
+  ],
+  "definition": "to hand over, surrender; to pass on (tradition)",
+  "examples": [
+   "Hostēs arma trādidērunt."
+  ],
+  "examples_en": [
+   "The enemies handed over their weapons."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.03,
+  "share": 98.0,
+  "hint": "give over",
+  "hint_context": "hand over the keys",
+  "example_marks": [
+   {
+    "text": "trādidērunt",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it tradire, tradizione · en tradition, traitor · pl tradycja",
+  "order": 450
+ },
+ {
+  "id": "dīcō",
+  "front": "dīcō, dīcere, dīxī, dictum",
+  "lemma": "dīcō",
+  "back": "say",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "speak",
+   "utter"
+  ],
+  "definition": "to utter words; to speak or express in words",
+  "examples": [
+   "Nōn intellegō quid magister nunc dīcat."
+  ],
+  "examples_en": [
+   "I don't understand what the teacher is saying now."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.62,
+  "share": 55.0,
+  "hint": "utter words",
+  "hint_context": "say something aloud",
+  "example_marks": [
+   {
+    "text": "dīcat",
+    "nth": 1
+   }
+  ],
+  "inflection": "3",
+  "order": 451
+ },
+ {
+  "id": "capiō",
+  "front": "capiō, capere, cēpī, captum",
+  "lemma": "capiō",
+  "back": "take",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "capture",
+   "seize"
+  ],
+  "definition": "to take, seize, capture",
+  "examples": [
+   "Mīlitēs urbem cēpērunt."
+  ],
+  "examples_en": [
+   "The soldiers captured the city."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.98,
+  "share": 98.0,
+  "hint": "seize",
+  "hint_context": "capture a city",
+  "example_marks": [
+   {
+    "text": "cēpērunt",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj. -iō",
+  "cognates": "it capire, catturare · en capture, captive · pl —",
+  "order": 452
+ },
+ {
+  "id": "pōnō",
+  "front": "pōnō, pōnere, posuī, positum",
+  "lemma": "pōnō",
+  "back": "put",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "place",
+   "set"
+  ],
+  "definition": "to put, place",
+  "examples": [
+   "Librum in mēnsā pōnō."
+  ],
+  "examples_en": [
+   "I put the book on the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.88,
+  "share": 98.0,
+  "hint": "set down",
+  "hint_context": "put it here",
+  "example_marks": [
+   {
+    "text": "pōnō",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it porre, posizione · en position, deposit · pl pozycja",
+  "order": 453
+ },
+ {
+  "id": "cognōscō",
+  "front": "cognōscō, cognōscere, cognōvī, cognitum",
+  "lemma": "cognōscō",
+  "back": "learn",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "get to know",
+   "recognize"
+  ],
+  "definition": "to get to know, learn; perfect 'cognōvī' = I know",
+  "examples": [
+   "Tandem vēritātem cognōvī."
+  ],
+  "examples_en": [
+   "At last I learned the truth."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.85,
+  "share": 98.0,
+  "hint": "find out",
+  "hint_context": "get to know",
+  "example_marks": [
+   {
+    "text": "cognōvī",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it conoscere · en cognition · pl —",
+  "order": 454
+ },
+ {
+  "id": "maneō",
+  "front": "maneō, manēre, mānsī, mānsum",
+  "lemma": "maneō",
+  "back": "stay",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "remain"
+  ],
+  "definition": "to stay, remain",
+  "examples": [
+   "Manē hīc, amīce!"
+  ],
+  "examples_en": [
+   "Stay here, friend!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 1.8,
+  "share": 98.0,
+  "hint": "not leave",
+  "hint_context": "stay here",
+  "example_marks": [
+   {
+    "text": "Manē",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj.",
+  "cognates": "it rimanere · en remain, mansion · pl —",
+  "order": 455
  },
  {
   "id": "currō",
@@ -1432,7 +2435,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it correre · en current, course · pl kurs",
-  "order": 385
+  "order": 456
  },
  {
   "id": "sedeō",
@@ -1468,7 +2471,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it sedere, sedia · en sedentary, session · pl —",
-  "order": 386
+  "order": 457
  },
  {
   "id": "veniō",
@@ -1503,7 +2506,7 @@
   "inflection": "4th conj.",
   "cognates": "it venire · en convene, event · pl —",
   "source": "Suet. Iul. 37",
-  "order": 387
+  "order": 458
  },
  {
   "id": "doceō",
@@ -1537,7 +2540,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it docente · en doctor, doctrine · pl doktor",
-  "order": 388
+  "order": 459
  },
  {
   "id": "spectō",
@@ -1573,41 +2576,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it aspettare · en spectator, spectacle · pl spektakl",
-  "order": 389
- },
- {
-  "id": "scrībō",
-  "front": "scrībō, scrībere, scrīpsī, scrīptum",
-  "lemma": "scrībō",
-  "back": "write",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to write",
-  "examples": [
-   "Mārcus epistulam ad patrem scrībit."
-  ],
-  "examples_en": [
-   "Marcus is writing a letter to his father."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.66,
-  "share": 98.0,
-  "hint": "with a pen",
-  "hint_context": "write a letter",
-  "example_marks": [
-   {
-    "text": "scrībit",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it scrivere · en scribe, script · pl skrypt",
-  "order": 390
+  "order": 460
  },
  {
   "id": "errō",
@@ -1644,7 +2613,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it errare · en err, error · pl —",
-  "order": 391
+  "order": 461
  },
  {
   "id": "relinquō",
@@ -1681,7 +2650,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it reliquia · en relinquish, relic · pl relikwia",
-  "order": 392
+  "order": 462
  },
  {
   "id": "teneō",
@@ -1717,7 +2686,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it tenere · en tenant, retain · pl —",
-  "order": 393
+  "order": 463
  },
  {
   "id": "legō",
@@ -1753,41 +2722,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it leggere · en lecture, legible · pl lektura",
-  "order": 394
- },
- {
-  "id": "portō",
-  "front": "portō, portāre, portāvī, portātum",
-  "lemma": "portō",
-  "back": "carry",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to carry, bring",
-  "examples": [
-   "Servus cistam in vīllam portat."
-  ],
-  "examples_en": [
-   "The slave carries a chest into the villa."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.47,
-  "share": 98.0,
-  "hint": "carry a load",
-  "hint_context": "carry water",
-  "example_marks": [
-   {
-    "text": "portat",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st conj.",
-  "cognates": "it portare · en portable, transport · pl transport",
-  "order": 395
+  "order": 464
  },
  {
   "id": "nārrō",
@@ -1824,7 +2759,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it narrare · en narrate · pl narracja",
-  "order": 396
+  "order": 465
  },
  {
   "id": "ambulō",
@@ -1858,7 +2793,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it ambulante · en ambulance, amble · pl ambulans",
-  "order": 397
+  "order": 466
  },
  {
   "id": "dō",
@@ -1894,7 +2829,7 @@
    }
   ],
   "inflection": "irr",
-  "order": 398
+  "order": 467
  },
  {
   "id": "ūtor",
@@ -1930,41 +2865,7 @@
   ],
   "inflection": "3rd conj., deponent (+ abl.)",
   "cognates": "it usare · en use · pl —",
-  "order": 399
- },
- {
-  "id": "emō",
-  "front": "emō, emere, ēmī, ēmptum",
-  "lemma": "emō",
-  "back": "buy",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to buy",
-  "examples": [
-   "In forō pānem emō."
-  ],
-  "examples_en": [
-   "I buy bread in the forum."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.56,
-  "share": 98.0,
-  "hint": "pay for",
-  "hint_context": "buy bread",
-  "example_marks": [
-   {
-    "text": "emō",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it — · en redeem, exempt · pl —",
-  "order": 400
+  "order": 468
  },
  {
   "id": "agō",
@@ -2000,7 +2901,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it agire · en act, agent · pl agent",
-  "order": 401
+  "order": 469
  },
  {
   "id": "tōtus",
@@ -2037,7 +2938,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it tutto · en total · pl totalny",
-  "order": 402
+  "order": 470
  },
  {
   "id": "faciō",
@@ -2073,7 +2974,7 @@
    }
   ],
   "inflection": "3",
-  "order": 403
+  "order": 471
  },
  {
   "id": "mīrus",
@@ -2110,7 +3011,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it — · en miracle, admire · pl —",
-  "order": 404
+  "order": 472
  },
  {
   "id": "dēbeō",
@@ -2147,43 +3048,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "it dovere, debito · en debt, debit · pl debet",
-  "order": 405
- },
- {
-  "id": "fugiō",
-  "front": "fugiō, fugere, fūgī, fugitum",
-  "lemma": "fugiō",
-  "back": "flee",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "run away"
-  ],
-  "definition": "to flee, run away; to avoid",
-  "examples": [
-   "Tempus fugit."
-  ],
-  "examples_en": [
-   "Time flies."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.21,
-  "share": 98.0,
-  "hint": "run away",
-  "hint_context": "flee the city",
-  "example_marks": [
-   {
-    "text": "fugit",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj. -iō",
-  "cognates": "it fuggire · en fugitive, refuge · pl —",
-  "order": 406
+  "order": 473
  },
  {
   "id": "sentiō",
@@ -2220,7 +3085,7 @@
   ],
   "inflection": "4th conj.",
   "cognates": "it sentire · en sense, sentiment · pl sens",
-  "order": 407
+  "order": 474
  },
  {
   "id": "audiō",
@@ -2256,7 +3121,7 @@
   ],
   "inflection": "4th conj.",
   "cognates": "it udire · en audio, audience · pl audycja",
-  "order": 408
+  "order": 475
  },
  {
   "id": "cōnor",
@@ -2292,7 +3157,7 @@
   ],
   "inflection": "1st conj., deponent",
   "cognates": "it — · en conation · pl —",
-  "order": 409
+  "order": 476
  },
  {
   "id": "pēs",
@@ -2326,7 +3191,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it piede · en pedal, pedestrian · pl pedał",
-  "order": 410
+  "order": 477
  },
  {
   "id": "mūrus",
@@ -2362,7 +3227,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it muro · en mural · pl mur",
-  "order": 411
+  "order": 478
  },
  {
   "id": "fīlius",
@@ -2396,43 +3261,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it figlio · en filial · pl —",
-  "order": 412
- },
- {
-  "id": "labōrō",
-  "front": "labōrō, labōrāre, labōrāvī, labōrātum",
-  "lemma": "labōrō",
-  "back": "work",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "toil"
-  ],
-  "definition": "to work, toil",
-  "examples": [
-   "Servī in agrīs labōrant."
-  ],
-  "examples_en": [
-   "The slaves work in the fields."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 1.1,
-  "share": 98.0,
-  "hint": "verb",
-  "hint_context": "work hard",
-  "example_marks": [
-   {
-    "text": "labōrant",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st conj.",
-  "cognates": "it lavorare · en laborious · pl —",
-  "order": 413
+  "order": 479
  },
  {
   "id": "redeō",
@@ -2469,7 +3298,7 @@
   ],
   "inflection": "irr. (like eō)",
   "cognates": "it — · en — · pl —",
-  "order": 414
+  "order": 480
  },
  {
   "id": "petō",
@@ -2506,7 +3335,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it petizione · en petition, compete · pl petycja",
-  "order": 415
+  "order": 481
  },
  {
   "id": "intellegō",
@@ -2542,7 +3371,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it intelligenza · en intelligent · pl inteligencja",
-  "order": 416
+  "order": 482
  },
  {
   "id": "mōs",
@@ -2580,7 +3409,7 @@
   "inflection": "3rd decl.",
   "cognates": "it morale · en moral, mores · pl moralny",
   "source": "Cic. Cat. 1.2",
-  "order": 417
+  "order": 483
  },
  {
   "id": "quaerō",
@@ -2616,7 +3445,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it chiedere · en query, question · pl kwestia",
-  "order": 418
+  "order": 484
  },
  {
   "id": "clārus",
@@ -2653,7 +3482,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it chiaro · en clear · pl —",
-  "order": 419
+  "order": 485
  },
  {
   "id": "gēns",
@@ -2690,7 +3519,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it gente · en gentile, gentle · pl —",
-  "order": 420
+  "order": 486
  },
  {
   "id": "mīles",
@@ -2724,7 +3553,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it militare · en military · pl militarny",
-  "order": 421
+  "order": 487
  },
  {
   "id": "lēx",
@@ -2758,7 +3587,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it legge · en legal · pl legalny",
-  "order": 422
+  "order": 488
  },
  {
   "id": "pāx",
@@ -2792,7 +3621,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it pace · en peace, pacify · pl pakt",
-  "order": 423
+  "order": 489
  },
  {
   "id": "crēdō",
@@ -2828,7 +3657,7 @@
   ],
   "inflection": "3rd conj.",
   "cognates": "it credere · en credit, credible · pl kredyt",
-  "order": 424
+  "order": 490
  },
  {
   "id": "flōs",
@@ -2862,7 +3691,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it fiore · en flower, floral · pl —",
-  "order": 425
+  "order": 491
  },
  {
   "id": "exspectō",
@@ -2899,7 +3728,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it aspettare · en expect · pl —",
-  "order": 426
+  "order": 492
  },
  {
   "id": "cārus",
@@ -2935,7 +3764,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it caro · en caress, charity · pl —",
-  "order": 427
+  "order": 493
  },
  {
   "id": "sōlus",
@@ -2971,7 +3800,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it solo · en sole, solo · pl solo",
-  "order": 428
+  "order": 494
  },
  {
   "id": "videō",
@@ -3007,7 +3836,7 @@
    }
   ],
   "inflection": "2",
-  "order": 429
+  "order": 495
  },
  {
   "id": "ūnus",
@@ -3041,7 +3870,7 @@
   ],
   "inflection": "numeral",
   "cognates": "it uno · en unit, unique · pl unia",
-  "order": 430
+  "order": 496
  },
  {
   "id": "cīvis",
@@ -3076,7 +3905,7 @@
   "inflection": "3rd decl.",
   "cognates": "it civile, cittadino · en civil, civic · pl cywilny",
   "source": "Cic. Verr. 2.5.162",
-  "order": 431
+  "order": 497
  },
  {
   "id": "mēns",
@@ -3112,41 +3941,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it mente · en mental · pl mentalny",
-  "order": 432
- },
- {
-  "id": "vōx",
-  "front": "vōx, vōcis",
-  "lemma": "vōx",
-  "back": "voice",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a voice",
-  "examples": [
-   "Vōcem amīcī audiō."
-  ],
-  "examples_en": [
-   "I hear my friend's voice."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 0.58,
-  "share": 98.0,
-  "hint": "speaking sound",
-  "hint_context": "in a loud voice",
-  "example_marks": [
-   {
-    "text": "Vōcem",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it voce · en voice, vocal · pl wokal",
-  "order": 433
+  "order": 498
  },
  {
   "id": "līber",
@@ -3180,43 +3975,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it libero · en liberty, liberal · pl liberalny",
-  "order": 434
- },
- {
-  "id": "dōnum",
-  "front": "dōnum, dōnī",
-  "lemma": "dōnum",
-  "back": "gift",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "present"
-  ],
-  "definition": "a gift",
-  "examples": [
-   "Hoc dōnum tibi dō."
-  ],
-  "examples_en": [
-   "I give you this gift."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 0.54,
-  "share": 98.0,
-  "hint": "something given",
-  "hint_context": "a gift for you",
-  "example_marks": [
-   {
-    "text": "dōnum",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it dono · en donation · pl donacja",
-  "order": 435
+  "order": 499
  },
  {
   "id": "frāter",
@@ -3250,7 +4009,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it fratello, frate · en fraternal · pl —",
-  "order": 436
+  "order": 500
  },
  {
   "id": "māter",
@@ -3284,7 +4043,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it madre · en maternal, matrix · pl matka",
-  "order": 437
+  "order": 501
  },
  {
   "id": "olīva",
@@ -3318,7 +4077,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it oliva · en olive · pl oliwka",
-  "order": 438
+  "order": 502
  },
  {
   "id": "spērō",
@@ -3352,44 +4111,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it sperare · en desperate · pl —",
-  "order": 439
- },
- {
-  "id": "lūx",
-  "front": "lūx, lūcis",
-  "lemma": "lūx",
-  "back": "light",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "daylight"
-  ],
-  "definition": "light; daylight",
-  "examples": [
-   "Lūx in tenebrīs lūcet."
-  ],
-  "examples_en": [
-   "The light shines in the darkness."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 0.49,
-  "share": 98.0,
-  "hint": "brightness",
-  "hint_context": "first light",
-  "example_marks": [
-   {
-    "text": "Lūx",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it luce · en lucid · pl —",
-  "source": "Vulg. Ioh. 1.5",
-  "order": 440
+  "order": 503
  },
  {
   "id": "cōnsul",
@@ -3423,41 +4145,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it console · en consul · pl konsul",
-  "order": 441
- },
- {
-  "id": "diēs",
-  "front": "diēs, diēī",
-  "lemma": "diēs",
-  "back": "day",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a day",
-  "examples": [
-   "Multōs diēs in urbe manēbāmus."
-  ],
-  "examples_en": [
-   "We stayed in the city for many days."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 0.43,
-  "share": 98.0,
-  "hint": "24 hours",
-  "hint_context": "every day",
-  "example_marks": [
-   {
-    "text": "diēs",
-    "nth": 1
-   }
-  ],
-  "inflection": "5th decl.",
-  "cognates": "it dì, diario · en diary, diurnal · pl —",
-  "order": 442
+  "order": 504
  },
  {
   "id": "sōl",
@@ -3491,7 +4179,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it sole · en solar · pl solarium",
-  "order": 443
+  "order": 505
  },
  {
   "id": "vīnum",
@@ -3525,7 +4213,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it vino · en wine · pl wino",
-  "order": 444
+  "order": 506
  },
  {
   "id": "spēs",
@@ -3559,7 +4247,7 @@
   ],
   "inflection": "5th decl.",
   "cognates": "it speranza · en despair · pl —",
-  "order": 445
+  "order": 507
  },
  {
   "id": "poēta",
@@ -3593,7 +4281,7 @@
   ],
   "inflection": "1st decl. (masculine!)",
   "cognates": "it poeta · en poet · pl poeta",
-  "order": 446
+  "order": 508
  },
  {
   "id": "ōrātiō",
@@ -3627,7 +4315,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it orazione · en oration · pl oracja",
-  "order": 447
+  "order": 509
  },
  {
   "id": "cōnsilium",
@@ -3664,7 +4352,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it consiglio · en counsel · pl —",
-  "order": 448
+  "order": 510
  },
  {
   "id": "perīculum",
@@ -3700,7 +4388,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it pericolo · en peril · pl —",
-  "order": 449
+  "order": 511
  },
  {
   "id": "ratiō",
@@ -3737,7 +4425,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it ragione · en reason, ratio · pl racja",
-  "order": 450
+  "order": 512
  },
  {
   "id": "pavīmentum",
@@ -3773,7 +4461,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it pavimento · en pavement · pl —",
-  "order": 451
+  "order": 513
  },
  {
   "id": "flūmen",
@@ -3807,7 +4495,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it fiume · en flux, fluid · pl fluid",
-  "order": 452
+  "order": 514
  },
  {
   "id": "hōra",
@@ -3841,7 +4529,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it ora · en hour · pl —",
-  "order": 453
+  "order": 515
  },
  {
   "id": "virtūs",
@@ -3877,7 +4565,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it virtù · en virtue · pl —",
-  "order": 454
+  "order": 516
  },
  {
   "id": "victōria",
@@ -3911,7 +4599,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it vittoria · en victory · pl wiktoria",
-  "order": 455
+  "order": 517
  },
  {
   "id": "trēs",
@@ -3946,7 +4634,7 @@
   "inflection": "numeral",
   "cognates": "it tre · en trio, triple · pl trio",
   "source": "Caes. Gall. 1.1",
-  "order": 456
+  "order": 518
  },
  {
   "id": "ōtium",
@@ -3982,7 +4670,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it ozio · en otiose · pl —",
-  "order": 457
+  "order": 519
  },
  {
   "id": "glōria",
@@ -4018,7 +4706,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it gloria · en glory · pl gloria",
-  "order": 458
+  "order": 520
  },
  {
   "id": "caldārium",
@@ -4054,7 +4742,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it caldo · en caldron · pl —",
-  "order": 459
+  "order": 521
  },
  {
   "id": "īra",
@@ -4091,7 +4779,7 @@
   "inflection": "1st decl.",
   "cognates": "it ira · en ire, irate · pl —",
   "source": "Hor. Ep. 1.2.62",
-  "order": 460
+  "order": 522
  },
  {
   "id": "rēs",
@@ -4127,7 +4815,7 @@
    }
   ],
   "inflection": "5",
-  "order": 461
+  "order": 523
  },
  {
   "id": "homō",
@@ -4163,7 +4851,7 @@
    }
   ],
   "inflection": "3",
-  "order": 462
+  "order": 524
  },
  {
   "id": "diū",
@@ -4197,7 +4885,7 @@
     "nth": 1
    }
   ],
-  "order": 463
+  "order": 525
  },
  {
   "id": "cūr",
@@ -4229,6 +4917,6 @@
     "nth": 1
    }
   ],
-  "order": 464
+  "order": 526
  }
 ]
