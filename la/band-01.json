@@ -318,72 +318,38 @@
   "order": 30
  },
  {
-  "id": "et",
-  "front": "et",
-  "lemma": "et",
-  "back": "and",
+  "id": "ante",
+  "front": "ante",
+  "lemma": "ante",
+  "back": "in front of",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "plus",
-   "both"
+   "before"
   ],
-  "definition": "joins words, phrases, or clauses; connects items",
+  "definition": "(+ acc.) in front of; before",
   "examples": [
-   "Pater et māter domī sunt.",
-   "Et puer et puella in hortō lūdunt."
+   "Ante templum stāmus."
   ],
   "examples_en": [
-   "Father and mother are at home.",
-   "Both the boy and the girl are playing in the garden."
+   "We stand in front of the temple."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Conjunction",
+  "pos": "Preposition",
   "gender": "",
-  "zipf": 7.45,
-  "share": 86.0,
-  "hint": "joining words, clauses",
-  "hint_context": "bread and butter",
+  "zipf": 6.09,
+  "share": 98.0,
+  "hint": "facing it",
+  "hint_context": "before dinner",
   "example_marks": [
    {
-    "text": "et",
+    "text": "Ante",
     "nth": 1
    }
   ],
-  "uses": [
-   {
-    "back": "and",
-    "hint": "joining words, clauses",
-    "definition": "joins words, phrases, or clauses; connects items",
-    "example": "Pater et māter domī sunt.",
-    "example_en": "Father and mother are at home.",
-    "example_marks": [
-     {
-      "text": "et",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "both",
-    "hint": "et...et paired",
-    "definition": "et...et: both of two things; used with a paired second et",
-    "example": "Et puer et puella in hortō lūdunt.",
-    "example_en": "Both the boy and the girl are playing in the garden.",
-    "example_marks": [
-     {
-      "text": "Et",
-      "nth": 1
-     },
-     {
-      "text": "et",
-      "nth": 1
-     }
-    ]
-   }
-  ],
+  "cognates": "it avanti · en ante-, anterior · pl —",
   "order": 33
  },
  {
@@ -457,6 +423,355 @@
   ],
   "cognates": "it — · en — · pl —",
   "order": 38
+ },
+ {
+  "id": "alter",
+  "front": "alter",
+  "lemma": "alter",
+  "back": "the other",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "second",
+   "one of two"
+  ],
+  "definition": "the other (of two); second ('alter… alter' = the one… the other)",
+  "examples": [
+   "Ūnus manet, alter abit."
+  ],
+  "examples_en": [
+   "One stays, the other leaves."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 6.02,
+  "share": 98.0,
+  "hint": "of two",
+  "hint_context": "the other hand",
+  "example_marks": [
+   {
+    "text": "alter",
+    "nth": 1
+   }
+  ],
+  "cognates": "it altro · en alter, alternative · pl —",
+  "order": 39
+ },
+ {
+  "id": "postrēmō",
+  "front": "postrēmō",
+  "lemma": "postrēmō",
+  "back": "finally",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "lastly"
+  ],
+  "definition": "finally, lastly",
+  "examples": [
+   "Postrēmō omnēs dormiunt."
+  ],
+  "examples_en": [
+   "Finally everyone sleeps."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.19,
+  "share": 98.0,
+  "hint": "last step",
+  "hint_context": "and finally",
+  "example_marks": [
+   {
+    "text": "Postrēmō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en postern · pl —",
+  "order": 41
+ },
+ {
+  "id": "nōs",
+  "front": "nōs",
+  "lemma": "nōs",
+  "back": "we",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "us"
+  ],
+  "definition": "we; us",
+  "examples": [
+   "Nōs Rōmānī sumus."
+  ],
+  "examples_en": [
+   "We are Romans."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 5.87,
+  "share": 98.0,
+  "hint": "you and I",
+  "hint_context": "come with us",
+  "example_marks": [
+   {
+    "text": "Nōs",
+    "nth": 1
+   }
+  ],
+  "cognates": "it noi · en — · pl nas",
+  "order": 45
+ },
+ {
+  "id": "prīmus",
+  "front": "prīmus, prīma, prīmum",
+  "lemma": "prīmus",
+  "back": "first",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "first",
+  "examples": [
+   "Prīmus in urbem vēnit."
+  ],
+  "examples_en": [
+   "He was the first to come into the city."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.55,
+  "share": 98.0,
+  "hint": "number one",
+  "hint_context": "the first day",
+  "example_marks": [
+   {
+    "text": "Prīmus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it primo · en prime, primary · pl prymus",
+  "order": 49
+ },
+ {
+  "id": "tandem",
+  "front": "tandem",
+  "lemma": "tandem",
+  "back": "at last",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "finally",
+   "in the end"
+  ],
+  "definition": "at last, finally",
+  "examples": [
+   "Tandem domum venimus."
+  ],
+  "examples_en": [
+   "At last we come home."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.43,
+  "share": 98.0,
+  "hint": "after waiting",
+  "hint_context": "home at last",
+  "example_marks": [
+   {
+    "text": "Tandem",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en tandem · pl —",
+  "order": 52
+ },
+ {
+  "id": "et",
+  "front": "et",
+  "lemma": "et",
+  "back": "and",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "plus",
+   "both"
+  ],
+  "definition": "joins words, phrases, or clauses; connects items",
+  "examples": [
+   "Pater et māter domī sunt.",
+   "Et puer et puella in hortō lūdunt."
+  ],
+  "examples_en": [
+   "Father and mother are at home.",
+   "Both the boy and the girl are playing in the garden."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 7.45,
+  "share": 86.0,
+  "hint": "joining words, clauses",
+  "hint_context": "bread and butter",
+  "example_marks": [
+   {
+    "text": "et",
+    "nth": 1
+   }
+  ],
+  "uses": [
+   {
+    "back": "and",
+    "hint": "joining words, clauses",
+    "definition": "joins words, phrases, or clauses; connects items",
+    "example": "Pater et māter domī sunt.",
+    "example_en": "Father and mother are at home.",
+    "example_marks": [
+     {
+      "text": "et",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "both",
+    "hint": "et...et paired",
+    "definition": "et...et: both of two things; used with a paired second et",
+    "example": "Et puer et puella in hortō lūdunt.",
+    "example_en": "Both the boy and the girl are playing in the garden.",
+    "example_marks": [
+     {
+      "text": "Et",
+      "nth": 1
+     },
+     {
+      "text": "et",
+      "nth": 1
+     }
+    ]
+   }
+  ],
+  "order": 57
+ },
+ {
+  "id": "color",
+  "front": "color, colōris",
+  "lemma": "color",
+  "back": "colour",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "color"
+  ],
+  "definition": "a colour",
+  "examples": [
+   "Quem colōrem amās?"
+  ],
+  "examples_en": [
+   "Which colour do you love?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.11,
+  "share": 98.0,
+  "hint": "red, blue…",
+  "hint_context": "a bright colour",
+  "example_marks": [
+   {
+    "text": "colōrem",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it colore · en colour · pl kolor",
+  "order": 58
+ },
+ {
+  "id": "equus",
+  "front": "equus, equī",
+  "lemma": "equus",
+  "back": "horse",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a horse",
+  "examples": [
+   "Equus per campum currit."
+  ],
+  "examples_en": [
+   "The horse is running across the plain."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.52,
+  "share": 98.0,
+  "hint": "animal you ride",
+  "hint_context": "on horseback",
+  "example_marks": [
+   {
+    "text": "Equus",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it equino · en equestrian · pl —",
+  "order": 59
+ },
+ {
+  "id": "nōmen",
+  "front": "nōmen, nōminis",
+  "lemma": "nōmen",
+  "back": "name",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a name",
+  "examples": [
+   "Quod nōmen tibi est?"
+  ],
+  "examples_en": [
+   "What is your name?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.46,
+  "share": 98.0,
+  "hint": "what you're called",
+  "hint_context": "my name is",
+  "example_marks": [
+   {
+    "text": "nōmen",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it nome · en name, nominal · pl nominalny",
+  "order": 61
  },
  {
   "id": "in",
@@ -581,42 +896,7 @@
     ]
    }
   ],
-  "order": 39
- },
- {
-  "id": "postrēmō",
-  "front": "postrēmō",
-  "lemma": "postrēmō",
-  "back": "finally",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "lastly"
-  ],
-  "definition": "finally, lastly",
-  "examples": [
-   "Postrēmō omnēs dormiunt."
-  ],
-  "examples_en": [
-   "Finally everyone sleeps."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.19,
-  "share": 98.0,
-  "hint": "last step",
-  "hint_context": "and finally",
-  "example_marks": [
-   {
-    "text": "Postrēmō",
-    "nth": 1
-   }
-  ],
-  "cognates": "it — · en postern · pl —",
-  "order": 41
+  "order": 63
  },
  {
   "id": "is",
@@ -715,41 +995,45 @@
     ]
    }
   ],
-  "order": 45
+  "order": 69
  },
  {
-  "id": "prīmus",
-  "front": "prīmus, prīma, prīmum",
-  "lemma": "prīmus",
-  "back": "first",
+  "id": "spatium",
+  "front": "spatium, spatiī",
+  "lemma": "spatium",
+  "back": "space",
   "band": 1,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "first",
+  "alts": [
+   "lap",
+   "room",
+   "interval"
+  ],
+  "definition": "space, room; a distance; a lap (of a race)",
   "examples": [
-   "Prīmus in urbem vēnit."
+   "Septem spatia in circō sunt."
   ],
   "examples_en": [
-   "He was the first to come into the city."
+   "There are seven laps in the circus."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.55,
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.32,
   "share": 98.0,
-  "hint": "number one",
-  "hint_context": "the first day",
+  "hint": "room; a lap in a race",
+  "hint_context": "seven laps",
   "example_marks": [
    {
-    "text": "Prīmus",
+    "text": "spatia",
     "nth": 1
    }
   ],
-  "inflection": "adjective",
-  "cognates": "it primo · en prime, primary · pl prymus",
-  "order": 49
+  "inflection": "2nd decl.",
+  "cognates": "it spazio · en space · pl spacja",
+  "order": 74
  },
  {
   "id": "ad",
@@ -874,43 +1158,82 @@
     ]
    }
   ],
-  "order": 51
+  "order": 75
  },
  {
-  "id": "tandem",
-  "front": "tandem",
-  "lemma": "tandem",
-  "back": "at last",
+  "id": "ultimus",
+  "front": "ultimus, ultima, ultimum",
+  "lemma": "ultimus",
+  "back": "last",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "finally",
-   "in the end"
+   "farthest",
+   "final"
   ],
-  "definition": "at last, finally",
+  "definition": "last, final; farthest",
   "examples": [
-   "Tandem domum venimus."
+   "Hic est diēs ultimus."
   ],
   "examples_en": [
-   "At last we come home."
+   "This is the last day."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adverb",
+  "pos": "Adjective",
   "gender": "",
-  "zipf": 5.43,
+  "zipf": 5.32,
   "share": 98.0,
-  "hint": "after waiting",
-  "hint_context": "home at last",
+  "hint": "the very end",
+  "hint_context": "the last lap",
   "example_marks": [
    {
-    "text": "Tandem",
+    "text": "ultimus",
     "nth": 1
    }
   ],
-  "cognates": "it — · en tandem · pl —",
-  "order": 52
+  "inflection": "adjective",
+  "cognates": "it ultimo · en ultimate · pl ultimatum",
+  "order": 76
+ },
+ {
+  "id": "domus",
+  "front": "domus, domūs",
+  "lemma": "domus",
+  "back": "house",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a house",
+  "examples": [
+   "Domus nostra parva est."
+  ],
+  "examples_en": [
+   "Our house is small."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.91,
+  "lemma_id": "domus",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Domus nostra parva est.",
+  "share": 55.0,
+  "hint": "the building",
+  "hint_context": "a big house",
+  "example_marks": [
+   {
+    "text": "Domus",
+    "nth": 1
+   }
+  ],
+  "inflection": "4th decl. (mixed)",
+  "cognates": "it duomo, domestico · en domestic · pl dom",
+  "order": 79
  },
  {
   "id": "ut",
@@ -1009,25 +1332,26 @@
     ]
    }
   ],
-  "order": 57
+  "order": 81
  },
  {
-  "id": "color",
-  "front": "color, colōris",
-  "lemma": "color",
-  "back": "colour",
+  "id": "hospes",
+  "front": "hospes, hospitis",
+  "lemma": "hospes",
+  "back": "guest",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "color"
+   "host",
+   "stranger"
   ],
-  "definition": "a colour",
+  "definition": "a guest; a host; a stranger",
   "examples": [
-   "Quem colōrem amās?"
+   "Hospitēs in trīclīnium intrant."
   ],
   "examples_en": [
-   "Which colour do you love?"
+   "The guests enter the dining room."
   ],
   "claude": true,
   "topic": "",
@@ -1035,85 +1359,91 @@
   "gender": "m",
   "zipf": 5.11,
   "share": 98.0,
-  "hint": "red, blue…",
-  "hint_context": "a bright colour",
+  "hint": "invited visitor",
+  "hint_context": "welcome the guests",
   "example_marks": [
    {
-    "text": "colōrem",
+    "text": "Hospitēs",
     "nth": 1
    }
   ],
   "inflection": "3rd decl.",
-  "cognates": "it colore · en colour · pl kolor",
-  "order": 58
+  "cognates": "it ospite · en hospitality, host · pl —",
+  "order": 82
  },
  {
-  "id": "equus",
-  "front": "equus, equī",
-  "lemma": "equus",
-  "back": "horse",
+  "id": "ūsque",
+  "front": "ūsque",
+  "lemma": "ūsque",
+  "back": "all the way",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "until",
+   "continuously"
+  ],
+  "definition": "all the way, right up to ('ūsque ad' = until, as far as)",
+  "examples": [
+   "Ūsque ad Forum ambulāmus."
+  ],
+  "examples_en": [
+   "We walk all the way to the Forum."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.59,
+  "share": 98.0,
+  "hint": "right up to",
+  "hint_context": "all the way to Rome",
+  "example_marks": [
+   {
+    "text": "Ūsque",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en — · pl —",
+  "order": 85
+ },
+ {
+  "id": "domus#2",
+  "front": "domus, domūs",
+  "lemma": "domus",
+  "back": "home",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "a horse",
+  "definition": "home ('domum' = homeward, 'domī' = at home)",
   "examples": [
-   "Equus per campum currit."
+   "Nunc domum redīmus."
   ],
   "examples_en": [
-   "The horse is running across the plain."
+   "Now we're going back home."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.52,
-  "share": 98.0,
-  "hint": "animal you ride",
-  "hint_context": "on horseback",
+  "gender": "f",
+  "zipf": 5.91,
+  "lemma_id": "domus",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Nunc domum redīmus.",
+  "share": 43.0,
+  "hint": "domum, domī",
+  "hint_context": "go home",
   "example_marks": [
    {
-    "text": "Equus",
+    "text": "domum",
     "nth": 1
    }
   ],
-  "inflection": "2nd decl.",
-  "cognates": "it equino · en equestrian · pl —",
-  "order": 59
- },
- {
-  "id": "nōmen",
-  "front": "nōmen, nōminis",
-  "lemma": "nōmen",
-  "back": "name",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a name",
-  "examples": [
-   "Quod nōmen tibi est?"
-  ],
-  "examples_en": [
-   "What is your name?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.46,
-  "share": 98.0,
-  "hint": "what you're called",
-  "hint_context": "my name is",
-  "example_marks": [
-   {
-    "text": "nōmen",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it nome · en name, nominal · pl nominalny",
-  "order": 61
+  "inflection": "4th decl. (mixed)",
+  "cognates": "it duomo, domestico · en domestic · pl dom",
+  "order": 86
  },
  {
   "id": "ego",
@@ -1145,7 +1475,7 @@
     "nth": 1
    }
   ],
-  "order": 63
+  "order": 87
  },
  {
   "id": "sī",
@@ -1212,45 +1542,76 @@
     ]
    }
   ],
-  "order": 69
+  "order": 93
  },
  {
-  "id": "spatium",
-  "front": "spatium, spatiī",
-  "lemma": "spatium",
-  "back": "space",
+  "id": "mālum",
+  "front": "mālum, mālī",
+  "lemma": "mālum",
+  "back": "apple",
   "band": 1,
   "kind": "word",
   "register": "neutral",
-  "alts": [
-   "lap",
-   "room",
-   "interval"
-  ],
-  "definition": "space, room; a distance; a lap (of a race)",
+  "alts": [],
+  "definition": "an apple (long ā – 'malum' with short a = evil)",
   "examples": [
-   "Septem spatia in circō sunt."
+   "Ab ōvō ūsque ad māla."
   ],
   "examples_en": [
-   "There are seven laps in the circus."
+   "From the egg to the apples (from start to finish)."
   ],
   "claude": true,
-  "topic": "",
+  "topic": "food",
   "pos": "Noun",
   "gender": "n",
-  "zipf": 5.32,
+  "zipf": 5.59,
   "share": 98.0,
-  "hint": "room; a lap in a race",
-  "hint_context": "seven laps",
+  "hint": "fruit, end of a Roman dinner",
+  "hint_context": "a red apple",
   "example_marks": [
    {
-    "text": "spatia",
+    "text": "māla",
     "nth": 1
    }
   ],
   "inflection": "2nd decl.",
-  "cognates": "it spazio · en space · pl spacja",
-  "order": 74
+  "cognates": "it melo · en — · pl —",
+  "source": "Hor. Sat. 1.3.6",
+  "order": 94
+ },
+ {
+  "id": "piscis",
+  "front": "piscis, piscis",
+  "lemma": "piscis",
+  "back": "fish",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a fish",
+  "examples": [
+   "Piscis in aquā natat."
+  ],
+  "examples_en": [
+   "The fish swims in the water."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.02,
+  "share": 98.0,
+  "hint": "swims",
+  "hint_context": "fresh fish",
+  "example_marks": [
+   {
+    "text": "Piscis",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it pesce · en Pisces · pl —",
+  "order": 96
  },
  {
   "id": "atque",
@@ -1317,82 +1678,42 @@
     ]
    }
   ],
-  "order": 75
+  "order": 99
  },
  {
-  "id": "ultimus",
-  "front": "ultimus, ultima, ultimum",
-  "lemma": "ultimus",
-  "back": "last",
+  "id": "statim",
+  "front": "statim",
+  "lemma": "statim",
+  "back": "immediately",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "farthest",
-   "final"
+   "at once"
   ],
-  "definition": "last, final; farthest",
+  "definition": "immediately",
   "examples": [
-   "Hic est diēs ultimus."
+   "Venī statim!"
   ],
   "examples_en": [
-   "This is the last day."
+   "Come at once!"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adjective",
+  "pos": "Adverb",
   "gender": "",
-  "zipf": 5.32,
+  "zipf": 5.36,
   "share": 98.0,
-  "hint": "the very end",
-  "hint_context": "the last lap",
+  "hint": "right away",
+  "hint_context": "at once",
   "example_marks": [
    {
-    "text": "ultimus",
+    "text": "statim",
     "nth": 1
    }
   ],
-  "inflection": "adjective",
-  "cognates": "it ultimo · en ultimate · pl ultimatum",
-  "order": 76
- },
- {
-  "id": "domus",
-  "front": "domus, domūs",
-  "lemma": "domus",
-  "back": "house",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a house",
-  "examples": [
-   "Domus nostra parva est."
-  ],
-  "examples_en": [
-   "Our house is small."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.91,
-  "lemma_id": "domus",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Domus nostra parva est.",
-  "share": 55.0,
-  "hint": "the building",
-  "hint_context": "a big house",
-  "example_marks": [
-   {
-    "text": "Domus",
-    "nth": 1
-   }
-  ],
-  "inflection": "4th decl. (mixed)",
-  "cognates": "it duomo, domestico · en domestic · pl dom",
-  "order": 79
+  "cognates": "en stat (medical) · pl —",
+  "order": 100
  },
  {
   "id": "ex",
@@ -1517,118 +1838,7 @@
     ]
    }
   ],
-  "order": 81
- },
- {
-  "id": "hospes",
-  "front": "hospes, hospitis",
-  "lemma": "hospes",
-  "back": "guest",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "host",
-   "stranger"
-  ],
-  "definition": "a guest; a host; a stranger",
-  "examples": [
-   "Hospitēs in trīclīnium intrant."
-  ],
-  "examples_en": [
-   "The guests enter the dining room."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.11,
-  "share": 98.0,
-  "hint": "invited visitor",
-  "hint_context": "welcome the guests",
-  "example_marks": [
-   {
-    "text": "Hospitēs",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it ospite · en hospitality, host · pl —",
-  "order": 82
- },
- {
-  "id": "ūsque",
-  "front": "ūsque",
-  "lemma": "ūsque",
-  "back": "all the way",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "until",
-   "continuously"
-  ],
-  "definition": "all the way, right up to ('ūsque ad' = until, as far as)",
-  "examples": [
-   "Ūsque ad Forum ambulāmus."
-  ],
-  "examples_en": [
-   "We walk all the way to the Forum."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.59,
-  "share": 98.0,
-  "hint": "right up to",
-  "hint_context": "all the way to Rome",
-  "example_marks": [
-   {
-    "text": "Ūsque",
-    "nth": 1
-   }
-  ],
-  "cognates": "it — · en — · pl —",
-  "order": 85
- },
- {
-  "id": "domus#2",
-  "front": "domus, domūs",
-  "lemma": "domus",
-  "back": "home",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "home ('domum' = homeward, 'domī' = at home)",
-  "examples": [
-   "Nunc domum redīmus."
-  ],
-  "examples_en": [
-   "Now we're going back home."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.91,
-  "lemma_id": "domus",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Nunc domum redīmus.",
-  "share": 43.0,
-  "hint": "domum, domī",
-  "hint_context": "go home",
-  "example_marks": [
-   {
-    "text": "domum",
-    "nth": 1
-   }
-  ],
-  "inflection": "4th decl. (mixed)",
-  "cognates": "it duomo, domestico · en domestic · pl dom",
-  "order": 86
+  "order": 105
  },
  {
   "id": "sed",
@@ -1695,7 +1905,75 @@
     ]
    }
   ],
-  "order": 87
+  "order": 111
+ },
+ {
+  "id": "dulcis",
+  "front": "dulcis, dulce",
+  "lemma": "dulcis",
+  "back": "sweet",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "sweet",
+  "examples": [
+   "Mel dulce est."
+  ],
+  "examples_en": [
+   "Honey is sweet."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.11,
+  "share": 98.0,
+  "hint": "taste, pleasant",
+  "hint_context": "sweet honey",
+  "example_marks": [
+   {
+    "text": "dulce",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it dolce · en dulcet · pl —",
+  "order": 112
+ },
+ {
+  "id": "eō",
+  "front": "eō, īre, iī, itum",
+  "lemma": "eō",
+  "back": "go",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to go",
+  "examples": [
+   "Eō ad forum."
+  ],
+  "examples_en": [
+   "I'm going to the forum."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.29,
+  "share": 98.0,
+  "hint": "move away",
+  "hint_context": "go to the forum",
+  "example_marks": [
+   {
+    "text": "Eō",
+    "nth": 1
+   }
+  ],
+  "inflection": "irr.",
+  "cognates": "it ire (andare) · en exit, transit · pl —",
+  "order": 113
  },
  {
   "id": "ab",
@@ -1794,442 +2072,6 @@
     ]
    }
   ],
-  "order": 93
- },
- {
-  "id": "mālum",
-  "front": "mālum, mālī",
-  "lemma": "mālum",
-  "back": "apple",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "an apple (long ā – 'malum' with short a = evil)",
-  "examples": [
-   "Ab ōvō ūsque ad māla."
-  ],
-  "examples_en": [
-   "From the egg to the apples (from start to finish)."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.59,
-  "share": 98.0,
-  "hint": "fruit, end of a Roman dinner",
-  "hint_context": "a red apple",
-  "example_marks": [
-   {
-    "text": "māla",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it melo · en — · pl —",
-  "source": "Hor. Sat. 1.3.6",
-  "order": 94
- },
- {
-  "id": "piscis",
-  "front": "piscis, piscis",
-  "lemma": "piscis",
-  "back": "fish",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a fish",
-  "examples": [
-   "Piscis in aquā natat."
-  ],
-  "examples_en": [
-   "The fish swims in the water."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.02,
-  "share": 98.0,
-  "hint": "swims",
-  "hint_context": "fresh fish",
-  "example_marks": [
-   {
-    "text": "Piscis",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it pesce · en Pisces · pl —",
-  "order": 96
- },
- {
-  "id": "sē",
-  "front": "sē, suī, sibi, sē",
-  "lemma": "sē",
-  "back": "himself",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "herself",
-   "itself",
-   "themselves",
-   "oneself",
-   "each other",
-   "one another"
-  ],
-  "definition": "reflexive pronoun referring back to the grammatical subject",
-  "examples": [
-   "Mulier sē ornat ante speculum.",
-   "Hī inter sē amant."
-  ],
-  "examples_en": [
-   "The woman dresses herself in front of the mirror.",
-   "These people love each other."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 6.72,
-  "share": 100.0,
-  "hint": "reflexive, same subject",
-  "hint_context": "he washed himself",
-  "example_marks": [
-   {
-    "text": "sē",
-    "nth": 1
-   }
-  ],
-  "uses": [
-   {
-    "back": "himself",
-    "hint": "reflexive, same subject",
-    "definition": "reflexive pronoun referring back to the grammatical subject",
-    "example": "Mulier sē ornat ante speculum.",
-    "example_en": "The woman dresses herself in front of the mirror.",
-    "example_marks": [
-     {
-      "text": "sē",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "each other",
-    "hint": "inter se, mutual",
-    "definition": "used with inter to mean mutually, each other (inter sē)",
-    "example": "Hī inter sē amant.",
-    "example_en": "These people love each other.",
-    "example_marks": [
-     {
-      "text": "sē",
-      "nth": 1
-     }
-    ]
-   }
-  ],
-  "order": 99
- },
- {
-  "id": "statim",
-  "front": "statim",
-  "lemma": "statim",
-  "back": "immediately",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "at once"
-  ],
-  "definition": "immediately",
-  "examples": [
-   "Venī statim!"
-  ],
-  "examples_en": [
-   "Come at once!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.36,
-  "share": 98.0,
-  "hint": "right away",
-  "hint_context": "at once",
-  "example_marks": [
-   {
-    "text": "statim",
-    "nth": 1
-   }
-  ],
-  "cognates": "en stat (medical) · pl —",
-  "order": 100
- },
- {
-  "id": "cum",
-  "front": "cum",
-  "lemma": "cum",
-  "back": "with",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "together with",
-   "along with"
-  ],
-  "definition": "in the company of; accompanied by; (also) by means of, with",
-  "examples": [
-   "Caesar cum legiōnibus ad flūmen vēnit."
-  ],
-  "examples_en": [
-   "Caesar came to the river with the legions."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Preposition",
-  "gender": "",
-  "zipf": 6.95,
-  "share": 55.0,
-  "hint": "accompanying, together with",
-  "hint_context": "came with the legions",
-  "example_marks": [
-   {
-    "text": "cum",
-    "nth": 1
-   }
-  ],
-  "order": 105
- },
- {
-  "id": "hic",
-  "front": "hic, haec, hoc",
-  "lemma": "hic",
-  "back": "this",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "these"
-  ],
-  "definition": "pointing to something near the speaker, placed before a noun",
-  "examples": [
-   "Hōc tempore multa mūtantur in urbe."
-  ],
-  "examples_en": [
-   "At this time, many things are changing in the city."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Determiner",
-  "gender": "",
-  "zipf": 6.99,
-  "share": 50.0,
-  "hint": "before a noun",
-  "hint_context": "this time",
-  "example_marks": [
-   {
-    "text": "Hōc",
-    "nth": 1
-   }
-  ],
-  "order": 111
- },
- {
-  "id": "dulcis",
-  "front": "dulcis, dulce",
-  "lemma": "dulcis",
-  "back": "sweet",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "sweet",
-  "examples": [
-   "Mel dulce est."
-  ],
-  "examples_en": [
-   "Honey is sweet."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.11,
-  "share": 98.0,
-  "hint": "taste, pleasant",
-  "hint_context": "sweet honey",
-  "example_marks": [
-   {
-    "text": "dulce",
-    "nth": 1
-   }
-  ],
-  "inflection": "adjective",
-  "cognates": "it dolce · en dulcet · pl —",
-  "order": 112
- },
- {
-  "id": "eō",
-  "front": "eō, īre, iī, itum",
-  "lemma": "eō",
-  "back": "go",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to go",
-  "examples": [
-   "Eō ad forum."
-  ],
-  "examples_en": [
-   "I'm going to the forum."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.29,
-  "share": 98.0,
-  "hint": "move away",
-  "hint_context": "go to the forum",
-  "example_marks": [
-   {
-    "text": "Eō",
-    "nth": 1
-   }
-  ],
-  "inflection": "irr.",
-  "cognates": "it ire (andare) · en exit, transit · pl —",
-  "order": 113
- },
- {
-  "id": "ipse",
-  "front": "ipse, ipsa, ipsum",
-  "lemma": "ipse",
-  "back": "himself",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "herself",
-   "itself",
-   "very",
-   "actual",
-   "precise",
-   "the chief"
-  ],
-  "definition": "emphasizes the subject or noun in person; intensive",
-  "examples": [
-   "Agricola ipse agrōs arat.",
-   "Eō ipsō diē urbs capta est.",
-   "Ipse dux mīlitēs hortātus est.",
-   "Virtūs ipsa per sē laudābilis est."
-  ],
-  "examples_en": [
-   "The farmer himself plows the fields.",
-   "On that very day the city was taken.",
-   "The leader himself encouraged the soldiers.",
-   "Virtue by itself is praiseworthy."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Pronoun",
-  "gender": "",
-  "zipf": 6.67,
-  "share": 100.0,
-  "hint": "emphatic reflexive",
-  "hint_context": "he did it himself",
-  "example_marks": [
-   {
-    "text": "ipse",
-    "nth": 1
-   }
-  ],
-  "uses": [
-   {
-    "back": "himself",
-    "hint": "emphatic reflexive",
-    "definition": "emphasizes the subject or noun in person; intensive",
-    "example": "Agricola ipse agrōs arat.",
-    "example_en": "The farmer himself plows the fields.",
-    "example_marks": [
-     {
-      "text": "ipse",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "very",
-    "hint": "emphatic identity",
-    "definition": "the very one; exact same thing or moment",
-    "example": "Eō ipsō diē urbs capta est.",
-    "example_en": "On that very day the city was taken.",
-    "example_marks": [
-     {
-      "text": "ipsō",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "the chief",
-    "hint": "principal person",
-    "definition": "the principal person, as distinct from subordinates",
-    "example": "Ipse dux mīlitēs hortātus est.",
-    "example_en": "The leader himself encouraged the soldiers.",
-    "example_marks": [
-     {
-      "text": "Ipse",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "by itself",
-    "hint": "in itself, on its own",
-    "definition": "of one's own nature or accord, in itself, without outside help",
-    "example": "Virtūs ipsa per sē laudābilis est.",
-    "example_en": "Virtue by itself is praiseworthy.",
-    "example_marks": [
-     {
-      "text": "ipsa",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "in person",
-    "hint": "directly, not through others",
-    "definition": "oneself directly, rather than through another",
-    "example": "Ipsum ducem vidēre volō.",
-    "example_en": "I want to see the leader in person.",
-    "example_marks": [
-     {
-      "text": "Ipsum",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "exactly",
-    "hint": "precise number",
-    "definition": "precisely; with a numeral, exactly that many",
-    "example": "Trēs ipsōs diēs mānsit.",
-    "example_en": "He stayed exactly three days.",
-    "example_marks": [
-     {
-      "text": "ipsōs",
-      "nth": 1
-     }
-    ]
-   }
-  ],
-  "inflection": "1-2 (pronominal)",
   "order": 117
  },
  {
@@ -2299,82 +2141,67 @@
   "order": 122
  },
  {
-  "id": "quod",
-  "front": "quod",
-  "lemma": "quod",
-  "back": "because",
+  "id": "sē",
+  "front": "sē, suī, sibi, sē",
+  "lemma": "sē",
+  "back": "himself",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "since",
-   "in that",
-   "that",
-   "the fact that",
-   "as for",
-   "as to the fact that"
+   "herself",
+   "itself",
+   "themselves",
+   "oneself",
+   "each other",
+   "one another"
   ],
-  "definition": "introducing a causal clause giving the reason for an action",
+  "definition": "reflexive pronoun referring back to the grammatical subject",
   "examples": [
-   "Ille domum rediit, quod pluēbat.",
-   "Gaudeō quod amīcī valent.",
-   "Quod ad mē attinet, nihil timeō."
+   "Mulier sē ornat ante speculum.",
+   "Hī inter sē amant."
   ],
   "examples_en": [
-   "He went home because it was raining.",
-   "I am glad that my friends are well.",
-   "As far as I am concerned, I fear nothing."
+   "The woman dresses herself in front of the mirror.",
+   "These people love each other."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Conjunction",
+  "pos": "Pronoun",
   "gender": "",
-  "zipf": 6.82,
-  "share": 68.0,
-  "hint": "giving a reason",
-  "hint_context": "stayed home because it rained",
+  "zipf": 6.72,
+  "share": 100.0,
+  "hint": "reflexive, same subject",
+  "hint_context": "he washed himself",
   "example_marks": [
    {
-    "text": "quod",
+    "text": "sē",
     "nth": 1
    }
   ],
   "uses": [
    {
-    "back": "because",
-    "hint": "giving a reason",
-    "definition": "introducing a causal clause giving the reason for an action",
-    "example": "Ille domum rediit, quod pluēbat.",
-    "example_en": "He went home because it was raining.",
+    "back": "himself",
+    "hint": "reflexive, same subject",
+    "definition": "reflexive pronoun referring back to the grammatical subject",
+    "example": "Mulier sē ornat ante speculum.",
+    "example_en": "The woman dresses herself in front of the mirror.",
     "example_marks": [
      {
-      "text": "quod",
+      "text": "sē",
       "nth": 1
      }
     ]
    },
    {
-    "back": "that",
-    "hint": "after feelings",
-    "definition": "introducing a clause after verbs of feeling or declaring, instead of an infinitive",
-    "example": "Gaudeō quod amīcī valent.",
-    "example_en": "I am glad that my friends are well.",
+    "back": "each other",
+    "hint": "inter se, mutual",
+    "definition": "used with inter to mean mutually, each other (inter sē)",
+    "example": "Hī inter sē amant.",
+    "example_en": "These people love each other.",
     "example_marks": [
      {
-      "text": "quod",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "as for",
-    "hint": "regarding a point",
-    "definition": "introducing a statement regarding a fact; as far as concerns that",
-    "example": "Quod ad mē attinet, nihil timeō.",
-    "example_en": "As far as I am concerned, I fear nothing.",
-    "example_marks": [
-     {
-      "text": "Quod",
+      "text": "sē",
       "nth": 1
      }
     ]
@@ -2419,73 +2246,72 @@
   "order": 128
  },
  {
-  "id": "tuus",
-  "front": "tuus, tua, tuum",
-  "lemma": "tuus",
-  "back": "your (sg.)",
+  "id": "cum",
+  "front": "cum",
+  "lemma": "cum",
+  "back": "with",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "yours"
+   "together with",
+   "along with"
   ],
-  "definition": "your, yours (one person)",
+  "definition": "in the company of; accompanied by; (also) by means of, with",
   "examples": [
-   "Ubi est domus tua?"
+   "Caesar cum legiōnibus ad flūmen vēnit."
   ],
   "examples_en": [
-   "Where is your house?"
+   "Caesar came to the river with the legions."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Determiner",
+  "pos": "Preposition",
   "gender": "",
-  "zipf": 6.29,
-  "share": 98.0,
-  "hint": "belongs to you",
-  "hint_context": "your mother",
+  "zipf": 6.95,
+  "share": 55.0,
+  "hint": "accompanying, together with",
+  "hint_context": "came with the legions",
   "example_marks": [
    {
-    "text": "tua",
+    "text": "cum",
     "nth": 1
    }
   ],
-  "cognates": "it tuo · en thy · pl twój",
   "order": 129
  },
  {
-  "id": "meus",
-  "front": "meus, mea, meum",
-  "lemma": "meus",
-  "back": "my",
+  "id": "hic",
+  "front": "hic, haec, hoc",
+  "lemma": "hic",
+  "back": "this",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "mine"
+   "these"
   ],
-  "definition": "my, mine (vocative 'mī')",
+  "definition": "pointing to something near the speaker, placed before a noun",
   "examples": [
-   "Hic est liber meus."
+   "Hōc tempore multa mūtantur in urbe."
   ],
   "examples_en": [
-   "This is my book."
+   "At this time, many things are changing in the city."
   ],
   "claude": true,
   "topic": "",
   "pos": "Determiner",
   "gender": "",
-  "zipf": 6.28,
-  "share": 98.0,
-  "hint": "belongs to me",
-  "hint_context": "my friend",
+  "zipf": 6.99,
+  "share": 50.0,
+  "hint": "before a noun",
+  "hint_context": "this time",
   "example_marks": [
    {
-    "text": "meus",
+    "text": "Hōc",
     "nth": 1
    }
   ],
-  "cognates": "it mio · en my (related) · pl mój",
   "order": 135
  },
  {
@@ -2628,194 +2454,208 @@
   "order": 140
  },
  {
-  "id": "dē",
-  "front": "dē",
-  "lemma": "dē",
-  "back": "about",
+  "id": "ipse",
+  "front": "ipse, ipsa, ipsum",
+  "lemma": "ipse",
+  "back": "himself",
   "band": 1,
   "kind": "function",
   "register": "neutral",
   "alts": [
-   "concerning",
-   "of",
-   "down from",
-   "away from",
-   "from",
-   "out of"
+   "herself",
+   "itself",
+   "very",
+   "actual",
+   "precise",
+   "the chief"
   ],
-  "definition": "with ablative: on the subject of, concerning",
+  "definition": "emphasizes the subject or noun in person; intensive",
   "examples": [
-   "Cicerō librum dē amīcitiā scrīpsit.",
-   "Puer dē arbore cecidit.",
-   "Aquam dē puteō hausimus.",
-   "Ea statua dē marmore facta est."
+   "Agricola ipse agrōs arat.",
+   "Eō ipsō diē urbs capta est.",
+   "Ipse dux mīlitēs hortātus est.",
+   "Virtūs ipsa per sē laudābilis est."
   ],
   "examples_en": [
-   "Cicero wrote a book about friendship.",
-   "The boy fell down from the tree.",
-   "We drew water out of the well.",
-   "That statue was made of marble."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Preposition",
-  "gender": "",
-  "zipf": 6.62,
-  "share": 100.0,
-  "hint": "subject matter",
-  "hint_context": "books about mathematics",
-  "example_marks": [
-   {
-    "text": "dē",
-    "nth": 1
-   }
-  ],
-  "uses": [
-   {
-    "back": "about",
-    "hint": "subject matter",
-    "definition": "with ablative: on the subject of, concerning",
-    "example": "Cicerō librum dē amīcitiā scrīpsit.",
-    "example_en": "Cicero wrote a book about friendship.",
-    "example_marks": [
-     {
-      "text": "dē",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "down from",
-    "hint": "moving away, descending",
-    "definition": "with ablative: moving down or away from a place",
-    "example": "Puer dē arbore cecidit.",
-    "example_en": "The boy fell down from the tree.",
-    "example_marks": [
-     {
-      "text": "dē",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "out of",
-    "hint": "taken from a source",
-    "definition": "with ablative: taken from within a source or container",
-    "example": "Aquam dē puteō hausimus.",
-    "example_en": "We drew water out of the well.",
-    "example_marks": [
-     {
-      "text": "dē",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "made of",
-    "hint": "material, composition",
-    "definition": "with ablative: indicating the material or composition",
-    "example": "Ea statua dē marmore facta est.",
-    "example_en": "That statue was made of marble.",
-    "example_marks": [
-     {
-      "text": "dē",
-      "nth": 1
-     }
-    ]
-   },
-   {
-    "back": "one of",
-    "hint": "one out of a group",
-    "definition": "with ablative: partitive, from among a group",
-    "example": "Ūnus dē nostrīs mīlitibus vulnerātus est.",
-    "example_en": "One of our soldiers was wounded.",
-    "example_marks": [
-     {
-      "text": "dē",
-      "nth": 1
-     }
-    ]
-   }
-  ],
-  "order": 141
- },
- {
-  "id": "quis",
-  "front": "quis, quid",
-  "lemma": "quis",
-  "back": "who",
-  "band": 1,
-  "kind": "function",
-  "register": "neutral",
-  "alts": [
-   "what",
-   "why",
-   "anyone",
-   "someone",
-   "somebody",
-   "anybody"
-  ],
-  "definition": "interrogative pronoun: which person? who?",
-  "examples": [
-   "Quis est ille vir?",
-   "Quid agis?",
-   "Sī quis vēnerit, mihi nūntiā."
-  ],
-  "examples_en": [
-   "Who is that man?",
-   "What are you doing?",
-   "If anyone comes, let me know."
+   "The farmer himself plows the fields.",
+   "On that very day the city was taken.",
+   "The leader himself encouraged the soldiers.",
+   "Virtue by itself is praiseworthy."
   ],
   "claude": true,
   "topic": "",
   "pos": "Pronoun",
-  "gender": "c",
+  "gender": "",
   "zipf": 6.67,
-  "share": 88.0,
-  "hint": "direct question about a person",
-  "hint_context": "who is that",
+  "share": 100.0,
+  "hint": "emphatic reflexive",
+  "hint_context": "he did it himself",
   "example_marks": [
    {
-    "text": "Quis",
+    "text": "ipse",
     "nth": 1
    }
   ],
   "uses": [
    {
-    "back": "who",
-    "hint": "direct question about a person",
-    "definition": "interrogative pronoun: which person? who?",
-    "example": "Quis est ille vir?",
-    "example_en": "Who is that man?",
+    "back": "himself",
+    "hint": "emphatic reflexive",
+    "definition": "emphasizes the subject or noun in person; intensive",
+    "example": "Agricola ipse agrōs arat.",
+    "example_en": "The farmer himself plows the fields.",
     "example_marks": [
      {
-      "text": "Quis",
+      "text": "ipse",
       "nth": 1
      }
     ]
    },
    {
-    "back": "what",
-    "hint": "neuter quid, question about a thing",
-    "definition": "interrogative pronoun (neuter quid): what? what thing?",
-    "example": "Quid agis?",
-    "example_en": "What are you doing?",
+    "back": "very",
+    "hint": "emphatic identity",
+    "definition": "the very one; exact same thing or moment",
+    "example": "Eō ipsō diē urbs capta est.",
+    "example_en": "On that very day the city was taken.",
     "example_marks": [
      {
-      "text": "Quid",
+      "text": "ipsō",
       "nth": 1
      }
     ]
    },
    {
-    "back": "anyone",
-    "hint": "after sī/nē, indefinite",
-    "definition": "indefinite pronoun: a person, someone, anyone (esp. after sī, nisi, num, nē)",
-    "example": "Sī quis vēnerit, mihi nūntiā.",
-    "example_en": "If anyone comes, let me know.",
+    "back": "the chief",
+    "hint": "principal person",
+    "definition": "the principal person, as distinct from subordinates",
+    "example": "Ipse dux mīlitēs hortātus est.",
+    "example_en": "The leader himself encouraged the soldiers.",
     "example_marks": [
      {
-      "text": "quis",
+      "text": "Ipse",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "by itself",
+    "hint": "in itself, on its own",
+    "definition": "of one's own nature or accord, in itself, without outside help",
+    "example": "Virtūs ipsa per sē laudābilis est.",
+    "example_en": "Virtue by itself is praiseworthy.",
+    "example_marks": [
+     {
+      "text": "ipsa",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "in person",
+    "hint": "directly, not through others",
+    "definition": "oneself directly, rather than through another",
+    "example": "Ipsum ducem vidēre volō.",
+    "example_en": "I want to see the leader in person.",
+    "example_marks": [
+     {
+      "text": "Ipsum",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "exactly",
+    "hint": "precise number",
+    "definition": "precisely; with a numeral, exactly that many",
+    "example": "Trēs ipsōs diēs mānsit.",
+    "example_en": "He stayed exactly three days.",
+    "example_marks": [
+     {
+      "text": "ipsōs",
+      "nth": 1
+     }
+    ]
+   }
+  ],
+  "inflection": "1-2 (pronominal)",
+  "order": 141
+ },
+ {
+  "id": "quod",
+  "front": "quod",
+  "lemma": "quod",
+  "back": "because",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "since",
+   "in that",
+   "that",
+   "the fact that",
+   "as for",
+   "as to the fact that"
+  ],
+  "definition": "introducing a causal clause giving the reason for an action",
+  "examples": [
+   "Ille domum rediit, quod pluēbat.",
+   "Gaudeō quod amīcī valent.",
+   "Quod ad mē attinet, nihil timeō."
+  ],
+  "examples_en": [
+   "He went home because it was raining.",
+   "I am glad that my friends are well.",
+   "As far as I am concerned, I fear nothing."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Conjunction",
+  "gender": "",
+  "zipf": 6.82,
+  "share": 68.0,
+  "hint": "giving a reason",
+  "hint_context": "stayed home because it rained",
+  "example_marks": [
+   {
+    "text": "quod",
+    "nth": 1
+   }
+  ],
+  "uses": [
+   {
+    "back": "because",
+    "hint": "giving a reason",
+    "definition": "introducing a causal clause giving the reason for an action",
+    "example": "Ille domum rediit, quod pluēbat.",
+    "example_en": "He went home because it was raining.",
+    "example_marks": [
+     {
+      "text": "quod",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "that",
+    "hint": "after feelings",
+    "definition": "introducing a clause after verbs of feeling or declaring, instead of an infinitive",
+    "example": "Gaudeō quod amīcī valent.",
+    "example_en": "I am glad that my friends are well.",
+    "example_marks": [
+     {
+      "text": "quod",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "as for",
+    "hint": "regarding a point",
+    "definition": "introducing a statement regarding a fact; as far as concerns that",
+    "example": "Quod ad mē attinet, nihil timeō.",
+    "example_en": "As far as I am concerned, I fear nothing.",
+    "example_marks": [
+     {
+      "text": "Quod",
       "nth": 1
      }
     ]
@@ -2933,36 +2773,38 @@
   "order": 151
  },
  {
-  "id": "nihil",
-  "front": "nihil",
-  "lemma": "nihil",
-  "back": "nothing",
+  "id": "tuus",
+  "front": "tuus, tua, tuum",
+  "lemma": "tuus",
+  "back": "your (sg.)",
   "band": 1,
   "kind": "function",
   "register": "neutral",
-  "alts": [],
-  "definition": "nothing",
+  "alts": [
+   "yours"
+  ],
+  "definition": "your, yours (one person)",
   "examples": [
-   "Nihil in ollā videō."
+   "Ubi est domus tua?"
   ],
   "examples_en": [
-   "I see nothing in the pot."
+   "Where is your house?"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Pronoun",
+  "pos": "Determiner",
   "gender": "",
-  "zipf": 6.27,
+  "zipf": 6.29,
   "share": 98.0,
-  "hint": "not anything",
-  "hint_context": "nothing at all",
+  "hint": "belongs to you",
+  "hint_context": "your mother",
   "example_marks": [
    {
-    "text": "Nihil",
+    "text": "tua",
     "nth": 1
    }
   ],
-  "cognates": "it nulla · en nihilism, nil · pl —",
+  "cognates": "it tuo · en thy · pl twój",
   "order": 153
  },
  {
@@ -3036,6 +2878,454 @@
   "inflection": "4th decl.",
   "cognates": "it porto · en port · pl port",
   "order": 157
+ },
+ {
+  "id": "meus",
+  "front": "meus, mea, meum",
+  "lemma": "meus",
+  "back": "my",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "mine"
+  ],
+  "definition": "my, mine (vocative 'mī')",
+  "examples": [
+   "Hic est liber meus."
+  ],
+  "examples_en": [
+   "This is my book."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Determiner",
+  "gender": "",
+  "zipf": 6.28,
+  "share": 98.0,
+  "hint": "belongs to me",
+  "hint_context": "my friend",
+  "example_marks": [
+   {
+    "text": "meus",
+    "nth": 1
+   }
+  ],
+  "cognates": "it mio · en my (related) · pl mój",
+  "order": 159
+ },
+ {
+  "id": "unde",
+  "front": "unde",
+  "lemma": "unde",
+  "back": "where from",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "from where",
+   "whence"
+  ],
+  "definition": "from where?, whence",
+  "examples": [
+   "Unde venīs, amīce?"
+  ],
+  "examples_en": [
+   "Where are you from, friend?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.64,
+  "share": 98.0,
+  "hint": "asks about origin",
+  "hint_context": "where are you from?",
+  "example_marks": [
+   {
+    "text": "Unde",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en — · pl —",
+  "order": 163
+ },
+ {
+  "id": "gravis#2",
+  "front": "gravis, grave",
+  "lemma": "gravis",
+  "back": "serious",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grave",
+   "severe"
+  ],
+  "definition": "serious, severe",
+  "examples": [
+   "Morbus gravis est."
+  ],
+  "examples_en": [
+   "The illness is serious."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.64,
+  "lemma_id": "gravis",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Morbus gravis est.",
+  "share": 48.0,
+  "hint": "serious matter",
+  "hint_context": "a serious illness",
+  "example_marks": [
+   {
+    "text": "gravis",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it grave · en grave, gravity · pl grawitacja",
+  "order": 164
+ },
+ {
+  "id": "dē",
+  "front": "dē",
+  "lemma": "dē",
+  "back": "about",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "concerning",
+   "of",
+   "down from",
+   "away from",
+   "from",
+   "out of"
+  ],
+  "definition": "with ablative: on the subject of, concerning",
+  "examples": [
+   "Cicerō librum dē amīcitiā scrīpsit.",
+   "Puer dē arbore cecidit.",
+   "Aquam dē puteō hausimus.",
+   "Ea statua dē marmore facta est."
+  ],
+  "examples_en": [
+   "Cicero wrote a book about friendship.",
+   "The boy fell down from the tree.",
+   "We drew water out of the well.",
+   "That statue was made of marble."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Preposition",
+  "gender": "",
+  "zipf": 6.62,
+  "share": 100.0,
+  "hint": "subject matter",
+  "hint_context": "books about mathematics",
+  "example_marks": [
+   {
+    "text": "dē",
+    "nth": 1
+   }
+  ],
+  "uses": [
+   {
+    "back": "about",
+    "hint": "subject matter",
+    "definition": "with ablative: on the subject of, concerning",
+    "example": "Cicerō librum dē amīcitiā scrīpsit.",
+    "example_en": "Cicero wrote a book about friendship.",
+    "example_marks": [
+     {
+      "text": "dē",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "down from",
+    "hint": "moving away, descending",
+    "definition": "with ablative: moving down or away from a place",
+    "example": "Puer dē arbore cecidit.",
+    "example_en": "The boy fell down from the tree.",
+    "example_marks": [
+     {
+      "text": "dē",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "out of",
+    "hint": "taken from a source",
+    "definition": "with ablative: taken from within a source or container",
+    "example": "Aquam dē puteō hausimus.",
+    "example_en": "We drew water out of the well.",
+    "example_marks": [
+     {
+      "text": "dē",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "made of",
+    "hint": "material, composition",
+    "definition": "with ablative: indicating the material or composition",
+    "example": "Ea statua dē marmore facta est.",
+    "example_en": "That statue was made of marble.",
+    "example_marks": [
+     {
+      "text": "dē",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "one of",
+    "hint": "one out of a group",
+    "definition": "with ablative: partitive, from among a group",
+    "example": "Ūnus dē nostrīs mīlitibus vulnerātus est.",
+    "example_en": "One of our soldiers was wounded.",
+    "example_marks": [
+     {
+      "text": "dē",
+      "nth": 1
+     }
+    ]
+   }
+  ],
+  "order": 165
+ },
+ {
+  "id": "bis",
+  "front": "bis",
+  "lemma": "bis",
+  "back": "twice",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "twice",
+  "examples": [
+   "Bis dat, quī citō dat."
+  ],
+  "examples_en": [
+   "He gives twice who gives quickly."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.13,
+  "share": 98.0,
+  "hint": "two times",
+  "hint_context": "twice a day",
+  "example_marks": [
+   {
+    "text": "Bis",
+    "nth": 1
+   }
+  ],
+  "cognates": "it bis · en biscuit, bicycle · pl bis",
+  "order": 166
+ },
+ {
+  "id": "rēx",
+  "front": "rēx, rēgis",
+  "lemma": "rēx",
+  "back": "king",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a king, ruler",
+  "examples": [
+   "Rēx in rēgiā habitat."
+  ],
+  "examples_en": [
+   "The king lives in the palace."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.56,
+  "share": 98.0,
+  "hint": "ruler",
+  "hint_context": "the king of Rome",
+  "example_marks": [
+   {
+    "text": "Rēx",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it re · en regal · pl —",
+  "order": 169
+ },
+ {
+  "id": "quis",
+  "front": "quis, quid",
+  "lemma": "quis",
+  "back": "who",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [
+   "what",
+   "why",
+   "anyone",
+   "someone",
+   "somebody",
+   "anybody"
+  ],
+  "definition": "interrogative pronoun: which person? who?",
+  "examples": [
+   "Quis est ille vir?",
+   "Quid agis?",
+   "Sī quis vēnerit, mihi nūntiā."
+  ],
+  "examples_en": [
+   "Who is that man?",
+   "What are you doing?",
+   "If anyone comes, let me know."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "c",
+  "zipf": 6.67,
+  "share": 88.0,
+  "hint": "direct question about a person",
+  "hint_context": "who is that",
+  "example_marks": [
+   {
+    "text": "Quis",
+    "nth": 1
+   }
+  ],
+  "uses": [
+   {
+    "back": "who",
+    "hint": "direct question about a person",
+    "definition": "interrogative pronoun: which person? who?",
+    "example": "Quis est ille vir?",
+    "example_en": "Who is that man?",
+    "example_marks": [
+     {
+      "text": "Quis",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "what",
+    "hint": "neuter quid, question about a thing",
+    "definition": "interrogative pronoun (neuter quid): what? what thing?",
+    "example": "Quid agis?",
+    "example_en": "What are you doing?",
+    "example_marks": [
+     {
+      "text": "Quid",
+      "nth": 1
+     }
+    ]
+   },
+   {
+    "back": "anyone",
+    "hint": "after sī/nē, indefinite",
+    "definition": "indefinite pronoun: a person, someone, anyone (esp. after sī, nisi, num, nē)",
+    "example": "Sī quis vēnerit, mihi nūntiā.",
+    "example_en": "If anyone comes, let me know.",
+    "example_marks": [
+     {
+      "text": "quis",
+      "nth": 1
+     }
+    ]
+   }
+  ],
+  "order": 171
+ },
+ {
+  "id": "nihil",
+  "front": "nihil",
+  "lemma": "nihil",
+  "back": "nothing",
+  "band": 1,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "nothing",
+  "examples": [
+   "Nihil in ollā videō."
+  ],
+  "examples_en": [
+   "I see nothing in the pot."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Pronoun",
+  "gender": "",
+  "zipf": 6.27,
+  "share": 98.0,
+  "hint": "not anything",
+  "hint_context": "nothing at all",
+  "example_marks": [
+   {
+    "text": "Nihil",
+    "nth": 1
+   }
+  ],
+  "cognates": "it nulla · en nihilism, nil · pl —",
+  "order": 177
+ },
+ {
+  "id": "imperium",
+  "front": "imperium, imperiī",
+  "lemma": "imperium",
+  "back": "command",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "power"
+  ],
+  "definition": "supreme power, command",
+  "examples": [
+   "Caesar imperium in Galliā habēbat."
+  ],
+  "examples_en": [
+   "Caesar held command in Gaul."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.82,
+  "lemma_id": "imperium",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Caesar imperium in Galliā habēbat.",
+  "share": 50.0,
+  "hint": "power to command",
+  "hint_context": "hold command",
+  "example_marks": [
+   {
+    "text": "imperium",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it impero · en empire, imperial · pl imperium",
+  "order": 178
  },
  {
   "id": "cum~conjunction",
@@ -3118,84 +3408,45 @@
     ]
    }
   ],
-  "order": 159
+  "order": 183
  },
  {
-  "id": "unde",
-  "front": "unde",
-  "lemma": "unde",
-  "back": "where from",
+  "id": "imperium#2",
+  "front": "imperium, imperiī",
+  "lemma": "imperium",
+  "back": "empire",
   "band": 1,
   "kind": "word",
   "register": "neutral",
-  "alts": [
-   "from where",
-   "whence"
-  ],
-  "definition": "from where?, whence",
+  "alts": [],
+  "definition": "an empire, realm",
   "examples": [
-   "Unde venīs, amīce?"
+   "Imperium Rōmānum magnum erat."
   ],
   "examples_en": [
-   "Where are you from, friend?"
+   "The Roman Empire was large."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.64,
-  "share": 98.0,
-  "hint": "asks about origin",
-  "hint_context": "where are you from?",
-  "example_marks": [
-   {
-    "text": "Unde",
-    "nth": 1
-   }
-  ],
-  "cognates": "it — · en — · pl —",
-  "order": 163
- },
- {
-  "id": "gravis#2",
-  "front": "gravis, grave",
-  "lemma": "gravis",
-  "back": "serious",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "grave",
-   "severe"
-  ],
-  "definition": "serious, severe",
-  "examples": [
-   "Morbus gravis est."
-  ],
-  "examples_en": [
-   "The illness is serious."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.64,
-  "lemma_id": "gravis",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.82,
+  "lemma_id": "imperium",
   "sense_index": 2,
   "sense_count": 2,
-  "cue": "Morbus gravis est.",
+  "cue": "Imperium Rōmānum magnum erat.",
   "share": 48.0,
-  "hint": "serious matter",
-  "hint_context": "a serious illness",
+  "hint": "the realm",
+  "hint_context": "the Roman Empire",
   "example_marks": [
    {
-    "text": "gravis",
+    "text": "Imperium",
     "nth": 1
    }
   ],
-  "inflection": "adjective",
-  "cognates": "it grave · en grave, gravity · pl grawitacja",
-  "order": 164
+  "inflection": "2nd decl.",
+  "cognates": "it impero · en empire, imperial · pl imperium",
+  "order": 184
  },
  {
   "id": "aut",
@@ -3278,74 +3529,75 @@
     ]
    }
   ],
-  "order": 165
+  "order": 189
  },
  {
-  "id": "bis",
-  "front": "bis",
-  "lemma": "bis",
-  "back": "twice",
+  "id": "liber",
+  "front": "liber, librī",
+  "lemma": "liber",
+  "back": "book",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "twice",
+  "definition": "a book (līber with long ī = free)",
   "examples": [
-   "Bis dat, quī citō dat."
+   "Hunc librum legō."
   ],
   "examples_en": [
-   "He gives twice who gives quickly."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.13,
-  "share": 98.0,
-  "hint": "two times",
-  "hint_context": "twice a day",
-  "example_marks": [
-   {
-    "text": "Bis",
-    "nth": 1
-   }
-  ],
-  "cognates": "it bis · en biscuit, bicycle · pl bis",
-  "order": 166
- },
- {
-  "id": "rēx",
-  "front": "rēx, rēgis",
-  "lemma": "rēx",
-  "back": "king",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a king, ruler",
-  "examples": [
-   "Rēx in rēgiā habitat."
-  ],
-  "examples_en": [
-   "The king lives in the palace."
+   "I'm reading this book."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "m",
-  "zipf": 5.56,
+  "zipf": 5.93,
   "share": 98.0,
-  "hint": "ruler",
-  "hint_context": "the king of Rome",
+  "hint": "to read",
+  "hint_context": "a good book",
   "example_marks": [
    {
-    "text": "Rēx",
+    "text": "librum",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it libro · en library · pl —",
+  "order": 190
+ },
+ {
+  "id": "hiems",
+  "front": "hiems, hiemis",
+  "lemma": "hiems",
+  "back": "winter",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "winter",
+  "examples": [
+   "Hieme nix in montibus est."
+  ],
+  "examples_en": [
+   "In winter there is snow on the mountains."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.14,
+  "share": 98.0,
+  "hint": "cold season",
+  "hint_context": "in winter",
+  "example_marks": [
+   {
+    "text": "Hieme",
     "nth": 1
    }
   ],
   "inflection": "3rd decl.",
-  "cognates": "it re · en regal · pl —",
-  "order": 169
+  "cognates": "it — · en hibernate · pl —",
+  "order": 194
  },
  {
   "id": "suus",
@@ -3414,7 +3666,78 @@
     ]
    }
   ],
-  "order": 171
+  "order": 195
+ },
+ {
+  "id": "iūs",
+  "front": "iūs, iūris",
+  "lemma": "iūs",
+  "back": "right",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "justice",
+   "law"
+  ],
+  "definition": "right, justice; law (as a system)",
+  "examples": [
+   "Cīvēs Rōmānī multa iūra habent."
+  ],
+  "examples_en": [
+   "Roman citizens have many rights."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.24,
+  "share": 98.0,
+  "hint": "legal right",
+  "hint_context": "by right",
+  "example_marks": [
+   {
+    "text": "iūra",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it giusto · en justice, jury · pl jurysta",
+  "order": 196
+ },
+ {
+  "id": "nox",
+  "front": "nox, noctis",
+  "lemma": "nox",
+  "back": "night",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "night",
+  "examples": [
+   "Nox longa et frīgida erat."
+  ],
+  "examples_en": [
+   "The night was long and cold."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.72,
+  "share": 98.0,
+  "hint": "dark time",
+  "hint_context": "at night",
+  "example_marks": [
+   {
+    "text": "Nox",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it notte · en nocturnal · pl —",
+  "order": 198
  },
  {
   "id": "ā",
@@ -3498,47 +3821,43 @@
     ]
    }
   ],
-  "order": 177
+  "order": 201
  },
  {
-  "id": "imperium",
-  "front": "imperium, imperiī",
-  "lemma": "imperium",
-  "back": "command",
+  "id": "animal",
+  "front": "animal, animālis",
+  "lemma": "animal",
+  "back": "animal",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "power"
+   "creature"
   ],
-  "definition": "supreme power, command",
+  "definition": "an animal, living creature",
   "examples": [
-   "Caesar imperium in Galliā habēbat."
+   "Canis est animal fīdum."
   ],
   "examples_en": [
-   "Caesar held command in Gaul."
+   "The dog is a faithful animal."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "n",
-  "zipf": 5.82,
-  "lemma_id": "imperium",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Caesar imperium in Galliā habēbat.",
-  "share": 50.0,
-  "hint": "power to command",
-  "hint_context": "hold command",
+  "zipf": 5.28,
+  "share": 98.0,
+  "hint": "living creature",
+  "hint_context": "a wild animal",
   "example_marks": [
    {
-    "text": "imperium",
+    "text": "animal",
     "nth": 1
    }
   ],
-  "inflection": "2nd decl.",
-  "cognates": "it impero · en empire, imperial · pl imperium",
-  "order": 178
+  "inflection": "3rd decl.",
+  "cognates": "it animale · en animal · pl animalistyczny",
+  "order": 204
  },
  {
   "id": "hic~pronoun",
@@ -3622,45 +3941,43 @@
     ]
    }
   ],
-  "order": 183
+  "order": 207
  },
  {
-  "id": "imperium#2",
-  "front": "imperium, imperiī",
-  "lemma": "imperium",
-  "back": "empire",
+  "id": "ager",
+  "front": "ager, agrī",
+  "lemma": "ager",
+  "back": "field",
   "band": 1,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "an empire, realm",
+  "alts": [
+   "land"
+  ],
+  "definition": "a field, farmland",
   "examples": [
-   "Imperium Rōmānum magnum erat."
+   "Agricola in agrō labōrat."
   ],
   "examples_en": [
-   "The Roman Empire was large."
+   "The farmer works in the field."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.82,
-  "lemma_id": "imperium",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Imperium Rōmānum magnum erat.",
-  "share": 48.0,
-  "hint": "the realm",
-  "hint_context": "the Roman Empire",
+  "gender": "m",
+  "zipf": 5.84,
+  "share": 98.0,
+  "hint": "farmland",
+  "hint_context": "in the fields",
   "example_marks": [
    {
-    "text": "Imperium",
+    "text": "agrō",
     "nth": 1
    }
   ],
   "inflection": "2nd decl.",
-  "cognates": "it impero · en empire, imperial · pl imperium",
-  "order": 184
+  "cognates": "it agricoltura · en agriculture · pl agrotechnika",
+  "order": 211
  },
  {
   "id": "neque",
@@ -3731,75 +4048,7 @@
     ]
    }
   ],
-  "order": 189
- },
- {
-  "id": "liber",
-  "front": "liber, librī",
-  "lemma": "liber",
-  "back": "book",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a book (līber with long ī = free)",
-  "examples": [
-   "Hunc librum legō."
-  ],
-  "examples_en": [
-   "I'm reading this book."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.93,
-  "share": 98.0,
-  "hint": "to read",
-  "hint_context": "a good book",
-  "example_marks": [
-   {
-    "text": "librum",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it libro · en library · pl —",
-  "order": 190
- },
- {
-  "id": "hiems",
-  "front": "hiems, hiemis",
-  "lemma": "hiems",
-  "back": "winter",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "winter",
-  "examples": [
-   "Hieme nix in montibus est."
-  ],
-  "examples_en": [
-   "In winter there is snow on the mountains."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.14,
-  "share": 98.0,
-  "hint": "cold season",
-  "hint_context": "in winter",
-  "example_marks": [
-   {
-    "text": "Hieme",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it — · en hibernate · pl —",
-  "order": 194
+  "order": 213
  },
  {
   "id": "quī",
@@ -3834,78 +4083,7 @@
     "nth": 1
    }
   ],
-  "order": 195
- },
- {
-  "id": "iūs",
-  "front": "iūs, iūris",
-  "lemma": "iūs",
-  "back": "right",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "justice",
-   "law"
-  ],
-  "definition": "right, justice; law (as a system)",
-  "examples": [
-   "Cīvēs Rōmānī multa iūra habent."
-  ],
-  "examples_en": [
-   "Roman citizens have many rights."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.24,
-  "share": 98.0,
-  "hint": "legal right",
-  "hint_context": "by right",
-  "example_marks": [
-   {
-    "text": "iūra",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it giusto · en justice, jury · pl jurysta",
-  "order": 196
- },
- {
-  "id": "nox",
-  "front": "nox, noctis",
-  "lemma": "nox",
-  "back": "night",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "night",
-  "examples": [
-   "Nox longa et frīgida erat."
-  ],
-  "examples_en": [
-   "The night was long and cold."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.72,
-  "share": 98.0,
-  "hint": "dark time",
-  "hint_context": "at night",
-  "example_marks": [
-   {
-    "text": "Nox",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it notte · en nocturnal · pl —",
-  "order": 198
+  "order": 219
  },
  {
   "id": "ille",
@@ -3940,121 +4118,42 @@
     "nth": 1
    }
   ],
-  "order": 201
+  "order": 225
  },
  {
-  "id": "sum",
-  "front": "sum, esse, fuī, futūrus",
-  "lemma": "sum",
-  "back": "be",
+  "id": "fortasse",
+  "front": "fortasse",
+  "lemma": "fortasse",
+  "back": "maybe",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "exist"
+   "perhaps"
   ],
-  "definition": "to be; to exist; to be in a state or condition (copula)",
+  "definition": "perhaps, maybe",
   "examples": [
-   "Fessus sum, sed laetus."
+   "Fortasse crās pluit."
   ],
   "examples_en": [
-   "I am tired, but happy."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 7.5,
-  "lemma_id": "sum",
-  "sense_index": 1,
-  "sense_count": 4,
-  "cue": "Fessus sum, sed laetus.",
-  "share": 75.0,
-  "hint": "to be (state)",
-  "hint_context": "I am tired",
-  "example_marks": [
-   {
-    "text": "sum",
-    "nth": 1
-   }
-  ],
-  "inflection": "irr",
-  "order": 204
- },
- {
-  "id": "nōn",
-  "front": "nōn",
-  "lemma": "nōn",
-  "back": "not",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "no"
-  ],
-  "definition": "negates a word, phrase, or clause; the ordinary negation",
-  "examples": [
-   "Nōn intellegō quid dicās, amīce."
-  ],
-  "examples_en": [
-   "I don't understand what you're saying, friend."
+   "Maybe it'll rain tomorrow."
   ],
   "claude": true,
   "topic": "",
   "pos": "Adverb",
   "gender": "",
-  "zipf": 6.75,
-  "lemma_id": "nōn",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Nōn intellegō quid dicās, amīce.",
-  "share": 96.0,
-  "hint": "ordinary negation",
-  "hint_context": "I do not understand",
-  "example_marks": [
-   {
-    "text": "Nōn",
-    "nth": 1
-   }
-  ],
-  "order": 205
- },
- {
-  "id": "magnus",
-  "front": "magnus, magna, magnum",
-  "lemma": "magnus",
-  "back": "great",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "big",
-   "large"
-  ],
-  "definition": "big, great",
-  "examples": [
-   "Rōma est urbs magna."
-  ],
-  "examples_en": [
-   "Rome is a great city."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 6.24,
+  "zipf": 5.11,
   "share": 98.0,
-  "hint": "size, importance",
-  "hint_context": "a great man",
+  "hint": "not sure",
+  "hint_context": "maybe tomorrow",
   "example_marks": [
    {
-    "text": "magna",
+    "text": "Fortasse",
     "nth": 1
    }
   ],
-  "inflection": "adjective",
-  "cognates": "it magno · en magnify, magnitude · pl —",
-  "order": 206
+  "cognates": "it forse · en — · pl —",
+  "order": 229
  },
  {
   "id": "alius",
@@ -4154,189 +4253,74 @@
    }
   ],
   "inflection": "pronominal adjective; genitive alīus (alterīus), dative aliī",
-  "order": 207
+  "order": 231
  },
  {
-  "id": "hostis",
-  "front": "hostis, hostis",
-  "lemma": "hostis",
-  "back": "enemy",
+  "id": "senex",
+  "front": "senex, senis",
+  "lemma": "senex",
+  "back": "old man",
   "band": 1,
   "kind": "word",
   "register": "neutral",
-  "alts": [
-   "foe"
-  ],
-  "definition": "an enemy (of the state; usually plural)",
+  "alts": [],
+  "definition": "an old man",
   "examples": [
-   "Hostēs urbem oppugnant."
+   "Senex sub arbore sedet."
   ],
   "examples_en": [
-   "The enemies are attacking the city."
+   "The old man is sitting under a tree."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "m",
-  "zipf": 6.21,
+  "zipf": 5.43,
   "share": 98.0,
-  "hint": "public enemy",
-  "hint_context": "the enemy",
+  "hint": "elderly man",
+  "hint_context": "a wise old man",
   "example_marks": [
    {
-    "text": "Hostēs",
+    "text": "Senex",
     "nth": 1
    }
   ],
   "inflection": "3rd decl.",
-  "cognates": "it ostile · en hostile · pl —",
-  "order": 208
+  "cognates": "it senile · en senior, senate · pl senior",
+  "order": 233
  },
  {
-  "id": "tempus",
-  "front": "tempus, temporis",
-  "lemma": "tempus",
-  "back": "time",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "season"
-  ],
-  "definition": "time; a period",
-  "examples": [
-   "Tempus celeriter fugit."
-  ],
-  "examples_en": [
-   "Time flies quickly."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 6.2,
-  "share": 98.0,
-  "hint": "duration",
-  "hint_context": "time flies",
-  "example_marks": [
-   {
-    "text": "Tempus",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it tempo · en temporary, tempo · pl tempo",
-  "order": 209
- },
- {
-  "id": "possum",
-  "front": "possum, posse, potuī, —",
-  "lemma": "possum",
-  "back": "can",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "be able to",
-   "may"
-  ],
-  "definition": "to be able to; to have the power or ability to",
-  "examples": [
-   "Tibi auxiliārī nōn possum."
-  ],
-  "examples_en": [
-   "I cannot help you."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 6.65,
-  "lemma_id": "possum",
-  "sense_index": 1,
-  "sense_count": 3,
-  "cue": "Tibi auxiliārī nōn possum.",
-  "share": 75.0,
-  "hint": "be able to",
-  "hint_context": "cannot help you",
-  "example_marks": [
-   {
-    "text": "possum",
-    "nth": 1
-   }
-  ],
-  "inflection": "irr",
-  "order": 210
- },
- {
-  "id": "urbs",
-  "front": "urbs, urbis",
-  "lemma": "urbs",
-  "back": "city",
+  "id": "subitō",
+  "front": "subitō",
+  "lemma": "subitō",
+  "back": "suddenly",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "a city (urbs = often Rome itself)",
+  "definition": "suddenly",
   "examples": [
-   "Rōma est urbs magna et antīqua."
+   "Subitō canis lātrat."
   ],
   "examples_en": [
-   "Rome is a great and ancient city."
+   "Suddenly a dog barks."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 6.18,
-  "share": 98.0,
-  "hint": "large town",
-  "hint_context": "the city of Rome",
-  "example_marks": [
-   {
-    "text": "urbs",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it urbano · en urban · pl urbanistyka",
-  "order": 211
- },
- {
-  "id": "multus",
-  "front": "multus, multa, multum",
-  "lemma": "multus",
-  "back": "much",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "many (pl.)"
-  ],
-  "definition": "much; plural: many",
-  "examples": [
-   "Multī hominēs in forō sunt."
-  ],
-  "examples_en": [
-   "There are many people in the forum."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
+  "pos": "Adverb",
   "gender": "",
-  "zipf": 6.15,
+  "zipf": 5.19,
   "share": 98.0,
-  "hint": "large amount",
-  "hint_context": "many people",
+  "hint": "all of a sudden",
+  "hint_context": "suddenly it rains",
   "example_marks": [
    {
-    "text": "Multī",
+    "text": "Subitō",
     "nth": 1
    }
   ],
-  "inflection": "adjective",
-  "cognates": "it molto · en multiply, multitude · pl multimedia",
-  "order": 212
+  "cognates": "it subito · en sudden · pl —",
+  "order": 234
  },
  {
   "id": "per",
@@ -4448,189 +4432,41 @@
     ]
    }
   ],
-  "order": 213
+  "order": 237
  },
  {
-  "id": "corpus",
-  "front": "corpus, corporis",
-  "lemma": "corpus",
-  "back": "body",
+  "id": "aurum",
+  "front": "aurum, aurī",
+  "lemma": "aurum",
+  "back": "gold",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "a body",
+  "definition": "gold",
   "examples": [
-   "Mēns sāna in corpore sānō."
+   "Nōn omne quod nitet aurum est."
   ],
   "examples_en": [
-   "A sound mind in a sound body."
+   "Not everything that shines is gold."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "n",
-  "zipf": 6.11,
+  "zipf": 5.32,
   "share": 98.0,
-  "hint": "physical body",
-  "hint_context": "a healthy body",
+  "hint": "precious yellow metal",
+  "hint_context": "a crown of gold",
   "example_marks": [
    {
-    "text": "corpore",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it corpo · en corpse, corporal · pl korpus",
-  "source": "Iuv. 10.356",
-  "order": 214
- },
- {
-  "id": "habeō",
-  "front": "habeō, habēre, habuī, habitum",
-  "lemma": "habeō",
-  "back": "have",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "hold"
-  ],
-  "definition": "to have, hold",
-  "examples": [
-   "Habeō duōs frātrēs."
-  ],
-  "examples_en": [
-   "I have two brothers."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 6.1,
-  "share": 98.0,
-  "hint": "possess",
-  "hint_context": "have a brother",
-  "example_marks": [
-   {
-    "text": "Habeō",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd conj.",
-  "cognates": "it avere · en habit · pl —",
-  "order": 215
- },
- {
-  "id": "bonus",
-  "front": "bonus, bona, bonum",
-  "lemma": "bonus",
-  "back": "good",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "good",
-  "examples": [
-   "Bonus vir semper vērum dīcit."
-  ],
-  "examples_en": [
-   "A good man always tells the truth."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 6.09,
-  "share": 98.0,
-  "hint": "quality",
-  "hint_context": "a good man",
-  "example_marks": [
-   {
-    "text": "Bonus",
-    "nth": 1
-   }
-  ],
-  "inflection": "adjective",
-  "cognates": "it buono · en bonus, bounty · pl bonus",
-  "order": 216
- },
- {
-  "id": "populus",
-  "front": "populus, populī",
-  "lemma": "populus",
-  "back": "people",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "nation"
-  ],
-  "definition": "a people, a nation (populus Rōmānus)",
-  "examples": [
-   "Populus Rōmānus bellum gessit."
-  ],
-  "examples_en": [
-   "The Roman people waged war."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 6.09,
-  "share": 98.0,
-  "hint": "a nation",
-  "hint_context": "the Roman people",
-  "example_marks": [
-   {
-    "text": "Populus",
+    "text": "aurum",
     "nth": 1
    }
   ],
   "inflection": "2nd decl.",
-  "cognates": "it popolo · en people, popular · pl populacja",
-  "order": 217
- },
- {
-  "id": "animus",
-  "front": "animus, animī",
-  "lemma": "animus",
-  "back": "spirit",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "mind",
-   "heart"
-  ],
-  "definition": "mind, spirit, feelings",
-  "examples": [
-   "Bonō animō es!"
-  ],
-  "examples_en": [
-   "Cheer up! (lit. be of good spirit)"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 6.23,
-  "lemma_id": "animus",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Bonō animō es!",
-  "share": 70.0,
-  "hint": "mind, feelings",
-  "hint_context": "in good spirits",
-  "example_marks": [
-   {
-    "text": "animō",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it animo · en animosity, unanimous · pl animusz",
-  "order": 218
+  "cognates": "it oro · en — · pl —",
+  "order": 238
  },
  {
   "id": "enim",
@@ -4697,191 +4533,42 @@
     ]
    }
   ],
-  "order": 219
+  "order": 243
  },
  {
-  "id": "exercitus",
-  "front": "exercitus, exercitūs",
-  "lemma": "exercitus",
-  "back": "army",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "an army",
-  "examples": [
-   "Caesar exercitum in Galliam dūxit."
-  ],
-  "examples_en": [
-   "Caesar led the army into Gaul."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 6.03,
-  "share": 98.0,
-  "hint": "soldiers",
-  "hint_context": "lead an army",
-  "example_marks": [
-   {
-    "text": "exercitum",
-    "nth": 1
-   }
-  ],
-  "inflection": "4th decl.",
-  "cognates": "it esercito · en exercise · pl —",
-  "order": 220
- },
- {
-  "id": "causa",
-  "front": "causa, causae",
-  "lemma": "causa",
-  "back": "cause",
+  "id": "magis",
+  "front": "magis",
+  "lemma": "magis",
+  "back": "more",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "reason"
+   "rather"
   ],
-  "definition": "a cause, reason",
+  "definition": "more, rather ('magis quam' = more than)",
   "examples": [
-   "Quae est causa bellī?"
+   "Mārcus pānem magis quam piscem amat."
   ],
   "examples_en": [
-   "What is the cause of the war?"
+   "Marcus likes bread more than fish."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 6.24,
-  "lemma_id": "causa",
-  "sense_index": 1,
-  "sense_count": 3,
-  "cue": "Quae est causa bellī?",
-  "share": 60.0,
-  "hint": "reason",
-  "hint_context": "the cause of it",
-  "example_marks": [
-   {
-    "text": "causa",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it causa, cosa · en cause · pl kauzalny",
-  "order": 221
- },
- {
-  "id": "omnis",
-  "front": "omnis, omne",
-  "lemma": "omnis",
-  "back": "all",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "everyone"
-  ],
-  "definition": "every one of a group; all, everyone",
-  "examples": [
-   "Omnēs hominēs mortālēs sunt."
-  ],
-  "examples_en": [
-   "All men are mortal."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
+  "pos": "Adverb",
   "gender": "",
-  "zipf": 6.71,
-  "lemma_id": "omnis",
-  "sense_index": 1,
-  "sense_count": 4,
-  "cue": "Omnēs hominēs mortālēs sunt.",
-  "share": 45.0,
-  "hint": "all of a group",
-  "hint_context": "all the men",
-  "example_marks": [
-   {
-    "text": "Omnēs",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd declension (i-stem)",
-  "order": 222
- },
- {
-  "id": "annus",
-  "front": "annus, annī",
-  "lemma": "annus",
-  "back": "year",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a year",
-  "examples": [
-   "Annus novus incipit."
-  ],
-  "examples_en": [
-   "The new year begins."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.99,
+  "zipf": 6.0,
   "share": 98.0,
-  "hint": "12 months",
-  "hint_context": "a happy new year",
+  "hint": "to a greater degree",
+  "hint_context": "more than ever",
   "example_marks": [
    {
-    "text": "Annus",
+    "text": "magis",
     "nth": 1
    }
   ],
-  "inflection": "2nd decl.",
-  "cognates": "it anno · en annual · pl —",
-  "order": 223
- },
- {
-  "id": "terra",
-  "front": "terra, terrae",
-  "lemma": "terra",
-  "back": "land",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "earth",
-   "ground"
-  ],
-  "definition": "land, earth; the Earth",
-  "examples": [
-   "Nautae terram tandem vīdērunt."
-  ],
-  "examples_en": [
-   "The sailors finally saw land."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.99,
-  "share": 98.0,
-  "hint": "land, ground",
-  "hint_context": "on land",
-  "example_marks": [
-   {
-    "text": "terram",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it terra · en terrain, territory · pl teren",
-  "order": 224
+  "cognates": "it più (Lat. 'plūs') · en magistrate · pl —",
+  "order": 244
  },
  {
   "id": "nē",
@@ -4980,188 +4667,7 @@
     ]
    }
   ],
-  "order": 225
- },
- {
-  "id": "sīc",
-  "front": "sīc",
-  "lemma": "sīc",
-  "back": "so",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "thus",
-   "like this"
-  ],
-  "definition": "so, thus, in this way",
-  "examples": [
-   "Sīc trānsit glōria mundī."
-  ],
-  "examples_en": [
-   "Thus passes the glory of the world."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 6.13,
-  "share": 98.0,
-  "hint": "in this way",
-  "hint_context": "just like this",
-  "example_marks": [
-   {
-    "text": "Sīc",
-    "nth": 1
-   }
-  ],
-  "cognates": "it sì · en sic · pl —",
-  "order": 226
- },
- {
-  "id": "locus",
-  "front": "locus, locī",
-  "lemma": "locus",
-  "back": "place",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "spot"
-  ],
-  "definition": "a place (plural 'loca')",
-  "examples": [
-   "Hic locus pulcher est."
-  ],
-  "examples_en": [
-   "This place is beautiful."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.97,
-  "share": 98.0,
-  "hint": "location",
-  "hint_context": "a quiet place",
-  "example_marks": [
-   {
-    "text": "locus",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl. (pl. loca)",
-  "cognates": "it luogo · en local, location · pl lokal",
-  "order": 227
- },
- {
-  "id": "verbum",
-  "front": "verbum, verbī",
-  "lemma": "verbum",
-  "back": "word",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a word",
-  "examples": [
-   "Verba volant, scrīpta manent."
-  ],
-  "examples_en": [
-   "Spoken words fly away, written ones remain."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.96,
-  "share": 98.0,
-  "hint": "spoken word",
-  "hint_context": "in a word",
-  "example_marks": [
-   {
-    "text": "Verba",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it verbo · en verb, verbal · pl werbalny",
-  "order": 228
- },
- {
-  "id": "manus",
-  "front": "manus, manūs",
-  "lemma": "manus",
-  "back": "hand",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the hand",
-  "examples": [
-   "Puer librum in manū tenet."
-  ],
-  "examples_en": [
-   "The boy holds a book in his hand."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 6.07,
-  "lemma_id": "manus",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Puer librum in manū tenet.",
-  "share": 75.0,
-  "hint": "body part",
-  "hint_context": "in my hand",
-  "example_marks": [
-   {
-    "text": "manū",
-    "nth": 1
-   }
-  ],
-  "inflection": "4th decl.",
-  "cognates": "it mano · en manual · pl manualny",
-  "order": 229
- },
- {
-  "id": "modus",
-  "front": "modus, modī",
-  "lemma": "modus",
-  "back": "way",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "manner",
-   "measure"
-  ],
-  "definition": "a way, manner; a measure, limit",
-  "examples": [
-   "Hōc modō rem faciam."
-  ],
-  "examples_en": [
-   "I'll do it this way."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.95,
-  "share": 98.0,
-  "hint": "manner",
-  "hint_context": "in this way",
-  "example_marks": [
-   {
-    "text": "modō",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it modo · en mode, model · pl moda",
-  "order": 230
+  "order": 249
  },
  {
   "id": "nec",
@@ -5244,192 +4750,79 @@
     ]
    }
   ],
-  "order": 231
+  "order": 255
  },
  {
-  "id": "deus",
-  "front": "deus, deī",
-  "lemma": "deus",
-  "back": "god",
+  "id": "incendium",
+  "front": "incendium, incendiī",
+  "lemma": "incendium",
+  "back": "fire",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "deity"
+   "blaze"
   ],
-  "definition": "a divine being worshipped as supernatural; a god",
+  "definition": "a fire (that burns a building), blaze",
   "examples": [
-   "Dī immortālēs, auxilium nōbīs dāte!"
+   "Incendium magnum Rōmam dēlet."
   ],
   "examples_en": [
-   "Immortal gods, give us help!"
-  ],
-  "claude": true,
-  "topic": "religion",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 6.36,
-  "lemma_id": "deus",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Dī immortālēs, auxilium nōbīs dāte!",
-  "share": 85.0,
-  "hint": "a pagan deity",
-  "hint_context": "the god of war",
-  "example_marks": [
-   {
-    "text": "Dī",
-    "nth": 1
-   }
-  ],
-  "inflection": "2",
-  "order": 232
- },
- {
-  "id": "vir",
-  "front": "vir, virī",
-  "lemma": "vir",
-  "back": "man",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a man (adult male, often brave)",
-  "examples": [
-   "Vir fortis nōn timet."
-  ],
-  "examples_en": [
-   "A brave man does not fear."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 6.09,
-  "lemma_id": "vir",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Vir fortis nōn timet.",
-  "share": 70.0,
-  "hint": "a (brave) man, husband",
-  "hint_context": "vir fortis",
-  "example_marks": [
-   {
-    "text": "Vir",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it virile · en virile, virtue · pl —",
-  "order": 233
- },
- {
-  "id": "opus",
-  "front": "opus, operis",
-  "lemma": "opus",
-  "back": "work (piece)",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "work",
-   "deed"
-  ],
-  "definition": "a piece of work, a work of art; 'opus est' = there is need",
-  "examples": [
-   "Hoc opus difficile est."
-  ],
-  "examples_en": [
-   "This task is difficult."
+   "A great fire destroys Rome."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "n",
-  "zipf": 5.94,
+  "zipf": 5.01,
   "share": 98.0,
-  "hint": "a finished piece",
-  "hint_context": "a work of art",
+  "hint": "building on fire",
+  "hint_context": "the great fire",
   "example_marks": [
    {
-    "text": "opus",
+    "text": "Incendium",
     "nth": 1
    }
   ],
-  "inflection": "3rd decl.",
-  "cognates": "it opera · en opus, operate · pl opera",
-  "order": 234
+  "inflection": "2nd decl.",
+  "cognates": "it incendio · en incendiary · pl —",
+  "order": 256
  },
  {
-  "id": "duo",
-  "front": "duo, duae, duo",
-  "lemma": "duo",
-  "back": "two",
+  "id": "niger",
+  "front": "niger, nigra, nigrum",
+  "lemma": "niger",
+  "back": "black",
   "band": 1,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "two",
+  "alts": [
+   "dark"
+  ],
+  "definition": "black, dark",
   "examples": [
-   "Duo frātrēs in hortō lūdunt."
+   "Nox nigra est."
   ],
   "examples_en": [
-   "Two brothers are playing in the garden."
+   "The night is black."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Numeral",
+  "pos": "Adjective",
   "gender": "",
-  "zipf": 6.07,
+  "zipf": 5.19,
   "share": 98.0,
-  "hint": "number 2",
-  "hint_context": "two days",
+  "hint": "colour of night",
+  "hint_context": "a black cat",
   "example_marks": [
    {
-    "text": "Duo",
+    "text": "nigra",
     "nth": 1
    }
   ],
-  "inflection": "numeral",
-  "cognates": "it due · en dual, duet · pl duet",
-  "order": 235
- },
- {
-  "id": "pater",
-  "front": "pater, patris",
-  "lemma": "pater",
-  "back": "father",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "male parent",
-  "examples": [
-   "Pater meus agricola est."
-  ],
-  "examples_en": [
-   "My father is a farmer."
-  ],
-  "claude": true,
-  "topic": "family",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 6.38,
-  "lemma_id": "pater",
-  "sense_index": 1,
-  "sense_count": 5,
-  "cue": "Pater meus agricola est.",
-  "share": 76.0,
-  "hint": "male parent",
-  "hint_context": "my father's house",
-  "example_marks": [
-   {
-    "text": "Pater",
-    "nth": 1
-   }
-  ],
-  "inflection": "3",
-  "order": 236
+  "inflection": "adjective",
+  "cognates": "it nero · en negro (dated) · pl —",
+  "order": 257
  },
  {
   "id": "ille~pronoun",
@@ -5497,184 +4890,41 @@
     ]
    }
   ],
-  "order": 237
+  "order": 261
  },
  {
-  "id": "et~adverb",
-  "front": "et",
-  "lemma": "et",
-  "back": "also",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "too",
-   "likewise"
-  ],
-  "definition": "in addition; likewise; as well (placed before the word it modifies)",
-  "examples": [
-   "Et tū hoc scīs."
-  ],
-  "examples_en": [
-   "You also know this."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 7.45,
-  "lemma_id": "et~adverb",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Et tū hoc scīs.",
-  "share": 9.0,
-  "hint": "too, as well",
-  "hint_context": "you too",
-  "example_marks": [
-   {
-    "text": "Et",
-    "nth": 1
-   }
-  ],
-  "order": 238
- },
- {
-  "id": "caput",
-  "front": "caput, capitis",
-  "lemma": "caput",
-  "back": "head",
+  "id": "annus",
+  "front": "annus, annī",
+  "lemma": "annus",
+  "back": "year",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "the head; also the chief point",
+  "definition": "a year",
   "examples": [
-   "Caput mihi dolet."
+   "Annus novus incipit."
   ],
   "examples_en": [
-   "My head hurts."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.88,
-  "share": 98.0,
-  "hint": "body part",
-  "hint_context": "a headache",
-  "example_marks": [
-   {
-    "text": "Caput",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it capo · en capital, chapter · pl kapitan",
-  "order": 239
- },
- {
-  "id": "aqua",
-  "front": "aqua, aquae",
-  "lemma": "aqua",
-  "back": "water",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "water",
-  "examples": [
-   "Aqua frīgida est."
-  ],
-  "examples_en": [
-   "The water is cold."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.87,
-  "share": 98.0,
-  "hint": "liquid",
-  "hint_context": "cold water",
-  "example_marks": [
-   {
-    "text": "Aqua",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it acqua · en aquarium, aquatic · pl akwarium",
-  "order": 240
- },
- {
-  "id": "mors",
-  "front": "mors, mortis",
-  "lemma": "mors",
-  "back": "death",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "death",
-  "examples": [
-   "Mors omnibus commūnis est."
-  ],
-  "examples_en": [
-   "Death is common to all."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.85,
-  "share": 98.0,
-  "hint": "end of life",
-  "hint_context": "life and death",
-  "example_marks": [
-   {
-    "text": "Mors",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it morte · en mortal · pl —",
-  "order": 241
- },
- {
-  "id": "ager",
-  "front": "ager, agrī",
-  "lemma": "ager",
-  "back": "field",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "land"
-  ],
-  "definition": "a field, farmland",
-  "examples": [
-   "Agricola in agrō labōrat."
-  ],
-  "examples_en": [
-   "The farmer works in the field."
+   "The new year begins."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "m",
-  "zipf": 5.84,
+  "zipf": 5.99,
   "share": 98.0,
-  "hint": "farmland",
-  "hint_context": "in the fields",
+  "hint": "12 months",
+  "hint_context": "a happy new year",
   "example_marks": [
    {
-    "text": "agrō",
+    "text": "Annus",
     "nth": 1
    }
   ],
   "inflection": "2nd decl.",
-  "cognates": "it agricoltura · en agriculture · pl agrotechnika",
-  "order": 242
+  "cognates": "it anno · en annual · pl —",
+  "order": 265
  },
  {
   "id": "quid",
@@ -5740,189 +4990,42 @@
     ]
    }
   ],
-  "order": 243
+  "order": 267
  },
  {
-  "id": "dux",
-  "front": "dux, ducis",
-  "lemma": "dux",
-  "back": "leader",
+  "id": "paulum",
+  "front": "paulum",
+  "lemma": "paulum",
+  "back": "a little",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "general",
-   "commander"
+   "a bit"
   ],
-  "definition": "a leader, general",
+  "definition": "a little, a bit",
   "examples": [
-   "Dux mīlitēs in proelium dūxit."
+   "Paulum dormiō post prandium."
   ],
   "examples_en": [
-   "The general led the soldiers into battle."
+   "I sleep a little after lunch."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.84,
-  "share": 98.0,
-  "hint": "commander",
-  "hint_context": "the general",
-  "example_marks": [
-   {
-    "text": "Dux",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it duca · en duke · pl —",
-  "order": 244
- },
- {
-  "id": "sum#2",
-  "front": "sum, esse, fuī, futūrus",
-  "lemma": "sum",
-  "back": "there is",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "there are",
-   "exist"
-  ],
-  "definition": "there is or there are; to exist (existential use)",
-  "examples": [
-   "Sunt multae stellae in caelō."
-  ],
-  "examples_en": [
-   "There are many stars in the sky."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
+  "pos": "Adverb",
   "gender": "",
-  "zipf": 7.5,
-  "lemma_id": "sum",
-  "sense_index": 2,
-  "sense_count": 4,
-  "cue": "Sunt multae stellae in caelō.",
-  "share": 12.0,
-  "hint": "there be",
-  "hint_context": "there are many stars",
-  "example_marks": [
-   {
-    "text": "Sunt",
-    "nth": 1
-   }
-  ],
-  "inflection": "irr",
-  "order": 245
- },
- {
-  "id": "novus",
-  "front": "novus, nova, novum",
-  "lemma": "novus",
-  "back": "new",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "new",
-  "examples": [
-   "Novum librum ēmī."
-  ],
-  "examples_en": [
-   "I bought a new book."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.83,
+  "zipf": 5.12,
   "share": 98.0,
-  "hint": "not old",
-  "hint_context": "a new book",
+  "hint": "small amount",
+  "hint_context": "rest a little",
   "example_marks": [
    {
-    "text": "Novum",
+    "text": "Paulum",
     "nth": 1
    }
   ],
-  "inflection": "adjective",
-  "cognates": "it nuovo · en novel, novice · pl nowy",
-  "order": 246
- },
- {
-  "id": "signum",
-  "front": "signum, signī",
-  "lemma": "signum",
-  "back": "sign",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "signal",
-   "standard"
-  ],
-  "definition": "a sign, signal; a military standard",
-  "examples": [
-   "Dux signum pugnae dedit."
-  ],
-  "examples_en": [
-   "The general gave the signal for battle."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.82,
-  "share": 98.0,
-  "hint": "mark, signal",
-  "hint_context": "give a signal",
-  "example_marks": [
-   {
-    "text": "signum",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it segno · en sign, signal · pl sygnał",
-  "order": 247
- },
- {
-  "id": "bellum",
-  "front": "bellum, bellī",
-  "lemma": "bellum",
-  "back": "war",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "war",
-  "examples": [
-   "Bellum longum et dūrum fuit."
-  ],
-  "examples_en": [
-   "The war was long and hard."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.81,
-  "share": 98.0,
-  "hint": "armed conflict",
-  "hint_context": "wage war",
-  "example_marks": [
-   {
-    "text": "Bellum",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it bellico · en belligerent · pl —",
-  "order": 248
+  "cognates": "it — · en paucity · pl —",
+  "order": 270
  },
  {
   "id": "noster",
@@ -5957,192 +5060,82 @@
    }
   ],
   "cognates": "it nostro · en — · pl —",
-  "order": 249
+  "order": 273
  },
  {
-  "id": "castra",
-  "front": "castra, castrōrum",
-  "lemma": "castra",
-  "back": "camp",
+  "id": "deus",
+  "front": "deus, deī",
+  "lemma": "deus",
+  "back": "god",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "military camp"
+   "deity"
   ],
-  "definition": "a military camp (plural form, singular meaning)",
+  "definition": "a divine being worshipped as supernatural; a god",
   "examples": [
-   "Mīlitēs castra pōnunt."
+   "Dī immortālēs, auxilium nōbīs dāte!"
   ],
   "examples_en": [
-   "The soldiers pitch camp."
+   "Immortal gods, give us help!"
   ],
   "claude": true,
-  "topic": "",
+  "topic": "religion",
   "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.8,
-  "share": 98.0,
-  "hint": "army's base",
-  "hint_context": "pitch camp",
+  "gender": "m",
+  "zipf": 6.36,
+  "lemma_id": "deus",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Dī immortālēs, auxilium nōbīs dāte!",
+  "share": 85.0,
+  "hint": "a pagan deity",
+  "hint_context": "the god of war",
   "example_marks": [
    {
-    "text": "castra",
+    "text": "Dī",
     "nth": 1
    }
   ],
-  "inflection": "2nd decl., plural only",
-  "cognates": "it castello · en -chester, castle · pl —",
-  "order": 250
+  "inflection": "2",
+  "order": 274
  },
  {
-  "id": "tamen",
-  "front": "tamen",
-  "lemma": "tamen",
-  "back": "nevertheless",
+  "id": "ita",
+  "front": "ita",
+  "lemma": "ita",
+  "back": "so",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "however",
-   "still",
-   "yet"
+   "thus",
+   "yes"
   ],
-  "definition": "in spite of that; even so; all the same",
+  "definition": "so, thus, in this way; ('ita vērō') yes",
   "examples": [
-   "Difficile est; tamen id faciam."
+   "Ita est, amīce."
   ],
   "examples_en": [
-   "It is difficult; nevertheless, I will do it."
+   "That's how it is, my friend."
   ],
   "claude": true,
   "topic": "",
   "pos": "Adverb",
   "gender": "",
-  "zipf": 6.33,
-  "lemma_id": "tamen",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Difficile est; tamen id faciam.",
-  "share": 90.0,
-  "hint": "despite that",
-  "hint_context": "it is hard, yet I will try",
-  "example_marks": [
-   {
-    "text": "tamen",
-    "nth": 1
-   }
-  ],
-  "order": 251
- },
- {
-  "id": "malus",
-  "front": "malus, mala, malum",
-  "lemma": "malus",
-  "back": "bad",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "evil"
-  ],
-  "definition": "bad, evil (mālum with long ā = apple)",
-  "examples": [
-   "Hic puer malus est."
-  ],
-  "examples_en": [
-   "This boy is bad."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.79,
+  "zipf": 6.29,
   "share": 98.0,
-  "hint": "not good",
-  "hint_context": "a bad idea",
+  "hint": "in this way; yes",
+  "hint_context": "just so",
   "example_marks": [
    {
-    "text": "malus",
+    "text": "Ita",
     "nth": 1
    }
   ],
-  "inflection": "adjective",
-  "cognates": "it male · en malice, malign · pl —",
-  "order": 252
- },
- {
-  "id": "certus",
-  "front": "certus, certa, certum",
-  "lemma": "certus",
-  "back": "certain",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "sure",
-   "fixed"
-  ],
-  "definition": "sure, certain; fixed",
-  "examples": [
-   "Certum est."
-  ],
-  "examples_en": [
-   "It is certain."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.76,
-  "share": 98.0,
-  "hint": "no doubt",
-  "hint_context": "for certain",
-  "example_marks": [
-   {
-    "text": "Certum",
-    "nth": 1
-   }
-  ],
-  "inflection": "adjective",
-  "cognates": "it certo · en certain · pl —",
-  "order": 253
- },
- {
-  "id": "dolor",
-  "front": "dolor, dolōris",
-  "lemma": "dolor",
-  "back": "pain",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "grief"
-  ],
-  "definition": "pain; grief",
-  "examples": [
-   "Dolor capitis mē vexat."
-  ],
-  "examples_en": [
-   "A headache is troubling me."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.75,
-  "share": 98.0,
-  "hint": "hurt",
-  "hint_context": "a sharp pain",
-  "example_marks": [
-   {
-    "text": "Dolor",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it dolore · en dolorous · pl —",
-  "order": 254
+  "cognates": "it — · en — · pl —",
+  "order": 277
  },
  {
   "id": "post",
@@ -6177,188 +5170,83 @@
    }
   ],
   "cognates": "it poi · en post-war, postpone · pl —",
-  "order": 255
+  "order": 279
  },
  {
-  "id": "Rōmānus",
-  "front": "Rōmānus, Rōmāna, Rōmānum",
-  "lemma": "Rōmānus",
-  "back": "Roman",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "Roman; (as noun) a Roman",
-  "examples": [
-   "Rōmānī in lectīs cēnant."
-  ],
-  "examples_en": [
-   "Romans dine lying on couches."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.74,
-  "share": 98.0,
-  "hint": "from the city on the Tiber",
-  "hint_context": "the Roman people",
-  "example_marks": [
-   {
-    "text": "Rōmānī",
-    "nth": 1
-   }
-  ],
-  "inflection": "adjective",
-  "cognates": "it romano · en Roman · pl rzymski",
-  "order": 256
- },
- {
-  "id": "dominus",
-  "front": "dominus, dominī",
-  "lemma": "dominus",
-  "back": "master",
+  "id": "opus",
+  "front": "opus, operis",
+  "lemma": "opus",
+  "back": "work (piece)",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "lord",
-   "owner"
+   "work",
+   "deed"
   ],
-  "definition": "a master, owner; 'Dominus' = the Lord",
+  "definition": "a piece of work, a work of art; 'opus est' = there is need",
   "examples": [
-   "Dominus servōs vocat."
+   "Hoc opus difficile est."
   ],
   "examples_en": [
-   "The master calls the slaves."
+   "This task is difficult."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.74,
+  "gender": "n",
+  "zipf": 5.94,
   "share": 98.0,
-  "hint": "owner, lord",
-  "hint_context": "the master of the house",
+  "hint": "a finished piece",
+  "hint_context": "a work of art",
   "example_marks": [
    {
-    "text": "Dominus",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it don, dominare · en dominate, domain · pl dominować",
-  "order": 257
- },
- {
-  "id": "ferō",
-  "front": "ferō, ferre, tulī, lātum",
-  "lemma": "ferō",
-  "back": "carry",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "bear",
-   "bring"
-  ],
-  "definition": "to carry, bear, bring; endure",
-  "examples": [
-   "Servus onus grave fert."
-  ],
-  "examples_en": [
-   "The slave carries a heavy load."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.74,
-  "share": 98.0,
-  "hint": "carry, endure",
-  "hint_context": "bear a burden",
-  "example_marks": [
-   {
-    "text": "fert",
-    "nth": 1
-   }
-  ],
-  "inflection": "irr.",
-  "cognates": "it -ferire (offrire) · en transfer, offer · pl —",
-  "order": 258
- },
- {
-  "id": "patior",
-  "front": "patior, patī, passus sum",
-  "lemma": "patior",
-  "back": "suffer",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "endure",
-   "allow"
-  ],
-  "definition": "to suffer, endure; to allow",
-  "examples": [
-   "Multa patimur prō patriā."
-  ],
-  "examples_en": [
-   "We endure much for our country."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.74,
-  "share": 98.0,
-  "hint": "endure",
-  "hint_context": "suffer pain",
-  "example_marks": [
-   {
-    "text": "patimur",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj. -iō, deponent",
-  "cognates": "it patire · en patient, passion · pl pasja",
-  "order": 259
- },
- {
-  "id": "honor",
-  "front": "honor, honōris",
-  "lemma": "honor",
-  "back": "honor",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "office"
-  ],
-  "definition": "honor; a public office",
-  "examples": [
-   "Mīles prō honōre pugnat."
-  ],
-  "examples_en": [
-   "The soldier fights for honor."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.73,
-  "share": 98.0,
-  "hint": "respect, office",
-  "hint_context": "a great honor",
-  "example_marks": [
-   {
-    "text": "honōre",
+    "text": "opus",
     "nth": 1
    }
   ],
   "inflection": "3rd decl.",
-  "cognates": "it onore · en honor · pl honor",
-  "order": 260
+  "cognates": "it opera · en opus, operate · pl opera",
+  "order": 280
+ },
+ {
+  "id": "deus#2",
+  "front": "deus, deī",
+  "lemma": "deus",
+  "back": "God",
+  "band": 1,
+  "kind": "word",
+  "register": "literary",
+  "alts": [
+   "the Lord"
+  ],
+  "definition": "the one God of Christian belief",
+  "examples": [
+   "Deus mundum creāvit."
+  ],
+  "examples_en": [
+   "God created the world."
+  ],
+  "claude": true,
+  "topic": "ecclesiastical",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 6.36,
+  "lemma_id": "deus",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Deus mundum creāvit.",
+  "share": 15.0,
+  "hint": "the one God, capitalized",
+  "hint_context": "Christian creed",
+  "example_marks": [
+   {
+    "text": "Deus",
+    "nth": 1
+   }
+  ],
+  "inflection": "2",
+  "order": 284
  },
  {
   "id": "quam~conjunction",
@@ -6390,192 +5278,42 @@
     "nth": 1
    }
   ],
-  "order": 261
+  "order": 285
  },
  {
-  "id": "inquam",
-  "front": "inquam, inquis, inquit",
-  "lemma": "inquam",
-  "back": "say",
+  "id": "quōmodo",
+  "front": "quōmodo",
+  "lemma": "quōmodo",
+  "back": "how",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "says"
+   "in what way"
   ],
-  "definition": "say (only with direct speech, placed inside the quote: «…», inquit)",
+  "definition": "how?, in what way",
   "examples": [
-   "«Venī», inquit, «et vidē.»"
+   "Quōmodo domum redīmus?"
   ],
   "examples_en": [
-   "\"Come,\" he says, \"and see.\""
+   "How do we get back home?"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Verb",
+  "pos": "Adverb",
   "gender": "",
-  "zipf": 6.05,
+  "zipf": 5.17,
   "share": 98.0,
-  "hint": "said inside a quotation",
-  "hint_context": "«…», he said",
+  "hint": "in what way?",
+  "hint_context": "how are you?",
   "example_marks": [
    {
-    "text": "inquit",
+    "text": "Quōmodo",
     "nth": 1
    }
   ],
-  "inflection": "defective",
-  "cognates": "it — · en — · pl —",
-  "order": 262
- },
- {
-  "id": "ergō",
-  "front": "ergō",
-  "lemma": "ergō",
-  "back": "therefore",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "so"
-  ],
-  "definition": "therefore, so",
-  "examples": [
-   "Cōgitō, ergō sum."
-  ],
-  "examples_en": [
-   "I think, therefore I am."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.85,
-  "share": 98.0,
-  "hint": "as a result",
-  "hint_context": "so then",
-  "example_marks": [
-   {
-    "text": "ergō",
-    "nth": 1
-   }
-  ],
-  "cognates": "it ergo · en ergo · pl —",
-  "source": "Descartes",
-  "order": 263
- },
- {
-  "id": "quam",
-  "front": "quam",
-  "lemma": "quam",
-  "back": "as",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "as ... as"
-  ],
-  "definition": "in comparisons, with tam: as much as, to the same degree",
-  "examples": [
-   "Puer tam altus est quam pater."
-  ],
-  "examples_en": [
-   "The boy is as tall as his father."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 6.71,
-  "lemma_id": "quam",
-  "sense_index": 1,
-  "sense_count": 3,
-  "cue": "Puer tam altus est quam pater.",
-  "share": 30.0,
-  "hint": "tam ... quam comparison",
-  "hint_context": "as tall as",
-  "example_marks": [
-   {
-    "text": "quam",
-    "nth": 1
-   }
-  ],
-  "order": 264
- },
- {
-  "id": "etiam",
-  "front": "etiam",
-  "lemma": "etiam",
-  "back": "also",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "too",
-   "as well"
-  ],
-  "definition": "in addition; likewise, also, too",
-  "examples": [
-   "Puella etiam cantat."
-  ],
-  "examples_en": [
-   "The girl also sings."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 6.5,
-  "lemma_id": "etiam",
-  "sense_index": 1,
-  "sense_count": 4,
-  "cue": "Puella etiam cantat.",
-  "share": 48.0,
-  "hint": "in addition",
-  "hint_context": "he also came",
-  "example_marks": [
-   {
-    "text": "etiam",
-    "nth": 1
-   }
-  ],
-  "order": 265
- },
- {
-  "id": "tum",
-  "front": "tum",
-  "lemma": "tum",
-  "back": "then",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "at that time",
-   "next"
-  ],
-  "definition": "then, at that time; next",
-  "examples": [
-   "Tum Mārcus rīdet."
-  ],
-  "examples_en": [
-   "Then Marcus laughs."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 6.19,
-  "share": 98.0,
-  "hint": "next in a story",
-  "hint_context": "and then",
-  "example_marks": [
-   {
-    "text": "Tum",
-    "nth": 1
-   }
-  ],
-  "cognates": "it — · en — · pl —",
-  "order": 266
+  "cognates": "it come · en — · pl —",
+  "order": 288
  },
  {
   "id": "quod~pronoun",
@@ -6610,192 +5348,80 @@
     "nth": 1
    }
   ],
-  "order": 267
+  "order": 291
  },
  {
-  "id": "pars",
-  "front": "pars, partis",
-  "lemma": "pars",
-  "back": "part",
+  "id": "valē",
+  "front": "valē",
+  "lemma": "valē",
+  "back": "goodbye",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "portion",
-   "piece",
-   "share"
+   "farewell"
   ],
-  "definition": "a piece or portion of a whole",
+  "definition": "goodbye! farewell! (to one person; 'valēte' to several)",
   "examples": [
-   "Magna pars agrī aquā tēcta est."
+   "Valē, amīce! Mox tē videō."
   ],
   "examples_en": [
-   "A large part of the field is covered with water."
+   "Goodbye, friend! See you soon."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Interjection",
+  "gender": "",
+  "zipf": 5.11,
+  "share": 98.0,
+  "hint": "said when leaving",
+  "hint_context": "say goodbye",
+  "example_marks": [
+   {
+    "text": "Valē",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en valediction · pl —",
+  "order": 292
+ },
+ {
+  "id": "manus",
+  "front": "manus, manūs",
+  "lemma": "manus",
+  "back": "hand",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the hand",
+  "examples": [
+   "Puer librum in manū tenet."
+  ],
+  "examples_en": [
+   "The boy holds a book in his hand."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 6.33,
-  "lemma_id": "pars",
+  "zipf": 6.07,
+  "lemma_id": "manus",
   "sense_index": 1,
-  "sense_count": 5,
-  "cue": "Magna pars agrī aquā tēcta est.",
-  "share": 50.0,
-  "hint": "piece or portion",
-  "hint_context": "a large part of the field",
+  "sense_count": 2,
+  "cue": "Puer librum in manū tenet.",
+  "share": 75.0,
+  "hint": "body part",
+  "hint_context": "in my hand",
   "example_marks": [
    {
-    "text": "pars",
+    "text": "manū",
     "nth": 1
    }
   ],
-  "inflection": "3",
-  "order": 268
- },
- {
-  "id": "arma",
-  "front": "arma, armōrum",
-  "lemma": "arma",
-  "back": "weapons",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "arms"
-  ],
-  "definition": "weapons, arms (plural only)",
-  "examples": [
-   "Arma virumque canō."
-  ],
-  "examples_en": [
-   "I sing of arms and the man."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.68,
-  "share": 98.0,
-  "hint": "for fighting",
-  "hint_context": "take up arms",
-  "example_marks": [
-   {
-    "text": "Arma",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl., plural only",
-  "cognates": "it arma · en arms, army · pl armia",
-  "source": "Verg. Aen. 1.1",
-  "order": 269
- },
- {
-  "id": "labor",
-  "front": "labor, labōris",
-  "lemma": "labor",
-  "back": "work",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "toil",
-   "effort"
-  ],
-  "definition": "work, toil, effort",
-  "examples": [
-   "Labor omnia vincit."
-  ],
-  "examples_en": [
-   "Hard work conquers everything."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.68,
-  "share": 98.0,
-  "hint": "noun: toil",
-  "hint_context": "hard work",
-  "example_marks": [
-   {
-    "text": "Labor",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it lavoro · en labor · pl laboratorium",
-  "source": "after Verg. G. 1.145",
-  "order": 270
- },
- {
-  "id": "nunc",
-  "front": "nunc",
-  "lemma": "nunc",
-  "back": "now",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "now",
-  "examples": [
-   "Nunc est bibendum."
-  ],
-  "examples_en": [
-   "Now is the time to drink."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 6.18,
-  "share": 98.0,
-  "hint": "right now, at present",
-  "hint_context": "nunc est bibendum",
-  "example_marks": [
-   {
-    "text": "Nunc",
-    "nth": 1
-   }
-  ],
-  "source": "Hor. Carm. 1.37.1",
-  "order": 271
- },
- {
-  "id": "loquor",
-  "front": "loquor, loquī, locūtus sum",
-  "lemma": "loquor",
-  "back": "speak",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "talk"
-  ],
-  "definition": "to speak (deponent: passive forms, active meaning)",
-  "examples": [
-   "Loquerisne Latīnē, amīce?"
-  ],
-  "examples_en": [
-   "Do you speak Latin, friend?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.66,
-  "share": 98.0,
-  "hint": "talk",
-  "hint_context": "speak Latin",
-  "example_marks": [
-   {
-    "text": "Loquerisne",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj., deponent",
-  "cognates": "it eloquente · en eloquent, colloquial · pl —",
-  "order": 272
+  "inflection": "4th decl.",
+  "cognates": "it mano · en manual · pl manualny",
+  "order": 295
  },
  {
   "id": "quis~determiner",
@@ -6829,180 +5455,161 @@
     "nth": 1
    }
   ],
-  "order": 273
+  "order": 297
  },
  {
-  "id": "semper",
-  "front": "semper",
-  "lemma": "semper",
-  "back": "always",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "always",
-  "examples": [
-   "Amīcus meus semper vērum dīcit."
-  ],
-  "examples_en": [
-   "My friend always tells the truth."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 5.81,
-  "share": 98.0,
-  "hint": "every time",
-  "hint_context": "always and everywhere",
-  "example_marks": [
-   {
-    "text": "semper",
-    "nth": 1
-   }
-  ],
-  "cognates": "it sempre · en sempervirent (botany) · pl —",
-  "order": 274
- },
- {
-  "id": "quoque",
-  "front": "quoque",
-  "lemma": "quoque",
-  "back": "also",
+  "id": "manus#2",
+  "front": "manus, manūs",
+  "lemma": "manus",
+  "back": "band",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "too"
+   "troop"
   ],
-  "definition": "also, too (after the word it stresses: 'ego quoque' = me too)",
+  "definition": "a band of men",
   "examples": [
-   "Ego quoque ēsuriō."
+   "Parva manus mīlitum urbem dēfendit."
   ],
   "examples_en": [
-   "I'm hungry too."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 6.15,
-  "share": 98.0,
-  "hint": "as well, placed after the word",
-  "hint_context": "me too",
-  "example_marks": [
-   {
-    "text": "quoque",
-    "nth": 1
-   }
-  ],
-  "cognates": "it — · en — · pl —",
-  "order": 275
- },
- {
-  "id": "via",
-  "front": "via, viae",
-  "lemma": "via",
-  "back": "road",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "way",
-   "street"
-  ],
-  "definition": "a road, way",
-  "examples": [
-   "Omnēs viae Rōmam dūcunt."
-  ],
-  "examples_en": [
-   "All roads lead to Rome."
+   "A small band of soldiers defended the city."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 5.65,
-  "share": 98.0,
-  "hint": "road, route",
-  "hint_context": "the Appian Way",
+  "zipf": 6.07,
+  "lemma_id": "manus",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Parva manus mīlitum urbem dēfendit.",
+  "share": 23.0,
+  "hint": "group of men",
+  "hint_context": "a small band",
   "example_marks": [
    {
-    "text": "viae",
+    "text": "manus",
     "nth": 1
    }
   ],
-  "inflection": "1st decl.",
-  "cognates": "it via · en via, voyage · pl —",
-  "order": 276
+  "inflection": "4th decl.",
+  "cognates": "it mano · en manual · pl manualny",
+  "order": 299
  },
  {
-  "id": "hic~adverb",
-  "front": "hīc",
-  "lemma": "hic",
-  "back": "here",
+  "id": "sum",
+  "front": "sum, esse, fuī, futūrus",
+  "lemma": "sum",
+  "back": "be",
   "band": 1,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "in this place"
+   "exist"
   ],
-  "definition": "in or at this place",
+  "definition": "to be; to exist; to be in a state or condition (copula)",
   "examples": [
-   "Hīc nōn sumus sōlī."
+   "Fessus sum, sed laetus."
   ],
   "examples_en": [
-   "We are not alone here."
+   "I am tired, but happy."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 7.5,
+  "lemma_id": "sum",
+  "sense_index": 1,
+  "sense_count": 4,
+  "cue": "Fessus sum, sed laetus.",
+  "share": 75.0,
+  "hint": "to be (state)",
+  "hint_context": "I am tired",
+  "example_marks": [
+   {
+    "text": "sum",
+    "nth": 1
+   }
+  ],
+  "inflection": "irr",
+  "order": 300
+ },
+ {
+  "id": "nōn",
+  "front": "nōn",
+  "lemma": "nōn",
+  "back": "not",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "no"
+  ],
+  "definition": "negates a word, phrase, or clause; the ordinary negation",
+  "examples": [
+   "Nōn intellegō quid dicās, amīce."
+  ],
+  "examples_en": [
+   "I don't understand what you're saying, friend."
   ],
   "claude": true,
   "topic": "",
   "pos": "Adverb",
   "gender": "",
-  "zipf": 6.99,
-  "share": 14.0,
-  "hint": "location adverb",
-  "hint_context": "stay here",
+  "zipf": 6.75,
+  "lemma_id": "nōn",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Nōn intellegō quid dicās, amīce.",
+  "share": 96.0,
+  "hint": "ordinary negation",
+  "hint_context": "I do not understand",
   "example_marks": [
    {
-    "text": "Hīc",
+    "text": "Nōn",
     "nth": 1
    }
   ],
-  "order": 277
+  "order": 301
  },
  {
-  "id": "ignis",
-  "front": "ignis, ignis",
-  "lemma": "ignis",
-  "back": "fire",
+  "id": "magnus",
+  "front": "magnus, magna, magnum",
+  "lemma": "magnus",
+  "back": "great",
   "band": 1,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "fire",
+  "alts": [
+   "big",
+   "large"
+  ],
+  "definition": "big, great",
   "examples": [
-   "Ignis in focō ārdet."
+   "Rōma est urbs magna."
   ],
   "examples_en": [
-   "The fire is burning on the hearth."
+   "Rome is a great city."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.63,
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 6.24,
   "share": 98.0,
-  "hint": "flames",
-  "hint_context": "light a fire",
+  "hint": "size, importance",
+  "hint_context": "a great man",
   "example_marks": [
    {
-    "text": "Ignis",
+    "text": "magna",
     "nth": 1
    }
   ],
-  "inflection": "3rd decl.",
-  "cognates": "it ignifugo · en ignite · pl —",
-  "order": 278
+  "inflection": "adjective",
+  "cognates": "it magno · en magnify, magnitude · pl —",
+  "order": 302
  },
  {
   "id": "quī~determiner",
@@ -7068,7 +5675,2037 @@
     ]
    }
   ],
-  "order": 279
+  "order": 303
+ },
+ {
+  "id": "hostis",
+  "front": "hostis, hostis",
+  "lemma": "hostis",
+  "back": "enemy",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "foe"
+  ],
+  "definition": "an enemy (of the state; usually plural)",
+  "examples": [
+   "Hostēs urbem oppugnant."
+  ],
+  "examples_en": [
+   "The enemies are attacking the city."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 6.21,
+  "share": 98.0,
+  "hint": "public enemy",
+  "hint_context": "the enemy",
+  "example_marks": [
+   {
+    "text": "Hostēs",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it ostile · en hostile · pl —",
+  "order": 304
+ },
+ {
+  "id": "tempus",
+  "front": "tempus, temporis",
+  "lemma": "tempus",
+  "back": "time",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "season"
+  ],
+  "definition": "time; a period",
+  "examples": [
+   "Tempus celeriter fugit."
+  ],
+  "examples_en": [
+   "Time flies quickly."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 6.2,
+  "share": 98.0,
+  "hint": "duration",
+  "hint_context": "time flies",
+  "example_marks": [
+   {
+    "text": "Tempus",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it tempo · en temporary, tempo · pl tempo",
+  "order": 305
+ },
+ {
+  "id": "possum",
+  "front": "possum, posse, potuī, —",
+  "lemma": "possum",
+  "back": "can",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be able to",
+   "may"
+  ],
+  "definition": "to be able to; to have the power or ability to",
+  "examples": [
+   "Tibi auxiliārī nōn possum."
+  ],
+  "examples_en": [
+   "I cannot help you."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 6.65,
+  "lemma_id": "possum",
+  "sense_index": 1,
+  "sense_count": 3,
+  "cue": "Tibi auxiliārī nōn possum.",
+  "share": 75.0,
+  "hint": "be able to",
+  "hint_context": "cannot help you",
+  "example_marks": [
+   {
+    "text": "possum",
+    "nth": 1
+   }
+  ],
+  "inflection": "irr",
+  "order": 306
+ },
+ {
+  "id": "urbs",
+  "front": "urbs, urbis",
+  "lemma": "urbs",
+  "back": "city",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a city (urbs = often Rome itself)",
+  "examples": [
+   "Rōma est urbs magna et antīqua."
+  ],
+  "examples_en": [
+   "Rome is a great and ancient city."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 6.18,
+  "share": 98.0,
+  "hint": "large town",
+  "hint_context": "the city of Rome",
+  "example_marks": [
+   {
+    "text": "urbs",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it urbano · en urban · pl urbanistyka",
+  "order": 307
+ },
+ {
+  "id": "multus",
+  "front": "multus, multa, multum",
+  "lemma": "multus",
+  "back": "much",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "many (pl.)"
+  ],
+  "definition": "much; plural: many",
+  "examples": [
+   "Multī hominēs in forō sunt."
+  ],
+  "examples_en": [
+   "There are many people in the forum."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 6.15,
+  "share": 98.0,
+  "hint": "large amount",
+  "hint_context": "many people",
+  "example_marks": [
+   {
+    "text": "Multī",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it molto · en multiply, multitude · pl multimedia",
+  "order": 308
+ },
+ {
+  "id": "corpus",
+  "front": "corpus, corporis",
+  "lemma": "corpus",
+  "back": "body",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a body",
+  "examples": [
+   "Mēns sāna in corpore sānō."
+  ],
+  "examples_en": [
+   "A sound mind in a sound body."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 6.11,
+  "share": 98.0,
+  "hint": "physical body",
+  "hint_context": "a healthy body",
+  "example_marks": [
+   {
+    "text": "corpore",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it corpo · en corpse, corporal · pl korpus",
+  "source": "Iuv. 10.356",
+  "order": 310
+ },
+ {
+  "id": "habeō",
+  "front": "habeō, habēre, habuī, habitum",
+  "lemma": "habeō",
+  "back": "have",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hold"
+  ],
+  "definition": "to have, hold",
+  "examples": [
+   "Habeō duōs frātrēs."
+  ],
+  "examples_en": [
+   "I have two brothers."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 6.1,
+  "share": 98.0,
+  "hint": "possess",
+  "hint_context": "have a brother",
+  "example_marks": [
+   {
+    "text": "Habeō",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd conj.",
+  "cognates": "it avere · en habit · pl —",
+  "order": 311
+ },
+ {
+  "id": "bonus",
+  "front": "bonus, bona, bonum",
+  "lemma": "bonus",
+  "back": "good",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "good",
+  "examples": [
+   "Bonus vir semper vērum dīcit."
+  ],
+  "examples_en": [
+   "A good man always tells the truth."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 6.09,
+  "share": 98.0,
+  "hint": "quality",
+  "hint_context": "a good man",
+  "example_marks": [
+   {
+    "text": "Bonus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it buono · en bonus, bounty · pl bonus",
+  "order": 312
+ },
+ {
+  "id": "populus",
+  "front": "populus, populī",
+  "lemma": "populus",
+  "back": "people",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "nation"
+  ],
+  "definition": "a people, a nation (populus Rōmānus)",
+  "examples": [
+   "Populus Rōmānus bellum gessit."
+  ],
+  "examples_en": [
+   "The Roman people waged war."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 6.09,
+  "share": 98.0,
+  "hint": "a nation",
+  "hint_context": "the Roman people",
+  "example_marks": [
+   {
+    "text": "Populus",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it popolo · en people, popular · pl populacja",
+  "order": 313
+ },
+ {
+  "id": "animus",
+  "front": "animus, animī",
+  "lemma": "animus",
+  "back": "spirit",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "mind",
+   "heart"
+  ],
+  "definition": "mind, spirit, feelings",
+  "examples": [
+   "Bonō animō es!"
+  ],
+  "examples_en": [
+   "Cheer up! (lit. be of good spirit)"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 6.23,
+  "lemma_id": "animus",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Bonō animō es!",
+  "share": 70.0,
+  "hint": "mind, feelings",
+  "hint_context": "in good spirits",
+  "example_marks": [
+   {
+    "text": "animō",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it animo · en animosity, unanimous · pl animusz",
+  "order": 314
+ },
+ {
+  "id": "ille~article",
+  "front": "ille, illa, illud",
+  "lemma": "ille",
+  "back": "the",
+  "band": 1,
+  "kind": "function",
+  "register": "literary",
+  "alts": [],
+  "definition": "definite article, used in Late Latin and medieval prose, mostly in translation",
+  "examples": [
+   "Illa domus in colle stat."
+  ],
+  "examples_en": [
+   "The house stands on the hill."
+  ],
+  "claude": true,
+  "topic": "medieval",
+  "pos": "Article",
+  "gender": "",
+  "zipf": 6.77,
+  "share": 3.0,
+  "hint": "late Latin, no classical use",
+  "hint_context": "the house on the hill",
+  "example_marks": [
+   {
+    "text": "Illa",
+    "nth": 1
+   }
+  ],
+  "order": 315
+ },
+ {
+  "id": "exercitus",
+  "front": "exercitus, exercitūs",
+  "lemma": "exercitus",
+  "back": "army",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an army",
+  "examples": [
+   "Caesar exercitum in Galliam dūxit."
+  ],
+  "examples_en": [
+   "Caesar led the army into Gaul."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 6.03,
+  "share": 98.0,
+  "hint": "soldiers",
+  "hint_context": "lead an army",
+  "example_marks": [
+   {
+    "text": "exercitum",
+    "nth": 1
+   }
+  ],
+  "inflection": "4th decl.",
+  "cognates": "it esercito · en exercise · pl —",
+  "order": 316
+ },
+ {
+  "id": "causa",
+  "front": "causa, causae",
+  "lemma": "causa",
+  "back": "cause",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "reason"
+  ],
+  "definition": "a cause, reason",
+  "examples": [
+   "Quae est causa bellī?"
+  ],
+  "examples_en": [
+   "What is the cause of the war?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 6.24,
+  "lemma_id": "causa",
+  "sense_index": 1,
+  "sense_count": 3,
+  "cue": "Quae est causa bellī?",
+  "share": 60.0,
+  "hint": "reason",
+  "hint_context": "the cause of it",
+  "example_marks": [
+   {
+    "text": "causa",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it causa, cosa · en cause · pl kauzalny",
+  "order": 317
+ },
+ {
+  "id": "omnis",
+  "front": "omnis, omne",
+  "lemma": "omnis",
+  "back": "all",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "everyone"
+  ],
+  "definition": "every one of a group; all, everyone",
+  "examples": [
+   "Omnēs hominēs mortālēs sunt."
+  ],
+  "examples_en": [
+   "All men are mortal."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 6.71,
+  "lemma_id": "omnis",
+  "sense_index": 1,
+  "sense_count": 4,
+  "cue": "Omnēs hominēs mortālēs sunt.",
+  "share": 45.0,
+  "hint": "all of a group",
+  "hint_context": "all the men",
+  "example_marks": [
+   {
+    "text": "Omnēs",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd declension (i-stem)",
+  "order": 318
+ },
+ {
+  "id": "terra",
+  "front": "terra, terrae",
+  "lemma": "terra",
+  "back": "land",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "earth",
+   "ground"
+  ],
+  "definition": "land, earth; the Earth",
+  "examples": [
+   "Nautae terram tandem vīdērunt."
+  ],
+  "examples_en": [
+   "The sailors finally saw land."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.99,
+  "share": 98.0,
+  "hint": "land, ground",
+  "hint_context": "on land",
+  "example_marks": [
+   {
+    "text": "terram",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it terra · en terrain, territory · pl teren",
+  "order": 319
+ },
+ {
+  "id": "sīc",
+  "front": "sīc",
+  "lemma": "sīc",
+  "back": "so",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "thus",
+   "like this"
+  ],
+  "definition": "so, thus, in this way",
+  "examples": [
+   "Sīc trānsit glōria mundī."
+  ],
+  "examples_en": [
+   "Thus passes the glory of the world."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.13,
+  "share": 98.0,
+  "hint": "in this way",
+  "hint_context": "just like this",
+  "example_marks": [
+   {
+    "text": "Sīc",
+    "nth": 1
+   }
+  ],
+  "cognates": "it sì · en sic · pl —",
+  "order": 320
+ },
+ {
+  "id": "locus",
+  "front": "locus, locī",
+  "lemma": "locus",
+  "back": "place",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "spot"
+  ],
+  "definition": "a place (plural 'loca')",
+  "examples": [
+   "Hic locus pulcher est."
+  ],
+  "examples_en": [
+   "This place is beautiful."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.97,
+  "share": 98.0,
+  "hint": "location",
+  "hint_context": "a quiet place",
+  "example_marks": [
+   {
+    "text": "locus",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl. (pl. loca)",
+  "cognates": "it luogo · en local, location · pl lokal",
+  "order": 322
+ },
+ {
+  "id": "verbum",
+  "front": "verbum, verbī",
+  "lemma": "verbum",
+  "back": "word",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a word",
+  "examples": [
+   "Verba volant, scrīpta manent."
+  ],
+  "examples_en": [
+   "Spoken words fly away, written ones remain."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.96,
+  "share": 98.0,
+  "hint": "spoken word",
+  "hint_context": "in a word",
+  "example_marks": [
+   {
+    "text": "Verba",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it verbo · en verb, verbal · pl werbalny",
+  "order": 323
+ },
+ {
+  "id": "modus",
+  "front": "modus, modī",
+  "lemma": "modus",
+  "back": "way",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "manner",
+   "measure"
+  ],
+  "definition": "a way, manner; a measure, limit",
+  "examples": [
+   "Hōc modō rem faciam."
+  ],
+  "examples_en": [
+   "I'll do it this way."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.95,
+  "share": 98.0,
+  "hint": "manner",
+  "hint_context": "in this way",
+  "example_marks": [
+   {
+    "text": "modō",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it modo · en mode, model · pl moda",
+  "order": 324
+ },
+ {
+  "id": "vir",
+  "front": "vir, virī",
+  "lemma": "vir",
+  "back": "man",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a man (adult male, often brave)",
+  "examples": [
+   "Vir fortis nōn timet."
+  ],
+  "examples_en": [
+   "A brave man does not fear."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 6.09,
+  "lemma_id": "vir",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Vir fortis nōn timet.",
+  "share": 70.0,
+  "hint": "a (brave) man, husband",
+  "hint_context": "vir fortis",
+  "example_marks": [
+   {
+    "text": "Vir",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it virile · en virile, virtue · pl —",
+  "order": 325
+ },
+ {
+  "id": "duo",
+  "front": "duo, duae, duo",
+  "lemma": "duo",
+  "back": "two",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "two",
+  "examples": [
+   "Duo frātrēs in hortō lūdunt."
+  ],
+  "examples_en": [
+   "Two brothers are playing in the garden."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 6.07,
+  "share": 98.0,
+  "hint": "number 2",
+  "hint_context": "two days",
+  "example_marks": [
+   {
+    "text": "Duo",
+    "nth": 1
+   }
+  ],
+  "inflection": "numeral",
+  "cognates": "it due · en dual, duet · pl duet",
+  "order": 326
+ },
+ {
+  "id": "pater",
+  "front": "pater, patris",
+  "lemma": "pater",
+  "back": "father",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "male parent",
+  "examples": [
+   "Pater meus agricola est."
+  ],
+  "examples_en": [
+   "My father is a farmer."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 6.38,
+  "lemma_id": "pater",
+  "sense_index": 1,
+  "sense_count": 5,
+  "cue": "Pater meus agricola est.",
+  "share": 76.0,
+  "hint": "male parent",
+  "hint_context": "my father's house",
+  "example_marks": [
+   {
+    "text": "Pater",
+    "nth": 1
+   }
+  ],
+  "inflection": "3",
+  "order": 328
+ },
+ {
+  "id": "et~adverb",
+  "front": "et",
+  "lemma": "et",
+  "back": "also",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "too",
+   "likewise"
+  ],
+  "definition": "in addition; likewise; as well (placed before the word it modifies)",
+  "examples": [
+   "Et tū hoc scīs."
+  ],
+  "examples_en": [
+   "You also know this."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 7.45,
+  "lemma_id": "et~adverb",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Et tū hoc scīs.",
+  "share": 9.0,
+  "hint": "too, as well",
+  "hint_context": "you too",
+  "example_marks": [
+   {
+    "text": "Et",
+    "nth": 1
+   }
+  ],
+  "order": 329
+ },
+ {
+  "id": "caput",
+  "front": "caput, capitis",
+  "lemma": "caput",
+  "back": "head",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the head; also the chief point",
+  "examples": [
+   "Caput mihi dolet."
+  ],
+  "examples_en": [
+   "My head hurts."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.88,
+  "share": 98.0,
+  "hint": "body part",
+  "hint_context": "a headache",
+  "example_marks": [
+   {
+    "text": "Caput",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it capo · en capital, chapter · pl kapitan",
+  "order": 330
+ },
+ {
+  "id": "aqua",
+  "front": "aqua, aquae",
+  "lemma": "aqua",
+  "back": "water",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "water",
+  "examples": [
+   "Aqua frīgida est."
+  ],
+  "examples_en": [
+   "The water is cold."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.87,
+  "share": 98.0,
+  "hint": "liquid",
+  "hint_context": "cold water",
+  "example_marks": [
+   {
+    "text": "Aqua",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it acqua · en aquarium, aquatic · pl akwarium",
+  "order": 331
+ },
+ {
+  "id": "mors",
+  "front": "mors, mortis",
+  "lemma": "mors",
+  "back": "death",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "death",
+  "examples": [
+   "Mors omnibus commūnis est."
+  ],
+  "examples_en": [
+   "Death is common to all."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.85,
+  "share": 98.0,
+  "hint": "end of life",
+  "hint_context": "life and death",
+  "example_marks": [
+   {
+    "text": "Mors",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it morte · en mortal · pl —",
+  "order": 332
+ },
+ {
+  "id": "dux",
+  "front": "dux, ducis",
+  "lemma": "dux",
+  "back": "leader",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "general",
+   "commander"
+  ],
+  "definition": "a leader, general",
+  "examples": [
+   "Dux mīlitēs in proelium dūxit."
+  ],
+  "examples_en": [
+   "The general led the soldiers into battle."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.84,
+  "share": 98.0,
+  "hint": "commander",
+  "hint_context": "the general",
+  "example_marks": [
+   {
+    "text": "Dux",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it duca · en duke · pl —",
+  "order": 333
+ },
+ {
+  "id": "sum#2",
+  "front": "sum, esse, fuī, futūrus",
+  "lemma": "sum",
+  "back": "there is",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "there are",
+   "exist"
+  ],
+  "definition": "there is or there are; to exist (existential use)",
+  "examples": [
+   "Sunt multae stellae in caelō."
+  ],
+  "examples_en": [
+   "There are many stars in the sky."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 7.5,
+  "lemma_id": "sum",
+  "sense_index": 2,
+  "sense_count": 4,
+  "cue": "Sunt multae stellae in caelō.",
+  "share": 12.0,
+  "hint": "there be",
+  "hint_context": "there are many stars",
+  "example_marks": [
+   {
+    "text": "Sunt",
+    "nth": 1
+   }
+  ],
+  "inflection": "irr",
+  "order": 334
+ },
+ {
+  "id": "novus",
+  "front": "novus, nova, novum",
+  "lemma": "novus",
+  "back": "new",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "new",
+  "examples": [
+   "Novum librum ēmī."
+  ],
+  "examples_en": [
+   "I bought a new book."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.83,
+  "share": 98.0,
+  "hint": "not old",
+  "hint_context": "a new book",
+  "example_marks": [
+   {
+    "text": "Novum",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it nuovo · en novel, novice · pl nowy",
+  "order": 335
+ },
+ {
+  "id": "signum",
+  "front": "signum, signī",
+  "lemma": "signum",
+  "back": "sign",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "signal",
+   "standard"
+  ],
+  "definition": "a sign, signal; a military standard",
+  "examples": [
+   "Dux signum pugnae dedit."
+  ],
+  "examples_en": [
+   "The general gave the signal for battle."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.82,
+  "share": 98.0,
+  "hint": "mark, signal",
+  "hint_context": "give a signal",
+  "example_marks": [
+   {
+    "text": "signum",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it segno · en sign, signal · pl sygnał",
+  "order": 336
+ },
+ {
+  "id": "bellum",
+  "front": "bellum, bellī",
+  "lemma": "bellum",
+  "back": "war",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "war",
+  "examples": [
+   "Bellum longum et dūrum fuit."
+  ],
+  "examples_en": [
+   "The war was long and hard."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.81,
+  "share": 98.0,
+  "hint": "armed conflict",
+  "hint_context": "wage war",
+  "example_marks": [
+   {
+    "text": "Bellum",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it bellico · en belligerent · pl —",
+  "order": 337
+ },
+ {
+  "id": "castra",
+  "front": "castra, castrōrum",
+  "lemma": "castra",
+  "back": "camp",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "military camp"
+  ],
+  "definition": "a military camp (plural form, singular meaning)",
+  "examples": [
+   "Mīlitēs castra pōnunt."
+  ],
+  "examples_en": [
+   "The soldiers pitch camp."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.8,
+  "share": 98.0,
+  "hint": "army's base",
+  "hint_context": "pitch camp",
+  "example_marks": [
+   {
+    "text": "castra",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl., plural only",
+  "cognates": "it castello · en -chester, castle · pl —",
+  "order": 338
+ },
+ {
+  "id": "tamen",
+  "front": "tamen",
+  "lemma": "tamen",
+  "back": "nevertheless",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "however",
+   "still",
+   "yet"
+  ],
+  "definition": "in spite of that; even so; all the same",
+  "examples": [
+   "Difficile est; tamen id faciam."
+  ],
+  "examples_en": [
+   "It is difficult; nevertheless, I will do it."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.33,
+  "lemma_id": "tamen",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Difficile est; tamen id faciam.",
+  "share": 90.0,
+  "hint": "despite that",
+  "hint_context": "it is hard, yet I will try",
+  "example_marks": [
+   {
+    "text": "tamen",
+    "nth": 1
+   }
+  ],
+  "order": 339
+ },
+ {
+  "id": "malus",
+  "front": "malus, mala, malum",
+  "lemma": "malus",
+  "back": "bad",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "evil"
+  ],
+  "definition": "bad, evil (mālum with long ā = apple)",
+  "examples": [
+   "Hic puer malus est."
+  ],
+  "examples_en": [
+   "This boy is bad."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.79,
+  "share": 98.0,
+  "hint": "not good",
+  "hint_context": "a bad idea",
+  "example_marks": [
+   {
+    "text": "malus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it male · en malice, malign · pl —",
+  "order": 340
+ },
+ {
+  "id": "certus",
+  "front": "certus, certa, certum",
+  "lemma": "certus",
+  "back": "certain",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "sure",
+   "fixed"
+  ],
+  "definition": "sure, certain; fixed",
+  "examples": [
+   "Certum est."
+  ],
+  "examples_en": [
+   "It is certain."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.76,
+  "share": 98.0,
+  "hint": "no doubt",
+  "hint_context": "for certain",
+  "example_marks": [
+   {
+    "text": "Certum",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it certo · en certain · pl —",
+  "order": 341
+ },
+ {
+  "id": "dolor",
+  "front": "dolor, dolōris",
+  "lemma": "dolor",
+  "back": "pain",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grief"
+  ],
+  "definition": "pain; grief",
+  "examples": [
+   "Dolor capitis mē vexat."
+  ],
+  "examples_en": [
+   "A headache is troubling me."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.75,
+  "share": 98.0,
+  "hint": "hurt",
+  "hint_context": "a sharp pain",
+  "example_marks": [
+   {
+    "text": "Dolor",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it dolore · en dolorous · pl —",
+  "order": 342
+ },
+ {
+  "id": "Rōmānus",
+  "front": "Rōmānus, Rōmāna, Rōmānum",
+  "lemma": "Rōmānus",
+  "back": "Roman",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "Roman; (as noun) a Roman",
+  "examples": [
+   "Rōmānī in lectīs cēnant."
+  ],
+  "examples_en": [
+   "Romans dine lying on couches."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.74,
+  "share": 98.0,
+  "hint": "from the city on the Tiber",
+  "hint_context": "the Roman people",
+  "example_marks": [
+   {
+    "text": "Rōmānī",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it romano · en Roman · pl rzymski",
+  "order": 343
+ },
+ {
+  "id": "dominus",
+  "front": "dominus, dominī",
+  "lemma": "dominus",
+  "back": "master",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "lord",
+   "owner"
+  ],
+  "definition": "a master, owner; 'Dominus' = the Lord",
+  "examples": [
+   "Dominus servōs vocat."
+  ],
+  "examples_en": [
+   "The master calls the slaves."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.74,
+  "share": 98.0,
+  "hint": "owner, lord",
+  "hint_context": "the master of the house",
+  "example_marks": [
+   {
+    "text": "Dominus",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it don, dominare · en dominate, domain · pl dominować",
+  "order": 344
+ },
+ {
+  "id": "ferō",
+  "front": "ferō, ferre, tulī, lātum",
+  "lemma": "ferō",
+  "back": "carry",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bear",
+   "bring"
+  ],
+  "definition": "to carry, bear, bring; endure",
+  "examples": [
+   "Servus onus grave fert."
+  ],
+  "examples_en": [
+   "The slave carries a heavy load."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.74,
+  "share": 98.0,
+  "hint": "carry, endure",
+  "hint_context": "bear a burden",
+  "example_marks": [
+   {
+    "text": "fert",
+    "nth": 1
+   }
+  ],
+  "inflection": "irr.",
+  "cognates": "it -ferire (offrire) · en transfer, offer · pl —",
+  "order": 345
+ },
+ {
+  "id": "patior",
+  "front": "patior, patī, passus sum",
+  "lemma": "patior",
+  "back": "suffer",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "endure",
+   "allow"
+  ],
+  "definition": "to suffer, endure; to allow",
+  "examples": [
+   "Multa patimur prō patriā."
+  ],
+  "examples_en": [
+   "We endure much for our country."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.74,
+  "share": 98.0,
+  "hint": "endure",
+  "hint_context": "suffer pain",
+  "example_marks": [
+   {
+    "text": "patimur",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj. -iō, deponent",
+  "cognates": "it patire · en patient, passion · pl pasja",
+  "order": 346
+ },
+ {
+  "id": "honor",
+  "front": "honor, honōris",
+  "lemma": "honor",
+  "back": "honor",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "office"
+  ],
+  "definition": "honor; a public office",
+  "examples": [
+   "Mīles prō honōre pugnat."
+  ],
+  "examples_en": [
+   "The soldier fights for honor."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.73,
+  "share": 98.0,
+  "hint": "respect, office",
+  "hint_context": "a great honor",
+  "example_marks": [
+   {
+    "text": "honōre",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it onore · en honor · pl honor",
+  "order": 347
+ },
+ {
+  "id": "inquam",
+  "front": "inquam, inquis, inquit",
+  "lemma": "inquam",
+  "back": "say",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "says"
+  ],
+  "definition": "say (only with direct speech, placed inside the quote: «…», inquit)",
+  "examples": [
+   "«Venī», inquit, «et vidē.»"
+  ],
+  "examples_en": [
+   "\"Come,\" he says, \"and see.\""
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 6.05,
+  "share": 98.0,
+  "hint": "said inside a quotation",
+  "hint_context": "«…», he said",
+  "example_marks": [
+   {
+    "text": "inquit",
+    "nth": 1
+   }
+  ],
+  "inflection": "defective",
+  "cognates": "it — · en — · pl —",
+  "order": 348
+ },
+ {
+  "id": "ergō",
+  "front": "ergō",
+  "lemma": "ergō",
+  "back": "therefore",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "so"
+  ],
+  "definition": "therefore, so",
+  "examples": [
+   "Cōgitō, ergō sum."
+  ],
+  "examples_en": [
+   "I think, therefore I am."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.85,
+  "share": 98.0,
+  "hint": "as a result",
+  "hint_context": "so then",
+  "example_marks": [
+   {
+    "text": "ergō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it ergo · en ergo · pl —",
+  "source": "Descartes",
+  "order": 349
+ },
+ {
+  "id": "quam",
+  "front": "quam",
+  "lemma": "quam",
+  "back": "as",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "as ... as"
+  ],
+  "definition": "in comparisons, with tam: as much as, to the same degree",
+  "examples": [
+   "Puer tam altus est quam pater."
+  ],
+  "examples_en": [
+   "The boy is as tall as his father."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.71,
+  "lemma_id": "quam",
+  "sense_index": 1,
+  "sense_count": 3,
+  "cue": "Puer tam altus est quam pater.",
+  "share": 30.0,
+  "hint": "tam ... quam comparison",
+  "hint_context": "as tall as",
+  "example_marks": [
+   {
+    "text": "quam",
+    "nth": 1
+   }
+  ],
+  "order": 350
+ },
+ {
+  "id": "etiam",
+  "front": "etiam",
+  "lemma": "etiam",
+  "back": "also",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "too",
+   "as well"
+  ],
+  "definition": "in addition; likewise, also, too",
+  "examples": [
+   "Puella etiam cantat."
+  ],
+  "examples_en": [
+   "The girl also sings."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.5,
+  "lemma_id": "etiam",
+  "sense_index": 1,
+  "sense_count": 4,
+  "cue": "Puella etiam cantat.",
+  "share": 48.0,
+  "hint": "in addition",
+  "hint_context": "he also came",
+  "example_marks": [
+   {
+    "text": "etiam",
+    "nth": 1
+   }
+  ],
+  "order": 351
+ },
+ {
+  "id": "tum",
+  "front": "tum",
+  "lemma": "tum",
+  "back": "then",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "at that time",
+   "next"
+  ],
+  "definition": "then, at that time; next",
+  "examples": [
+   "Tum Mārcus rīdet."
+  ],
+  "examples_en": [
+   "Then Marcus laughs."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.19,
+  "share": 98.0,
+  "hint": "next in a story",
+  "hint_context": "and then",
+  "example_marks": [
+   {
+    "text": "Tum",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en — · pl —",
+  "order": 352
+ },
+ {
+  "id": "pars",
+  "front": "pars, partis",
+  "lemma": "pars",
+  "back": "part",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "portion",
+   "piece",
+   "share"
+  ],
+  "definition": "a piece or portion of a whole",
+  "examples": [
+   "Magna pars agrī aquā tēcta est."
+  ],
+  "examples_en": [
+   "A large part of the field is covered with water."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 6.33,
+  "lemma_id": "pars",
+  "sense_index": 1,
+  "sense_count": 5,
+  "cue": "Magna pars agrī aquā tēcta est.",
+  "share": 50.0,
+  "hint": "piece or portion",
+  "hint_context": "a large part of the field",
+  "example_marks": [
+   {
+    "text": "pars",
+    "nth": 1
+   }
+  ],
+  "inflection": "3",
+  "order": 353
+ },
+ {
+  "id": "arma",
+  "front": "arma, armōrum",
+  "lemma": "arma",
+  "back": "weapons",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "arms"
+  ],
+  "definition": "weapons, arms (plural only)",
+  "examples": [
+   "Arma virumque canō."
+  ],
+  "examples_en": [
+   "I sing of arms and the man."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.68,
+  "share": 98.0,
+  "hint": "for fighting",
+  "hint_context": "take up arms",
+  "example_marks": [
+   {
+    "text": "Arma",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl., plural only",
+  "cognates": "it arma · en arms, army · pl armia",
+  "source": "Verg. Aen. 1.1",
+  "order": 354
+ },
+ {
+  "id": "labor",
+  "front": "labor, labōris",
+  "lemma": "labor",
+  "back": "work",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "toil",
+   "effort"
+  ],
+  "definition": "work, toil, effort",
+  "examples": [
+   "Labor omnia vincit."
+  ],
+  "examples_en": [
+   "Hard work conquers everything."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.68,
+  "share": 98.0,
+  "hint": "noun: toil",
+  "hint_context": "hard work",
+  "example_marks": [
+   {
+    "text": "Labor",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it lavoro · en labor · pl laboratorium",
+  "source": "after Verg. G. 1.145",
+  "order": 355
+ },
+ {
+  "id": "nunc",
+  "front": "nunc",
+  "lemma": "nunc",
+  "back": "now",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "now",
+  "examples": [
+   "Nunc est bibendum."
+  ],
+  "examples_en": [
+   "Now is the time to drink."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.18,
+  "share": 98.0,
+  "hint": "right now, at present",
+  "hint_context": "nunc est bibendum",
+  "example_marks": [
+   {
+    "text": "Nunc",
+    "nth": 1
+   }
+  ],
+  "source": "Hor. Carm. 1.37.1",
+  "order": 356
+ },
+ {
+  "id": "loquor",
+  "front": "loquor, loquī, locūtus sum",
+  "lemma": "loquor",
+  "back": "speak",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "talk"
+  ],
+  "definition": "to speak (deponent: passive forms, active meaning)",
+  "examples": [
+   "Loquerisne Latīnē, amīce?"
+  ],
+  "examples_en": [
+   "Do you speak Latin, friend?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.66,
+  "share": 98.0,
+  "hint": "talk",
+  "hint_context": "speak Latin",
+  "example_marks": [
+   {
+    "text": "Loquerisne",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj., deponent",
+  "cognates": "it eloquente · en eloquent, colloquial · pl —",
+  "order": 357
+ },
+ {
+  "id": "semper",
+  "front": "semper",
+  "lemma": "semper",
+  "back": "always",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "always",
+  "examples": [
+   "Amīcus meus semper vērum dīcit."
+  ],
+  "examples_en": [
+   "My friend always tells the truth."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 5.81,
+  "share": 98.0,
+  "hint": "every time",
+  "hint_context": "always and everywhere",
+  "example_marks": [
+   {
+    "text": "semper",
+    "nth": 1
+   }
+  ],
+  "cognates": "it sempre · en sempervirent (botany) · pl —",
+  "order": 358
+ },
+ {
+  "id": "quoque",
+  "front": "quoque",
+  "lemma": "quoque",
+  "back": "also",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "too"
+  ],
+  "definition": "also, too (after the word it stresses: 'ego quoque' = me too)",
+  "examples": [
+   "Ego quoque ēsuriō."
+  ],
+  "examples_en": [
+   "I'm hungry too."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.15,
+  "share": 98.0,
+  "hint": "as well, placed after the word",
+  "hint_context": "me too",
+  "example_marks": [
+   {
+    "text": "quoque",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en — · pl —",
+  "order": 359
+ },
+ {
+  "id": "via",
+  "front": "via, viae",
+  "lemma": "via",
+  "back": "road",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "way",
+   "street"
+  ],
+  "definition": "a road, way",
+  "examples": [
+   "Omnēs viae Rōmam dūcunt."
+  ],
+  "examples_en": [
+   "All roads lead to Rome."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.65,
+  "share": 98.0,
+  "hint": "road, route",
+  "hint_context": "the Appian Way",
+  "example_marks": [
+   {
+    "text": "viae",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it via · en via, voyage · pl —",
+  "order": 360
+ },
+ {
+  "id": "hic~adverb",
+  "front": "hīc",
+  "lemma": "hic",
+  "back": "here",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "in this place"
+  ],
+  "definition": "in or at this place",
+  "examples": [
+   "Hīc nōn sumus sōlī."
+  ],
+  "examples_en": [
+   "We are not alone here."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 6.99,
+  "share": 14.0,
+  "hint": "location adverb",
+  "hint_context": "stay here",
+  "example_marks": [
+   {
+    "text": "Hīc",
+    "nth": 1
+   }
+  ],
+  "order": 361
+ },
+ {
+  "id": "ignis",
+  "front": "ignis, ignis",
+  "lemma": "ignis",
+  "back": "fire",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "fire",
+  "examples": [
+   "Ignis in focō ārdet."
+  ],
+  "examples_en": [
+   "The fire is burning on the hearth."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.63,
+  "share": 98.0,
+  "hint": "flames",
+  "hint_context": "light a fire",
+  "example_marks": [
+   {
+    "text": "Ignis",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it ignifugo · en ignite · pl —",
+  "order": 362
  },
  {
   "id": "ars",
@@ -7105,7 +7742,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it arte · en art · pl artysta",
-  "order": 280
+  "order": 363
  },
  {
   "id": "ibi",
@@ -7138,7 +7775,7 @@
    }
   ],
   "cognates": "it ivi · en ibid. · pl —",
-  "order": 281
+  "order": 364
  },
  {
   "id": "amor",
@@ -7173,7 +7810,7 @@
   "inflection": "3rd decl.",
   "cognates": "it amore · en amorous · pl amory",
   "source": "Verg. Ecl. 10.69",
-  "order": 282
+  "order": 365
  },
  {
   "id": "caelum",
@@ -7209,7 +7846,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it cielo · en celestial · pl —",
-  "order": 283
+  "order": 366
  },
  {
   "id": "vocō",
@@ -7245,39 +7882,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it convocare · en vocation, invoke · pl —",
-  "order": 284
- },
- {
-  "id": "ille~article",
-  "front": "ille, illa, illud",
-  "lemma": "ille",
-  "back": "the",
-  "band": 1,
-  "kind": "function",
-  "register": "literary",
-  "alts": [],
-  "definition": "definite article, used in Late Latin and medieval prose, mostly in translation",
-  "examples": [
-   "Illa domus in colle stat."
-  ],
-  "examples_en": [
-   "The house stands on the hill."
-  ],
-  "claude": true,
-  "topic": "medieval",
-  "pos": "Article",
-  "gender": "",
-  "zipf": 6.77,
-  "share": 3.0,
-  "hint": "late Latin, no classical use",
-  "hint_context": "the house on the hill",
-  "example_marks": [
-   {
-    "text": "Illa",
-    "nth": 1
-   }
-  ],
-  "order": 285
+  "order": 367
  },
  {
   "id": "miser",
@@ -7314,7 +7919,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it misero · en miserable, misery · pl mizerny",
-  "order": 286
+  "order": 368
  },
  {
   "id": "prope",
@@ -7350,7 +7955,7 @@
    }
   ],
   "cognates": "it presso · en propinquity · pl —",
-  "order": 287
+  "order": 369
  },
  {
   "id": "sciō",
@@ -7384,7 +7989,7 @@
   ],
   "inflection": "4th conj.",
   "cognates": "it scienza · en science · pl —",
-  "order": 288
+  "order": 370
  },
  {
   "id": "vulnus",
@@ -7418,7 +8023,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it vulnerabile · en vulnerable · pl —",
-  "order": 289
+  "order": 371
  },
  {
   "id": "littera",
@@ -7458,7 +8063,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it lettera · en letter, literature · pl litera",
-  "order": 290
+  "order": 372
  },
  {
   "id": "servus",
@@ -7494,7 +8099,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it servo · en servant, serve · pl serwis",
-  "order": 292
+  "order": 373
  },
  {
   "id": "victor",
@@ -7531,7 +8136,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it vincitore · en victor · pl —",
-  "order": 293
+  "order": 374
  },
  {
   "id": "porta",
@@ -7568,7 +8173,7 @@
   "inflection": "1st decl.",
   "cognates": "it porta · en portal, port · pl portal",
   "source": "Cic. Phil. 1.11",
-  "order": 294
+  "order": 375
  },
  {
   "id": "uxor",
@@ -7602,7 +8207,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it uxoricida · en uxorious · pl —",
-  "order": 295
+  "order": 376
  },
  {
   "id": "iam",
@@ -7641,7 +8246,7 @@
     "nth": 1
    }
   ],
-  "order": 296
+  "order": 377
  },
  {
   "id": "mulier",
@@ -7677,41 +8282,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it moglie · en muliebrity · pl —",
-  "order": 298
- },
- {
-  "id": "senex",
-  "front": "senex, senis",
-  "lemma": "senex",
-  "back": "old man",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "an old man",
-  "examples": [
-   "Senex sub arbore sedet."
-  ],
-  "examples_en": [
-   "The old man is sitting under a tree."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.43,
-  "share": 98.0,
-  "hint": "elderly man",
-  "hint_context": "a wise old man",
-  "example_marks": [
-   {
-    "text": "Senex",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd decl.",
-  "cognates": "it senile · en senior, senate · pl senior",
-  "order": 299
+  "order": 378
  },
  {
   "id": "vīta",
@@ -7745,7 +8316,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it vita · en vital · pl witamina",
-  "order": 300
+  "order": 379
  },
  {
   "id": "ventus",
@@ -7779,7 +8350,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it vento · en vent, ventilate · pl wentylator",
-  "order": 301
+  "order": 380
  },
  {
   "id": "mundus",
@@ -7815,7 +8386,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it mondo · en mundane · pl —",
-  "order": 302
+  "order": 381
  },
  {
   "id": "quid~adverb",
@@ -7849,7 +8420,7 @@
     "nth": 1
    }
   ],
-  "order": 303
+  "order": 382
  },
  {
   "id": "fortis",
@@ -7885,7 +8456,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it forte · en fortitude, fort · pl forteca",
-  "order": 304
+  "order": 383
  },
  {
   "id": "morior",
@@ -7919,7 +8490,7 @@
   ],
   "inflection": "3rd conj. -iō, deponent",
   "cognates": "it morire · en mortal, moribund · pl —",
-  "order": 305
+  "order": 384
  },
  {
   "id": "mel",
@@ -7953,7 +8524,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it miele · en mellifluous · pl miód",
-  "order": 306
+  "order": 385
  },
  {
   "id": "carmen",
@@ -7989,7 +8560,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it carme · en charm (via French) · pl —",
-  "order": 307
+  "order": 386
  },
  {
   "id": "turba",
@@ -8023,7 +8594,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it turba · en turbulent · pl —",
-  "order": 308
+  "order": 387
  },
  {
   "id": "arbor",
@@ -8057,7 +8628,7 @@
   ],
   "inflection": "3rd decl. (feminine!)",
   "cognates": "it albero · en arboretum · pl —",
-  "order": 309
+  "order": 388
  },
  {
   "id": "brevis",
@@ -8093,7 +8664,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it breve · en brief, abbreviate · pl —",
-  "order": 310
+  "order": 389
  },
  {
   "id": "cibus",
@@ -8127,7 +8698,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it cibo · en — · pl —",
-  "order": 311
+  "order": 390
  },
  {
   "id": "proelium",
@@ -8161,7 +8732,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it — · en — · pl —",
-  "order": 312
+  "order": 391
  },
  {
   "id": "lacrima",
@@ -8195,7 +8766,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it lacrima · en lachrymose · pl —",
-  "order": 313
+  "order": 392
  },
  {
   "id": "mare",
@@ -8229,7 +8800,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it mare · en marine · pl morze",
-  "order": 314
+  "order": 393
  },
  {
   "id": "saepe",
@@ -8261,7 +8832,7 @@
     "nth": 1
    }
   ],
-  "order": 315
+  "order": 394
  },
  {
   "id": "senātus",
@@ -8295,7 +8866,7 @@
   ],
   "inflection": "4th decl.",
   "cognates": "it senato · en senate · pl senat",
-  "order": 316
+  "order": 395
  },
  {
   "id": "metus",
@@ -8331,7 +8902,7 @@
   ],
   "inflection": "4th decl.",
   "cognates": "it — · en — · pl —",
-  "order": 317
+  "order": 396
  },
  {
   "id": "animus#2",
@@ -8369,7 +8940,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it animo · en animosity, unanimous · pl animusz",
-  "order": 318
+  "order": 397
  },
  {
   "id": "iubeō",
@@ -8406,7 +8977,7 @@
   ],
   "inflection": "2nd conj.",
   "cognates": "en jussive",
-  "order": 319
+  "order": 398
  },
  {
   "id": "bene",
@@ -8439,7 +9010,7 @@
    }
   ],
   "cognates": "it bene · en benefit · pl —",
-  "order": 320
+  "order": 399
  },
  {
   "id": "omnis#2",
@@ -8478,7 +9049,7 @@
    }
   ],
   "inflection": "3rd declension (i-stem)",
-  "order": 321
+  "order": 400
  },
  {
   "id": "ut~adverb",
@@ -8512,7 +9083,7 @@
     "nth": 1
    }
   ],
-  "order": 322
+  "order": 401
  },
  {
   "id": "quō",
@@ -8551,7 +9122,7 @@
     "nth": 1
    }
   ],
-  "order": 323
+  "order": 402
  },
  {
   "id": "fīnis",
@@ -8587,7 +9158,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it fine · en finish, final · pl finał",
-  "order": 324
+  "order": 403
  },
  {
   "id": "soror",
@@ -8621,7 +9192,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it sorella, suora · en sorority · pl —",
-  "order": 325
+  "order": 404
  },
  {
   "id": "et~adverb#2",
@@ -8657,7 +9228,7 @@
     "nth": 1
    }
   ],
-  "order": 326
+  "order": 405
  },
  {
   "id": "hīc",
@@ -8689,7 +9260,7 @@
     "nth": 1
    }
   ],
-  "order": 327
+  "order": 406
  },
  {
   "id": "mōns",
@@ -8723,7 +9294,43 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it monte · en mountain, mount · pl —",
-  "order": 328
+  "order": 407
+ },
+ {
+  "id": "familia",
+  "front": "familia, familiae",
+  "lemma": "familia",
+  "back": "family",
+  "band": 1,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "household"
+  ],
+  "definition": "a family, household (incl. the slaves)",
+  "examples": [
+   "Tōta familia in trīclīniō cēnat."
+  ],
+  "examples_en": [
+   "The whole family dines in the dining room."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.23,
+  "share": 98.0,
+  "hint": "parents and children",
+  "hint_context": "the whole family",
+  "example_marks": [
+   {
+    "text": "familia",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it famiglia · en family · pl familia",
+  "order": 408
  },
  {
   "id": "silva",
@@ -8759,7 +9366,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it selva · en sylvan, Sylvester · pl —",
-  "order": 329
+  "order": 409
  },
  {
   "id": "causa#2",
@@ -8799,7 +9406,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it causa, cosa · en cause · pl kauzalny",
-  "order": 330
+  "order": 410
  },
  {
   "id": "laetus",
@@ -8836,7 +9443,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it lieto · en — · pl —",
-  "order": 331
+  "order": 411
  },
  {
   "id": "fidēs",
@@ -8873,7 +9480,7 @@
   ],
   "inflection": "5th decl.",
   "cognates": "it fede · en faith, fidelity · pl —",
-  "order": 332
+  "order": 412
  },
  {
   "id": "fortūna",
@@ -8911,7 +9518,7 @@
   "inflection": "1st decl.",
   "cognates": "it fortuna · en fortune · pl fortuna",
   "source": "Ter. Phorm. 203",
-  "order": 333
+  "order": 413
  },
  {
   "id": "numquam",
@@ -8943,7 +9550,7 @@
     "nth": 1
    }
   ],
-  "order": 334
+  "order": 414
  },
  {
   "id": "nātūra",
@@ -8977,7 +9584,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it natura · en nature · pl natura",
-  "order": 335
+  "order": 415
  },
  {
   "id": "altus",
@@ -9017,7 +9624,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it alto · en altitude · pl alt",
-  "order": 336
+  "order": 416
  },
  {
   "id": "amīcus",
@@ -9052,7 +9659,7 @@
   "inflection": "2nd decl.",
   "cognates": "it amico · en amicable · pl —",
   "source": "Enn. ap. Cic. Amic. 64",
-  "order": 337
+  "order": 417
  },
  {
   "id": "quattuor",
@@ -9085,7 +9692,7 @@
    }
   ],
   "cognates": "it quattro · en quart, quarter · pl —",
-  "order": 338
+  "order": 418
  },
  {
   "id": "gaudium",
@@ -9121,7 +9728,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it gioia · en joy (via French) · pl —",
-  "order": 339
+  "order": 419
  },
  {
   "id": "gladius",
@@ -9155,7 +9762,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it gladiatore · en gladiator, gladiolus · pl gladiator",
-  "order": 340
+  "order": 420
  },
  {
   "id": "vir#2",
@@ -9193,7 +9800,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it virile · en virile, virtue · pl —",
-  "order": 341
+  "order": 421
  },
  {
   "id": "parvus",
@@ -9228,7 +9835,7 @@
    }
   ],
   "inflection": "adjective",
-  "order": 342
+  "order": 422
  },
  {
   "id": "canis",
@@ -9262,7 +9869,7 @@
   ],
   "inflection": "3rd decl. (gen. pl. canum)",
   "cognates": "it cane · en canine · pl —",
-  "order": 343
+  "order": 423
  },
  {
   "id": "sapiēns",
@@ -9296,7 +9903,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it sapiente · en Homo sapiens · pl —",
-  "order": 344
+  "order": 424
  },
  {
   "id": "servō",
@@ -9333,7 +9940,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it conservare · en preserve, conserve · pl konserwa",
-  "order": 345
+  "order": 425
  },
  {
   "id": "sum#3",
@@ -9372,7 +9979,7 @@
    }
   ],
   "inflection": "irr",
-  "order": 346
+  "order": 426
  },
  {
   "id": "quīnque",
@@ -9405,7 +10012,7 @@
    }
   ],
   "cognates": "it cinque · en quintet · pl —",
-  "order": 347
+  "order": 427
  },
  {
   "id": "cor",
@@ -9439,7 +10046,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it cuore · en cordial · pl —",
-  "order": 348
+  "order": 428
  },
  {
   "id": "difficilis",
@@ -9475,7 +10082,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it difficile · en difficult · pl —",
-  "order": 349
+  "order": 429
  },
  {
   "id": "sapientia",
@@ -9509,7 +10116,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it sapienza · en sapient · pl —",
-  "order": 350
+  "order": 430
  },
  {
   "id": "lingua",
@@ -9549,7 +10156,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it lingua · en language, linguistic · pl lingwistyka",
-  "order": 351
+  "order": 431
  },
  {
   "id": "littera#2",
@@ -9589,7 +10196,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it lettera · en letter, literature · pl litera",
-  "order": 352
+  "order": 432
  },
  {
   "id": "decem",
@@ -9622,7 +10229,7 @@
    }
   ],
   "cognates": "it dieci · en decimal, December · pl —",
-  "order": 353
+  "order": 433
  },
  {
   "id": "etiam#2",
@@ -9660,7 +10267,7 @@
     "nth": 1
    }
   ],
-  "order": 354
+  "order": 434
  },
  {
   "id": "sex",
@@ -9693,47 +10300,7 @@
    }
   ],
   "cognates": "it sei · en sextet · pl sześć",
-  "order": 355
- },
- {
-  "id": "manus#2",
-  "front": "manus, manūs",
-  "lemma": "manus",
-  "back": "band",
-  "band": 1,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "troop"
-  ],
-  "definition": "a band of men",
-  "examples": [
-   "Parva manus mīlitum urbem dēfendit."
-  ],
-  "examples_en": [
-   "A small band of soldiers defended the city."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 6.07,
-  "lemma_id": "manus",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Parva manus mīlitum urbem dēfendit.",
-  "share": 23.0,
-  "hint": "group of men",
-  "hint_context": "a small band",
-  "example_marks": [
-   {
-    "text": "manus",
-    "nth": 1
-   }
-  ],
-  "inflection": "4th decl.",
-  "cognates": "it mano · en manual · pl manualny",
-  "order": 356
+  "order": 435
  },
  {
   "id": "pugnō",
@@ -9767,7 +10334,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it pugnare · en pugnacious · pl —",
-  "order": 357
+  "order": 436
  },
  {
   "id": "hortor",
@@ -9803,7 +10370,7 @@
   ],
   "inflection": "1st conj., deponent",
   "cognates": "it esortare · en exhort · pl —",
-  "order": 358
+  "order": 437
  },
  {
   "id": "avis",
@@ -9837,7 +10404,7 @@
   ],
   "inflection": "3rd decl.",
   "cognates": "it uccello · en aviation · pl awionetka",
-  "order": 359
+  "order": 438
  },
  {
   "id": "puella",
@@ -9871,7 +10438,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it pulzella · en — · pl —",
-  "order": 360
+  "order": 439
  },
  {
   "id": "forum",
@@ -9907,7 +10474,7 @@
   ],
   "inflection": "2nd decl.",
   "cognates": "it foro · en forum · pl forum",
-  "order": 361
+  "order": 440
  },
  {
   "id": "nāscor",
@@ -9941,7 +10508,7 @@
   ],
   "inflection": "3rd conj., deponent",
   "cognates": "it nascere · en native, nation · pl natura",
-  "order": 362
+  "order": 441
  },
  {
   "id": "rogō",
@@ -9977,7 +10544,7 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it interrogare · en interrogate · pl —",
-  "order": 363
+  "order": 442
  },
  {
   "id": "iam#2",
@@ -10015,7 +10582,7 @@
     "nth": 1
    }
   ],
-  "order": 368
+  "order": 447
  },
  {
   "id": "quam#2",
@@ -10053,7 +10620,7 @@
     "nth": 1
    }
   ],
-  "order": 369
+  "order": 448
  },
  {
   "id": "possum#2",
@@ -10092,7 +10659,7 @@
    }
   ],
   "inflection": "irr",
-  "order": 370
+  "order": 449
  },
  {
   "id": "aeger",
@@ -10128,7 +10695,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it — · en — · pl —",
-  "order": 371
+  "order": 450
  },
  {
   "id": "septem",
@@ -10161,7 +10728,7 @@
    }
   ],
   "cognates": "it sette · en September · pl —",
-  "order": 377
+  "order": 456
  },
  {
   "id": "hodiē",
@@ -10194,7 +10761,7 @@
    }
   ],
   "cognates": "it oggi · en — · pl —",
-  "order": 378
+  "order": 457
  },
  {
   "id": "nesciō",
@@ -10230,7 +10797,7 @@
   ],
   "inflection": "4th conj.",
   "cognates": "it — · en nescience · pl —",
-  "order": 379
+  "order": 458
  },
  {
   "id": "quod~adverb",
@@ -10265,7 +10832,7 @@
     "nth": 1
    }
   ],
-  "order": 380
+  "order": 459
  },
  {
   "id": "sum#4",
@@ -10304,46 +10871,7 @@
    }
   ],
   "inflection": "irr",
-  "order": 381
- },
- {
-  "id": "deus#2",
-  "front": "deus, deī",
-  "lemma": "deus",
-  "back": "God",
-  "band": 1,
-  "kind": "word",
-  "register": "literary",
-  "alts": [
-   "the Lord"
-  ],
-  "definition": "the one God of Christian belief",
-  "examples": [
-   "Deus mundum creāvit."
-  ],
-  "examples_en": [
-   "God created the world."
-  ],
-  "claude": true,
-  "topic": "ecclesiastical",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 6.36,
-  "lemma_id": "deus",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Deus mundum creāvit.",
-  "share": 15.0,
-  "hint": "the one God, capitalized",
-  "hint_context": "Christian creed",
-  "example_marks": [
-   {
-    "text": "Deus",
-    "nth": 1
-   }
-  ],
-  "inflection": "2",
-  "order": 382
+  "order": 460
  },
  {
   "id": "pars#2",
@@ -10383,7 +10911,7 @@
    }
   ],
   "inflection": "3",
-  "order": 388
+  "order": 466
  },
  {
   "id": "omnis#3",
@@ -10423,7 +10951,7 @@
   ],
   "inflection": "3rd declension (i-stem)",
   "source": "Caes. Gall. 1.1",
-  "order": 390
+  "order": 468
  },
  {
   "id": "quid~interjection",
@@ -10457,7 +10985,7 @@
     "nth": 1
    }
   ],
-  "order": 393
+  "order": 471
  },
  {
   "id": "ā~interjection",
@@ -10491,7 +11019,7 @@
     "nth": 1
    }
   ],
-  "order": 396
+  "order": 474
  },
  {
   "id": "quī~adverb",
@@ -10525,7 +11053,7 @@
     "nth": 1
    }
   ],
-  "order": 397
+  "order": 475
  },
  {
   "id": "causa#3",
@@ -10563,7 +11091,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it causa, cosa · en cause · pl kauzalny",
-  "order": 400
+  "order": 477
  },
  {
   "id": "quō#2",
@@ -10602,7 +11130,7 @@
     "nth": 1
    }
   ],
-  "order": 401
+  "order": 478
  },
  {
   "id": "pater#2",
@@ -10641,7 +11169,7 @@
    }
   ],
   "inflection": "3",
-  "order": 406
+  "order": 482
  },
  {
   "id": "quam#3",
@@ -10679,7 +11207,7 @@
     "nth": 1
    }
   ],
-  "order": 408
+  "order": 484
  },
  {
   "id": "omnis#4",
@@ -10719,7 +11247,7 @@
   ],
   "inflection": "3rd declension (i-stem)",
   "source": "Verg. Ecl. 10.69",
-  "order": 412
+  "order": 488
  },
  {
   "id": "tamen#2",
@@ -10757,7 +11285,7 @@
     "nth": 1
    }
   ],
-  "order": 415
+  "order": 491
  },
  {
   "id": "etiam#3",
@@ -10796,7 +11324,7 @@
     "nth": 1
    }
   ],
-  "order": 419
+  "order": 495
  },
  {
   "id": "nōn#2",
@@ -10834,7 +11362,7 @@
     "nth": 1
    }
   ],
-  "order": 421
+  "order": 497
  },
  {
   "id": "quō#3",
@@ -10872,7 +11400,7 @@
     "nth": 1
    }
   ],
-  "order": 422
+  "order": 498
  },
  {
   "id": "pars#3",
@@ -10915,7 +11443,7 @@
    }
   ],
   "inflection": "3",
-  "order": 423
+  "order": 499
  },
  {
   "id": "iam#3",
@@ -10954,7 +11482,7 @@
     "nth": 1
    }
   ],
-  "order": 424
+  "order": 500
  },
  {
   "id": "possum#3",
@@ -10994,7 +11522,7 @@
    }
   ],
   "inflection": "irr",
-  "order": 426
+  "order": 502
  },
  {
   "id": "pater#3",
@@ -11033,7 +11561,7 @@
    }
   ],
   "inflection": "3",
-  "order": 430
+  "order": 506
  },
  {
   "id": "pars#4",
@@ -11074,7 +11602,7 @@
    }
   ],
   "inflection": "3",
-  "order": 434
+  "order": 510
  },
  {
   "id": "iam#4",
@@ -11113,7 +11641,7 @@
     "nth": 1
    }
   ],
-  "order": 435
+  "order": 511
  },
  {
   "id": "etiam#4",
@@ -11152,7 +11680,7 @@
     "nth": 1
    }
   ],
-  "order": 436
+  "order": 512
  },
  {
   "id": "pater#4",
@@ -11191,7 +11719,7 @@
    }
   ],
   "inflection": "3",
-  "order": 437
+  "order": 513
  },
  {
   "id": "iam#5",
@@ -11230,7 +11758,7 @@
     "nth": 1
    }
   ],
-  "order": 438
+  "order": 514
  },
  {
   "id": "pars#5",
@@ -11270,7 +11798,7 @@
    }
   ],
   "inflection": "3",
-  "order": 441
+  "order": 517
  },
  {
   "id": "pater#5",
@@ -11309,6 +11837,6 @@
    }
   ],
   "inflection": "3",
-  "order": 442
+  "order": 518
  }
 ]

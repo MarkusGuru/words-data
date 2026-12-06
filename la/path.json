@@ -18,7 +18,13 @@
     "u-la-L1-08",
     "u-la-L1-09",
     "u-la-L1-10",
-    "cp-la-L1-2"
+    "cp-la-L1-2",
+    "u-la-L1-11",
+    "u-la-L1-12",
+    "u-la-L1-13",
+    "u-la-L1-14",
+    "u-la-L1-15",
+    "cp-la-L1-3"
    ]
   }
  ],
@@ -668,6 +674,331 @@
       "u-la-L1-08",
       "u-la-L1-09",
       "u-la-L1-10"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-11",
+   "level": 1,
+   "index": 13,
+   "title": "In Vīllā",
+   "title_en": "At the country house",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-11:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-11",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-11:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-11"
+    },
+    {
+     "id": "la-L1-11:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-11",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-11:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "park",
+     "targets": [
+      "animal, animālis",
+      "vīlla, vīllae",
+      "placeō, placēre, placuī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-11:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-11",
+     "prompt_en": "Describe a farm or the countryside in 2–3 Latin sentences.",
+     "use": [
+      "animal, animālis",
+      "habitō, habitāre, habitāvī, habitātum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-12",
+   "level": 1,
+   "index": 14,
+   "title": "In Theātrō",
+   "title_en": "At the theatre",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-12:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-12",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-12:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-12"
+    },
+    {
+     "id": "la-L1-12:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-12",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-12:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "cafe",
+     "targets": [
+      "theātrum, theātrī",
+      "rīdeō, rīdēre, rīsī, rīsum",
+      "fābula, fābulae"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-12:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-12",
+     "prompt_en": "Write 2–3 Latin sentences about a play or film you liked.",
+     "use": [
+      "fābula, fābulae",
+      "rīdeō, rīdēre, rīsī, rīsum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-13",
+   "level": 1,
+   "index": 15,
+   "title": "Fūmus!",
+   "title_en": "Smoke!",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-13:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-13",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-13:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-13"
+    },
+    {
+     "id": "la-L1-13:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-13",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-13:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "doctor",
+     "targets": [
+      "incendium, incendiī",
+      "auxilium",
+      "veniō, venīre, vēnī, ventum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-13:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-13",
+     "prompt_en": "Write 2–3 Latin sentences about something that happened at night.",
+     "use": [
+      "nox, noctis",
+      "subitō"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-14",
+   "level": 1,
+   "index": 16,
+   "title": "Kalendae Iānuāriae",
+   "title_en": "New Year's Day",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-14:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-14",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-14:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-14"
+    },
+    {
+     "id": "la-L1-14:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-14",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-14:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "winter",
+     "targets": [
+      "annus, annī",
+      "novus, nova, novum",
+      "fēlīx, fēlīcis"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-14:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-14",
+     "prompt_en": "Write a Latin New Year's wish for a friend (2–3 sentences).",
+     "use": [
+      "annus, annī",
+      "fēlīx, fēlīcis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L1-15",
+   "level": 1,
+   "index": 17,
+   "title": "Valēte!",
+   "title_en": "Goodbye!",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L1-15:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L1-15",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L1-15:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-15"
+    },
+    {
+     "id": "la-L1-15:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L1-15",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L1-15:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "moving",
+     "targets": [
+      "valē",
+      "grātiās agō",
+      "redeō, redīre, rediī, reditum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L1-15:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L1-15",
+     "prompt_en": "Write a Latin goodbye letter to Marcus (2–3 sentences).",
+     "use": [
+      "valē",
+      "amīcus, amīcī"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-la-L1-3",
+   "level": 1,
+   "index": 18,
+   "title": "Repetītiō",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-la-L1-3:test",
+     "type": "checkpoint",
+     "title": "Repetītiō",
+     "units": [
+      "u-la-L1-11",
+      "u-la-L1-12",
+      "u-la-L1-13",
+      "u-la-L1-14",
+      "u-la-L1-15"
      ],
      "count": 15
     }

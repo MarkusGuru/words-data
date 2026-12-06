@@ -776,756 +776,72 @@
   "order": 193
  },
  {
-  "id": "albus",
-  "front": "albus, alba, album",
-  "lemma": "albus",
-  "back": "white",
+  "id": "collis",
+  "front": "collis, collis",
+  "lemma": "collis",
+  "back": "hill",
   "band": 2,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "white (dull white)",
+  "definition": "a hill",
   "examples": [
-   "Templa Rōmāna alba sunt."
+   "Rōma in septem collibus stat."
   ],
   "examples_en": [
-   "The Roman temples are white."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 5.0,
-  "share": 98.0,
-  "hint": "colour of snow",
-  "hint_context": "a white toga",
-  "example_marks": [
-   {
-    "text": "alba",
-    "nth": 1
-   }
-  ],
-  "inflection": "adjective",
-  "cognates": "it albume · en albino, album · pl —",
-  "order": 364
- },
- {
-  "id": "cūra",
-  "front": "cūra, cūrae",
-  "lemma": "cūra",
-  "back": "care",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "worry",
-   "concern"
-  ],
-  "definition": "care, attention; worry",
-  "examples": [
-   "Māter magnā cūrā fīlium cūrat."
-  ],
-  "examples_en": [
-   "The mother looks after her son with great care."
+   "Rome stands on seven hills."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.0,
+  "gender": "m",
+  "zipf": 4.99,
   "share": 98.0,
-  "hint": "attention, worry",
-  "hint_context": "with care",
+  "hint": "smaller than a mountain",
+  "hint_context": "on the hill",
   "example_marks": [
    {
-    "text": "cūrā",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it cura · en cure, curious · pl kuracja",
-  "order": 365
- },
- {
-  "id": "parō",
-  "front": "parō, parāre, parāvī, parātum",
-  "lemma": "parō",
-  "back": "prepare",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "get ready"
-  ],
-  "definition": "to prepare, get ready",
-  "examples": [
-   "Māter cēnam parat."
-  ],
-  "examples_en": [
-   "Mother is preparing dinner."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.0,
-  "share": 98.0,
-  "hint": "make ready",
-  "hint_context": "prepare dinner",
-  "example_marks": [
-   {
-    "text": "parat",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st conj.",
-  "cognates": "it preparare · en prepare · pl preparat",
-  "order": 366
- },
- {
-  "id": "fāma",
-  "front": "fāma, fāmae",
-  "lemma": "fāma",
-  "back": "rumor",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "report"
-  ],
-  "definition": "talk, rumor",
-  "examples": [
-   "Fāma per urbem currit."
-  ],
-  "examples_en": [
-   "A rumor is running through the city."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.29,
-  "lemma_id": "fāma",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Fāma per urbem currit.",
-  "share": 50.0,
-  "hint": "what people say",
-  "hint_context": "a rumor spreads",
-  "example_marks": [
-   {
-    "text": "Fāma",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it fama · en fame · pl —",
-  "order": 367
- },
- {
-  "id": "discō",
-  "front": "discō, discere, didicī",
-  "lemma": "discō",
-  "back": "learn",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "study"
-  ],
-  "definition": "to learn (by study)",
-  "examples": [
-   "Nōn scholae, sed vītae discimus."
-  ],
-  "examples_en": [
-   "We learn not for school but for life."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.96,
-  "share": 98.0,
-  "hint": "by studying",
-  "hint_context": "learn Latin",
-  "example_marks": [
-   {
-    "text": "discimus",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it discepolo · en disciple · pl dyscyplina",
-  "source": "after Sen. Ep. 106.12",
-  "order": 372
- },
- {
-  "id": "amō",
-  "front": "amō, amāre, amāvī, amātum",
-  "lemma": "amō",
-  "back": "love",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "like"
-  ],
-  "definition": "to love",
-  "examples": [
-   "Amō tē, mea vīta."
-  ],
-  "examples_en": [
-   "I love you, my life."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.95,
-  "share": 98.0,
-  "hint": "verb: love",
-  "hint_context": "I love you",
-  "example_marks": [
-   {
-    "text": "Amō",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st conj.",
-  "cognates": "it amare · en amateur, amiable · pl amator",
-  "order": 373
- },
- {
-  "id": "vīvō",
-  "front": "vīvō, vīvere, vīxī, vīctum",
-  "lemma": "vīvō",
-  "back": "live",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "be alive"
-  ],
-  "definition": "to live, be alive",
-  "examples": [
-   "Dum vīvimus, vīvāmus!"
-  ],
-  "examples_en": [
-   "While we live, let us live!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.95,
-  "share": 98.0,
-  "hint": "be alive",
-  "hint_context": "live well",
-  "example_marks": [
-   {
-    "text": "vīvimus",
-    "nth": 1
-   },
-   {
-    "text": "vīvāmus",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it vivere · en vivid, survive · pl —",
-  "order": 374
- },
- {
-  "id": "dea",
-  "front": "dea, deae",
-  "lemma": "dea",
-  "back": "goddess",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a goddess",
-  "examples": [
-   "Minerva dea sapientiae est."
-  ],
-  "examples_en": [
-   "Minerva is the goddess of wisdom."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.93,
-  "share": 98.0,
-  "hint": "female god",
-  "hint_context": "the goddess Venus",
-  "example_marks": [
-   {
-    "text": "dea",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl. (dat./abl. pl. deābus)",
-  "cognates": "it dea · en deity · pl —",
-  "order": 375
- },
- {
-  "id": "patria",
-  "front": "patria, patriae",
-  "lemma": "patria",
-  "back": "homeland",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "fatherland",
-   "country"
-  ],
-  "definition": "one's native land",
-  "examples": [
-   "Dulce et decōrum est prō patriā morī."
-  ],
-  "examples_en": [
-   "It is sweet and fitting to die for one's country."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.86,
-  "share": 98.0,
-  "hint": "native land",
-  "hint_context": "love of country",
-  "example_marks": [
-   {
-    "text": "patriā",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it patria · en patriot · pl patriota",
-  "source": "Hor. Carm. 3.2.13",
-  "order": 376
- },
- {
-  "id": "umbra",
-  "front": "umbra, umbrae",
-  "lemma": "umbra",
-  "back": "shadow",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "shade",
-   "ghost"
-  ],
-  "definition": "shade, shadow; a ghost",
-  "examples": [
-   "In umbrā sedēmus."
-  ],
-  "examples_en": [
-   "We sit in the shade."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.79,
-  "share": 98.0,
-  "hint": "out of the sun",
-  "hint_context": "in the shade",
-  "example_marks": [
-   {
-    "text": "umbrā",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it ombra · en umbrella · pl —",
-  "order": 383
- },
- {
-  "id": "vēritās",
-  "front": "vēritās, vēritātis",
-  "lemma": "vēritās",
-  "back": "truth",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "truth",
-  "examples": [
-   "Vēritās līberābit vōs."
-  ],
-  "examples_en": [
-   "The truth will set you free."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.79,
-  "share": 98.0,
-  "hint": "what is true",
-  "hint_context": "tell the truth",
-  "example_marks": [
-   {
-    "text": "Vēritās",
+    "text": "collibus",
     "nth": 1
    }
   ],
   "inflection": "3rd decl.",
-  "cognates": "it verità · en verity · pl —",
-  "source": "Vulg. Ioh. 8.32",
-  "order": 384
+  "cognates": "it colle · en col · pl —",
+  "order": 206
  },
  {
-  "id": "mōnstrō",
-  "front": "mōnstrō, mōnstrāre, mōnstrāvī, mōnstrātum",
-  "lemma": "mōnstrō",
-  "back": "show",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "point out"
-  ],
-  "definition": "to show, point out",
-  "examples": [
-   "Mōnstrā mihi viam, quaesō."
-  ],
-  "examples_en": [
-   "Show me the way, please."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.78,
-  "share": 98.0,
-  "hint": "point out",
-  "hint_context": "show the way",
-  "example_marks": [
-   {
-    "text": "Mōnstrā",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st conj.",
-  "cognates": "it mostrare · en demonstrate · pl demonstracja",
-  "order": 385
- },
- {
-  "id": "fēmina",
-  "front": "fēmina, fēminae",
-  "lemma": "fēmina",
-  "back": "woman",
+  "id": "lac",
+  "front": "lac, lactis",
+  "lemma": "lac",
+  "back": "milk",
   "band": 2,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "a woman",
+  "definition": "milk",
   "examples": [
-   "Fēmina in hortō ambulat."
+   "Īnfāns lac bibit."
   ],
   "examples_en": [
-   "A woman is walking in the garden."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.77,
-  "share": 98.0,
-  "hint": "adult female",
-  "hint_context": "a Roman woman",
-  "example_marks": [
-   {
-    "text": "Fēmina",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st decl.",
-  "cognates": "it femmina · en female, feminine · pl feminizm",
-  "order": 386
- },
- {
-  "id": "lupus",
-  "front": "lupus, lupī",
-  "lemma": "lupus",
-  "back": "wolf",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a wolf",
-  "examples": [
-   "Lupus ovem in silvā videt."
-  ],
-  "examples_en": [
-   "The wolf sees a sheep in the forest."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.77,
-  "share": 98.0,
-  "hint": "wild animal",
-  "hint_context": "the Roman she-wolf",
-  "example_marks": [
-   {
-    "text": "Lupus",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it lupo · en lupine · pl —",
-  "order": 387
- },
- {
-  "id": "nāvigō",
-  "front": "nāvigō, nāvigāre, nāvigāvī, nāvigātum",
-  "lemma": "nāvigō",
-  "back": "sail",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to sail",
-  "examples": [
-   "Nautae in Graeciam nāvigant."
-  ],
-  "examples_en": [
-   "The sailors are sailing to Greece."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.75,
-  "share": 98.0,
-  "hint": "by ship",
-  "hint_context": "sail to Greece",
-  "example_marks": [
-   {
-    "text": "nāvigant",
-    "nth": 1
-   }
-  ],
-  "inflection": "1st conj.",
-  "cognates": "it navigare · en navigate · pl nawigować",
-  "order": 389
- },
- {
-  "id": "pulcher",
-  "front": "pulcher, pulchra, pulchrum",
-  "lemma": "pulcher",
-  "back": "beautiful",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "handsome",
-   "fine"
-  ],
-  "definition": "beautiful, handsome",
-  "examples": [
-   "Quam pulchra est haec urbs!"
-  ],
-  "examples_en": [
-   "How beautiful this city is!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.94,
-  "share": 98.0,
-  "hint": "lovely to look at",
-  "hint_context": "a beautiful girl",
-  "example_marks": [
-   {
-    "text": "pulchra",
-    "nth": 1
-   }
-  ],
-  "inflection": "adjective",
-  "cognates": "it — · en pulchritude · pl —",
-  "order": 391
- },
- {
-  "id": "hortus",
-  "front": "hortus, hortī",
-  "lemma": "hortus",
-  "back": "garden",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a garden",
-  "examples": [
-   "In hortō rosae pulchrae sunt."
-  ],
-  "examples_en": [
-   "In the garden there are beautiful roses."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.74,
-  "share": 98.0,
-  "hint": "plants, flowers",
-  "hint_context": "in the garden",
-  "example_marks": [
-   {
-    "text": "hortō",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it orto · en horticulture · pl —",
-  "order": 392
- },
- {
-  "id": "caulis",
-  "front": "caulis, caulis",
-  "lemma": "caulis",
-  "back": "cabbage",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "stalk"
-  ],
-  "definition": "cabbage; a stalk",
-  "examples": [
-   "Catō caulem valdē laudat."
-  ],
-  "examples_en": [
-   "Cato praises cabbage very highly."
+   "The baby drinks milk."
   ],
   "claude": true,
   "topic": "food",
   "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.7,
+  "gender": "n",
+  "zipf": 4.96,
   "share": 98.0,
-  "hint": "leafy vegetable",
-  "hint_context": "cabbage soup",
+  "hint": "white drink",
+  "hint_context": "a cup of milk",
   "example_marks": [
    {
-    "text": "caulem",
+    "text": "lac",
     "nth": 1
    }
   ],
   "inflection": "3rd decl.",
-  "cognates": "it cavolo · en cauliflower, kale · pl kalafior",
-  "order": 394
- },
- {
-  "id": "fluō",
-  "front": "fluō, fluere, flūxī",
-  "lemma": "fluō",
-  "back": "flow",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "stream"
-  ],
-  "definition": "to flow, stream",
-  "examples": [
-   "Tiberis per Rōmam fluit."
-  ],
-  "examples_en": [
-   "The Tiber flows through Rome."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.7,
-  "share": 98.0,
-  "hint": "like a river",
-  "hint_context": "the river flows",
-  "example_marks": [
-   {
-    "text": "fluit",
-    "nth": 1
-   }
-  ],
-  "inflection": "3rd conj.",
-  "cognates": "it fluire · en fluid, flow · pl —",
-  "order": 395
- },
- {
-  "id": "somnium",
-  "front": "somnium, somniī",
-  "lemma": "somnium",
-  "back": "dream",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a dream",
-  "examples": [
-   "Hāc nocte somnium mīrum vīdī."
-  ],
-  "examples_en": [
-   "Last night I had a strange dream."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.86,
-  "share": 98.0,
-  "hint": "while sleeping",
-  "hint_context": "a bad dream",
-  "example_marks": [
-   {
-    "text": "somnium",
-    "nth": 1
-   }
-  ],
-  "inflection": "2nd decl.",
-  "cognates": "it sogno · en — · pl —",
-  "order": 398
- },
- {
-  "id": "octō",
-  "front": "octō",
-  "lemma": "octō",
-  "back": "eight",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "eight",
-  "examples": [
-   "Octō hospitēs veniunt."
-  ],
-  "examples_en": [
-   "Eight guests are coming."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Numeral",
-  "gender": "",
-  "zipf": 4.78,
-  "share": 98.0,
-  "hint": "8",
-  "hint_context": "eight guests",
-  "example_marks": [
-   {
-    "text": "Octō",
-    "nth": 1
-   }
-  ],
-  "cognates": "it otto · en October, octopus · pl osiem",
-  "order": 399
+  "cognates": "it latte · en lactose · pl laktoza",
+  "order": 208
  },
  {
   "id": "habitō",
@@ -1566,7 +882,1267 @@
   ],
   "inflection": "1st conj.",
   "cognates": "it abitare · en inhabit, habitat · pl —",
-  "order": 402
+  "order": 216
+ },
+ {
+  "id": "persōna",
+  "front": "persōna, persōnae",
+  "lemma": "persōna",
+  "back": "mask",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "role",
+   "character"
+  ],
+  "definition": "a (theatre) mask; a role, character",
+  "examples": [
+   "Āctōrēs persōnās rīdentēs gerunt."
+  ],
+  "examples_en": [
+   "The actors wear laughing masks."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.63,
+  "share": 98.0,
+  "hint": "worn on stage",
+  "hint_context": "a comic mask",
+  "example_marks": [
+   {
+    "text": "persōnās",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it persona · en person, persona · pl osoba",
+  "order": 232
+ },
+ {
+  "id": "adiuvō",
+  "front": "adiuvō, adiuvāre, adiūvī, adiūtum",
+  "lemma": "adiuvō",
+  "back": "help",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "assist"
+  ],
+  "definition": "to help, assist",
+  "examples": [
+   "Fortēs fortūna adiuvat."
+  ],
+  "examples_en": [
+   "Fortune helps the brave."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.56,
+  "share": 98.0,
+  "hint": "give a hand",
+  "hint_context": "help a friend",
+  "example_marks": [
+   {
+    "text": "adiuvat",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it aiutare · en adjutant · pl —",
+  "source": "Ter. Phorm. 203",
+  "order": 235
+ },
+ {
+  "id": "aula",
+  "front": "aula, aulae",
+  "lemma": "aula",
+  "back": "pot",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "jar"
+  ],
+  "definition": "a pot (older form of 'olla'; Plautus's 'Aululāria' = The Pot Comedy)",
+  "examples": [
+   "In aulā aurum est."
+  ],
+  "examples_en": [
+   "There is gold in the pot."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.62,
+  "share": 98.0,
+  "hint": "pot in a Plautus comedy",
+  "hint_context": "a pot of gold",
+  "example_marks": [
+   {
+    "text": "aulā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it — · en — · pl —",
+  "order": 236
+ },
+ {
+  "id": "cōgitō",
+  "front": "cōgitō, cōgitāre, cōgitāvī, cōgitātum",
+  "lemma": "cōgitō",
+  "back": "think",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "consider"
+  ],
+  "definition": "to think, consider",
+  "examples": [
+   "Cōgitō, ergō sum."
+  ],
+  "examples_en": [
+   "I think, therefore I am."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.97,
+  "share": 98.0,
+  "hint": "use your mind",
+  "hint_context": "think about it",
+  "example_marks": [
+   {
+    "text": "Cōgitō",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it cogitare · en cogitate · pl —",
+  "source": "Descartes",
+  "order": 241
+ },
+ {
+  "id": "scaena",
+  "front": "scaena, scaenae",
+  "lemma": "scaena",
+  "back": "stage",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "scene"
+  ],
+  "definition": "the stage; a scene",
+  "examples": [
+   "Āctor in scaenam venit."
+  ],
+  "examples_en": [
+   "The actor comes onto the stage."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.56,
+  "share": 98.0,
+  "hint": "actors stand on it",
+  "hint_context": "on stage",
+  "example_marks": [
+   {
+    "text": "scaenam",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it scena · en scene · pl scena",
+  "order": 246
+ },
+ {
+  "id": "focus",
+  "front": "focus, focī",
+  "lemma": "focus",
+  "back": "hearth",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fireplace",
+   "stove"
+  ],
+  "definition": "a hearth, fireplace, cooking fire",
+  "examples": [
+   "Māter ad focum coquit."
+  ],
+  "examples_en": [
+   "Mother cooks at the hearth."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.63,
+  "share": 98.0,
+  "hint": "home fire for cooking",
+  "hint_context": "sit by the fire",
+  "example_marks": [
+   {
+    "text": "focum",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it fuoco · en focus · pl —",
+  "order": 253
+ },
+ {
+  "id": "nocturnus",
+  "front": "nocturnus, nocturna, nocturnum",
+  "lemma": "nocturnus",
+  "back": "nightly",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "of the night",
+   "night-time"
+  ],
+  "definition": "of the night, nocturnal",
+  "examples": [
+   "Būbō avis nocturna est."
+  ],
+  "examples_en": [
+   "The owl is a bird of the night."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.95,
+  "share": 98.0,
+  "hint": "happens at night",
+  "hint_context": "a midnight snack",
+  "example_marks": [
+   {
+    "text": "nocturna",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it notturno · en nocturnal · pl nokturn",
+  "order": 263
+ },
+ {
+  "id": "fēlīx",
+  "front": "fēlīx, fēlīcis",
+  "lemma": "fēlīx",
+  "back": "happy",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "lucky",
+   "fortunate"
+  ],
+  "definition": "happy, fortunate; fruitful",
+  "examples": [
+   "Fēlīx est quī amīcōs habet."
+  ],
+  "examples_en": [
+   "Happy is the one who has friends."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.64,
+  "share": 98.0,
+  "hint": "blessed with luck",
+  "hint_context": "a happy life",
+  "example_marks": [
+   {
+    "text": "Fēlīx",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it felice · en felicity · pl —",
+  "order": 268
+ },
+ {
+  "id": "Kalendae",
+  "front": "Kalendae, Kalendārum",
+  "lemma": "Kalendae",
+  "back": "the first of the month",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "Kalends"
+  ],
+  "definition": "the Kalends, first day of the month ('Kalendae Iānuāriae' = 1 January)",
+  "examples": [
+   "Kalendīs Iānuāriīs annus novus incipit."
+  ],
+  "examples_en": [
+   "On the first of January the new year begins."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.71,
+  "share": 98.0,
+  "hint": "day 1 of a Roman month",
+  "hint_context": "on the first of March",
+  "example_marks": [
+   {
+    "text": "Kalendīs",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl. (pl.)",
+  "cognates": "it calende · en calendar · pl kalendarz",
+  "order": 272
+ },
+ {
+  "id": "faciēs",
+  "front": "faciēs, faciēī",
+  "lemma": "faciēs",
+  "back": "face",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "appearance"
+  ],
+  "definition": "a face; appearance",
+  "examples": [
+   "Puella faciem pulchram et laetam habet."
+  ],
+  "examples_en": [
+   "The girl has a pretty, happy face."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.76,
+  "share": 98.0,
+  "hint": "eyes, nose, mouth",
+  "hint_context": "a happy face",
+  "example_marks": [
+   {
+    "text": "faciem",
+    "nth": 1
+   }
+  ],
+  "inflection": "5th decl.",
+  "cognates": "it faccia · en face · pl —",
+  "order": 275
+ },
+ {
+  "id": "retrō",
+  "front": "retrō",
+  "lemma": "retrō",
+  "back": "backwards",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "back",
+   "behind"
+  ],
+  "definition": "backwards, back",
+  "examples": [
+   "Nōlī retrō spectāre!"
+  ],
+  "examples_en": [
+   "Don't look back!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.96,
+  "share": 98.0,
+  "hint": "towards the back",
+  "hint_context": "step back",
+  "example_marks": [
+   {
+    "text": "retrō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it — · en retro · pl retro",
+  "order": 282
+ },
+ {
+  "id": "somnium",
+  "front": "somnium, somniī",
+  "lemma": "somnium",
+  "back": "dream",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a dream",
+  "examples": [
+   "Hāc nocte somnium mīrum vīdī."
+  ],
+  "examples_en": [
+   "Last night I had a strange dream."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.86,
+  "share": 98.0,
+  "hint": "while sleeping",
+  "hint_context": "a bad dream",
+  "example_marks": [
+   {
+    "text": "somnium",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it sogno · en — · pl —",
+  "order": 290
+ },
+ {
+  "id": "argenteus",
+  "front": "argenteus, argentea, argenteum",
+  "lemma": "argenteus",
+  "back": "silver",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "made of silver"
+  ],
+  "definition": "(made) of silver, silver",
+  "examples": [
+   "Hic nummus argenteus est."
+  ],
+  "examples_en": [
+   "This coin is silver."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.58,
+  "share": 98.0,
+  "hint": "shiny grey metal",
+  "hint_context": "a silver cup",
+  "example_marks": [
+   {
+    "text": "argenteus",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it argento · en Argentina · pl —",
+  "order": 293
+ },
+ {
+  "id": "currus",
+  "front": "currus, currūs",
+  "lemma": "currus",
+  "back": "chariot",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "car",
+   "wagon"
+  ],
+  "definition": "a chariot; (neo-Latin) a car",
+  "examples": [
+   "Quattuor equī currum trahunt."
+  ],
+  "examples_en": [
+   "Four horses pull the chariot."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "racing vehicle",
+  "hint_context": "a racing chariot",
+  "example_marks": [
+   {
+    "text": "currum",
+    "nth": 1
+   }
+  ],
+  "inflection": "4th decl.",
+  "cognates": "it carro · en car, current · pl —",
+  "order": 294
+ },
+ {
+  "id": "circum",
+  "front": "circum",
+  "lemma": "circum",
+  "back": "around",
+  "band": 2,
+  "kind": "function",
+  "register": "neutral",
+  "alts": [],
+  "definition": "(+ acc.) around",
+  "examples": [
+   "Puerī circum mēnsam currunt."
+  ],
+  "examples_en": [
+   "The boys run around the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Preposition",
+  "gender": "",
+  "zipf": 4.96,
+  "share": 98.0,
+  "hint": "on all sides of",
+  "hint_context": "walk around the city",
+  "example_marks": [
+   {
+    "text": "circum",
+    "nth": 1
+   }
+  ],
+  "cognates": "it circa · en circumference · pl —",
+  "order": 309
+ },
+ {
+  "id": "albus",
+  "front": "albus, alba, album",
+  "lemma": "albus",
+  "back": "white",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "white (dull white)",
+  "examples": [
+   "Templa Rōmāna alba sunt."
+  ],
+  "examples_en": [
+   "The Roman temples are white."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "colour of snow",
+  "hint_context": "a white toga",
+  "example_marks": [
+   {
+    "text": "alba",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it albume · en albino, album · pl —",
+  "order": 443
+ },
+ {
+  "id": "cūra",
+  "front": "cūra, cūrae",
+  "lemma": "cūra",
+  "back": "care",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "worry",
+   "concern"
+  ],
+  "definition": "care, attention; worry",
+  "examples": [
+   "Māter magnā cūrā fīlium cūrat."
+  ],
+  "examples_en": [
+   "The mother looks after her son with great care."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "attention, worry",
+  "hint_context": "with care",
+  "example_marks": [
+   {
+    "text": "cūrā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it cura · en cure, curious · pl kuracja",
+  "order": 444
+ },
+ {
+  "id": "parō",
+  "front": "parō, parāre, parāvī, parātum",
+  "lemma": "parō",
+  "back": "prepare",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "get ready"
+  ],
+  "definition": "to prepare, get ready",
+  "examples": [
+   "Māter cēnam parat."
+  ],
+  "examples_en": [
+   "Mother is preparing dinner."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "make ready",
+  "hint_context": "prepare dinner",
+  "example_marks": [
+   {
+    "text": "parat",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it preparare · en prepare · pl preparat",
+  "order": 445
+ },
+ {
+  "id": "fāma",
+  "front": "fāma, fāmae",
+  "lemma": "fāma",
+  "back": "rumor",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "report"
+  ],
+  "definition": "talk, rumor",
+  "examples": [
+   "Fāma per urbem currit."
+  ],
+  "examples_en": [
+   "A rumor is running through the city."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.29,
+  "lemma_id": "fāma",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Fāma per urbem currit.",
+  "share": 50.0,
+  "hint": "what people say",
+  "hint_context": "a rumor spreads",
+  "example_marks": [
+   {
+    "text": "Fāma",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it fama · en fame · pl —",
+  "order": 446
+ },
+ {
+  "id": "discō",
+  "front": "discō, discere, didicī",
+  "lemma": "discō",
+  "back": "learn",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "study"
+  ],
+  "definition": "to learn (by study)",
+  "examples": [
+   "Nōn scholae, sed vītae discimus."
+  ],
+  "examples_en": [
+   "We learn not for school but for life."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.96,
+  "share": 98.0,
+  "hint": "by studying",
+  "hint_context": "learn Latin",
+  "example_marks": [
+   {
+    "text": "discimus",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it discepolo · en disciple · pl dyscyplina",
+  "source": "after Sen. Ep. 106.12",
+  "order": 451
+ },
+ {
+  "id": "amō",
+  "front": "amō, amāre, amāvī, amātum",
+  "lemma": "amō",
+  "back": "love",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "like"
+  ],
+  "definition": "to love",
+  "examples": [
+   "Amō tē, mea vīta."
+  ],
+  "examples_en": [
+   "I love you, my life."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.95,
+  "share": 98.0,
+  "hint": "verb: love",
+  "hint_context": "I love you",
+  "example_marks": [
+   {
+    "text": "Amō",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it amare · en amateur, amiable · pl amator",
+  "order": 452
+ },
+ {
+  "id": "vīvō",
+  "front": "vīvō, vīvere, vīxī, vīctum",
+  "lemma": "vīvō",
+  "back": "live",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be alive"
+  ],
+  "definition": "to live, be alive",
+  "examples": [
+   "Dum vīvimus, vīvāmus!"
+  ],
+  "examples_en": [
+   "While we live, let us live!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.95,
+  "share": 98.0,
+  "hint": "be alive",
+  "hint_context": "live well",
+  "example_marks": [
+   {
+    "text": "vīvimus",
+    "nth": 1
+   },
+   {
+    "text": "vīvāmus",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it vivere · en vivid, survive · pl —",
+  "order": 453
+ },
+ {
+  "id": "dea",
+  "front": "dea, deae",
+  "lemma": "dea",
+  "back": "goddess",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a goddess",
+  "examples": [
+   "Minerva dea sapientiae est."
+  ],
+  "examples_en": [
+   "Minerva is the goddess of wisdom."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.93,
+  "share": 98.0,
+  "hint": "female god",
+  "hint_context": "the goddess Venus",
+  "example_marks": [
+   {
+    "text": "dea",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl. (dat./abl. pl. deābus)",
+  "cognates": "it dea · en deity · pl —",
+  "order": 454
+ },
+ {
+  "id": "patria",
+  "front": "patria, patriae",
+  "lemma": "patria",
+  "back": "homeland",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fatherland",
+   "country"
+  ],
+  "definition": "one's native land",
+  "examples": [
+   "Dulce et decōrum est prō patriā morī."
+  ],
+  "examples_en": [
+   "It is sweet and fitting to die for one's country."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.86,
+  "share": 98.0,
+  "hint": "native land",
+  "hint_context": "love of country",
+  "example_marks": [
+   {
+    "text": "patriā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it patria · en patriot · pl patriota",
+  "source": "Hor. Carm. 3.2.13",
+  "order": 455
+ },
+ {
+  "id": "umbra",
+  "front": "umbra, umbrae",
+  "lemma": "umbra",
+  "back": "shadow",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "shade",
+   "ghost"
+  ],
+  "definition": "shade, shadow; a ghost",
+  "examples": [
+   "In umbrā sedēmus."
+  ],
+  "examples_en": [
+   "We sit in the shade."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.79,
+  "share": 98.0,
+  "hint": "out of the sun",
+  "hint_context": "in the shade",
+  "example_marks": [
+   {
+    "text": "umbrā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it ombra · en umbrella · pl —",
+  "order": 461
+ },
+ {
+  "id": "vēritās",
+  "front": "vēritās, vēritātis",
+  "lemma": "vēritās",
+  "back": "truth",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "truth",
+  "examples": [
+   "Vēritās līberābit vōs."
+  ],
+  "examples_en": [
+   "The truth will set you free."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.79,
+  "share": 98.0,
+  "hint": "what is true",
+  "hint_context": "tell the truth",
+  "example_marks": [
+   {
+    "text": "Vēritās",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it verità · en verity · pl —",
+  "source": "Vulg. Ioh. 8.32",
+  "order": 462
+ },
+ {
+  "id": "mōnstrō",
+  "front": "mōnstrō, mōnstrāre, mōnstrāvī, mōnstrātum",
+  "lemma": "mōnstrō",
+  "back": "show",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "point out"
+  ],
+  "definition": "to show, point out",
+  "examples": [
+   "Mōnstrā mihi viam, quaesō."
+  ],
+  "examples_en": [
+   "Show me the way, please."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.78,
+  "share": 98.0,
+  "hint": "point out",
+  "hint_context": "show the way",
+  "example_marks": [
+   {
+    "text": "Mōnstrā",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it mostrare · en demonstrate · pl demonstracja",
+  "order": 463
+ },
+ {
+  "id": "fēmina",
+  "front": "fēmina, fēminae",
+  "lemma": "fēmina",
+  "back": "woman",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a woman",
+  "examples": [
+   "Fēmina in hortō ambulat."
+  ],
+  "examples_en": [
+   "A woman is walking in the garden."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.77,
+  "share": 98.0,
+  "hint": "adult female",
+  "hint_context": "a Roman woman",
+  "example_marks": [
+   {
+    "text": "Fēmina",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st decl.",
+  "cognates": "it femmina · en female, feminine · pl feminizm",
+  "order": 464
+ },
+ {
+  "id": "lupus",
+  "front": "lupus, lupī",
+  "lemma": "lupus",
+  "back": "wolf",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a wolf",
+  "examples": [
+   "Lupus ovem in silvā videt."
+  ],
+  "examples_en": [
+   "The wolf sees a sheep in the forest."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.77,
+  "share": 98.0,
+  "hint": "wild animal",
+  "hint_context": "the Roman she-wolf",
+  "example_marks": [
+   {
+    "text": "Lupus",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it lupo · en lupine · pl —",
+  "order": 465
+ },
+ {
+  "id": "nāvigō",
+  "front": "nāvigō, nāvigāre, nāvigāvī, nāvigātum",
+  "lemma": "nāvigō",
+  "back": "sail",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to sail",
+  "examples": [
+   "Nautae in Graeciam nāvigant."
+  ],
+  "examples_en": [
+   "The sailors are sailing to Greece."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.75,
+  "share": 98.0,
+  "hint": "by ship",
+  "hint_context": "sail to Greece",
+  "example_marks": [
+   {
+    "text": "nāvigant",
+    "nth": 1
+   }
+  ],
+  "inflection": "1st conj.",
+  "cognates": "it navigare · en navigate · pl nawigować",
+  "order": 467
+ },
+ {
+  "id": "pulcher",
+  "front": "pulcher, pulchra, pulchrum",
+  "lemma": "pulcher",
+  "back": "beautiful",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "handsome",
+   "fine"
+  ],
+  "definition": "beautiful, handsome",
+  "examples": [
+   "Quam pulchra est haec urbs!"
+  ],
+  "examples_en": [
+   "How beautiful this city is!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.94,
+  "share": 98.0,
+  "hint": "lovely to look at",
+  "hint_context": "a beautiful girl",
+  "example_marks": [
+   {
+    "text": "pulchra",
+    "nth": 1
+   }
+  ],
+  "inflection": "adjective",
+  "cognates": "it — · en pulchritude · pl —",
+  "order": 469
+ },
+ {
+  "id": "hortus",
+  "front": "hortus, hortī",
+  "lemma": "hortus",
+  "back": "garden",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a garden",
+  "examples": [
+   "In hortō rosae pulchrae sunt."
+  ],
+  "examples_en": [
+   "In the garden there are beautiful roses."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.74,
+  "share": 98.0,
+  "hint": "plants, flowers",
+  "hint_context": "in the garden",
+  "example_marks": [
+   {
+    "text": "hortō",
+    "nth": 1
+   }
+  ],
+  "inflection": "2nd decl.",
+  "cognates": "it orto · en horticulture · pl —",
+  "order": 470
+ },
+ {
+  "id": "caulis",
+  "front": "caulis, caulis",
+  "lemma": "caulis",
+  "back": "cabbage",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stalk"
+  ],
+  "definition": "cabbage; a stalk",
+  "examples": [
+   "Catō caulem valdē laudat."
+  ],
+  "examples_en": [
+   "Cato praises cabbage very highly."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.7,
+  "share": 98.0,
+  "hint": "leafy vegetable",
+  "hint_context": "cabbage soup",
+  "example_marks": [
+   {
+    "text": "caulem",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd decl.",
+  "cognates": "it cavolo · en cauliflower, kale · pl kalafior",
+  "order": 472
+ },
+ {
+  "id": "fluō",
+  "front": "fluō, fluere, flūxī",
+  "lemma": "fluō",
+  "back": "flow",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stream"
+  ],
+  "definition": "to flow, stream",
+  "examples": [
+   "Tiberis per Rōmam fluit."
+  ],
+  "examples_en": [
+   "The Tiber flows through Rome."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.7,
+  "share": 98.0,
+  "hint": "like a river",
+  "hint_context": "the river flows",
+  "example_marks": [
+   {
+    "text": "fluit",
+    "nth": 1
+   }
+  ],
+  "inflection": "3rd conj.",
+  "cognates": "it fluire · en fluid, flow · pl —",
+  "order": 473
+ },
+ {
+  "id": "octō",
+  "front": "octō",
+  "lemma": "octō",
+  "back": "eight",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "eight",
+  "examples": [
+   "Octō hospitēs veniunt."
+  ],
+  "examples_en": [
+   "Eight guests are coming."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.78,
+  "share": 98.0,
+  "hint": "8",
+  "hint_context": "eight guests",
+  "example_marks": [
+   {
+    "text": "Octō",
+    "nth": 1
+   }
+  ],
+  "cognates": "it otto · en October, octopus · pl osiem",
+  "order": 476
  },
  {
   "id": "fāma#2",
@@ -1606,7 +2182,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it fama · en fame · pl —",
-  "order": 403
+  "order": 479
  },
  {
   "id": "iterum",
@@ -1641,7 +2217,7 @@
    }
   ],
   "cognates": "it — · en iterate · pl iteracja",
-  "order": 404
+  "order": 480
  },
  {
   "id": "lingua#2",
@@ -1679,7 +2255,7 @@
   ],
   "inflection": "1st decl.",
   "cognates": "it lingua · en language, linguistic · pl lingwistyka",
-  "order": 407
+  "order": 483
  },
  {
   "id": "altus#2",
@@ -1717,7 +2293,7 @@
   ],
   "inflection": "adjective",
   "cognates": "it alto · en altitude · pl alt",
-  "order": 410
+  "order": 486
  },
  {
   "id": "novem",
@@ -1750,7 +2326,7 @@
    }
   ],
   "cognates": "it nove · en November · pl dziewięć",
-  "order": 411
+  "order": 487
  },
  {
   "id": "dēleō",
@@ -1788,6 +2364,6 @@
   "inflection": "2nd conj.",
   "cognates": "it — · en delete · pl —",
   "source": "after Cato (Plin. NH 15.74)",
-  "order": 417
+  "order": 493
  }
 ]
