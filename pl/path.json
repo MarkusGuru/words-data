@@ -36,7 +36,13 @@
     "u-pl-L1-23",
     "u-pl-L1-24",
     "u-pl-L1-25",
-    "cp-pl-L1-5"
+    "cp-pl-L1-5",
+    "u-pl-L1-26",
+    "u-pl-L1-27",
+    "u-pl-L1-28",
+    "u-pl-L1-29",
+    "u-pl-L1-30",
+    "cp-pl-L1-6"
    ]
   },
   {
@@ -1705,9 +1711,339 @@
    ]
   },
   {
-   "id": "u-pl-XM-01",
+   "id": "u-pl-L1-26",
    "level": 1,
    "index": 31,
+   "title": "Nowy telefon",
+   "title_en": "A new phone",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-26:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-26",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-26:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-26"
+    },
+    {
+     "id": "pl-L1-26:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-26",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-26:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "market",
+     "targets": [
+      "telefon",
+      "potrzebować",
+      "ile",
+      "kupić"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-26:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-26",
+     "prompt_en": "Retell \"Nowy telefon\" in 2–3 Polish sentences.",
+     "use": [
+      "telefon",
+      "kupić"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-27",
+   "level": 1,
+   "index": 32,
+   "title": "Parapetówka",
+   "title_en": "The housewarming",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-27:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-27",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-27:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-27"
+    },
+    {
+     "id": "pl-L1-27:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-27",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-27:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "moving",
+     "targets": [
+      "mieszkanie",
+      "prezent",
+      "gość",
+      "ładny"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-27:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-27",
+     "prompt_en": "Write 2–3 Polish sentences inviting a friend to your new flat.",
+     "use": [
+      "zapraszać",
+      "mieszkanie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-28",
+   "level": 1,
+   "index": 33,
+   "title": "Na Mazurach",
+   "title_en": "In Masuria",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-28:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-28",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-28:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-28"
+    },
+    {
+     "id": "pl-L1-28:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-28",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-28:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "beach",
+     "targets": [
+      "jezioro",
+      "łódka",
+      "wiatr",
+      "wynajmować"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-28:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-28",
+     "prompt_en": "Retell \"Na Mazurach\" in 2–3 Polish sentences.",
+     "use": [
+      "jezioro",
+      "łódka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-29",
+   "level": 1,
+   "index": 34,
+   "title": "Burza",
+   "title_en": "The storm",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-29:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-29",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-29:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-29"
+    },
+    {
+     "id": "pl-L1-29:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-29",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-29:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "winter",
+     "targets": [
+      "burza",
+      "prąd",
+      "działać",
+      "świeczka"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-29:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-29",
+     "prompt_en": "Describe a storm or a power cut in 2–3 Polish sentences.",
+     "use": [
+      "burza",
+      "prąd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L1-30",
+   "level": 1,
+   "index": 35,
+   "title": "Pożegnanie lata",
+   "title_en": "Farewell to summer",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L1-30:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L1-30",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L1-30:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-30"
+    },
+    {
+     "id": "pl-L1-30:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L1-30",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L1-30:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "birthday",
+     "targets": [
+      "dziękować",
+      "przyjaciel",
+      "Na zdrowie!",
+      "wracać"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L1-30:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L1-30",
+     "prompt_en": "Write a short thank-you toast in Polish for your friends (2–3 sentences).",
+     "use": [
+      "dziękować",
+      "przyjaźń"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-pl-L1-6",
+   "level": 1,
+   "index": 36,
+   "title": "Powtórka",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-pl-L1-6:test",
+     "type": "checkpoint",
+     "title": "Powtórka",
+     "units": [
+      "u-pl-L1-26",
+      "u-pl-L1-27",
+      "u-pl-L1-28",
+      "u-pl-L1-29",
+      "u-pl-L1-30"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-pl-XM-01",
+   "level": 1,
+   "index": 37,
    "title": "Mikołajki",
    "title_en": "St. Nicholas Day",
    "series": "swieta",
@@ -1768,7 +2104,7 @@
   {
    "id": "u-pl-XM-02",
    "level": 1,
-   "index": 32,
+   "index": 38,
    "title": "Choinka",
    "title_en": "The Christmas tree",
    "series": "swieta",
@@ -1829,7 +2165,7 @@
   {
    "id": "u-pl-XM-03",
    "level": 1,
-   "index": 33,
+   "index": 39,
    "title": "Pierniki",
    "title_en": "Gingerbread",
    "series": "swieta",
@@ -1890,7 +2226,7 @@
   {
    "id": "u-pl-XM-04",
    "level": 1,
-   "index": 34,
+   "index": 40,
    "title": "Wigilia",
    "title_en": "Christmas Eve",
    "series": "swieta",
@@ -1951,7 +2287,7 @@
   {
    "id": "u-pl-XM-05",
    "level": 1,
-   "index": 35,
+   "index": 41,
    "title": "Pasterka",
    "title_en": "Midnight Mass",
    "series": "swieta",
@@ -2012,7 +2348,7 @@
   {
    "id": "cp-pl-XM-1",
    "level": 1,
-   "index": 36,
+   "index": 42,
    "title": "Powtórka",
    "title_en": "Checkpoint",
    "series": "swieta",

@@ -928,6 +928,173 @@
   "order": 504
  },
  {
+  "id": "etui",
+  "front": "etui",
+  "lemma": "etui",
+  "back": "phone case",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "case"
+  ],
+  "definition": "a case (for a phone, glasses); indeclinable",
+  "examples": [
+   "Kupiłem czerwone etui na telefon."
+  ],
+  "examples_en": [
+   "I bought a red phone case."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.35,
+  "share": 98.0,
+  "hint": "protects the phone",
+  "hint_context": "a leather case",
+  "example_marks": [
+   {
+    "text": "etui",
+    "nth": 1
+   }
+  ],
+  "order": 516
+ },
+ {
+  "id": "szeptać",
+  "front": "szeptać",
+  "lemma": "szeptać",
+  "back": "whisper",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to whisper",
+  "examples": [
+   "Dzieci szepczą w kinie."
+  ],
+  "examples_en": [
+   "The children whisper in the cinema."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.46,
+  "share": 98.0,
+  "hint": "speak very quietly",
+  "hint_context": "whisper a secret",
+  "example_marks": [
+   {
+    "text": "szepczą",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "szepnąć",
+  "order": 524
+ },
+ {
+  "id": "kwadrans",
+  "front": "kwadrans",
+  "lemma": "kwadrans",
+  "back": "quarter of an hour",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fifteen minutes"
+  ],
+  "definition": "a quarter of an hour",
+  "examples": [
+   "Autobus przyjedzie za kwadrans."
+  ],
+  "examples_en": [
+   "The bus will come in a quarter of an hour."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.53,
+  "share": 98.0,
+  "hint": "15 minutes",
+  "hint_context": "quarter past five",
+  "example_marks": [
+   {
+    "text": "kwadrans",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 539
+ },
+ {
+  "id": "wędka",
+  "front": "wędka",
+  "lemma": "wędka",
+  "back": "fishing rod",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a fishing rod",
+  "examples": [
+   "Dziadek bierze wędkę nad rzekę."
+  ],
+  "examples_en": [
+   "Grandpa takes his fishing rod to the river."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.35,
+  "share": 98.0,
+  "hint": "for catching fish",
+  "hint_context": "go fishing",
+  "example_marks": [
+   {
+    "text": "wędkę",
+    "nth": 1
+   }
+  ],
+  "order": 568
+ },
+ {
+  "id": "zapałka",
+  "front": "zapałka",
+  "lemma": "zapałka",
+  "back": "match",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a match (for lighting)",
+  "examples": [
+   "Masz zapałki do świeczek?"
+  ],
+  "examples_en": [
+   "Have you got matches for the candles?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.45,
+  "share": 98.0,
+  "hint": "small stick for fire",
+  "hint_context": "a box of matches",
+  "example_marks": [
+   {
+    "text": "zapałki",
+    "nth": 1
+   }
+  ],
+  "order": 592
+ },
+ {
   "id": "Mikołajki",
   "front": "Mikołajki",
   "lemma": "Mikołajki",
@@ -958,7 +1125,7 @@
    }
   ],
   "number": "pl",
-  "order": 510
+  "order": 614
  },
  {
   "id": "mandarynka",
@@ -992,7 +1159,7 @@
     "nth": 1
    }
   ],
-  "order": 518
+  "order": 622
  },
  {
   "id": "piernik",
@@ -1027,7 +1194,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 528
+  "order": 631
  },
  {
   "id": "cynamon",
@@ -1060,7 +1227,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 545
+  "order": 648
  },
  {
   "id": "barszcz",
@@ -1095,7 +1262,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 564
+  "order": 667
  },
  {
   "id": "siano",
@@ -1127,7 +1294,7 @@
     "nth": 1
    }
   ],
-  "order": 570
+  "order": 673
  },
  {
   "id": "zwrotka",
@@ -1161,7 +1328,7 @@
     "nth": 1
    }
   ],
-  "order": 589
+  "order": 691
  },
  {
   "id": "bankomat",
@@ -1196,7 +1363,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1267
+  "order": 1342
  },
  {
   "id": "rosół",
@@ -1231,7 +1398,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1268
+  "order": 1343
  },
  {
   "id": "obcinać",
@@ -1267,7 +1434,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "obciąć",
-  "order": 1269
+  "order": 1344
  },
  {
   "id": "kantor",
@@ -1302,7 +1469,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1270
+  "order": 1345
  },
  {
   "id": "schabowy",
@@ -1337,7 +1504,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1271
+  "order": 1346
  },
  {
   "id": "wycierać",
@@ -1373,7 +1540,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wytrzeć",
-  "order": 1272
+  "order": 1347
  },
  {
   "id": "spragniony",
@@ -1405,7 +1572,7 @@
     "nth": 1
    }
   ],
-  "order": 1273
+  "order": 1348
  },
  {
   "id": "trzysta",
@@ -1437,7 +1604,7 @@
     "nth": 1
    }
   ],
-  "order": 1274
+  "order": 1349
  },
  {
   "id": "smacznego",
@@ -1471,7 +1638,75 @@
     "nth": 1
    }
   ],
-  "order": 1275
+  "order": 1350
+ },
+ {
+  "id": "ocierać",
+  "front": "ocierać",
+  "lemma": "ocierać",
+  "back": "wipe",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wipe away"
+  ],
+  "definition": "to wipe (away)",
+  "examples": [
+   "Mama ociera dziecku buzię."
+  ],
+  "examples_en": [
+   "Mum wipes the child's face."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.33,
+  "share": 98.0,
+  "hint": "rub dry",
+  "hint_context": "wipe away tears",
+  "example_marks": [
+   {
+    "text": "ociera",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "otrzeć",
+  "order": 1351
+ },
+ {
+  "id": "planszowy",
+  "front": "planszowy",
+  "lemma": "planszowy",
+  "back": "board",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "board (adjective): 'gra planszowa' = board game",
+  "examples": [
+   "W niedzielę gramy w gry planszowe."
+  ],
+  "examples_en": [
+   "On Sundays we play board games."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.32,
+  "share": 98.0,
+  "hint": "played on a board",
+  "hint_context": "a board game",
+  "example_marks": [
+   {
+    "text": "planszowe",
+    "nth": 1
+   }
+  ],
+  "order": 1352
  },
  {
   "id": "podręczny",
@@ -1506,7 +1741,7 @@
     "nth": 1
    }
   ],
-  "order": 1276
+  "order": 1353
  },
  {
   "id": "klaskać",
@@ -1542,7 +1777,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "klasnąć",
-  "order": 1277
+  "order": 1354
  },
  {
   "id": "osiemdziesiąt",
@@ -1574,7 +1809,7 @@
     "nth": 1
    }
   ],
-  "order": 1279
+  "order": 1356
  },
  {
   "id": "smutno",
@@ -1608,7 +1843,7 @@
     "nth": 1
    }
   ],
-  "order": 1280
+  "order": 1357
  },
  {
   "id": "wspaniale",
@@ -1643,6 +1878,6 @@
     "nth": 1
    }
   ],
-  "order": 1282
+  "order": 1359
  }
 ]

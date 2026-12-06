@@ -156,7 +156,7 @@
   "topic": "",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 3.79,
+  "zipf": 3.8,
   "share": 98.0,
   "hint": "on a cake",
   "hint_context": "blow out the candles",
@@ -1263,6 +1263,450 @@
   "order": 505
  },
  {
+  "id": "ładowarka",
+  "front": "ładowarka",
+  "lemma": "ładowarka",
+  "back": "charger",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a (phone) charger",
+  "examples": [
+   "Masz może ładowarkę do iPhone'a?"
+  ],
+  "examples_en": [
+   "Do you happen to have an iPhone charger?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.71,
+  "share": 98.0,
+  "hint": "for the phone",
+  "hint_context": "a phone charger",
+  "example_marks": [
+   {
+    "text": "ładowarkę",
+    "nth": 1
+   }
+  ],
+  "order": 514
+ },
+ {
+  "id": "karton",
+  "front": "karton",
+  "lemma": "karton",
+  "back": "cardboard box",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "carton",
+   "cardboard"
+  ],
+  "definition": "a cardboard box; a carton",
+  "examples": [
+   "Wszystkie książki są w kartonach."
+  ],
+  "examples_en": [
+   "All the books are in cardboard boxes."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.91,
+  "share": 98.0,
+  "hint": "brown box for moving",
+  "hint_context": "a carton of milk",
+  "example_marks": [
+   {
+    "text": "kartonach",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 529
+ },
+ {
+  "id": "pudło",
+  "front": "pudło",
+  "lemma": "pudło",
+  "back": "big box",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "box",
+   "case"
+  ],
+  "definition": "a (big) box ('pudełko' = little box)",
+  "examples": [
+   "W pudle są stare zabawki."
+  ],
+  "examples_en": [
+   "There are old toys in the box."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.69,
+  "share": 98.0,
+  "hint": "large container",
+  "hint_context": "a cardboard box",
+  "example_marks": [
+   {
+    "text": "pudle",
+    "nth": 1
+   }
+  ],
+  "order": 544
+ },
+ {
+  "id": "łódka",
+  "front": "łódka",
+  "lemma": "łódka",
+  "back": "boat",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "small boat"
+  ],
+  "definition": "a (small) boat ('łódź' = boat)",
+  "examples": [
+   "Łódka płynie po rzece."
+  ],
+  "examples_en": [
+   "The boat sails down the river."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.72,
+  "share": 98.0,
+  "hint": "small vessel",
+  "hint_context": "a rowing boat",
+  "example_marks": [
+   {
+    "text": "Łódka",
+    "nth": 1
+   }
+  ],
+  "order": 553
+ },
+ {
+  "id": "apetyt",
+  "front": "apetyt",
+  "lemma": "apetyt",
+  "back": "appetite",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "appetite ('smacznego' wishes a good one)",
+  "examples": [
+   "Po spacerze mam wielki apetyt."
+  ],
+  "examples_en": [
+   "After a walk I have a huge appetite."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.86,
+  "share": 98.0,
+  "hint": "wish to eat",
+  "hint_context": "a good appetite",
+  "example_marks": [
+   {
+    "text": "apetyt",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 556
+ },
+ {
+  "id": "zawracać",
+  "front": "zawracać",
+  "lemma": "zawracać",
+  "back": "turn back",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "turn round",
+   "U-turn"
+  ],
+  "definition": "to turn back, turn round",
+  "examples": [
+   "Zapomniałem kluczy, zawracamy!"
+  ],
+  "examples_en": [
+   "I forgot the keys, we're turning back!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.82,
+  "share": 98.0,
+  "hint": "go back the way you came",
+  "hint_context": "make a U-turn",
+  "example_marks": [
+   {
+    "text": "zawracamy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "zawrócić",
+  "order": 569
+ },
+ {
+  "id": "żagiel",
+  "front": "żagiel",
+  "lemma": "żagiel",
+  "back": "sail",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a sail",
+  "examples": [
+   "Biały żagiel na niebieskim jeziorze."
+  ],
+  "examples_en": [
+   "A white sail on a blue lake."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.62,
+  "share": 98.0,
+  "hint": "catches the wind",
+  "hint_context": "raise the sail",
+  "example_marks": [
+   {
+    "text": "żagiel",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 571
+ },
+ {
+  "id": "żeglarz",
+  "front": "żeglarz",
+  "lemma": "żeglarz",
+  "back": "sailor",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "yachtsman"
+  ],
+  "definition": "a sailor, yachtsman",
+  "examples": [
+   "Żeglarze śpiewają szanty."
+  ],
+  "examples_en": [
+   "Sailors sing sea shanties."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.66,
+  "share": 98.0,
+  "hint": "sails boats for sport",
+  "hint_context": "an experienced sailor",
+  "example_marks": [
+   {
+    "text": "Żeglarze",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 572
+ },
+ {
+  "id": "szuflada",
+  "front": "szuflada",
+  "lemma": "szuflada",
+  "back": "drawer",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a drawer",
+  "examples": [
+   "Łyżki są w szufladzie."
+  ],
+  "examples_en": [
+   "The spoons are in the drawer."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "slides out of a desk",
+  "hint_context": "the top drawer",
+  "example_marks": [
+   {
+    "text": "szufladzie",
+    "nth": 1
+   }
+  ],
+  "order": 588
+ },
+ {
+  "id": "szynka",
+  "front": "szynka",
+  "lemma": "szynka",
+  "back": "ham",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "ham",
+  "examples": [
+   "Kanapka z szynką i serem."
+  ],
+  "examples_en": [
+   "A ham and cheese sandwich."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.8,
+  "share": 98.0,
+  "hint": "cold pork slices",
+  "hint_context": "a slice of ham",
+  "example_marks": [
+   {
+    "text": "szynką",
+    "nth": 1
+   }
+  ],
+  "order": 589
+ },
+ {
+  "id": "zapalać",
+  "front": "zapalać",
+  "lemma": "zapalać",
+  "back": "light",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "switch on"
+  ],
+  "definition": "to light; to switch on; ('zapala się') to come on",
+  "examples": [
+   "Zapalamy świeczki na torcie."
+  ],
+  "examples_en": [
+   "We light the candles on the cake."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.77,
+  "share": 98.0,
+  "hint": "start a flame or light",
+  "hint_context": "turn on the light",
+  "example_marks": [
+   {
+    "text": "Zapalamy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "zapalić",
+  "order": 590
+ },
+ {
+  "id": "kieliszek",
+  "front": "kieliszek",
+  "lemma": "kieliszek",
+  "back": "glass",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "shot glass",
+   "wine glass"
+  ],
+  "definition": "a small glass with a stem, or a shot glass",
+  "examples": [
+   "Poproszę jeszcze jeden kieliszek wina."
+  ],
+  "examples_en": [
+   "Another glass of wine, please."
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.79,
+  "share": 98.0,
+  "hint": "with a stem, shots",
+  "hint_context": "a glass of wine",
+  "example_marks": [
+   {
+    "text": "kieliszek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 600
+ },
+ {
+  "id": "widelec",
+  "front": "widelec",
+  "lemma": "widelec",
+  "back": "fork",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a fork",
+  "examples": [
+   "Jem nożem i widelcem."
+  ],
+  "examples_en": [
+   "I eat with a knife and fork."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.83,
+  "share": 98.0,
+  "hint": "for eating",
+  "hint_context": "knife and fork",
+  "example_marks": [
+   {
+    "text": "widelcem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 608
+ },
+ {
   "id": "czubek",
   "front": "czubek",
   "lemma": "czubek",
@@ -1295,7 +1739,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 527
+  "order": 630
  },
  {
   "id": "ubierać#2",
@@ -1335,7 +1779,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ubrać",
-  "order": 532
+  "order": 635
  },
  {
   "id": "światełka",
@@ -1370,7 +1814,7 @@
    }
   ],
   "number": "pl",
-  "order": 540
+  "order": 643
  },
  {
   "id": "piekarnik",
@@ -1403,7 +1847,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 542
+  "order": 646
  },
  {
   "id": "surowy#2",
@@ -1441,7 +1885,7 @@
     "nth": 1
    }
   ],
-  "order": 558
+  "order": 661
  },
  {
   "id": "karp",
@@ -1474,7 +1918,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 560
+  "order": 664
  },
  {
   "id": "kapusta",
@@ -1506,7 +1950,7 @@
     "nth": 1
    }
   ],
-  "order": 565
+  "order": 668
  },
  {
   "id": "pukać",
@@ -1540,7 +1984,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zapukać",
-  "order": 569
+  "order": 672
  },
  {
   "id": "kolęda",
@@ -1574,7 +2018,7 @@
     "nth": 1
    }
   ],
-  "order": 578
+  "order": 682
  },
  {
   "id": "odwracać się",
@@ -1610,7 +2054,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odwrócić się",
-  "order": 1235
+  "order": 1312
  },
  {
   "id": "masaż",
@@ -1643,7 +2087,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1239
+  "order": 1316
  },
  {
   "id": "buzia",
@@ -1677,7 +2121,7 @@
     "nth": 1
    }
   ],
-  "order": 1240
+  "order": 1317
  },
  {
   "id": "jogurt",
@@ -1710,7 +2154,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1241
+  "order": 1318
  },
  {
   "id": "fontanna",
@@ -1742,7 +2186,7 @@
     "nth": 1
    }
   ],
-  "order": 1242
+  "order": 1319
  },
  {
   "id": "umawiać się",
@@ -1782,43 +2226,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "umówić się",
-  "order": 1243
- },
- {
-  "id": "kieliszek",
-  "front": "kieliszek",
-  "lemma": "kieliszek",
-  "back": "glass",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "shot glass",
-   "wine glass"
-  ],
-  "definition": "a small glass with a stem, or a shot glass",
-  "examples": [
-   "Poproszę jeszcze jeden kieliszek wina."
-  ],
-  "examples_en": [
-   "Another glass of wine, please."
-  ],
-  "claude": true,
-  "topic": "wedding",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.79,
-  "share": 98.0,
-  "hint": "with a stem, shots",
-  "hint_context": "a glass of wine",
-  "example_marks": [
-   {
-    "text": "kieliszek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 1244
+  "order": 1320
  },
  {
   "id": "rozkładać",
@@ -1855,7 +2263,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozłożyć",
-  "order": 1245
+  "order": 1321
  },
  {
   "id": "wieszać",
@@ -1891,7 +2299,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "powiesić",
-  "order": 1246
+  "order": 1322
  },
  {
   "id": "kotlet",
@@ -1926,7 +2334,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1247
+  "order": 1323
  },
  {
   "id": "rozbijać",
@@ -1963,7 +2371,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozbić",
-  "order": 1248
+  "order": 1324
  },
  {
   "id": "szwagier",
@@ -1996,7 +2404,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1249
+  "order": 1325
  },
  {
   "id": "szampan",
@@ -2029,7 +2437,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1250
+  "order": 1326
  },
  {
   "id": "teściowa",
@@ -2061,7 +2469,7 @@
     "nth": 1
    }
   ],
-  "order": 1251
+  "order": 1327
  },
  {
   "id": "zasypiać",
@@ -2097,7 +2505,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zasnąć",
-  "order": 1252
+  "order": 1328
  },
  {
   "id": "żenić się",
@@ -2133,7 +2541,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ożenić się",
-  "order": 1253
+  "order": 1329
  },
  {
   "id": "bukiet",
@@ -2166,7 +2574,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1254
+  "order": 1330
  },
  {
   "id": "recepcja",
@@ -2200,39 +2608,7 @@
     "nth": 1
    }
   ],
-  "order": 1255
- },
- {
-  "id": "ładowarka",
-  "front": "ładowarka",
-  "lemma": "ładowarka",
-  "back": "charger",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a (phone) charger",
-  "examples": [
-   "Masz może ładowarkę do iPhone'a?"
-  ],
-  "examples_en": [
-   "Do you happen to have an iPhone charger?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.71,
-  "share": 98.0,
-  "hint": "for the phone",
-  "hint_context": "a phone charger",
-  "example_marks": [
-   {
-    "text": "ładowarkę",
-    "nth": 1
-   }
-  ],
-  "order": 1256
+  "order": 1331
  },
  {
   "id": "formować",
@@ -2269,7 +2645,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "uformować",
-  "order": 1257
+  "order": 1332
  },
  {
   "id": "przytulać",
@@ -2305,7 +2681,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przytulić",
-  "order": 1258
+  "order": 1333
  },
  {
   "id": "krawat",
@@ -2340,7 +2716,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1259
+  "order": 1334
  },
  {
   "id": "wjeżdżać",
@@ -2377,7 +2753,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wjechać",
-  "order": 1261
+  "order": 1336
  },
  {
   "id": "wybijać",
@@ -2414,7 +2790,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wybić",
-  "order": 1262
+  "order": 1337
  },
  {
   "id": "pierścionek",
@@ -2449,7 +2825,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1263
+  "order": 1338
  },
  {
   "id": "sernik",
@@ -2482,7 +2858,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1264
+  "order": 1339
  },
  {
   "id": "obrączka",
@@ -2516,7 +2892,7 @@
     "nth": 1
    }
   ],
-  "order": 1265
+  "order": 1340
  },
  {
   "id": "teść",
@@ -2549,7 +2925,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1266
+  "order": 1341
  },
  {
   "id": "zamek#3",
@@ -2588,7 +2964,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1289
+  "order": 1366
  },
  {
   "id": "para#3",
@@ -2624,6 +3000,6 @@
     "nth": 1
    }
   ],
-  "order": 1294
+  "order": 1371
  }
 ]

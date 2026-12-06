@@ -1482,6 +1482,248 @@
   "order": 486
  },
  {
+  "id": "delikatnie",
+  "front": "delikatnie",
+  "lemma": "delikatnie",
+  "back": "gently",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "delicately"
+  ],
+  "definition": "gently, carefully",
+  "examples": [
+   "Delikatnie wieszamy szklane bombki."
+  ],
+  "examples_en": [
+   "We hang the glass baubles gently."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.13,
+  "share": 98.0,
+  "hint": "with care",
+  "hint_context": "gently",
+  "example_marks": [
+   {
+    "text": "Delikatnie",
+    "nth": 1
+   }
+  ],
+  "order": 510
+ },
+ {
+  "id": "zgadnąć",
+  "front": "zgadnąć",
+  "lemma": "zgadnąć",
+  "back": "guess",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to guess (correctly)",
+  "examples": [
+   "Zgadnij, kogo spotkałem!"
+  ],
+  "examples_en": [
+   "Guess who I met!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.15,
+  "share": 98.0,
+  "hint": "find the answer by luck",
+  "hint_context": "guess the password",
+  "example_marks": [
+   {
+    "text": "Zgadnij",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "zgadywać",
+  "order": 528
+ },
+ {
+  "id": "ręcznik",
+  "front": "ręcznik",
+  "lemma": "ręcznik",
+  "back": "towel",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a towel",
+  "examples": [
+   "Czy mogę dostać jeszcze jeden ręcznik?"
+  ],
+  "examples_en": [
+   "Could I get one more towel?"
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.01,
+  "share": 98.0,
+  "hint": "for drying",
+  "hint_context": "a clean towel",
+  "example_marks": [
+   {
+    "text": "ręcznik",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 559
+ },
+ {
+  "id": "wiać",
+  "front": "wiać",
+  "lemma": "wiać",
+  "back": "blow",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "(of wind) to blow",
+  "examples": [
+   "Dziś mocno wieje."
+  ],
+  "examples_en": [
+   "It's very windy today."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.98,
+  "share": 98.0,
+  "hint": "wind moving",
+  "hint_context": "the wind is blowing",
+  "example_marks": [
+   {
+    "text": "wieje",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 564
+ },
+ {
+  "id": "wynajmować",
+  "front": "wynajmować",
+  "lemma": "wynajmować",
+  "back": "rent",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hire",
+   "let"
+  ],
+  "definition": "to rent, hire; to let",
+  "examples": [
+   "Wynajmujemy mieszkanie w centrum."
+  ],
+  "examples_en": [
+   "We rent a flat in the centre."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.94,
+  "share": 98.0,
+  "hint": "pay to use",
+  "hint_context": "rent a flat",
+  "example_marks": [
+   {
+    "text": "Wynajmujemy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "wynająć",
+  "order": 566
+ },
+ {
+  "id": "zepsuć się",
+  "front": "zepsuć się",
+  "lemma": "zepsuć się",
+  "back": "break down",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "go off",
+   "spoil"
+  ],
+  "definition": "to break down; (food) to go off",
+  "examples": [
+   "Samochód się zepsuł."
+  ],
+  "examples_en": [
+   "The car has broken down."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.17,
+  "share": 98.0,
+  "hint": "stop working; go bad",
+  "hint_context": "the fridge broke down",
+  "example_marks": [
+   {
+    "text": "zepsuł",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "psuć się",
+  "order": 593
+ },
+ {
+  "id": "szklanka",
+  "front": "szklanka",
+  "lemma": "szklanka",
+  "back": "glass",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "tumbler"
+  ],
+  "definition": "a (drinking) glass ('szklanka wody' = a glass of water)",
+  "examples": [
+   "Poproszę szklankę wody."
+  ],
+  "examples_en": [
+   "A glass of water, please."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.21,
+  "share": 98.0,
+  "hint": "you drink from it",
+  "hint_context": "a glass of milk",
+  "example_marks": [
+   {
+    "text": "szklankę",
+    "nth": 1
+   }
+  ],
+  "order": 607
+ },
+ {
   "id": "słodycze",
   "front": "słodycze",
   "lemma": "słodycze",
@@ -1514,7 +1756,7 @@
    }
   ],
   "number": "pl",
-  "order": 514
+  "order": 617
  },
  {
   "id": "niesprawiedliwy",
@@ -1548,7 +1790,7 @@
     "nth": 1
    }
   ],
-  "order": 520
+  "order": 623
  },
  {
   "id": "poduszka",
@@ -1582,7 +1824,7 @@
     "nth": 1
    }
   ],
-  "order": 521
+  "order": 624
  },
  {
   "id": "choinka",
@@ -1614,7 +1856,7 @@
     "nth": 1
    }
   ],
-  "order": 526
+  "order": 629
  },
  {
   "id": "ubierać",
@@ -1654,7 +1896,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ubrać",
-  "order": 529
+  "order": 632
  },
  {
   "id": "sufit",
@@ -1687,7 +1929,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 535
+  "order": 638
  },
  {
   "id": "chować",
@@ -1723,7 +1965,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "schować",
-  "order": 544
+  "order": 647
  },
  {
   "id": "gwiazdka",
@@ -1757,7 +1999,7 @@
     "nth": 1
    }
   ],
-  "order": 546
+  "order": 649
  },
  {
   "id": "przyprawa",
@@ -1791,7 +2033,7 @@
     "nth": 1
    }
   ],
-  "order": 551
+  "order": 654
  },
  {
   "id": "wycinać",
@@ -1825,7 +2067,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciąć",
-  "order": 557
+  "order": 660
  },
  {
   "id": "Wigilia",
@@ -1857,7 +2099,7 @@
     "nth": 1
    }
   ],
-  "order": 559
+  "order": 662
  },
  {
   "id": "potrawa",
@@ -1889,7 +2131,7 @@
     "nth": 1
    }
   ],
-  "order": 563
+  "order": 666
  },
  {
   "id": "niespodziewany",
@@ -1921,41 +2163,7 @@
     "nth": 1
    }
   ],
-  "order": 566
- },
- {
-  "id": "delikatnie",
-  "front": "delikatnie",
-  "lemma": "delikatnie",
-  "back": "gently",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "delicately"
-  ],
-  "definition": "gently, carefully",
-  "examples": [
-   "Delikatnie wieszamy szklane bombki."
-  ],
-  "examples_en": [
-   "We hang the glass baubles gently."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.13,
-  "share": 98.0,
-  "hint": "with care",
-  "hint_context": "gently",
-  "example_marks": [
-   {
-    "text": "Delikatnie",
-    "nth": 1
-   }
-  ],
-  "order": 581
+  "order": 670
  },
  {
   "id": "mróz",
@@ -1990,7 +2198,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 583
+  "order": 685
  },
  {
   "id": "puszczać",
@@ -2026,7 +2234,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "puścić",
-  "order": 1189
+  "order": 1266
  },
  {
   "id": "wyrzucać",
@@ -2062,7 +2270,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyrzucić",
-  "order": 1190
+  "order": 1267
  },
  {
   "id": "umyć",
@@ -2096,7 +2304,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "myć",
-  "order": 1192
+  "order": 1269
  },
  {
   "id": "ciocia",
@@ -2130,7 +2338,7 @@
     "nth": 1
    }
   ],
-  "order": 1193
+  "order": 1270
  },
  {
   "id": "orkiestra",
@@ -2164,7 +2372,7 @@
     "nth": 1
    }
   ],
-  "order": 1195
+  "order": 1272
  },
  {
   "id": "rowerowy",
@@ -2199,7 +2407,7 @@
     "nth": 1
    }
   ],
-  "order": 1196
+  "order": 1273
  },
  {
   "id": "siadać",
@@ -2235,7 +2443,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "usiąść",
-  "order": 1198
+  "order": 1275
  },
  {
   "id": "hobby",
@@ -2267,7 +2475,7 @@
     "nth": 1
    }
   ],
-  "order": 1199
+  "order": 1276
  },
  {
   "id": "kilogram",
@@ -2302,7 +2510,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1200
+  "order": 1277
  },
  {
   "id": "szafka",
@@ -2337,7 +2545,7 @@
     "nth": 1
    }
   ],
-  "order": 1201
+  "order": 1278
  },
  {
   "id": "taksówka",
@@ -2371,7 +2579,7 @@
     "nth": 1
    }
   ],
-  "order": 1202
+  "order": 1279
  },
  {
   "id": "dziesiąty",
@@ -2403,7 +2611,7 @@
     "nth": 1
    }
   ],
-  "order": 1205
+  "order": 1282
  },
  {
   "id": "wagon",
@@ -2439,7 +2647,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1206
+  "order": 1283
  },
  {
   "id": "balkon",
@@ -2472,7 +2680,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1209
+  "order": 1286
  },
  {
   "id": "krzywy",
@@ -2506,7 +2714,7 @@
     "nth": 1
    }
   ],
-  "order": 1210
+  "order": 1287
  },
  {
   "id": "suknia",
@@ -2540,7 +2748,43 @@
     "nth": 1
    }
   ],
-  "order": 1211
+  "order": 1288
+ },
+ {
+  "id": "frytki",
+  "front": "frytki",
+  "lemma": "frytki",
+  "back": "chips",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "fries",
+   "French fries"
+  ],
+  "definition": "chips, French fries (plural)",
+  "examples": [
+   "Rybę z frytkami, poproszę."
+  ],
+  "examples_en": [
+   "Fish and chips, please."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "",
+  "zipf": 4.07,
+  "share": 98.0,
+  "hint": "fried potato sticks",
+  "hint_context": "a portion of fries",
+  "example_marks": [
+   {
+    "text": "frytkami",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 1289
  },
  {
   "id": "kiełbasa",
@@ -2574,7 +2818,7 @@
     "nth": 1
    }
   ],
-  "order": 1212
+  "order": 1290
  },
  {
   "id": "garnitur",
@@ -2607,7 +2851,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1213
+  "order": 1291
  },
  {
   "id": "dziewiąty",
@@ -2639,7 +2883,7 @@
     "nth": 1
    }
   ],
-  "order": 1214
+  "order": 1292
  },
  {
   "id": "zwiedzać",
@@ -2675,7 +2919,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zwiedzić",
-  "order": 1215
+  "order": 1293
  },
  {
   "id": "bułka",
@@ -2710,7 +2954,7 @@
     "nth": 1
    }
   ],
-  "order": 1216
+  "order": 1294
  },
  {
   "id": "na pewno",
@@ -2745,7 +2989,7 @@
     "nth": 1
    }
   ],
-  "order": 1217
+  "order": 1295
  },
  {
   "id": "sałatka",
@@ -2777,7 +3021,7 @@
     "nth": 1
    }
   ],
-  "order": 1218
+  "order": 1296
  },
  {
   "id": "elegancki",
@@ -2811,7 +3055,7 @@
     "nth": 1
    }
   ],
-  "order": 1219
+  "order": 1297
  },
  {
   "id": "trzydzieści",
@@ -2843,7 +3087,7 @@
     "nth": 1
    }
   ],
-  "order": 1220
+  "order": 1298
  },
  {
   "id": "deser",
@@ -2876,40 +3120,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1221
- },
- {
-  "id": "ręcznik",
-  "front": "ręcznik",
-  "lemma": "ręcznik",
-  "back": "towel",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a towel",
-  "examples": [
-   "Czy mogę dostać jeszcze jeden ręcznik?"
-  ],
-  "examples_en": [
-   "Could I get one more towel?"
-  ],
-  "claude": true,
-  "topic": "travel",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.01,
-  "share": 98.0,
-  "hint": "for drying",
-  "hint_context": "a clean towel",
-  "example_marks": [
-   {
-    "text": "ręcznik",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 1222
+  "order": 1299
  },
  {
   "id": "sól",
@@ -2941,7 +3152,7 @@
     "nth": 1
    }
   ],
-  "order": 1223
+  "order": 1300
  },
  {
   "id": "przysięga",
@@ -2975,7 +3186,7 @@
     "nth": 1
    }
   ],
-  "order": 1224
+  "order": 1301
  },
  {
   "id": "fizyk",
@@ -3008,7 +3219,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1225
+  "order": 1302
  },
  {
   "id": "narzeczony",
@@ -3041,7 +3252,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1226
+  "order": 1303
  },
  {
   "id": "czekoladowy",
@@ -3073,7 +3284,7 @@
     "nth": 1
    }
   ],
-  "order": 1227
+  "order": 1304
  },
  {
   "id": "wielkanocny",
@@ -3105,7 +3316,7 @@
     "nth": 1
    }
   ],
-  "order": 1228
+  "order": 1305
  },
  {
   "id": "Polka",
@@ -3139,7 +3350,7 @@
     "nth": 1
    }
   ],
-  "order": 1229
+  "order": 1306
  },
  {
   "id": "cukierek",
@@ -3174,7 +3385,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1230
+  "order": 1307
  },
  {
   "id": "na razie",
@@ -3208,7 +3419,7 @@
     "nth": 1
    }
   ],
-  "order": 1231
+  "order": 1308
  },
  {
   "id": "wcześnie",
@@ -3240,7 +3451,7 @@
     "nth": 1
    }
   ],
-  "order": 1233
+  "order": 1310
  },
  {
   "id": "piętnaście",
@@ -3272,6 +3483,6 @@
     "nth": 1
    }
   ],
-  "order": 1238
+  "order": 1315
  }
 ]

@@ -385,6 +385,110 @@
   "order": 473
  },
  {
+  "id": "wiosło",
+  "front": "wiosło",
+  "lemma": "wiosło",
+  "back": "oar",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "paddle"
+  ],
+  "definition": "an oar, paddle",
+  "examples": [
+   "W kajaku jest tylko jedno wiosło."
+  ],
+  "examples_en": [
+   "There's only one paddle in the kayak."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.14,
+  "share": 98.0,
+  "hint": "for rowing",
+  "hint_context": "pull on the oars",
+  "example_marks": [
+   {
+    "text": "wiosło",
+    "nth": 1
+   }
+  ],
+  "order": 552
+ },
+ {
+  "id": "złowić",
+  "front": "złowić",
+  "lemma": "złowić",
+  "back": "catch",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to catch (a fish)",
+  "examples": [
+   "Dziadek złowił dużą rybę."
+  ],
+  "examples_en": [
+   "Grandpa caught a big fish."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.09,
+  "share": 98.0,
+  "hint": "with a rod or net",
+  "hint_context": "catch a fish",
+  "example_marks": [
+   {
+    "text": "złowił",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "łowić",
+  "order": 570
+ },
+ {
+  "id": "stukać",
+  "front": "stukać",
+  "lemma": "stukać",
+  "back": "tap",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "knock"
+  ],
+  "definition": "to tap, knock",
+  "examples": [
+   "Ktoś stuka do drzwi."
+  ],
+  "examples_en": [
+   "Someone's knocking at the door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.18,
+  "share": 98.0,
+  "hint": "light knocking",
+  "hint_context": "tap on the window",
+  "example_marks": [
+   {
+    "text": "stuka",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "stuknąć",
+  "order": 605
+ },
+ {
   "id": "lukier",
   "front": "lukier",
   "lemma": "lukier",
@@ -417,7 +521,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 548
+  "order": 652
  },
  {
   "id": "opłatek",
@@ -452,7 +556,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 562
+  "order": 665
  },
  {
   "id": "obrus",
@@ -485,7 +589,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 568
+  "order": 671
  },
  {
   "id": "zaspa",
@@ -517,7 +621,7 @@
     "nth": 1
    }
   ],
-  "order": 574
+  "order": 677
  },
  {
   "id": "narzeczona",
@@ -549,7 +653,7 @@
     "nth": 1
    }
   ],
-  "order": 1278
+  "order": 1355
  },
  {
   "id": "toast",
@@ -582,7 +686,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1281
+  "order": 1358
  },
  {
   "id": "opalać się",
@@ -622,7 +726,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "opalić się",
-  "order": 1283
+  "order": 1360
  },
  {
   "id": "wzdychać",
@@ -656,7 +760,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "westchnąć",
-  "order": 1285
+  "order": 1362
  },
  {
   "id": "gwizdać",
@@ -690,7 +794,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "gwizdnąć",
-  "order": 1286
+  "order": 1363
  },
  {
   "id": "kuzynka",
@@ -722,7 +826,7 @@
     "nth": 1
    }
   ],
-  "order": 1287
+  "order": 1364
  },
  {
   "id": "wegetariański",
@@ -754,7 +858,7 @@
     "nth": 1
    }
   ],
-  "order": 1288
+  "order": 1365
  },
  {
   "id": "lepić",
@@ -791,7 +895,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ulepić",
-  "order": 1290
+  "order": 1367
  },
  {
   "id": "kichać",
@@ -825,7 +929,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "kichnąć",
-  "order": 1291
+  "order": 1368
  },
  {
   "id": "welon",
@@ -858,7 +962,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1292
+  "order": 1369
  },
  {
   "id": "suchar",
@@ -898,6 +1002,6 @@
    }
   ],
   "animacy": "anim",
-  "order": 1293
+  "order": 1370
  }
 ]
