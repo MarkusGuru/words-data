@@ -1,0 +1,548 @@
+{
+ "schema": 1,
+ "lang": "it",
+ "title": "Parole simili",
+ "groups": [
+  {
+   "id": "between",
+   "en": "between",
+   "cards": [
+    "tra",
+    "fra",
+    "entro"
+   ],
+   "same": [
+    [
+     "tra",
+     "fra"
+    ]
+   ],
+   "note": "Tra and fra are the same word. Pick whichever sounds better: 'fra tre giorni', 'tra fratelli'. With time both mean 'in … from now': tra un'ora = in an hour. Entro is different: 'by / within' a deadline: entro venerdì = by Friday."
+  },
+  {
+   "id": "too",
+   "en": "too",
+   "cards": [
+    "anche",
+    "pure",
+    "troppo"
+   ],
+   "same": [
+    [
+     "anche",
+     "pure"
+    ]
+   ],
+   "note": "Too = also: anche is the everyday word, pure is the same with a bit more emphasis, common in speech: 'Vengo pure io!' Too = excessively is troppo: troppo caldo = too hot. Pure also means 'go ahead': Entra pure!"
+  },
+  {
+   "id": "here",
+   "en": "here",
+   "cards": [
+    "qui",
+    "qua"
+   ],
+   "same": [
+    [
+     "qui",
+     "qua"
+    ]
+   ],
+   "note": "Qui and qua mean the same. Qua is a little more colloquial and vaguer ('around here')."
+  },
+  {
+   "id": "there",
+   "en": "there",
+   "cards": [
+    "lì",
+    "là"
+   ],
+   "same": [
+    [
+     "lì",
+     "là"
+    ]
+   ],
+   "note": "Lì and là mean the same. Là sounds a little farther away and vaguer. Mind the accent: la = the, là = there."
+  },
+  {
+   "id": "now",
+   "en": "now",
+   "cards": [
+    "ora#3",
+    "adesso"
+   ],
+   "same": [
+    [
+     "ora#3",
+     "adesso"
+    ]
+   ],
+   "note": "Ora and adesso both mean now. Adesso is a bit more spoken; ora is also the word for 'hour'."
+  },
+  {
+   "id": "nothing",
+   "en": "nothing",
+   "cards": [
+    "niente",
+    "nulla"
+   ],
+   "same": [
+    [
+     "niente",
+     "nulla"
+    ]
+   ],
+   "note": "Niente and nulla mean the same. Niente is the everyday word, nulla sounds slightly more careful."
+  },
+  {
+   "id": "not-even",
+   "en": "not even",
+   "cards": [
+    "nemmeno",
+    "neanche",
+    "neppure"
+   ],
+   "same": [
+    [
+     "nemmeno",
+     "neanche",
+     "neppure"
+    ]
+   ],
+   "note": "All three mean 'not even' / 'neither'. Neanche is the most common in speech, neppure the most written."
+  },
+  {
+   "id": "together",
+   "en": "together",
+   "cards": [
+    "insieme#2",
+    "assieme"
+   ],
+   "same": [
+    [
+     "insieme#2",
+     "assieme"
+    ]
+   ],
+   "note": "Insieme and assieme mean the same; insieme is far more common."
+  },
+  {
+   "id": "around",
+   "en": "around",
+   "cards": [
+    "intorno",
+    "attorno"
+   ],
+   "same": [
+    [
+     "intorno",
+     "attorno"
+    ]
+   ],
+   "note": "Intorno and attorno mean the same: intorno al tavolo = attorno al tavolo."
+  },
+  {
+   "id": "or",
+   "en": "or",
+   "cards": [
+    "o",
+    "oppure"
+   ],
+   "same": [
+    [
+     "o",
+     "oppure"
+    ]
+   ],
+   "note": "O and oppure both mean or. Oppure is a little stronger, 'or else': Vieni oggi, oppure domani?"
+  },
+  {
+   "id": "very",
+   "en": "very",
+   "cards": [
+    "molto",
+    "assai"
+   ],
+   "same": [
+    [
+     "molto",
+     "assai"
+    ]
+   ],
+   "note": "Molto is the normal word. Assai means the same but sounds literary or southern."
+  },
+  {
+   "id": "ask",
+   "en": "ask",
+   "cards": [
+    "chiedere",
+    "domandare"
+   ],
+   "same": [
+    [
+     "chiedere",
+     "domandare"
+    ]
+   ],
+   "note": "Both mean to ask. Chiedere is the everyday word; domandare is a little more formal."
+  },
+  {
+   "id": "only",
+   "en": "only",
+   "cards": [
+    "soltanto",
+    "solamente",
+    "solo#2",
+    "unico"
+   ],
+   "same": [
+    [
+     "soltanto",
+     "solamente",
+     "solo#2"
+    ]
+   ],
+   "note": "Solo, soltanto and solamente all mean 'only' (= just). Unico is an adjective: 'the only one': l'unico treno = the only train."
+  },
+  {
+   "id": "that-is",
+   "en": "that is",
+   "cards": [
+    "cioè",
+    "ovvero"
+   ],
+   "same": [
+    [
+     "cioè",
+     "ovvero"
+    ]
+   ],
+   "note": "Cioè and ovvero both mean 'that is / in other words'. Cioè is everyday; ovvero is more written."
+  },
+  {
+   "id": "but",
+   "en": "but",
+   "cards": [
+    "ma",
+    "però"
+   ],
+   "same": [
+    [
+     "ma",
+     "però"
+    ]
+   ],
+   "note": "Ma and però both mean but. Ma starts the contrast; però can also come later in the clause like 'however': È caro, è buono però."
+  },
+  {
+   "id": "even",
+   "en": "even",
+   "cards": [
+    "anche#2",
+    "perfino",
+    "addirittura"
+   ],
+   "same": [
+    [
+     "perfino",
+     "addirittura"
+    ]
+   ],
+   "note": "Perfino and addirittura mean 'even' (something surprising): Ha perfino pianto. Anche can mean 'even' too, but weaker: anche se = even if."
+  },
+  {
+   "id": "so",
+   "en": "so",
+   "cards": [
+    "quindi",
+    "dunque",
+    "allora",
+    "così"
+   ],
+   "same": [
+    [
+     "quindi",
+     "dunque"
+    ]
+   ],
+   "note": "Quindi and dunque = therefore. Allora = well then / at that time: Allora, andiamo? Così = so in the sense of 'this way' or 'that much': così bello = so beautiful."
+  },
+  {
+   "id": "know",
+   "en": "know",
+   "cards": [
+    "sapere",
+    "conoscere"
+   ],
+   "same": [],
+   "note": "Sapere = know a fact or how to do something: So che è vero. So nuotare. Conoscere = be familiar with a person or place: Conosco Marco."
+  },
+  {
+   "id": "better",
+   "en": "better",
+   "cards": [
+    "meglio",
+    "migliore"
+   ],
+   "same": [],
+   "note": "Meglio is an adverb (how?): Sto meglio. Migliore is an adjective (which one?): un vino migliore."
+  },
+  {
+   "id": "be",
+   "en": "be",
+   "cards": [
+    "essere",
+    "stare#2"
+   ],
+   "same": [],
+   "note": "Essere = what or where something is: È italiano. Stare = how you are, and progressive forms: Come stai? Sto mangiando."
+  },
+  {
+   "id": "good",
+   "en": "good",
+   "cards": [
+    "buono",
+    "bene~adverb",
+    "bravo#2",
+    "bello"
+   ],
+   "same": [],
+   "note": "Buono = good in quality or taste (adjective): un buon vino. Bene = well (adverb): Sto bene. Bravo = good at something, skilled: un bravo medico. Bello = beautiful, nice."
+  },
+  {
+   "id": "day",
+   "en": "day",
+   "cards": [
+    "giorno",
+    "giornata"
+   ],
+   "same": [],
+   "note": "Giorno = a day as a unit: tre giorni. Giornata = the day as you live it, its duration: Buona giornata! una giornata lunga."
+  },
+  {
+   "id": "evening",
+   "en": "evening",
+   "cards": [
+    "sera",
+    "serata"
+   ],
+   "same": [],
+   "note": "Sera = the evening as a time: stasera, di sera. Serata = the evening as an experience or event: Buona serata! una bella serata."
+  },
+  {
+   "id": "time",
+   "en": "time",
+   "cards": [
+    "tempo",
+    "volta",
+    "ora#2"
+   ],
+   "same": [],
+   "note": "Tempo = time passing (and weather): Non ho tempo. Volta = an occasion: tre volte = three times. Ora = clock time: Che ora è?"
+  },
+  {
+   "id": "finally",
+   "en": "finally",
+   "cards": [
+    "finalmente",
+    "infine"
+   ],
+   "same": [],
+   "note": "Finalmente = at last, with relief: Finalmente sei qui! Infine = lastly, the final step in a list."
+  },
+  {
+   "id": "in-fact",
+   "en": "in fact",
+   "cards": [
+    "infatti",
+    "anzi"
+   ],
+   "same": [],
+   "note": "Infatti confirms what was said: 'Fa freddo.' 'Infatti!' Anzi corrects or goes further, 'actually, on the contrary': Non è brutto, anzi, è bello."
+  },
+  {
+   "id": "maybe",
+   "en": "maybe",
+   "cards": [
+    "forse",
+    "magari#2"
+   ],
+   "same": [
+    [
+     "forse",
+     "magari#2"
+    ]
+   ],
+   "note": "Forse is the neutral 'maybe'. Magari is 'maybe' with a hopeful tone; on its own it means 'I wish!'"
+  },
+  {
+   "id": "people",
+   "en": "people",
+   "cards": [
+    "gente",
+    "popolo"
+   ],
+   "same": [],
+   "note": "Gente = people in general, a crowd (singular noun!): C'è tanta gente. Popolo = a people, a nation: il popolo italiano."
+  },
+  {
+   "id": "last",
+   "en": "last",
+   "cards": [
+    "ultimo",
+    "scorso"
+   ],
+   "same": [],
+   "note": "Ultimo = last in a series, final: l'ultimo treno. Scorso = the previous one, just past: la settimana scorsa = last week."
+  },
+  {
+   "id": "next",
+   "en": "next",
+   "cards": [
+    "prossimo",
+    "successivo"
+   ],
+   "same": [],
+   "note": "Prossimo = next from now: la prossima settimana. Successivo = the following one, after another point: il giorno successivo = the next day (then)."
+  },
+  {
+   "id": "some",
+   "en": "some",
+   "cards": [
+    "qualche",
+    "alcuni"
+   ],
+   "same": [
+    [
+     "qualche",
+     "alcuni"
+    ]
+   ],
+   "note": "Same meaning, different grammar: qualche + singular noun (qualche giorno), alcuni/alcune + plural (alcuni giorni)."
+  },
+  {
+   "id": "happy",
+   "en": "happy",
+   "cards": [
+    "felice",
+    "contento"
+   ],
+   "same": [],
+   "note": "Felice = deeply happy. Contento = pleased, satisfied: Sono contento del risultato."
+  },
+  {
+   "id": "big",
+   "en": "big",
+   "cards": [
+    "grande",
+    "grosso"
+   ],
+   "same": [],
+   "note": "Grande = big, large, also great. Grosso = big and bulky or thick: un grosso problema, un libro grosso."
+  },
+  {
+   "id": "memory",
+   "en": "memory",
+   "cards": [
+    "ricordo",
+    "memoria"
+   ],
+   "same": [],
+   "note": "Ricordo = a single memory, something remembered: un bel ricordo. Memoria = the ability to remember: Ho una buona memoria."
+  },
+  {
+   "id": "game",
+   "en": "game",
+   "cards": [
+    "gioco",
+    "partita"
+   ],
+   "same": [],
+   "note": "Gioco = a game as an activity or toy: un gioco da tavolo. Partita = one match you play: una partita di calcio."
+  },
+  {
+   "id": "leave",
+   "en": "leave",
+   "cards": [
+    "partire",
+    "lasciare",
+    "uscire",
+    "andarsene"
+   ],
+   "same": [],
+   "note": "Partire = set off on a trip. Lasciare = leave something or someone behind. Uscire = go out of a place. Andarsene = go away: Me ne vado."
+  },
+  {
+   "id": "hear",
+   "en": "hear",
+   "cards": [
+    "sentire",
+    "ascoltare"
+   ],
+   "same": [],
+   "note": "Sentire = hear (also feel): Senti questo rumore? Ascoltare = listen on purpose: ascoltare la musica."
+  },
+  {
+   "id": "see",
+   "en": "see",
+   "cards": [
+    "vedere",
+    "guardare"
+   ],
+   "same": [],
+   "note": "Vedere = see. Guardare = look at, watch on purpose: guardare la TV."
+  },
+  {
+   "id": "take",
+   "en": "take",
+   "cards": [
+    "prendere",
+    "portare#3"
+   ],
+   "same": [],
+   "note": "Prendere = take, grab, have (food, a bus). Portare = bring or carry somewhere: Porto il vino."
+  },
+  {
+   "id": "because",
+   "en": "because",
+   "cards": [
+    "perché",
+    "poiché",
+    "siccome"
+   ],
+   "same": [
+    [
+     "poiché",
+     "siccome"
+    ]
+   ],
+   "note": "Perché = because (and why?). Poiché and siccome = since, as; siccome must start the sentence: Siccome piove, resto a casa."
+  },
+  {
+   "id": "more",
+   "en": "more",
+   "cards": [
+    "più",
+    "ancora#4"
+   ],
+   "same": [],
+   "note": "Più = more in a comparison: più grande. Ancora = more of the same, another: Ancora un caffè?"
+  },
+  {
+   "id": "what",
+   "en": "what",
+   "cards": [
+    "che",
+    "cosa#2"
+   ],
+   "same": [
+    [
+     "che",
+     "cosa#2"
+    ]
+   ],
+   "note": "Che? cosa? and che cosa? all mean 'what?' in questions."
+  }
+ ]
+}
