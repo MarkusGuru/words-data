@@ -1,479 +1,5 @@
 [
  {
-  "id": "kawiarnia",
-  "front": "kawiarnia",
-  "lemma": "kawiarnia",
-  "back": "café",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "coffee shop"
-  ],
-  "definition": "a place that serves coffee and cake",
-  "examples": [
-   "Spotkajmy się w kawiarni na rynku."
-  ],
-  "examples_en": [
-   "Let's meet at the café on the main square."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.25,
-  "share": 98.0,
-  "hint": "coffee and cake",
-  "hint_context": "a cozy café",
-  "example_marks": [
-   {
-    "text": "kawiarni",
-    "nth": 1
-   }
-  ],
-  "order": 4
- },
- {
-  "id": "głodny",
-  "front": "głodny",
-  "lemma": "głodny",
-  "back": "hungry",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "wanting food",
-  "examples": [
-   "Jestem głodny, kiedy jest obiad?"
-  ],
-  "examples_en": [
-   "I'm hungry, when is lunch?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.41,
-  "share": 98.0,
-  "hint": "wanting food",
-  "hint_context": "I'm hungry",
-  "example_marks": [
-   {
-    "text": "głodny",
-    "nth": 1
-   }
-  ],
-  "order": 8
- },
- {
-  "id": "przepraszać",
-  "front": "przepraszać",
-  "lemma": "przepraszać",
-  "back": "sorry",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "I apologize"
-  ],
-  "definition": "'przepraszam' = I'm sorry",
-  "examples": [
-   "Przepraszam za spóźnienie!"
-  ],
-  "examples_en": [
-   "Sorry I'm late!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.55,
-  "lemma_id": "przepraszać",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Przepraszam za spóźnienie!",
-  "share": 50.0,
-  "hint": "apology",
-  "hint_context": "sorry I'm late",
-  "example_marks": [
-   {
-    "text": "Przepraszam",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "przeprosić",
-  "order": 11
- },
- {
-  "id": "jabłko",
-  "front": "jabłko",
-  "lemma": "jabłko",
-  "back": "apple",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the round fruit of the apple tree",
-  "examples": [
-   "Zjedz jabłko zamiast cukierków."
-  ],
-  "examples_en": [
-   "Eat an apple instead of candy."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.38,
-  "share": 98.0,
-  "hint": "fruit",
-  "hint_context": "an apple a day",
-  "example_marks": [
-   {
-    "text": "jabłko",
-    "nth": 1
-   }
-  ],
-  "order": 16
- },
- {
-  "id": "targ",
-  "front": "targ",
-  "lemma": "targ",
-  "back": "market",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "marketplace"
-  ],
-  "definition": "an open-air market",
-  "examples": [
-   "W sobotę kupujemy warzywa na targu."
-  ],
-  "examples_en": [
-   "On Saturday we buy vegetables at the market."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.55,
-  "share": 98.0,
-  "hint": "open-air market",
-  "hint_context": "the farmers market",
-  "example_marks": [
-   {
-    "text": "targu",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 20
- },
- {
-  "id": "jajko",
-  "front": "jajko",
-  "lemma": "jajko",
-  "back": "egg",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "an egg, especially a hen's egg as food",
-  "examples": [
-   "Na śniadanie jem dwa jajka."
-  ],
-  "examples_en": [
-   "I eat two eggs for breakfast."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.55,
-  "share": 98.0,
-  "hint": "food",
-  "hint_context": "a boiled egg",
-  "example_marks": [
-   {
-    "text": "jajka",
-    "nth": 1
-   }
-  ],
-  "order": 23
- },
- {
-  "id": "masło",
-  "front": "masło",
-  "lemma": "masło",
-  "back": "butter",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the yellow fat made from cream",
-  "examples": [
-   "Posmaruj chleb masłem."
-  ],
-  "examples_en": [
-   "Spread butter on the bread."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "dairy",
-  "hint_context": "bread and butter",
-  "example_marks": [
-   {
-    "text": "masłem",
-    "nth": 1
-   }
-  ],
-  "order": 24
- },
- {
-  "id": "ser",
-  "front": "ser",
-  "lemma": "ser",
-  "back": "cheese",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "food made from milk ('biały ser' = farmer's cheese)",
-  "examples": [
-   "Poproszę kanapkę z serem i pomidorem."
-  ],
-  "examples_en": [
-   "A cheese and tomato sandwich, please."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.49,
-  "share": 98.0,
-  "hint": "dairy",
-  "hint_context": "bread and cheese",
-  "example_marks": [
-   {
-    "text": "serem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 28
- },
- {
-  "id": "torba",
-  "front": "torba",
-  "lemma": "torba",
-  "back": "bag",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a bag for carrying things",
-  "examples": [
-   "Zapomniałam torby z zakupami."
-  ],
-  "examples_en": [
-   "I forgot the bag with the groceries."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.53,
-  "share": 98.0,
-  "hint": "for carrying",
-  "hint_context": "a shopping bag",
-  "example_marks": [
-   {
-    "text": "torby",
-    "nth": 1
-   }
-  ],
-  "order": 38
- },
- {
-  "id": "kanapka",
-  "front": "kanapka",
-  "lemma": "kanapka",
-  "back": "sandwich",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a slice of bread with something on it",
-  "examples": [
-   "Zrobiłam ci kanapki do pracy."
-  ],
-  "examples_en": [
-   "I made you sandwiches for work."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.33,
-  "share": 98.0,
-  "hint": "bread with topping",
-  "hint_context": "a ham sandwich",
-  "example_marks": [
-   {
-    "text": "kanapki",
-    "nth": 1
-   }
-  ],
-  "order": 41
- },
- {
-  "id": "ciasto",
-  "front": "ciasto",
-  "lemma": "ciasto",
-  "back": "cake",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "pastry"
-  ],
-  "definition": "a sweet baked dish (sheet cake, cheesecake, etc.)",
-  "examples": [
-   "Babcia upiekła ciasto ze śliwkami."
-  ],
-  "examples_en": [
-   "Grandma baked a plum cake."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.61,
-  "lemma_id": "ciasto",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Babcia upiekła ciasto ze śliwkami.",
-  "share": 70.0,
-  "hint": "sweet baked dish, any",
-  "hint_context": "a piece of cake",
-  "example_marks": [
-   {
-    "text": "ciasto",
-    "nth": 1
-   }
-  ],
-  "order": 52
- },
- {
-  "id": "pyszny",
-  "front": "pyszny",
-  "lemma": "pyszny",
-  "back": "delicious",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "tasty"
-  ],
-  "definition": "tasting very good",
-  "examples": [
-   "Zupa była pyszna, dziękuję!"
-  ],
-  "examples_en": [
-   "The soup was delicious, thank you!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.31,
-  "share": 98.0,
-  "hint": "very tasty",
-  "hint_context": "delicious food",
-  "example_marks": [
-   {
-    "text": "pyszna",
-    "nth": 1
-   }
-  ],
-  "order": 55
- },
- {
-  "id": "tramwaj",
-  "front": "tramwaj",
-  "lemma": "tramwaj",
-  "back": "tram",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "streetcar"
-  ],
-  "definition": "a streetcar running on rails in a city",
-  "examples": [
-   "Do centrum jedziemy tramwajem."
-  ],
-  "examples_en": [
-   "We take the tram downtown."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.46,
-  "share": 98.0,
-  "hint": "city rail",
-  "hint_context": "take the tram",
-  "example_marks": [
-   {
-    "text": "tramwajem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 66
- },
- {
-  "id": "ziemniak",
-  "front": "ziemniak",
-  "lemma": "ziemniak",
-  "back": "potato",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a potato",
-  "examples": [
-   "Obierz ziemniaki na obiad."
-  ],
-  "examples_en": [
-   "Peel the potatoes for lunch."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "vegetable",
-  "hint_context": "mashed potatoes",
-  "example_marks": [
-   {
-    "text": "ziemniaki",
-    "nth": 1
-   }
-  ],
-  "animacy": "anim",
-  "order": 68
- },
- {
   "id": "kuchnia#2",
   "front": "kuchnia",
   "lemma": "kuchnia",
@@ -512,40 +38,6 @@
   "order": 72
  },
  {
-  "id": "wesele",
-  "front": "wesele",
-  "lemma": "wesele",
-  "back": "wedding reception",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "wedding party"
-  ],
-  "definition": "the party with dinner and dancing after a wedding",
-  "examples": [
-   "Polskie wesele trwa często dwa dni."
-  ],
-  "examples_en": [
-   "A Polish wedding reception often lasts two days."
-  ],
-  "claude": true,
-  "topic": "family",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.46,
-  "share": 97.0,
-  "hint": "the party after",
-  "hint_context": "dance at the reception",
-  "example_marks": [
-   {
-    "text": "wesele",
-    "nth": 1
-   }
-  ],
-  "order": 78
- },
- {
   "id": "gość#2",
   "front": "gość",
   "lemma": "gość",
@@ -567,7 +59,7 @@
   "topic": "",
   "pos": "Noun",
   "gender": "m",
-  "zipf": 5.21,
+  "zipf": 5.23,
   "lemma_id": "gość",
   "sense_index": 2,
   "sense_count": 2,
@@ -583,38 +75,6 @@
   ],
   "animacy": "pers",
   "order": 79
- },
- {
-  "id": "krzesło",
-  "front": "krzesło",
-  "lemma": "krzesło",
-  "back": "chair",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a seat with a back for one person",
-  "examples": [
-   "Przynieś jeszcze dwa krzesła z kuchni."
-  ],
-  "examples_en": [
-   "Bring two more chairs from the kitchen."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.5,
-  "share": 98.0,
-  "hint": "seat",
-  "hint_context": "pull up a chair",
-  "example_marks": [
-   {
-    "text": "krzesła",
-    "nth": 1
-   }
-  ],
-  "order": 84
  },
  {
   "id": "światło#2",
@@ -652,557 +112,45 @@
     "nth": 1
    }
   ],
-  "order": 92
+  "order": 94
  },
  {
-  "id": "schody",
-  "front": "schody",
-  "lemma": "schody",
-  "back": "stairs",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "staircase"
-  ],
-  "definition": "a set of steps (plural only)",
-  "examples": [
-   "Uważaj, schody są śliskie!"
-  ],
-  "examples_en": [
-   "Careful, the stairs are slippery!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 4.49,
-  "share": 98.0,
-  "hint": "steps",
-  "hint_context": "go up the stairs",
-  "example_marks": [
-   {
-    "text": "schody",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 95
- },
- {
-  "id": "płynąć",
-  "front": "płynąć",
-  "lemma": "płynąć",
-  "back": "swim",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "sail",
-   "flow"
-  ],
-  "definition": "to swim or sail in one direction (now)",
-  "examples": [
-   "Statek płynie do Gdańska."
-  ],
-  "examples_en": [
-   "The ship is sailing to Gdańsk."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.44,
-  "share": 98.0,
-  "hint": "in water, one direction",
-  "hint_context": "swim across",
-  "example_marks": [
-   {
-    "text": "płynie",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "popłynąć",
-  "order": 118
- },
- {
-  "id": "piasek",
-  "front": "piasek",
-  "lemma": "piasek",
-  "back": "sand",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "sand",
-  "examples": [
-   "Mam piasek w butach."
-  ],
-  "examples_en": [
-   "I have sand in my shoes."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.37,
-  "share": 98.0,
-  "hint": "on the beach",
-  "hint_context": "in the sand",
-  "example_marks": [
-   {
-    "text": "piasek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 126
- },
- {
-  "id": "kolacja",
-  "front": "kolacja",
-  "lemma": "kolacja",
-  "back": "dinner",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "supper"
-  ],
-  "definition": "the evening meal",
-  "examples": [
-   "Kolacja jest o siódmej."
-  ],
-  "examples_en": [
-   "Dinner is at seven."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.46,
-  "share": 98.0,
-  "hint": "evening meal",
-  "hint_context": "have dinner",
-  "example_marks": [
-   {
-    "text": "Kolacja",
-    "nth": 1
-   }
-  ],
-  "order": 136
- },
- {
-  "id": "rachunek",
-  "front": "rachunek",
-  "lemma": "rachunek",
-  "back": "check",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "bill"
-  ],
-  "definition": "the bill in a restaurant; a bill to pay",
-  "examples": [
-   "Poprosimy rachunek, dziękujemy."
-  ],
-  "examples_en": [
-   "We'd like the check, please. Thank you."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.65,
-  "lemma_id": "rachunek",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Poprosimy rachunek, dziękujemy.",
-  "share": 75.0,
-  "hint": "to pay",
-  "hint_context": "ask for the check",
-  "example_marks": [
-   {
-    "text": "rachunek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 138
- },
- {
-  "id": "portfel",
-  "front": "portfel",
-  "lemma": "portfel",
-  "back": "wallet",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a small case for money and cards",
-  "examples": [
-   "Zgubiłem portfel w tramwaju."
-  ],
-  "examples_en": [
-   "I lost my wallet on the tram."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.34,
-  "share": 98.0,
-  "hint": "for money",
-  "hint_context": "lose a wallet",
-  "example_marks": [
-   {
-    "text": "portfel",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 146
- },
- {
-  "id": "powoli",
-  "front": "powoli",
-  "lemma": "powoli",
-  "back": "slowly",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "not fast; gradually",
-  "examples": [
-   "Proszę mówić powoli."
-  ],
-  "examples_en": [
-   "Please speak slowly."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.46,
-  "share": 98.0,
-  "hint": "not fast, gradually",
-  "hint_context": "speak slowly",
-  "example_marks": [
-   {
-    "text": "powoli",
-    "nth": 1
-   }
-  ],
-  "order": 148
- },
- {
-  "id": "biec",
-  "front": "biec",
-  "lemma": "biec",
-  "back": "run",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to run (now, in one direction)",
-  "examples": [
-   "Biegnę, bo spóźnię się na autobus!"
-  ],
-  "examples_en": [
-   "I'm running because I'll miss the bus!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.5,
-  "share": 98.0,
-  "hint": "running now, one way",
-  "hint_context": "run to the bus",
-  "example_marks": [
-   {
-    "text": "Biegnę",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "pobiec",
-  "order": 154
- },
- {
-  "id": "skakać",
-  "front": "skakać",
-  "lemma": "skakać",
-  "back": "jump",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to jump",
-  "examples": [
-   "Dzieci skaczą na łóżku."
-  ],
-  "examples_en": [
-   "The kids are jumping on the bed."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.29,
-  "share": 98.0,
-  "hint": "leap",
-  "hint_context": "jump high",
-  "example_marks": [
-   {
-    "text": "skaczą",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "skoczyć",
-  "order": 164
- },
- {
-  "id": "wolno",
+  "id": "wolno#2",
   "front": "wolno",
   "lemma": "wolno",
-  "back": "slowly",
+  "back": "be allowed",
   "band": 3,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "at low speed",
+  "alts": [
+   "may"
+  ],
+  "definition": "'wolno' = it is allowed ('nie wolno' = it's forbidden)",
   "examples": [
-   "Jedź wolniej, tu są dzieci."
+   "Tu nie wolno palić."
   ],
   "examples_en": [
-   "Drive more slowly, there are kids here."
+   "Smoking isn't allowed here."
   ],
   "claude": true,
   "topic": "",
   "pos": "Adverb",
   "gender": "",
-  "zipf": 4.54,
+  "zipf": 4.89,
   "lemma_id": "wolno",
-  "sense_index": 1,
+  "sense_index": 2,
   "sense_count": 2,
-  "cue": "Jedź wolniej, tu są dzieci.",
-  "share": 65.0,
-  "hint": "low speed",
-  "hint_context": "drive slowly",
+  "cue": "Tu nie wolno palić.",
+  "share": 33.0,
+  "hint": "permitted, nie wolno",
+  "hint_context": "not allowed",
   "example_marks": [
    {
-    "text": "wolniej",
+    "text": "wolno",
     "nth": 1
    }
   ],
-  "order": 167
- },
- {
-  "id": "wyjeżdżać",
-  "front": "wyjeżdżać",
-  "lemma": "wyjeżdżać",
-  "back": "go away",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "leave"
-  ],
-  "definition": "to leave by vehicle, go on a trip",
-  "examples": [
-   "Jutro wyjeżdżamy na urlop."
-  ],
-  "examples_en": [
-   "Tomorrow we're going away on vacation."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "leave on a trip",
-  "hint_context": "go away for the weekend",
-  "example_marks": [
-   {
-    "text": "wyjeżdżamy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "wyjechać",
-  "order": 168
- },
- {
-  "id": "ławka",
-  "front": "ławka",
-  "lemma": "ławka",
-  "back": "bench",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a long seat, e.g. in a park",
-  "examples": [
-   "Usiądźmy na chwilę na ławce."
-  ],
-  "examples_en": [
-   "Let's sit on the bench for a moment."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.31,
-  "share": 98.0,
-  "hint": "park seat",
-  "hint_context": "on a bench",
-  "example_marks": [
-   {
-    "text": "ławce",
-    "nth": 1
-   }
-  ],
-  "order": 170
- },
- {
-  "id": "cukier",
-  "front": "cukier",
-  "lemma": "cukier",
-  "back": "sugar",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "sugar",
-  "examples": [
-   "Pijesz kawę z cukrem?"
-  ],
-  "examples_en": [
-   "Do you take your coffee with sugar?"
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.48,
-  "share": 98.0,
-  "hint": "sweet",
-  "hint_context": "a spoon of sugar",
-  "example_marks": [
-   {
-    "text": "cukrem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
   "order": 173
- },
- {
-  "id": "czekolada",
-  "front": "czekolada",
-  "lemma": "czekolada",
-  "back": "chocolate",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "chocolate",
-  "examples": [
-   "Kupiłem ci tabliczkę czekolady."
-  ],
-  "examples_en": [
-   "I bought you a bar of chocolate."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.41,
-  "share": 98.0,
-  "hint": "sweet",
-  "hint_context": "dark chocolate",
-  "example_marks": [
-   {
-    "text": "czekolady",
-    "nth": 1
-   }
-  ],
-  "order": 179
- },
- {
-  "id": "dworzec",
-  "front": "dworzec",
-  "lemma": "dworzec",
-  "back": "station",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "train station",
-   "bus station"
-  ],
-  "definition": "a main railway or bus station building",
-  "examples": [
-   "Jak dojść na dworzec?"
-  ],
-  "examples_en": [
-   "How do I get to the train station?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.41,
-  "share": 98.0,
-  "hint": "main train/bus terminal",
-  "hint_context": "the main station",
-  "example_marks": [
-   {
-    "text": "dworzec",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 190
- },
- {
-  "id": "świetnie",
-  "front": "świetnie",
-  "lemma": "świetnie",
-  "back": "great",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "excellent"
-  ],
-  "definition": "very well ('Świetnie!' = Great!)",
-  "examples": [
-   "Świetnie ci poszło na egzaminie!"
-  ],
-  "examples_en": [
-   "You did great on the exam!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "excellent!",
-  "hint_context": "that's great",
-  "example_marks": [
-   {
-    "text": "Świetnie",
-    "nth": 1
-   }
-  ],
-  "order": 204
  },
  {
   "id": "kasa#3",
@@ -1241,209 +189,7 @@
     "nth": 1
    }
   ],
-  "order": 206
- },
- {
-  "id": "czapka",
-  "front": "czapka",
-  "lemma": "czapka",
-  "back": "hat",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "cap"
-  ],
-  "definition": "a soft hat or cap",
-  "examples": [
-   "Załóż czapkę, jest mróz!"
-  ],
-  "examples_en": [
-   "Put on a hat, it's freezing!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.36,
-  "share": 98.0,
-  "hint": "warm head cover",
-  "hint_context": "a wool hat",
-  "example_marks": [
-   {
-    "text": "czapkę",
-    "nth": 1
-   }
-  ],
   "order": 208
- },
- {
-  "id": "kurtka",
-  "front": "kurtka",
-  "lemma": "kurtka",
-  "back": "jacket",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a short coat",
-  "examples": [
-   "Weź kurtkę, wieczorem będzie zimno."
-  ],
-  "examples_en": [
-   "Take a jacket, it'll be cold in the evening."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.34,
-  "share": 98.0,
-  "hint": "short coat",
-  "hint_context": "a winter jacket",
-  "example_marks": [
-   {
-    "text": "kurtkę",
-    "nth": 1
-   }
-  ],
-  "order": 210
- },
- {
-  "id": "lodówka",
-  "front": "lodówka",
-  "lemma": "lodówka",
-  "back": "fridge",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "refrigerator"
-  ],
-  "definition": "a refrigerator",
-  "examples": [
-   "Mleko jest w lodówce."
-  ],
-  "examples_en": [
-   "The milk is in the fridge."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.43,
-  "share": 98.0,
-  "hint": "keeps food cold",
-  "hint_context": "in the fridge",
-  "example_marks": [
-   {
-    "text": "lodówce",
-    "nth": 1
-   }
-  ],
-  "order": 229
- },
- {
-  "id": "badać",
-  "front": "badać",
-  "lemma": "badać",
-  "back": "examine",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "test",
-   "study"
-  ],
-  "definition": "to examine a patient; to study",
-  "examples": [
-   "Lekarz bada dziecko."
-  ],
-  "examples_en": [
-   "The doctor is examining the child."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.54,
-  "share": 98.0,
-  "hint": "a patient, a problem",
-  "hint_context": "examine a patient",
-  "example_marks": [
-   {
-    "text": "bada",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zbadać",
-  "order": 234
- },
- {
-  "id": "ciepło",
-  "front": "ciepło",
-  "lemma": "ciepło",
-  "back": "warm",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "'jest ciepło' = it's warm",
-  "examples": [
-   "W kuchni jest ciepło i przytulnie."
-  ],
-  "examples_en": [
-   "It's warm and cozy in the kitchen."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.31,
-  "share": 98.0,
-  "hint": "weather/room: it's warm",
-  "hint_context": "it's warm today",
-  "example_marks": [
-   {
-    "text": "ciepło",
-    "nth": 1
-   }
-  ],
-  "order": 253
- },
- {
-  "id": "pachnieć",
-  "front": "pachnieć",
-  "lemma": "pachnieć",
-  "back": "smell",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to smell (good) of something",
-  "examples": [
-   "W kuchni pachnie ciastem."
-  ],
-  "examples_en": [
-   "The kitchen smells of cake."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.27,
-  "share": 98.0,
-  "hint": "give off a smell",
-  "hint_context": "it smells good",
-  "example_marks": [
-   {
-    "text": "pachnie",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "order": 258
  },
  {
   "id": "południe#2",
@@ -1465,7 +211,7 @@
   "topic": "",
   "pos": "Noun",
   "gender": "n",
-  "zipf": 4.93,
+  "zipf": 4.95,
   "lemma_id": "południe",
   "sense_index": 2,
   "sense_count": 3,
@@ -1479,699 +225,45 @@
     "nth": 1
    }
   ],
-  "order": 266
+  "order": 268
  },
  {
-  "id": "pudełko",
-  "front": "pudełko",
-  "lemma": "pudełko",
-  "back": "box",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a small box",
-  "examples": [
-   "Włóż zabawki do pudełka."
-  ],
-  "examples_en": [
-   "Put the toys in the box."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.39,
-  "share": 98.0,
-  "hint": "small container",
-  "hint_context": "a box of chocolates",
-  "example_marks": [
-   {
-    "text": "pudełka",
-    "nth": 1
-   }
-  ],
-  "order": 272
- },
- {
-  "id": "szafa",
-  "front": "szafa",
-  "lemma": "szafa",
-  "back": "wardrobe",
+  "id": "młody#2",
+  "front": "młody",
+  "lemma": "młody",
+  "back": "newlywed",
   "band": 3,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "closet"
+   "the bride and groom"
   ],
-  "definition": "a large cupboard for clothes",
+  "definition": "'młoda para' = the newlyweds; 'pan młody' = groom",
   "examples": [
-   "Twoje ubrania są w szafie."
+   "Pan młody bardzo się denerwuje."
   ],
   "examples_en": [
-   "Your clothes are in the closet."
+   "The groom is very nervous."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "for clothes",
-  "hint_context": "in the closet",
-  "example_marks": [
-   {
-    "text": "szafie",
-    "nth": 1
-   }
-  ],
-  "order": 274
- },
- {
-  "id": "ciężarówka",
-  "front": "ciężarówka",
-  "lemma": "ciężarówka",
-  "back": "truck",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a large goods vehicle",
-  "examples": [
-   "Na autostradzie jest dużo ciężarówek."
-  ],
-  "examples_en": [
-   "There are lots of trucks on the highway."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.29,
-  "share": 98.0,
-  "hint": "goods vehicle",
-  "hint_context": "a delivery truck",
-  "example_marks": [
-   {
-    "text": "ciężarówek",
-    "nth": 1
-   }
-  ],
-  "order": 276
- },
- {
-  "id": "przeprowadzać się",
-  "front": "przeprowadzać się",
-  "lemma": "przeprowadzać się",
-  "back": "move",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "move house"
-  ],
-  "definition": "to move to a new home",
-  "examples": [
-   "W maju przeprowadzamy się do Krakowa."
-  ],
-  "examples_en": [
-   "In May we're moving to Kraków."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
+  "pos": "Adjective",
   "gender": "",
-  "zipf": 4.32,
-  "share": 98.0,
-  "hint": "new home",
-  "hint_context": "move to a new city",
+  "zipf": 5.38,
+  "lemma_id": "młody",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Pan młody bardzo się denerwuje.",
+  "share": 8.0,
+  "hint": "wedding: groom/bride",
+  "hint_context": "the bride and groom",
   "example_marks": [
    {
-    "text": "przeprowadzamy",
-    "nth": 1
-   },
-   {
-    "text": "się",
+    "text": "młody",
     "nth": 1
    }
   ],
-  "aspect": "impf",
-  "aspect_pair": "przeprowadzić się",
-  "order": 282
- },
- {
-  "id": "ważyć",
-  "front": "ważyć",
-  "lemma": "ważyć",
-  "back": "weigh",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to weigh (something); to weigh (so much)",
-  "examples": [
-   "Ile waży ta walizka?"
-  ],
-  "examples_en": [
-   "How much does this suitcase weigh?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.26,
-  "share": 98.0,
-  "hint": "on a scale",
-  "hint_context": "weigh the suitcase",
-  "example_marks": [
-   {
-    "text": "waży",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zważyć",
-  "order": 304
- },
- {
-  "id": "strzelić",
-  "front": "strzelić",
-  "lemma": "strzelić",
-  "back": "shoot",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "score",
-   "fire"
-  ],
-  "definition": "to shoot, fire; ('strzelić gola') to score",
-  "examples": [
-   "Kto strzelił gola?"
-  ],
-  "examples_en": [
-   "Who scored?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "fire or score",
-  "hint_context": "score a goal",
-  "example_marks": [
-   {
-    "text": "strzelił",
-    "nth": 1
-   }
-  ],
-  "aspect": "pf",
-  "aspect_pair": "strzelać",
-  "order": 313
- },
- {
-  "id": "słychać",
-  "front": "słychać",
-  "lemma": "słychać",
-  "back": "can be heard",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "be audible"
-  ],
-  "definition": "(impersonal) can be heard; 'co słychać?' = what's new?",
-  "examples": [
-   "Co słychać u ciebie?"
-  ],
-  "examples_en": [
-   "What's new with you?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.51,
-  "share": 98.0,
-  "hint": "reaches the ears; what's up",
-  "hint_context": "nothing can be heard",
-  "example_marks": [
-   {
-    "text": "słychać",
-    "nth": 1
-   }
-  ],
-  "order": 325
- },
- {
-  "id": "znikać",
-  "front": "znikać",
-  "lemma": "znikać",
-  "back": "disappear",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "vanish"
-  ],
-  "definition": "to disappear, vanish",
-  "examples": [
-   "Ciasto szybko znika ze stołu."
-  ],
-  "examples_en": [
-   "The cake quickly disappears from the table."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.44,
-  "share": 98.0,
-  "hint": "go out of sight",
-  "hint_context": "vanish into thin air",
-  "example_marks": [
-   {
-    "text": "znika",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zniknąć",
-  "order": 329
- },
- {
-  "id": "broda",
-  "front": "broda",
-  "lemma": "broda",
-  "back": "chin",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "beard"
-  ],
-  "definition": "a chin; a beard",
-  "examples": [
-   "Dziadek ma długą siwą brodę."
-  ],
-  "examples_en": [
-   "Grandpa has a long grey beard."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.29,
-  "share": 98.0,
-  "hint": "bottom of the face; beard",
-  "hint_context": "a long beard",
-  "example_marks": [
-   {
-    "text": "brodę",
-    "nth": 1
-   }
-  ],
-  "order": 336
- },
- {
-  "id": "pilnować",
-  "front": "pilnować",
-  "lemma": "pilnować",
-  "back": "watch",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "keep an eye on",
-   "guard"
-  ],
-  "definition": "to keep an eye on, look after, guard (+ genitive)",
-  "examples": [
-   "Pilnuj torby, proszę."
-  ],
-  "examples_en": [
-   "Keep an eye on the bag, please."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.35,
-  "share": 98.0,
-  "hint": "watch over",
-  "hint_context": "mind the kids",
-  "example_marks": [
-   {
-    "text": "Pilnuj",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "dopilnować",
-  "order": 364
- },
- {
-  "id": "półka",
-  "front": "półka",
-  "lemma": "półka",
-  "back": "shelf",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a shelf",
-  "examples": [
-   "Książki stoją na półce."
-  ],
-  "examples_en": [
-   "The books are on the shelf."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.33,
-  "share": 98.0,
-  "hint": "put things on it",
-  "hint_context": "the top shelf",
-  "example_marks": [
-   {
-    "text": "półce",
-    "nth": 1
-   }
-  ],
-  "order": 365
- },
- {
-  "id": "sprzedawca",
-  "front": "sprzedawca",
-  "lemma": "sprzedawca",
-  "back": "seller",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "salesman",
-   "shop assistant"
-  ],
-  "definition": "a seller, shop assistant",
-  "examples": [
-   "Sprzedawca pakuje prezent."
-  ],
-  "examples_en": [
-   "The shop assistant wraps the present."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "in a shop",
-  "hint_context": "ask the seller",
-  "example_marks": [
-   {
-    "text": "Sprzedawca",
-    "nth": 1
-   }
-  ],
-  "animacy": "pers",
-  "order": 370
- },
- {
-  "id": "krem",
-  "front": "krem",
-  "lemma": "krem",
-  "back": "cream",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a sweet cream filling; also skin cream",
-  "examples": [
-   "To ciasto jest z kremem waniliowym."
-  ],
-  "examples_en": [
-   "This cake has vanilla cream."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.26,
-  "share": 98.0,
-  "hint": "filling or lotion",
-  "hint_context": "cake with cream",
-  "example_marks": [
-   {
-    "text": "kremem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 382
- },
- {
-  "id": "plecak",
-  "front": "plecak",
-  "lemma": "plecak",
-  "back": "backpack",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "rucksack"
-  ],
-  "definition": "a backpack, rucksack",
-  "examples": [
-   "Do szkoły noszę plecak."
-  ],
-  "examples_en": [
-   "I carry a backpack to school."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.26,
-  "share": 98.0,
-  "hint": "bag on your back",
-  "hint_context": "pack a backpack",
-  "example_marks": [
-   {
-    "text": "plecak",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 386
- },
- {
-  "id": "płyn",
-  "front": "płyn",
-  "lemma": "płyn",
-  "back": "liquid",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "fluid"
-  ],
-  "definition": "a liquid, fluid",
-  "examples": [
-   "Pij dużo płynów, kiedy jest gorąco."
-  ],
-  "examples_en": [
-   "Drink lots of fluids when it's hot."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "water, juice…",
-  "hint_context": "liquids at the airport",
-  "example_marks": [
-   {
-    "text": "płynów",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 388
- },
- {
-  "id": "lustro",
-  "front": "lustro",
-  "lemma": "lustro",
-  "back": "mirror",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a mirror",
-  "examples": [
-   "Patrzę w lustro i się uśmiecham."
-  ],
-  "examples_en": [
-   "I look in the mirror and smile."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "shows your face",
-  "hint_context": "look in the mirror",
-  "example_marks": [
-   {
-    "text": "lustro",
-    "nth": 1
-   }
-  ],
-  "order": 395
- },
- {
-  "id": "dotykać",
-  "front": "dotykać",
-  "lemma": "dotykać",
-  "back": "touch",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to touch",
-  "examples": [
-   "Nie dotykaj, to gorące!"
-  ],
-  "examples_en": [
-   "Don't touch, it's hot!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.52,
-  "share": 98.0,
-  "hint": "with the hand",
-  "hint_context": "don't touch",
-  "example_marks": [
-   {
-    "text": "dotykaj",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "dotknąć",
-  "order": 402
- },
- {
-  "id": "fotel",
-  "front": "fotel",
-  "lemma": "fotel",
-  "back": "armchair",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "chair",
-   "seat"
-  ],
-  "definition": "an armchair; a (car, hairdresser's) seat",
-  "examples": [
-   "Dziadek siedzi w fotelu i czyta."
-  ],
-  "examples_en": [
-   "Grandpa sits in the armchair reading."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.3,
-  "share": 98.0,
-  "hint": "comfy chair with arms",
-  "hint_context": "a comfortable armchair",
-  "example_marks": [
-   {
-    "text": "fotelu",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 403
- },
- {
-  "id": "lew",
-  "front": "lew",
-  "lemma": "lew",
-  "back": "lion",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a lion",
-  "examples": [
-   "Lew jest królem zwierząt."
-  ],
-  "examples_en": [
-   "The lion is king of the animals."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.44,
-  "share": 98.0,
-  "hint": "big cat with a mane",
-  "hint_context": "brave as a lion",
-  "example_marks": [
-   {
-    "text": "Lew",
-    "nth": 1
-   }
-  ],
-  "animacy": "anim",
-  "order": 406
- },
- {
-  "id": "myć",
-  "front": "myć",
-  "lemma": "myć",
-  "back": "wash",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "clean"
-  ],
-  "definition": "to wash ('myć się' = to wash oneself)",
-  "examples": [
-   "Myję ręce przed obiadem."
-  ],
-  "examples_en": [
-   "I wash my hands before lunch."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.27,
-  "share": 98.0,
-  "hint": "with water",
-  "hint_context": "wash your hands",
-  "example_marks": [
-   {
-    "text": "Myję",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "umyć",
-  "order": 407
+  "order": 416
  },
  {
   "id": "przepis#2",
@@ -2210,790 +302,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 416
- },
- {
-  "id": "cicho",
-  "front": "cicho",
-  "lemma": "cicho",
-  "back": "quietly",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "softly"
-  ],
-  "definition": "with little noise ('Cicho!' = Quiet!)",
-  "examples": [
-   "Mów ciszej, dziecko śpi."
-  ],
-  "examples_en": [
-   "Speak more quietly, the baby's asleep."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.53,
-  "share": 98.0,
-  "hint": "little noise",
-  "hint_context": "be quiet",
-  "example_marks": [
-   {
-    "text": "ciszej",
-    "nth": 1
-   }
-  ],
-  "order": 424
- },
- {
-  "id": "komedia",
-  "front": "komedia",
-  "lemma": "komedia",
-  "back": "comedy",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a comedy",
-  "examples": [
-   "Lubię komedie romantyczne."
-  ],
-  "examples_en": [
-   "I like romantic comedies."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.27,
-  "share": 98.0,
-  "hint": "funny film or play",
-  "hint_context": "a romantic comedy",
-  "example_marks": [
-   {
-    "text": "komedie",
-    "nth": 1
-   }
-  ],
-  "order": 426
- },
- {
-  "id": "grzyb",
-  "front": "grzyb",
-  "lemma": "grzyb",
-  "back": "mushroom",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a mushroom",
-  "examples": [
-   "Jesienią zbieramy grzyby w lesie."
-  ],
-  "examples_en": [
-   "In the autumn we pick mushrooms in the forest."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.4,
-  "share": 98.0,
-  "hint": "in the forest",
-  "hint_context": "pick mushrooms",
-  "example_marks": [
-   {
-    "text": "grzyby",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 438
- },
- {
-  "id": "kropka",
-  "front": "kropka",
-  "lemma": "kropka",
-  "back": "dot",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "spot",
-   "full stop"
-  ],
-  "definition": "a dot, spot; a full stop",
-  "examples": [
-   "Sukienka w białe kropki."
-  ],
-  "examples_en": [
-   "A dress with white polka dots."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.27,
-  "share": 98.0,
-  "hint": "small round mark",
-  "hint_context": "polka dots",
-  "example_marks": [
-   {
-    "text": "kropki",
-    "nth": 1
-   }
-  ],
-  "order": 445
- },
- {
-  "id": "liść",
-  "front": "liść",
-  "lemma": "liść",
-  "back": "leaf",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a leaf",
-  "examples": [
-   "Jesienią liście są żółte."
-  ],
-  "examples_en": [
-   "In autumn the leaves are yellow."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.5,
-  "share": 98.0,
-  "hint": "green part of a tree",
-  "hint_context": "autumn leaves",
-  "example_marks": [
-   {
-    "text": "liście",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 448
- },
- {
-  "id": "nieść",
-  "front": "nieść",
-  "lemma": "nieść",
-  "back": "carry",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to carry (now, in one direction)",
-  "examples": [
-   "Max niesie walizki na górę."
-  ],
-  "examples_en": [
-   "Max is carrying the suitcases upstairs."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.47,
-  "share": 98.0,
-  "hint": "right now",
-  "hint_context": "carry a bag",
-  "example_marks": [
-   {
-    "text": "niesie",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zanieść",
-  "order": 450
- },
- {
-  "id": "nisko",
-  "front": "nisko",
-  "lemma": "nisko",
-  "back": "low",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "low down"
-  ],
-  "definition": "low, low down",
-  "examples": [
-   "Samolot leci bardzo nisko."
-  ],
-  "examples_en": [
-   "The plane is flying very low."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.46,
-  "share": 98.0,
-  "hint": "not high",
-  "hint_context": "bend down low",
-  "example_marks": [
-   {
-    "text": "nisko",
-    "nth": 1
-   }
-  ],
-  "order": 451
- },
- {
-  "id": "wstawać",
-  "front": "wstawać",
-  "lemma": "wstawać",
-  "back": "get up",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "stand up"
-  ],
-  "definition": "to get up; to stand up",
-  "examples": [
-   "W niedzielę wstaję późno."
-  ],
-  "examples_en": [
-   "On Sunday I get up late."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.51,
-  "share": 98.0,
-  "hint": "out of bed",
-  "hint_context": "get up early",
-  "example_marks": [
-   {
-    "text": "wstaję",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "wstać",
-  "order": 458
- },
- {
-  "id": "mokry",
-  "front": "mokry",
-  "lemma": "mokry",
-  "back": "wet",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "wet",
-  "examples": [
-   "Mam mokre buty."
-  ],
-  "examples_en": [
-   "My shoes are wet."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.41,
-  "share": 98.0,
-  "hint": "not dry",
-  "hint_context": "wet hair",
-  "example_marks": [
-   {
-    "text": "mokre",
-    "nth": 1
-   }
-  ],
-  "order": 462
- },
- {
-  "id": "malować",
-  "front": "malować",
-  "lemma": "malować",
-  "back": "paint",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to paint",
-  "examples": [
-   "W weekend malujemy kuchnię."
-  ],
-  "examples_en": [
-   "At the weekend we're painting the kitchen."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.44,
-  "share": 98.0,
-  "hint": "use a brush",
-  "hint_context": "paint a picture",
-  "example_marks": [
-   {
-    "text": "malujemy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "pomalować",
-  "order": 470
- },
- {
-  "id": "drewno",
-  "front": "drewno",
-  "lemma": "drewno",
-  "back": "wood",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "firewood",
-   "timber"
-  ],
-  "definition": "wood, firewood",
-  "examples": [
-   "Ten stół jest z drewna."
-  ],
-  "examples_en": [
-   "This table is made of wood."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.51,
-  "share": 98.0,
-  "hint": "material from trees",
-  "hint_context": "chop wood",
-  "example_marks": [
-   {
-    "text": "drewna",
-    "nth": 1
-   }
-  ],
-  "order": 490
- },
- {
-  "id": "gitara",
-  "front": "gitara",
-  "lemma": "gitara",
-  "back": "guitar",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a guitar ('grać na gitarze')",
-  "examples": [
-   "Mój brat gra na gitarze."
-  ],
-  "examples_en": [
-   "My brother plays the guitar."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.46,
-  "share": 98.0,
-  "hint": "six strings",
-  "hint_context": "play the guitar",
-  "example_marks": [
-   {
-    "text": "gitarze",
-    "nth": 1
-   }
-  ],
-  "order": 492
- },
- {
-  "id": "namiot",
-  "front": "namiot",
-  "lemma": "namiot",
-  "back": "tent",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a tent ('rozbić namiot' = to pitch a tent)",
-  "examples": [
-   "Śpimy w namiocie."
-  ],
-  "examples_en": [
-   "We sleep in a tent."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.27,
-  "share": 98.0,
-  "hint": "for camping",
-  "hint_context": "pitch a tent",
-  "example_marks": [
-   {
-    "text": "namiocie",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 498
- },
- {
-  "id": "przestawać",
-  "front": "przestawać",
-  "lemma": "przestawać",
-  "back": "stop",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "cease",
-   "quit"
-  ],
-  "definition": "to stop (doing something)",
-  "examples": [
-   "Deszcz przestaje padać."
-  ],
-  "examples_en": [
-   "The rain is stopping."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.54,
-  "share": 98.0,
-  "hint": "+ infinitive: no longer do",
-  "hint_context": "stop talking",
-  "example_marks": [
-   {
-    "text": "przestaje",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "przestać",
-  "order": 502
- },
- {
-  "id": "goły",
-  "front": "goły",
-  "lemma": "goły",
-  "back": "bare",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "naked"
-  ],
-  "definition": "bare, naked ('gołymi rękami' = with bare hands)",
-  "examples": [
-   "Nie chodź boso po gołej podłodze."
-  ],
-  "examples_en": [
-   "Don't walk barefoot on the bare floor."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.25,
-  "share": 98.0,
-  "hint": "uncovered",
-  "hint_context": "with bare hands",
-  "example_marks": [
-   {
-    "text": "gołej",
-    "nth": 1
-   }
-  ],
-  "order": 535
- },
- {
-  "id": "koleżanka",
-  "front": "koleżanka",
-  "lemma": "koleżanka",
-  "back": "friend",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "colleague",
-   "classmate"
-  ],
-  "definition": "a (female) friend, colleague, classmate (male: kolega)",
-  "examples": [
-   "To moja koleżanka z pracy."
-  ],
-  "examples_en": [
-   "That's my colleague from work."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.48,
-  "share": 98.0,
-  "hint": "female pal from school or work",
-  "hint_context": "a friend from school",
-  "example_marks": [
-   {
-    "text": "koleżanka",
-    "nth": 1
-   }
-  ],
-  "order": 538
- },
- {
-  "id": "kraina",
-  "front": "kraina",
-  "lemma": "kraina",
-  "back": "land",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "region",
-   "realm"
-  ],
-  "definition": "a land, region (often poetic)",
-  "examples": [
-   "Mazury to kraina jezior."
-  ],
-  "examples_en": [
-   "Masuria is a land of lakes."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.4,
-  "share": 98.0,
-  "hint": "area with its own character",
-  "hint_context": "a fairy-tale land",
-  "example_marks": [
-   {
-    "text": "kraina",
-    "nth": 1
-   }
-  ],
-  "order": 550
- },
- {
-  "id": "brzuch",
-  "front": "brzuch",
-  "lemma": "brzuch",
-  "back": "belly",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "stomach",
-   "tummy"
-  ],
-  "definition": "the front part of the body below the chest",
-  "examples": [
-   "Brzuchi ma ogromny brzuch i ciągle jest głodny."
-  ],
-  "examples_en": [
-   "Brzuchi has a huge belly and is always hungry."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.53,
-  "share": 98.0,
-  "hint": "body part",
-  "hint_context": "a full belly",
-  "example_marks": [
-   {
-    "text": "brzuch",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 580
- },
- {
-  "id": "lać",
-  "front": "lać",
-  "lemma": "lać",
-  "back": "pour",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to pour ('leje jak z cebra' = it's pouring down)",
-  "examples": [
-   "Cały dzień leje."
-  ],
-  "examples_en": [
-   "It's been pouring all day."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.32,
-  "share": 98.0,
-  "hint": "flow heavily",
-  "hint_context": "it's pouring",
-  "example_marks": [
-   {
-    "text": "leje",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "nalać",
-  "order": 586
- },
- {
-  "id": "przyjaźń",
-  "front": "przyjaźń",
-  "lemma": "przyjaźń",
-  "back": "friendship",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "friendship",
-  "examples": [
-   "Nasza przyjaźń trwa od szkoły."
-  ],
-  "examples_en": [
-   "Our friendship goes back to school."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.4,
-  "share": 98.0,
-  "hint": "bond between friends",
-  "hint_context": "true friendship",
-  "example_marks": [
-   {
-    "text": "przyjaźń",
-    "nth": 1
-   }
-  ],
-  "order": 596
- },
- {
-  "id": "kosz",
-  "front": "kosz",
-  "lemma": "kosz",
-  "back": "basket",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "bin"
-  ],
-  "definition": "a basket; a (rubbish) bin ('kosz na śmieci')",
-  "examples": [
-   "Wyrzuć to do kosza."
-  ],
-  "examples_en": [
-   "Throw it in the bin."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.36,
-  "share": 98.0,
-  "hint": "big basket or bin",
-  "hint_context": "a picnic basket",
-  "example_marks": [
-   {
-    "text": "kosza",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 601
- },
- {
-  "id": "Mikołaj",
-  "front": "Mikołaj",
-  "lemma": "Mikołaj",
-  "back": "Santa Claus",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "St. Nicholas"
-  ],
-  "definition": "Santa Claus, St. Nicholas (also a first name)",
-  "examples": [
-   "Dzieci piszą listy do Mikołaja."
-  ],
-  "examples_en": [
-   "Children write letters to Santa."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.49,
-  "share": 98.0,
-  "hint": "brings presents",
-  "hint_context": "a letter to Santa",
-  "example_marks": [
-   {
-    "text": "Mikołaja",
-    "nth": 1
-   }
-  ],
-  "animacy": "pers",
-  "order": 613
- },
- {
-  "id": "worek",
-  "front": "worek",
-  "lemma": "worek",
-  "back": "sack",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a sack, a big bag",
-  "examples": [
-   "Mikołaj ma worek pełen prezentów."
-  ],
-  "examples_en": [
-   "Santa has a sack full of presents."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.41,
-  "share": 98.0,
-  "hint": "big bag",
-  "hint_context": "a sack of presents",
-  "example_marks": [
-   {
-    "text": "worek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 618
+  "order": 418
  },
  {
   "id": "stawiać#2",
@@ -3033,279 +342,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "postawić",
-  "order": 626
- },
- {
-  "id": "święta",
-  "front": "święta",
-  "lemma": "święta",
-  "back": "Christmas",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "the holidays"
-  ],
-  "definition": "the (Christmas or Easter) holidays; plural only",
-  "examples": [
-   "Gdzie spędzasz święta?"
-  ],
-  "examples_en": [
-   "Where are you spending Christmas?"
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 4.45,
-  "share": 98.0,
-  "hint": "the holidays",
-  "hint_context": "for Christmas",
-  "example_marks": [
-   {
-    "text": "święta",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 634
- },
- {
-  "id": "łańcuch",
-  "front": "łańcuch",
-  "lemma": "łańcuch",
-  "back": "chain",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "garland"
-  ],
-  "definition": "a chain; on a Christmas tree: a garland",
-  "examples": [
-   "Dzieci robią łańcuch z papieru."
-  ],
-  "examples_en": [
-   "The children make a paper garland."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.44,
-  "share": 98.0,
-  "hint": "links, garland",
-  "hint_context": "a paper chain",
-  "example_marks": [
-   {
-    "text": "łańcuch",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 641
- },
- {
-  "id": "miód",
-  "front": "miód",
-  "lemma": "miód",
-  "back": "honey",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "honey",
-  "examples": [
-   "Piję herbatę z miodem."
-  ],
-  "examples_en": [
-   "I drink tea with honey."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.26,
-  "share": 98.0,
-  "hint": "from bees",
-  "hint_context": "tea with honey",
-  "example_marks": [
-   {
-    "text": "miodem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 644
- },
- {
-  "id": "puszka",
-  "front": "puszka",
-  "lemma": "puszka",
-  "back": "tin",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "can"
-  ],
-  "definition": "a tin, can or metal box",
-  "examples": [
-   "Ciastka są w puszce na półce."
-  ],
-  "examples_en": [
-   "The cookies are in the tin on the shelf."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.27,
-  "share": 98.0,
-  "hint": "metal box",
-  "hint_context": "a cookie tin",
-  "example_marks": [
-   {
-    "text": "puszce",
-    "nth": 1
-   }
-  ],
-  "order": 655
- },
- {
-  "id": "surowy",
-  "front": "surowy",
-  "lemma": "surowy",
-  "back": "raw",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "raw, uncooked",
-  "examples": [
-   "Nie jedz surowego mięsa."
-  ],
-  "examples_en": [
-   "Don't eat raw meat."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.43,
-  "lemma_id": "surowy",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Nie jedz surowego mięsa.",
-  "share": 70.0,
-  "hint": "not cooked",
-  "hint_context": "raw dough",
-  "example_marks": [
-   {
-    "text": "surowego",
-    "nth": 1
-   }
-  ],
-  "order": 656
- },
- {
-  "id": "Wesołych Świąt",
-  "front": "Wesołych Świąt!",
-  "lemma": "Wesołych Świąt",
-  "back": "Merry Christmas!",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "Happy holidays!"
-  ],
-  "definition": "the usual Christmas greeting",
-  "examples": [
-   "Wesołych Świąt i szczęśliwego Nowego Roku!"
-  ],
-  "examples_en": [
-   "Merry Christmas and a happy New Year!"
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Expression",
-  "gender": "",
-  "zipf": 4.42,
-  "share": 98.0,
-  "hint": "greeting",
-  "hint_context": "say Merry Christmas",
-  "example_marks": [
-   {
-    "text": "Wesołych Świąt",
-    "nth": 1
-   }
-  ],
-  "order": 680
- },
- {
-  "id": "zmęczony",
-  "front": "zmęczony",
-  "lemma": "zmęczony",
-  "back": "tired",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "tired",
-  "examples": [
-   "Jestem bardzo zmęczona po podróży."
-  ],
-  "examples_en": [
-   "I'm very tired after the journey."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.38,
-  "share": 98.0,
-  "hint": "need rest",
-  "hint_context": "too tired",
-  "example_marks": [
-   {
-    "text": "zmęczona",
-    "nth": 1
-   }
-  ],
-  "order": 683
- },
- {
-  "id": "organy",
-  "front": "organy",
-  "lemma": "organy",
-  "back": "organ",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the (pipe) organ; plural only",
-  "examples": [
-   "W kościele grają organy."
-  ],
-  "examples_en": [
-   "The organ is playing in the church."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 4.54,
-  "share": 98.0,
-  "hint": "instrument in church",
-  "hint_context": "play the organ",
-  "example_marks": [
-   {
-    "text": "organy",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 686
+  "order": 628
  },
  {
   "id": "dookoła",
@@ -3371,7 +408,7 @@
     "nth": 1
    }
   ],
-  "order": 1210
+  "order": 1222
  },
  {
   "id": "biegać",
@@ -3406,7 +443,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1212
+  "order": 1224
  },
  {
   "id": "gotować",
@@ -3442,7 +479,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ugotować",
-  "order": 1213
+  "order": 1225
  },
  {
   "id": "wujek",
@@ -3475,7 +512,39 @@
    }
   ],
   "animacy": "pers",
-  "order": 1216
+  "order": 1227
+ },
+ {
+  "id": "rano~noun",
+  "front": "rano",
+  "lemma": "rano",
+  "back": "morning",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the morning ('do rana' = until morning)",
+  "examples": [
+   "Tańczyliśmy do rana."
+  ],
+  "examples_en": [
+   "We danced until morning."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 5.26,
+  "share": 18.0,
+  "hint": "do rana",
+  "hint_context": "until morning",
+  "example_marks": [
+   {
+    "text": "rana",
+    "nth": 1
+   }
+  ],
+  "order": 1228
  },
  {
   "id": "kolorowy",
@@ -3507,39 +576,7 @@
     "nth": 1
    }
   ],
-  "order": 1217
- },
- {
-  "id": "rano~noun",
-  "front": "rano",
-  "lemma": "rano",
-  "back": "morning",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the morning ('do rana' = until morning)",
-  "examples": [
-   "Tańczyliśmy do rana."
-  ],
-  "examples_en": [
-   "We danced until morning."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 5.25,
-  "share": 18.0,
-  "hint": "do rana",
-  "hint_context": "until morning",
-  "example_marks": [
-   {
-    "text": "rana",
-    "nth": 1
-   }
-  ],
-  "order": 1218
+  "order": 1229
  },
  {
   "id": "fotograf",
@@ -3572,7 +609,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1220
+  "order": 1231
  },
  {
   "id": "powtórzyć",
@@ -3608,7 +645,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "powtarzać",
-  "order": 1221
+  "order": 1232
  },
  {
   "id": "podchodzić",
@@ -3645,7 +682,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "podejść",
-  "order": 1223
+  "order": 1234
  },
  {
   "id": "podróżować",
@@ -3678,7 +715,42 @@
    }
   ],
   "aspect": "impf",
-  "order": 1225
+  "order": 1237
+ },
+ {
+  "id": "życzenia",
+  "front": "życzenia",
+  "lemma": "życzenia",
+  "back": "wishes",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "greetings"
+  ],
+  "definition": "good wishes ('składać życzenia' = to wish someone well)",
+  "examples": [
+   "Składam ci najlepsze życzenia!"
+  ],
+  "examples_en": [
+   "I wish you all the best!"
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "",
+  "zipf": 4.49,
+  "share": 98.0,
+  "hint": "good wishes",
+  "hint_context": "best wishes",
+  "example_marks": [
+   {
+    "text": "życzenia",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 1238
  },
  {
   "id": "włączać",
@@ -3714,7 +786,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "włączyć",
-  "order": 1226
+  "order": 1239
  },
  {
   "id": "kuzyn",
@@ -3747,7 +819,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1227
+  "order": 1240
  },
  {
   "id": "olej",
@@ -3782,7 +854,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1228
+  "order": 1241
  },
  {
   "id": "wyciągać",
@@ -3818,41 +890,74 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciągnąć",
-  "order": 1229
+  "order": 1242
  },
  {
-  "id": "jesień",
-  "front": "jesień",
-  "lemma": "jesień",
-  "back": "autumn",
+  "id": "zaproszenie",
+  "front": "zaproszenie",
+  "lemma": "zaproszenie",
+  "back": "invitation",
   "band": 3,
   "kind": "word",
   "register": "neutral",
-  "alts": [
-   "fall"
-  ],
-  "definition": "autumn ('jesienią' = in autumn)",
+  "alts": [],
+  "definition": "an invitation",
   "examples": [
-   "Jesienią w górach jest pięknie."
+   "Dziękujemy za zaproszenie na wesele!"
   ],
   "examples_en": [
-   "In autumn the mountains are beautiful."
+   "Thank you for the wedding invitation!"
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.45,
+  "gender": "n",
+  "zipf": 4.46,
   "share": 98.0,
-  "hint": "season",
-  "hint_context": "in autumn",
+  "hint": "please come",
+  "hint_context": "thanks for the invitation",
   "example_marks": [
    {
-    "text": "Jesienią",
+    "text": "zaproszenie",
     "nth": 1
    }
   ],
-  "order": 1230
+  "order": 1243
+ },
+ {
+  "id": "gol",
+  "front": "gol",
+  "lemma": "gol",
+  "back": "goal",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "score"
+  ],
+  "definition": "a goal (scored)",
+  "examples": [
+   "Lewandowski strzela gola!"
+  ],
+  "examples_en": [
+   "Lewandowski scores a goal!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.45,
+  "share": 98.0,
+  "hint": "point in football",
+  "hint_context": "score a goal",
+  "example_marks": [
+   {
+    "text": "gola",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1244
  },
  {
   "id": "kurczak",
@@ -3885,42 +990,39 @@
    }
   ],
   "animacy": "anim",
-  "order": 1231
+  "order": 1245
  },
  {
-  "id": "gol",
-  "front": "gol",
-  "lemma": "gol",
-  "back": "goal",
+  "id": "sól",
+  "front": "sól",
+  "lemma": "sól",
+  "back": "salt",
   "band": 3,
   "kind": "word",
   "register": "neutral",
-  "alts": [
-   "score"
-  ],
-  "definition": "a goal (scored)",
+  "alts": [],
+  "definition": "salt",
   "examples": [
-   "Lewandowski strzela gola!"
+   "Podasz mi sól?"
   ],
   "examples_en": [
-   "Lewandowski scores a goal!"
+   "Could you pass the salt?"
   ],
   "claude": true,
-  "topic": "",
+  "topic": "food",
   "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.44,
+  "gender": "f",
+  "zipf": 4.45,
   "share": 98.0,
-  "hint": "point in football",
-  "hint_context": "score a goal",
+  "hint": "white and salty",
+  "hint_context": "salt and pepper",
   "example_marks": [
    {
-    "text": "gola",
+    "text": "sól",
     "nth": 1
    }
   ],
-  "animacy": "inan",
-  "order": 1232
+  "order": 1246
  },
  {
   "id": "prysznic",
@@ -3953,7 +1055,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1233
+  "order": 1248
  },
  {
   "id": "przyjeżdżać",
@@ -3989,43 +1091,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjechać",
-  "order": 1234
- },
- {
-  "id": "para",
-  "front": "para",
-  "lemma": "para",
-  "back": "couple",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "two people in a relationship ('młoda para' = newlyweds)",
-  "examples": [
-   "Młoda para tańczy pierwszy taniec."
-  ],
-  "examples_en": [
-   "The newlyweds are dancing their first dance."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.73,
-  "lemma_id": "para",
-  "sense_index": 1,
-  "sense_count": 3,
-  "cue": "Młoda para tańczy pierwszy taniec.",
-  "share": 50.0,
-  "hint": "two people together",
-  "hint_context": "a young couple",
-  "example_marks": [
-   {
-    "text": "para",
-    "nth": 1
-   }
-  ],
-  "order": 1236
+  "order": 1249
  },
  {
   "id": "oddychać",
@@ -4059,7 +1125,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odetchnąć",
-  "order": 1237
+  "order": 1251
  },
  {
   "id": "szósty",
@@ -4081,7 +1147,7 @@
   "topic": "",
   "pos": "Adjective",
   "gender": "",
-  "zipf": 4.4,
+  "zipf": 4.41,
   "share": 98.0,
   "hint": "6th; at six",
   "hint_context": "at six o'clock",
@@ -4091,7 +1157,7 @@
     "nth": 1
    }
   ],
-  "order": 1239
+  "order": 1252
  },
  {
   "id": "sok",
@@ -4124,7 +1190,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1240
+  "order": 1255
  },
  {
   "id": "dwadzieścia",
@@ -4156,7 +1222,7 @@
     "nth": 1
    }
   ],
-  "order": 1242
+  "order": 1257
  },
  {
   "id": "nawzajem",
@@ -4191,7 +1257,7 @@
     "nth": 1
    }
   ],
-  "order": 1243
+  "order": 1258
  },
  {
   "id": "woda gazowana",
@@ -4223,7 +1289,7 @@
     "nth": 1
    }
   ],
-  "order": 1244
+  "order": 1259
  },
  {
   "id": "toaleta",
@@ -4257,7 +1323,42 @@
     "nth": 1
    }
   ],
-  "order": 1246
+  "order": 1260
+ },
+ {
+  "id": "kilogram",
+  "front": "kilogram",
+  "lemma": "kilogram",
+  "back": "kilogram",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "kilo"
+  ],
+  "definition": "a kilogram ('kilo' in speech)",
+  "examples": [
+   "Poproszę kilogram jabłek."
+  ],
+  "examples_en": [
+   "A kilo of apples, please."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.36,
+  "share": 98.0,
+  "hint": "1000 grams",
+  "hint_context": "two kilos of potatoes",
+  "example_marks": [
+   {
+    "text": "kilogram",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1261
  },
  {
   "id": "wisieć",
@@ -4292,7 +1393,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1247
+  "order": 1262
  },
  {
   "id": "wódka",
@@ -4324,7 +1425,7 @@
     "nth": 1
    }
   ],
-  "order": 1248
+  "order": 1263
  },
  {
   "id": "zgubić",
@@ -4358,7 +1459,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "gubić",
-  "order": 1249
+  "order": 1264
  },
  {
   "id": "zupa",
@@ -4390,108 +1491,39 @@
     "nth": 1
    }
   ],
-  "order": 1250
+  "order": 1265
  },
  {
-  "id": "prosto",
-  "front": "prosto",
-  "lemma": "prosto",
-  "back": "straight ahead",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "straight"
-  ],
-  "definition": "straight on; also simply",
-  "examples": [
-   "Proszę iść cały czas prosto."
-  ],
-  "examples_en": [
-   "Keep going straight ahead."
-  ],
-  "claude": true,
-  "topic": "travel",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.51,
-  "share": 98.0,
-  "hint": "direction",
-  "hint_context": "straight on",
-  "example_marks": [
-   {
-    "text": "prosto",
-    "nth": 1
-   }
-  ],
-  "order": 1251
- },
- {
-  "id": "późno",
-  "front": "późno",
-  "lemma": "późno",
-  "back": "late",
+  "id": "zimno",
+  "front": "zimno",
+  "lemma": "zimno",
+  "back": "cold",
   "band": 3,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "late",
+  "definition": "'jest zimno' = it's cold; 'zimno mi' = I'm cold",
   "examples": [
-   "Jest już późno, idę spać."
+   "Zamknij okno, jest mi zimno."
   ],
   "examples_en": [
-   "It's late already, I'm going to bed."
+   "Close the window, I'm cold."
   ],
   "claude": true,
   "topic": "",
   "pos": "Adverb",
   "gender": "",
-  "zipf": 4.51,
+  "zipf": 4.5,
   "share": 98.0,
-  "hint": "after the usual time",
-  "hint_context": "too late",
+  "hint": "weather: it's cold",
+  "hint_context": "it's cold outside",
   "example_marks": [
    {
-    "text": "późno",
+    "text": "zimno",
     "nth": 1
    }
   ],
-  "order": 1252
- },
- {
-  "id": "życzenia",
-  "front": "życzenia",
-  "lemma": "życzenia",
-  "back": "wishes",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "greetings"
-  ],
-  "definition": "good wishes ('składać życzenia' = to wish someone well)",
-  "examples": [
-   "Składam ci najlepsze życzenia!"
-  ],
-  "examples_en": [
-   "I wish you all the best!"
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 4.32,
-  "share": 98.0,
-  "hint": "good wishes",
-  "hint_context": "best wishes",
-  "example_marks": [
-   {
-    "text": "życzenia",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 1254
+  "order": 1266
  },
  {
   "id": "całować",
@@ -4525,7 +1557,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pocałować",
-  "order": 1256
+  "order": 1270
  },
  {
   "id": "gotówka",
@@ -4557,7 +1589,7 @@
     "nth": 1
    }
   ],
-  "order": 1257
+  "order": 1271
  },
  {
   "id": "wnuk",
@@ -4592,7 +1624,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1258
+  "order": 1272
  },
  {
   "id": "ryż",
@@ -4625,7 +1657,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1259
+  "order": 1274
  },
  {
   "id": "skrzyżowanie",
@@ -4659,39 +1691,39 @@
     "nth": 1
    }
   ],
-  "order": 1260
+  "order": 1275
  },
  {
-  "id": "zaproszenie",
-  "front": "zaproszenie",
-  "lemma": "zaproszenie",
-  "back": "invitation",
+  "id": "siódmy",
+  "front": "siódmy",
+  "lemma": "siódmy",
+  "back": "seventh",
   "band": 3,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "an invitation",
+  "definition": "number seven in order ('o siódmej' = at seven)",
   "examples": [
-   "Dziękujemy za zaproszenie na wesele!"
+   "Śniadanie jest od siódmej."
   ],
   "examples_en": [
-   "Thank you for the wedding invitation!"
+   "Breakfast starts at seven."
   ],
   "claude": true,
   "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.29,
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.28,
   "share": 98.0,
-  "hint": "please come",
-  "hint_context": "thanks for the invitation",
+  "hint": "7th; at seven",
+  "hint_context": "at seven o'clock",
   "example_marks": [
    {
-    "text": "zaproszenie",
+    "text": "siódmej",
     "nth": 1
    }
   ],
-  "order": 1261
+  "order": 1276
  },
  {
   "id": "wypić",
@@ -4727,39 +1759,43 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wypijać",
-  "order": 1262
+  "order": 1277
  },
  {
-  "id": "siódmy",
-  "front": "siódmy",
-  "lemma": "siódmy",
-  "back": "seventh",
+  "id": "puszczać",
+  "front": "puszczać",
+  "lemma": "puszczać",
+  "back": "let go",
   "band": 3,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "number seven in order ('o siódmej' = at seven)",
+  "alts": [
+   "release"
+  ],
+  "definition": "to stop holding (in progress)",
   "examples": [
-   "Śniadanie jest od siódmej."
+   "Nie puszczaj mojej ręki!"
   ],
   "examples_en": [
-   "Breakfast starts at seven."
+   "Don't let go of my hand!"
   ],
   "claude": true,
   "topic": "",
-  "pos": "Adjective",
+  "pos": "Verb",
   "gender": "",
   "zipf": 4.27,
   "share": 98.0,
-  "hint": "7th; at seven",
-  "hint_context": "at seven o'clock",
+  "hint": "stop holding",
+  "hint_context": "let go of my hand",
   "example_marks": [
    {
-    "text": "siódmej",
+    "text": "puszczaj",
     "nth": 1
    }
   ],
-  "order": 1263
+  "aspect": "impf",
+  "aspect_pair": "puścić",
+  "order": 1278
  },
  {
   "id": "smaczny",
@@ -4793,7 +1829,7 @@
     "nth": 1
    }
   ],
-  "order": 1264
+  "order": 1279
  },
  {
   "id": "świecić",
@@ -4827,105 +1863,42 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaświecić",
-  "order": 1266
+  "order": 1281
  },
  {
-  "id": "wino",
-  "front": "wino",
-  "lemma": "wino",
-  "back": "wine",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "wine",
-  "examples": [
-   "Wolę czerwone wino."
-  ],
-  "examples_en": [
-   "I prefer red wine."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.25,
-  "share": 98.0,
-  "hint": "from grapes",
-  "hint_context": "a glass of wine",
-  "example_marks": [
-   {
-    "text": "wino",
-    "nth": 1
-   }
-  ],
-  "order": 1268
- },
- {
-  "id": "miło",
-  "front": "miło",
-  "lemma": "miło",
-  "back": "nice",
+  "id": "wspaniale",
+  "front": "wspaniale",
+  "lemma": "wspaniale",
+  "back": "wonderful",
   "band": 3,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "pleasant"
+   "great",
+   "wonderfully"
   ],
-  "definition": "nicely; 'Miło mi' = nice to meet you",
+  "definition": "very well, splendidly",
   "examples": [
-   "Miło mi pana poznać."
+   "Wspaniale dziś wyglądasz!"
   ],
   "examples_en": [
-   "Nice to meet you, sir."
+   "You look wonderful today!"
   ],
   "claude": true,
   "topic": "",
   "pos": "Adverb",
   "gender": "",
-  "zipf": 4.39,
+  "zipf": 4.29,
   "share": 98.0,
-  "hint": "Miło mi…",
-  "hint_context": "nice to meet you",
+  "hint": "splendid",
+  "hint_context": "that's wonderful",
   "example_marks": [
    {
-    "text": "Miło",
+    "text": "Wspaniale",
     "nth": 1
    }
   ],
-  "order": 1272
- },
- {
-  "id": "zimno",
-  "front": "zimno",
-  "lemma": "zimno",
-  "back": "cold",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "'jest zimno' = it's cold; 'zimno mi' = I'm cold",
-  "examples": [
-   "Zamknij okno, jest mi zimno."
-  ],
-  "examples_en": [
-   "Close the window, I'm cold."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 4.31,
-  "share": 98.0,
-  "hint": "weather: it's cold",
-  "hint_context": "it's cold outside",
-  "example_marks": [
-   {
-    "text": "zimno",
-    "nth": 1
-   }
-  ],
-  "order": 1285
+  "order": 1299
  },
  {
   "id": "dwanaście",
@@ -4957,7 +1930,7 @@
     "nth": 1
    }
   ],
-  "order": 1291
+  "order": 1303
  },
  {
   "id": "odpowiadać#2",
@@ -4997,7 +1970,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odpowiedzieć",
-  "order": 1317
+  "order": 1327
  },
  {
   "id": "zamek#2",
@@ -5034,42 +2007,6 @@
    }
   ],
   "animacy": "inan",
-  "order": 1320
- },
- {
-  "id": "para#2",
-  "front": "para",
-  "lemma": "para",
-  "back": "pair",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "two matching things",
-  "examples": [
-   "Kupiłem nową parę butów."
-  ],
-  "examples_en": [
-   "I bought a new pair of shoes."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.73,
-  "lemma_id": "para",
-  "sense_index": 2,
-  "sense_count": 3,
-  "cue": "Kupiłem nową parę butów.",
-  "share": 35.0,
-  "hint": "two of a kind",
-  "hint_context": "a pair of shoes",
-  "example_marks": [
-   {
-    "text": "parę",
-    "nth": 1
-   }
-  ],
-  "order": 1323
+  "order": 1330
  }
 ]

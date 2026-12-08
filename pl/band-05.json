@@ -1,376 +1,5 @@
 [
  {
-  "id": "rezerwacja",
-  "front": "rezerwacja",
-  "lemma": "rezerwacja",
-  "back": "reservation",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "booking"
-  ],
-  "definition": "a booking for a room, table or ticket",
-  "examples": [
-   "Mam rezerwację na dwie noce."
-  ],
-  "examples_en": [
-   "I have a reservation for two nights."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.74,
-  "share": 98.0,
-  "hint": "booking",
-  "hint_context": "make a reservation",
-  "example_marks": [
-   {
-    "text": "rezerwację",
-    "nth": 1
-   }
-  ],
-  "order": 108
- },
- {
-  "id": "ratownik",
-  "front": "ratownik",
-  "lemma": "ratownik",
-  "back": "lifeguard",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "rescuer",
-   "paramedic"
-  ],
-  "definition": "a lifeguard; also a paramedic",
-  "examples": [
-   "Ratownik kazał nam wyjść z wody."
-  ],
-  "examples_en": [
-   "The lifeguard told us to get out of the water."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.89,
-  "share": 98.0,
-  "hint": "beach, rescue",
-  "hint_context": "call the lifeguard",
-  "example_marks": [
-   {
-    "text": "Ratownik",
-    "nth": 1
-   }
-  ],
-  "animacy": "pers",
-  "order": 128
- },
- {
-  "id": "kelner",
-  "front": "kelner",
-  "lemma": "kelner",
-  "back": "waiter",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "server"
-  ],
-  "definition": "a man who serves in a restaurant",
-  "examples": [
-   "Kelner, poproszę rachunek!"
-  ],
-  "examples_en": [
-   "Waiter, the check please!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.86,
-  "share": 98.0,
-  "hint": "male server",
-  "hint_context": "call the waiter",
-  "example_marks": [
-   {
-    "text": "Kelner",
-    "nth": 1
-   }
-  ],
-  "animacy": "pers",
-  "order": 134
- },
- {
-  "id": "sąsiadka",
-  "front": "sąsiadka",
-  "lemma": "sąsiadka",
-  "back": "neighbor",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a woman who lives next door",
-  "examples": [
-   "Sąsiadka zawsze pyta o moją mamę."
-  ],
-  "examples_en": [
-   "The lady next door always asks about my mom."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.63,
-  "share": 98.0,
-  "hint": "woman next door",
-  "hint_context": "her neighbor",
-  "example_marks": [
-   {
-    "text": "Sąsiadka",
-    "nth": 1
-   }
-  ],
-  "order": 160
- },
- {
-  "id": "świeczka",
-  "front": "świeczka",
-  "lemma": "świeczka",
-  "back": "candle",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a small candle",
-  "examples": [
-   "Na torcie było trzydzieści świeczek."
-  ],
-  "examples_en": [
-   "There were thirty candles on the cake."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.8,
-  "share": 98.0,
-  "hint": "on a cake",
-  "hint_context": "blow out the candles",
-  "example_marks": [
-   {
-    "text": "świeczek",
-    "nth": 1
-   }
-  ],
-  "order": 178
- },
- {
-  "id": "peron",
-  "front": "peron",
-  "lemma": "peron",
-  "back": "platform",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a railway platform",
-  "examples": [
-   "Pociąg odjeżdża z peronu trzeciego."
-  ],
-  "examples_en": [
-   "The train leaves from platform three."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.72,
-  "share": 98.0,
-  "hint": "at the station",
-  "hint_context": "on the platform",
-  "example_marks": [
-   {
-    "text": "peronu",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 193
- },
- {
-  "id": "powrotny",
-  "front": "powrotny",
-  "lemma": "powrotny",
-  "back": "return",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "round-trip"
-  ],
-  "definition": "for the way back ('bilet powrotny' = round-trip ticket)",
-  "examples": [
-   "Kupiłem bilet powrotny do Krakowa."
-  ],
-  "examples_en": [
-   "I bought a round-trip ticket to Kraków."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 3.89,
-  "share": 98.0,
-  "hint": "for the way back",
-  "hint_context": "a round-trip ticket",
-  "example_marks": [
-   {
-    "text": "powrotny",
-    "nth": 1
-   }
-  ],
-  "order": 197
- },
- {
-  "id": "rękawiczka",
-  "front": "rękawiczka",
-  "lemma": "rękawiczka",
-  "back": "glove",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "mitten"
-  ],
-  "definition": "a glove",
-  "examples": [
-   "Zgubiłem jedną rękawiczkę."
-  ],
-  "examples_en": [
-   "I lost one glove."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.91,
-  "share": 98.0,
-  "hint": "for the hand",
-  "hint_context": "a pair of gloves",
-  "example_marks": [
-   {
-    "text": "rękawiczkę",
-    "nth": 1
-   }
-  ],
-  "order": 222
- },
- {
-  "id": "poczekalnia",
-  "front": "poczekalnia",
-  "lemma": "poczekalnia",
-  "back": "waiting room",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a waiting room",
-  "examples": [
-   "Proszę poczekać w poczekalni."
-  ],
-  "examples_en": [
-   "Please wait in the waiting room."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.6,
-  "share": 98.0,
-  "hint": "at a doctor's, station",
-  "hint_context": "in the waiting room",
-  "example_marks": [
-   {
-    "text": "poczekalni",
-    "nth": 1
-   }
-  ],
-  "order": 240
- },
- {
-  "id": "przychodnia",
-  "front": "przychodnia",
-  "lemma": "przychodnia",
-  "back": "clinic",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "doctor's office"
-  ],
-  "definition": "an outpatient clinic",
-  "examples": [
-   "Przychodnia jest otwarta od ósmej."
-  ],
-  "examples_en": [
-   "The clinic opens at eight."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.81,
-  "share": 98.0,
-  "hint": "outpatient doctors",
-  "hint_context": "call the clinic",
-  "example_marks": [
-   {
-    "text": "Przychodnia",
-    "nth": 1
-   }
-  ],
-  "order": 242
- },
- {
-  "id": "narty",
-  "front": "narty",
-  "lemma": "narty",
-  "back": "skis",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "skiing"
-  ],
-  "definition": "skis ('jeździć na nartach' = to ski)",
-  "examples": [
-   "Zimą jeździmy na nartach w Alpach."
-  ],
-  "examples_en": [
-   "In winter we ski in the Alps."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.91,
-  "share": 98.0,
-  "hint": "winter sport",
-  "hint_context": "go skiing",
-  "example_marks": [
-   {
-    "text": "nartach",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 246
- },
- {
   "id": "schronisko#2",
   "front": "schronisko",
   "lemma": "schronisko",
@@ -406,343 +35,7 @@
     "nth": 1
    }
   ],
-  "order": 252
- },
- {
-  "id": "marchewka",
-  "front": "marchewka",
-  "lemma": "marchewka",
-  "back": "carrot",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a carrot",
-  "examples": [
-   "Kroję marchewkę do zupy."
-  ],
-  "examples_en": [
-   "I'm chopping a carrot for the soup."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.91,
-  "share": 98.0,
-  "hint": "orange vegetable",
-  "hint_context": "a carrot",
-  "example_marks": [
-   {
-    "text": "marchewkę",
-    "nth": 1
-   }
-  ],
-  "order": 257
- },
- {
-  "id": "dżem",
-  "front": "dżem",
-  "lemma": "dżem",
-  "back": "jam",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "jelly"
-  ],
-  "definition": "fruit jam",
-  "examples": [
-   "Na śniadanie jem chleb z dżemem."
-  ],
-  "examples_en": [
-   "For breakfast I have bread with jam."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.79,
-  "share": 98.0,
-  "hint": "fruit spread",
-  "hint_context": "strawberry jam",
-  "example_marks": [
-   {
-    "text": "dżemem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 269
- },
- {
-  "id": "pianino",
-  "front": "pianino",
-  "lemma": "pianino",
-  "back": "piano",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "upright piano"
-  ],
-  "definition": "an upright piano",
-  "examples": [
-   "Moja siostra gra na pianinie."
-  ],
-  "examples_en": [
-   "My sister plays the piano."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 3.88,
-  "share": 98.0,
-  "hint": "instrument",
-  "hint_context": "play the piano",
-  "example_marks": [
-   {
-    "text": "pianinie",
-    "nth": 1
-   }
-  ],
-  "order": 280
- },
- {
-  "id": "słoik",
-  "front": "słoik",
-  "lemma": "słoik",
-  "back": "jar",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a glass jar",
-  "examples": [
-   "Babcia dała nam słoiki z ogórkami."
-  ],
-  "examples_en": [
-   "Grandma gave us jars of pickles."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.87,
-  "share": 98.0,
-  "hint": "glass container",
-  "hint_context": "a jar of jam",
-  "example_marks": [
-   {
-    "text": "słoiki",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 284
- },
- {
-  "id": "znaczek",
-  "front": "znaczek",
-  "lemma": "znaczek",
-  "back": "stamp",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "badge"
-  ],
-  "definition": "a (postage) stamp; a badge",
-  "examples": [
-   "Ile kosztuje znaczek do Niemiec?"
-  ],
-  "examples_en": [
-   "How much is a stamp to Germany?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.84,
-  "share": 98.0,
-  "hint": "stuck on a letter",
-  "hint_context": "a postage stamp",
-  "example_marks": [
-   {
-    "text": "znaczek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 293
- },
- {
-  "id": "okienko",
-  "front": "okienko",
-  "lemma": "okienko",
-  "back": "counter",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "window",
-   "desk"
-  ],
-  "definition": "a little window; a service counter (at the post office, bank)",
-  "examples": [
-   "Proszę podejść do okienka numer trzy."
-  ],
-  "examples_en": [
-   "Please go to counter number three."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 3.77,
-  "share": 98.0,
-  "hint": "where a clerk serves you",
-  "hint_context": "at the counter",
-  "example_marks": [
-   {
-    "text": "okienka",
-    "nth": 1
-   }
-  ],
-  "order": 301
- },
- {
-  "id": "wnuczka",
-  "front": "wnuczka",
-  "lemma": "wnuczka",
-  "back": "granddaughter",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a granddaughter (grandson = wnuk)",
-  "examples": [
-   "Babcia czyta wnuczce bajkę."
-  ],
-  "examples_en": [
-   "Grandma reads her granddaughter a story."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.66,
-  "share": 98.0,
-  "hint": "child of your child (girl)",
-  "hint_context": "my granddaughter",
-  "example_marks": [
-   {
-    "text": "wnuczce",
-    "nth": 1
-   }
-  ],
-  "order": 305
- },
- {
-  "id": "skręcać",
-  "front": "skręcać",
-  "lemma": "skręcać",
-  "back": "turn",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to turn ('skręć w lewo' = turn left)",
-  "examples": [
-   "Na światłach skręcamy w prawo."
-  ],
-  "examples_en": [
-   "At the lights we turn right."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.88,
-  "share": 98.0,
-  "hint": "change direction",
-  "hint_context": "turn left",
-  "example_marks": [
-   {
-    "text": "skręcamy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "skręcić",
-  "order": 344
- },
- {
-  "id": "wiewiórka",
-  "front": "wiewiórka",
-  "lemma": "wiewiórka",
-  "back": "squirrel",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a squirrel",
-  "examples": [
-   "Wiewiórka je orzechy."
-  ],
-  "examples_en": [
-   "The squirrel eats nuts."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.75,
-  "share": 98.0,
-  "hint": "bushy tail, loves nuts",
-  "hint_context": "a red squirrel",
-  "example_marks": [
-   {
-    "text": "Wiewiórka",
-    "nth": 1
-   }
-  ],
-  "order": 347
- },
- {
-  "id": "śmietana",
-  "front": "śmietana",
-  "lemma": "śmietana",
-  "back": "cream",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "sour cream"
-  ],
-  "definition": "dairy cream ('bita śmietana' = whipped cream)",
-  "examples": [
-   "Pierogi podajemy ze śmietaną."
-  ],
-  "examples_en": [
-   "We serve the pierogi with sour cream."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.82,
-  "share": 98.0,
-  "hint": "dairy, sour/whipped",
-  "hint_context": "whipped cream",
-  "example_marks": [
-   {
-    "text": "śmietaną",
-    "nth": 1
-   }
-  ],
-  "order": 350
+  "order": 253
  },
  {
   "id": "kolano#2",
@@ -778,968 +71,7 @@
     "nth": 1
    }
   ],
-  "order": 352
- },
- {
-  "id": "piekarnia",
-  "front": "piekarnia",
-  "lemma": "piekarnia",
-  "back": "bakery",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a bakery",
-  "examples": [
-   "W piekarni pachnie świeżym chlebem."
-  ],
-  "examples_en": [
-   "The bakery smells of fresh bread."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.74,
-  "share": 98.0,
-  "hint": "where bread is made",
-  "hint_context": "at the bakery",
-  "example_marks": [
-   {
-    "text": "piekarni",
-    "nth": 1
-   }
-  ],
-  "order": 354
- },
- {
-  "id": "odprawa",
-  "front": "odprawa",
-  "lemma": "odprawa",
-  "back": "check-in",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "clearance"
-  ],
-  "definition": "check-in (at an airport); clearance",
-  "examples": [
-   "Odprawa zaczyna się dwie godziny przed lotem."
-  ],
-  "examples_en": [
-   "Check-in starts two hours before the flight."
-  ],
-  "claude": true,
-  "topic": "travel",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.83,
-  "share": 98.0,
-  "hint": "before the flight, with bags",
-  "hint_context": "online check-in",
-  "example_marks": [
-   {
-    "text": "Odprawa",
-    "nth": 1
-   }
-  ],
-  "order": 385
- },
- {
-  "id": "spodenki",
-  "front": "spodenki",
-  "lemma": "spodenki",
-  "back": "shorts",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "shorts (plural only)",
-  "examples": [
-   "Latem chodzę w spodenkach."
-  ],
-  "examples_en": [
-   "In summer I wear shorts."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.6,
-  "share": 98.0,
-  "hint": "short trousers",
-  "hint_context": "a pair of shorts",
-  "example_marks": [
-   {
-    "text": "spodenkach",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 389
- },
- {
-  "id": "zdziwienie",
-  "front": "zdziwienie",
-  "lemma": "zdziwienie",
-  "back": "surprise",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "astonishment",
-   "amazement"
-  ],
-  "definition": "surprise, astonishment ('ze zdziwieniem' = in surprise)",
-  "examples": [
-   "Ku mojemu zdziwieniu nikt nie przyszedł."
-  ],
-  "examples_en": [
-   "To my surprise nobody came."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 3.71,
-  "share": 98.0,
-  "hint": "the feeling of 'oh!'",
-  "hint_context": "in amazement",
-  "example_marks": [
-   {
-    "text": "zdziwieniu",
-    "nth": 1
-   }
-  ],
-  "order": 391
- },
- {
-  "id": "koszyk",
-  "front": "koszyk",
-  "lemma": "koszyk",
-  "back": "basket",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "shopping basket"
-  ],
-  "definition": "a basket ('koszyczek' = little basket, e.g. the Easter basket)",
-  "examples": [
-   "Wkładam zakupy do koszyka."
-  ],
-  "examples_en": [
-   "I put the shopping in the basket."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.85,
-  "share": 98.0,
-  "hint": "carry things in it",
-  "hint_context": "a basket of mushrooms",
-  "example_marks": [
-   {
-    "text": "koszyka",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 439
- },
- {
-  "id": "Wielkanoc",
-  "front": "Wielkanoc",
-  "lemma": "Wielkanoc",
-  "back": "Easter",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "Easter",
-  "examples": [
-   "Na Wielkanoc jedziemy do babci."
-  ],
-  "examples_en": [
-   "At Easter we go to Grandma's."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.87,
-  "share": 98.0,
-  "hint": "spring holiday with eggs",
-  "hint_context": "Happy Easter",
-  "example_marks": [
-   {
-    "text": "Wielkanoc",
-    "nth": 1
-   }
-  ],
-  "order": 460
- },
- {
-  "id": "wiadro",
-  "front": "wiadro",
-  "lemma": "wiadro",
-  "back": "bucket",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "pail"
-  ],
-  "definition": "a bucket, pail",
-  "examples": [
-   "Przynieś wiadro wody."
-  ],
-  "examples_en": [
-   "Bring a bucket of water."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 3.89,
-  "share": 98.0,
-  "hint": "carries water",
-  "hint_context": "a bucket of water",
-  "example_marks": [
-   {
-    "text": "wiadro",
-    "nth": 1
-   }
-  ],
-  "order": 464
- },
- {
-  "id": "chować się",
-  "front": "chować się",
-  "lemma": "chować się",
-  "back": "hide",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to hide (oneself)",
-  "examples": [
-   "Kot chowa się pod łóżkiem."
-  ],
-  "examples_en": [
-   "The cat hides under the bed."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.77,
-  "share": 98.0,
-  "hint": "get out of sight",
-  "hint_context": "hide behind a tree",
-  "example_marks": [
-   {
-    "text": "chowa",
-    "nth": 1
-   },
-   {
-    "text": "się",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "schować się",
-  "order": 466
- },
- {
-  "id": "mazurek",
-  "front": "mazurek",
-  "lemma": "mazurek",
-  "back": "mazurek",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "Easter cake"
-  ],
-  "definition": "a flat Easter shortcake with nuts and fruit; (music) a mazurka",
-  "examples": [
-   "Babcia piecze mazurek z orzechami."
-  ],
-  "examples_en": [
-   "Grandma bakes a mazurek with nuts."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.85,
-  "share": 98.0,
-  "hint": "flat Easter cake",
-  "hint_context": "a chocolate mazurek",
-  "example_marks": [
-   {
-    "text": "mazurek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 472
- },
- {
-  "id": "ostrożnie",
-  "front": "ostrożnie",
-  "lemma": "ostrożnie",
-  "back": "carefully",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "cautiously"
-  ],
-  "definition": "carefully ('ostrożnie!' = careful!)",
-  "examples": [
-   "Jedź ostrożnie, jest ślisko."
-  ],
-  "examples_en": [
-   "Drive carefully, it's slippery."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 3.8,
-  "share": 98.0,
-  "hint": "with care",
-  "hint_context": "handle with care",
-  "example_marks": [
-   {
-    "text": "ostrożnie",
-    "nth": 1
-   }
-  ],
-  "order": 474
- },
- {
-  "id": "pękać",
-  "front": "pękać",
-  "lemma": "pękać",
-  "back": "crack",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "burst",
-   "split"
-  ],
-  "definition": "to crack, to split",
-  "examples": [
-   "Lód na jeziorze pęka."
-  ],
-  "examples_en": [
-   "The ice on the lake is cracking."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.83,
-  "share": 98.0,
-  "hint": "split open",
-  "hint_context": "the glass cracks",
-  "example_marks": [
-   {
-    "text": "pęka",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "pęknąć",
-  "order": 476
- },
- {
-  "id": "parasol",
-  "front": "parasol",
-  "lemma": "parasol",
-  "back": "umbrella",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "beach umbrella"
-  ],
-  "definition": "an umbrella (against rain or sun)",
-  "examples": [
-   "Zapomniałem parasola, a pada deszcz."
-  ],
-  "examples_en": [
-   "I forgot my umbrella and it's raining."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.81,
-  "share": 98.0,
-  "hint": "rain or sun",
-  "hint_context": "open an umbrella",
-  "example_marks": [
-   {
-    "text": "parasola",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 488
- },
- {
-  "id": "pień",
-  "front": "pień",
-  "lemma": "pień",
-  "back": "tree trunk",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "trunk",
-   "stump"
-  ],
-  "definition": "a tree trunk; a stump",
-  "examples": [
-   "Siadamy na starym pniu."
-  ],
-  "examples_en": [
-   "We sit down on an old stump."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.83,
-  "share": 98.0,
-  "hint": "thick part of a tree",
-  "hint_context": "a fallen trunk",
-  "example_marks": [
-   {
-    "text": "pniu",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 499
- },
- {
-  "id": "struna",
-  "front": "struna",
-  "lemma": "struna",
-  "back": "string",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a string (of an instrument)",
-  "examples": [
-   "Gitara ma sześć strun."
-  ],
-  "examples_en": [
-   "A guitar has six strings."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.67,
-  "share": 98.0,
-  "hint": "on a guitar or violin",
-  "hint_context": "a broken string",
-  "example_marks": [
-   {
-    "text": "strun",
-    "nth": 1
-   }
-  ],
-  "order": 505
- },
- {
-  "id": "ładowarka",
-  "front": "ładowarka",
-  "lemma": "ładowarka",
-  "back": "charger",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a (phone) charger",
-  "examples": [
-   "Masz może ładowarkę do iPhone'a?"
-  ],
-  "examples_en": [
-   "Do you happen to have an iPhone charger?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.71,
-  "share": 98.0,
-  "hint": "for the phone",
-  "hint_context": "a phone charger",
-  "example_marks": [
-   {
-    "text": "ładowarkę",
-    "nth": 1
-   }
-  ],
-  "order": 514
- },
- {
-  "id": "karton",
-  "front": "karton",
-  "lemma": "karton",
-  "back": "cardboard box",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "carton",
-   "cardboard"
-  ],
-  "definition": "a cardboard box; a carton",
-  "examples": [
-   "Wszystkie książki są w kartonach."
-  ],
-  "examples_en": [
-   "All the books are in cardboard boxes."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.91,
-  "share": 98.0,
-  "hint": "brown box for moving",
-  "hint_context": "a carton of milk",
-  "example_marks": [
-   {
-    "text": "kartonach",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 529
- },
- {
-  "id": "pudło",
-  "front": "pudło",
-  "lemma": "pudło",
-  "back": "big box",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "box",
-   "case"
-  ],
-  "definition": "a (big) box ('pudełko' = little box)",
-  "examples": [
-   "W pudle są stare zabawki."
-  ],
-  "examples_en": [
-   "There are old toys in the box."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 3.69,
-  "share": 98.0,
-  "hint": "large container",
-  "hint_context": "a cardboard box",
-  "example_marks": [
-   {
-    "text": "pudle",
-    "nth": 1
-   }
-  ],
-  "order": 544
- },
- {
-  "id": "łódka",
-  "front": "łódka",
-  "lemma": "łódka",
-  "back": "boat",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "small boat"
-  ],
-  "definition": "a (small) boat ('łódź' = boat)",
-  "examples": [
-   "Łódka płynie po rzece."
-  ],
-  "examples_en": [
-   "The boat sails down the river."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.72,
-  "share": 98.0,
-  "hint": "small vessel",
-  "hint_context": "a rowing boat",
-  "example_marks": [
-   {
-    "text": "Łódka",
-    "nth": 1
-   }
-  ],
-  "order": 553
- },
- {
-  "id": "apetyt",
-  "front": "apetyt",
-  "lemma": "apetyt",
-  "back": "appetite",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "appetite ('smacznego' wishes a good one)",
-  "examples": [
-   "Po spacerze mam wielki apetyt."
-  ],
-  "examples_en": [
-   "After a walk I have a huge appetite."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.86,
-  "share": 98.0,
-  "hint": "wish to eat",
-  "hint_context": "a good appetite",
-  "example_marks": [
-   {
-    "text": "apetyt",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 556
- },
- {
-  "id": "zawracać",
-  "front": "zawracać",
-  "lemma": "zawracać",
-  "back": "turn back",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "turn round",
-   "U-turn"
-  ],
-  "definition": "to turn back, turn round",
-  "examples": [
-   "Zapomniałem kluczy, zawracamy!"
-  ],
-  "examples_en": [
-   "I forgot the keys, we're turning back!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.82,
-  "share": 98.0,
-  "hint": "go back the way you came",
-  "hint_context": "make a U-turn",
-  "example_marks": [
-   {
-    "text": "zawracamy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zawrócić",
-  "order": 569
- },
- {
-  "id": "żagiel",
-  "front": "żagiel",
-  "lemma": "żagiel",
-  "back": "sail",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a sail",
-  "examples": [
-   "Biały żagiel na niebieskim jeziorze."
-  ],
-  "examples_en": [
-   "A white sail on a blue lake."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.62,
-  "share": 98.0,
-  "hint": "catches the wind",
-  "hint_context": "raise the sail",
-  "example_marks": [
-   {
-    "text": "żagiel",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 571
- },
- {
-  "id": "żeglarz",
-  "front": "żeglarz",
-  "lemma": "żeglarz",
-  "back": "sailor",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "yachtsman"
-  ],
-  "definition": "a sailor, yachtsman",
-  "examples": [
-   "Żeglarze śpiewają szanty."
-  ],
-  "examples_en": [
-   "Sailors sing sea shanties."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.66,
-  "share": 98.0,
-  "hint": "sails boats for sport",
-  "hint_context": "an experienced sailor",
-  "example_marks": [
-   {
-    "text": "Żeglarze",
-    "nth": 1
-   }
-  ],
-  "animacy": "anim",
-  "order": 572
- },
- {
-  "id": "szuflada",
-  "front": "szuflada",
-  "lemma": "szuflada",
-  "back": "drawer",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a drawer",
-  "examples": [
-   "Łyżki są w szufladzie."
-  ],
-  "examples_en": [
-   "The spoons are in the drawer."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.75,
-  "share": 98.0,
-  "hint": "slides out of a desk",
-  "hint_context": "the top drawer",
-  "example_marks": [
-   {
-    "text": "szufladzie",
-    "nth": 1
-   }
-  ],
-  "order": 588
- },
- {
-  "id": "szynka",
-  "front": "szynka",
-  "lemma": "szynka",
-  "back": "ham",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "ham",
-  "examples": [
-   "Kanapka z szynką i serem."
-  ],
-  "examples_en": [
-   "A ham and cheese sandwich."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.8,
-  "share": 98.0,
-  "hint": "cold pork slices",
-  "hint_context": "a slice of ham",
-  "example_marks": [
-   {
-    "text": "szynką",
-    "nth": 1
-   }
-  ],
-  "order": 589
- },
- {
-  "id": "zapalać",
-  "front": "zapalać",
-  "lemma": "zapalać",
-  "back": "light",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "switch on"
-  ],
-  "definition": "to light; to switch on; ('zapala się') to come on",
-  "examples": [
-   "Zapalamy świeczki na torcie."
-  ],
-  "examples_en": [
-   "We light the candles on the cake."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.77,
-  "share": 98.0,
-  "hint": "start a flame or light",
-  "hint_context": "turn on the light",
-  "example_marks": [
-   {
-    "text": "Zapalamy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zapalić",
-  "order": 590
- },
- {
-  "id": "kieliszek",
-  "front": "kieliszek",
-  "lemma": "kieliszek",
-  "back": "glass",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "shot glass",
-   "wine glass"
-  ],
-  "definition": "a small glass with a stem, or a shot glass",
-  "examples": [
-   "Poproszę jeszcze jeden kieliszek wina."
-  ],
-  "examples_en": [
-   "Another glass of wine, please."
-  ],
-  "claude": true,
-  "topic": "wedding",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.79,
-  "share": 98.0,
-  "hint": "with a stem, shots",
-  "hint_context": "a glass of wine",
-  "example_marks": [
-   {
-    "text": "kieliszek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 600
- },
- {
-  "id": "widelec",
-  "front": "widelec",
-  "lemma": "widelec",
-  "back": "fork",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a fork",
-  "examples": [
-   "Jem nożem i widelcem."
-  ],
-  "examples_en": [
-   "I eat with a knife and fork."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.83,
-  "share": 98.0,
-  "hint": "for eating",
-  "hint_context": "knife and fork",
-  "example_marks": [
-   {
-    "text": "widelcem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 608
- },
- {
-  "id": "czubek",
-  "front": "czubek",
-  "lemma": "czubek",
-  "back": "tip",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "top"
-  ],
-  "definition": "the tip, the very top",
-  "examples": [
-   "Na czubku choinki jest gwiazda."
-  ],
-  "examples_en": [
-   "There's a star on the top of the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.86,
-  "share": 98.0,
-  "hint": "pointed end",
-  "hint_context": "the tip of the tree",
-  "example_marks": [
-   {
-    "text": "czubku",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 630
+  "order": 353
  },
  {
   "id": "ubierać#2",
@@ -1779,75 +111,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ubrać",
-  "order": 635
- },
- {
-  "id": "światełka",
-  "front": "światełka",
-  "lemma": "światełka",
-  "back": "fairy lights",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "Christmas lights"
-  ],
-  "definition": "small lights on a tree or a window",
-  "examples": [
-   "Światełka świecą na choince."
-  ],
-  "examples_en": [
-   "The lights are shining on the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.59,
-  "share": 98.0,
-  "hint": "on the tree",
-  "hint_context": "turn on the lights",
-  "example_marks": [
-   {
-    "text": "Światełka",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 643
- },
- {
-  "id": "piekarnik",
-  "front": "piekarnik",
-  "lemma": "piekarnik",
-  "back": "oven",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "an oven",
-  "examples": [
-   "Ciasto jest jeszcze w piekarniku."
-  ],
-  "examples_en": [
-   "The cake is still in the oven."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.69,
-  "share": 98.0,
-  "hint": "for baking",
-  "hint_context": "in the oven",
-  "example_marks": [
-   {
-    "text": "piekarniku",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 646
+  "order": 636
  },
  {
   "id": "surowy#2",
@@ -1885,140 +149,41 @@
     "nth": 1
    }
   ],
-  "order": 661
+  "order": 662
  },
  {
-  "id": "karp",
-  "front": "karp",
-  "lemma": "karp",
-  "back": "carp",
+  "id": "buzia",
+  "front": "buzia",
+  "lemma": "buzia",
+  "back": "mouth",
   "band": 5,
   "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "carp – the Christmas Eve fish in Poland",
-  "examples": [
-   "Na Wigilię jemy smażonego karpia."
-  ],
-  "examples_en": [
-   "On Christmas Eve we eat fried carp."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.62,
-  "share": 98.0,
-  "hint": "Christmas Eve fish",
-  "hint_context": "fried carp",
-  "example_marks": [
-   {
-    "text": "karpia",
-    "nth": 1
-   }
-  ],
-  "animacy": "anim",
-  "order": 664
- },
- {
-  "id": "kapusta",
-  "front": "kapusta",
-  "lemma": "kapusta",
-  "back": "cabbage",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "cabbage (also sauerkraut: 'kiszona kapusta')",
-  "examples": [
-   "Pierogi z kapustą i grzybami są pyszne."
-  ],
-  "examples_en": [
-   "Pierogi with cabbage and mushrooms are delicious."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.9,
-  "share": 98.0,
-  "hint": "vegetable",
-  "hint_context": "cabbage with mushrooms",
-  "example_marks": [
-   {
-    "text": "kapustą",
-    "nth": 1
-   }
-  ],
-  "order": 668
- },
- {
-  "id": "pukać",
-  "front": "pukać",
-  "lemma": "pukać",
-  "back": "knock",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to knock (at a door)",
-  "examples": [
-   "Ktoś puka do drzwi."
-  ],
-  "examples_en": [
-   "Someone is knocking at the door."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.81,
-  "share": 98.0,
-  "hint": "at the door",
-  "hint_context": "knock on the door",
-  "example_marks": [
-   {
-    "text": "puka",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zapukać",
-  "order": 672
- },
- {
-  "id": "kolęda",
-  "front": "kolęda",
-  "lemma": "kolęda",
-  "back": "Christmas carol",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
+  "register": "informal",
   "alts": [
-   "carol"
+   "face"
   ],
-  "definition": "a Christmas carol",
+  "definition": "mouth or face (affectionate, often to children)",
   "examples": [
-   "Śpiewamy kolędy przy choince."
+   "Nie mów z pełną buzią!"
   ],
   "examples_en": [
-   "We sing carols by the tree."
+   "Don't talk with your mouth full!"
   ],
   "claude": true,
-  "topic": "christmas",
+  "topic": "",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 3.7,
+  "zipf": 3.91,
   "share": 98.0,
-  "hint": "Christmas song",
-  "hint_context": "sing carols",
+  "hint": "affectionate, kids",
+  "hint_context": "open your mouth",
   "example_marks": [
    {
-    "text": "kolędy",
+    "text": "buzią",
     "nth": 1
    }
   ],
-  "order": 682
+  "order": 1329
  },
  {
   "id": "odwracać się",
@@ -2054,7 +219,42 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odwrócić się",
-  "order": 1321
+  "order": 1331
+ },
+ {
+  "id": "pierścionek",
+  "front": "pierścionek",
+  "lemma": "pierścionek",
+  "back": "ring",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "engagement ring"
+  ],
+  "definition": "a ring with a stone; 'pierścionek zaręczynowy' = engagement ring",
+  "examples": [
+   "Dostała pierścionek zaręczynowy."
+  ],
+  "examples_en": [
+   "She got an engagement ring."
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.89,
+  "share": 98.0,
+  "hint": "with a stone",
+  "hint_context": "an engagement ring",
+  "example_marks": [
+   {
+    "text": "pierścionek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1332
  },
  {
   "id": "cytryna",
@@ -2086,7 +286,43 @@
     "nth": 1
    }
   ],
-  "order": 1324
+  "order": 1333
+ },
+ {
+  "id": "przytulać",
+  "front": "przytulać",
+  "lemma": "przytulać",
+  "back": "hug",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cuddle"
+  ],
+  "definition": "to hug",
+  "examples": [
+   "Babcia przytula wszystkich gości."
+  ],
+  "examples_en": [
+   "Grandma hugs all the guests."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.86,
+  "share": 98.0,
+  "hint": "embrace",
+  "hint_context": "give a hug",
+  "example_marks": [
+   {
+    "text": "przytula",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "przytulić",
+  "order": 1335
  },
  {
   "id": "masaż",
@@ -2119,41 +355,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1326
- },
- {
-  "id": "buzia",
-  "front": "buzia",
-  "lemma": "buzia",
-  "back": "mouth",
-  "band": 5,
-  "kind": "word",
-  "register": "informal",
-  "alts": [
-   "face"
-  ],
-  "definition": "mouth or face (affectionate, often to children)",
-  "examples": [
-   "Nie mów z pełną buzią!"
-  ],
-  "examples_en": [
-   "Don't talk with your mouth full!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.82,
-  "share": 98.0,
-  "hint": "affectionate, kids",
-  "hint_context": "open your mouth",
-  "example_marks": [
-   {
-    "text": "buzią",
-    "nth": 1
-   }
-  ],
-  "order": 1327
+  "order": 1336
  },
  {
   "id": "jogurt",
@@ -2186,7 +388,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1328
+  "order": 1337
  },
  {
   "id": "fontanna",
@@ -2218,7 +420,7 @@
     "nth": 1
    }
   ],
-  "order": 1329
+  "order": 1338
  },
  {
   "id": "umawiać się",
@@ -2258,7 +460,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "umówić się",
-  "order": 1330
+  "order": 1339
  },
  {
   "id": "rozkładać",
@@ -2295,7 +497,71 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozłożyć",
-  "order": 1331
+  "order": 1340
+ },
+ {
+  "id": "narzeczona",
+  "front": "narzeczona",
+  "lemma": "narzeczona",
+  "back": "fiancée",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "fiancée",
+  "examples": [
+   "Przedstawiam ci moją narzeczoną."
+  ],
+  "examples_en": [
+   "Let me introduce my fiancée."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.77,
+  "share": 98.0,
+  "hint": "engaged woman",
+  "hint_context": "his fiancée",
+  "example_marks": [
+   {
+    "text": "narzeczoną",
+    "nth": 1
+   }
+  ],
+  "order": 1341
+ },
+ {
+  "id": "teściowa",
+  "front": "teściowa",
+  "lemma": "teściowa",
+  "back": "mother-in-law",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "mother-in-law (spouse's mother)",
+  "examples": [
+   "Teściowa przygotowała cały obiad."
+  ],
+  "examples_en": [
+   "My mother-in-law made the whole lunch."
+  ],
+  "claude": true,
+  "topic": "family",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.77,
+  "share": 98.0,
+  "hint": "spouse's mother",
+  "hint_context": "my mother-in-law",
+  "example_marks": [
+   {
+    "text": "Teściowa",
+    "nth": 1
+   }
+  ],
+  "order": 1342
  },
  {
   "id": "wieszać",
@@ -2331,7 +597,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "powiesić",
-  "order": 1332
+  "order": 1343
  },
  {
   "id": "kotlet",
@@ -2366,7 +632,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1333
+  "order": 1344
  },
  {
   "id": "rozbijać",
@@ -2403,7 +669,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozbić",
-  "order": 1334
+  "order": 1345
  },
  {
   "id": "szwagier",
@@ -2436,7 +702,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1335
+  "order": 1346
  },
  {
   "id": "szampan",
@@ -2469,39 +735,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1336
- },
- {
-  "id": "teściowa",
-  "front": "teściowa",
-  "lemma": "teściowa",
-  "back": "mother-in-law",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "mother-in-law (spouse's mother)",
-  "examples": [
-   "Teściowa przygotowała cały obiad."
-  ],
-  "examples_en": [
-   "My mother-in-law made the whole lunch."
-  ],
-  "claude": true,
-  "topic": "family",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.75,
-  "share": 98.0,
-  "hint": "spouse's mother",
-  "hint_context": "my mother-in-law",
-  "example_marks": [
-   {
-    "text": "Teściowa",
-    "nth": 1
-   }
-  ],
-  "order": 1337
+  "order": 1347
  },
  {
   "id": "zasypiać",
@@ -2537,7 +771,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zasnąć",
-  "order": 1338
+  "order": 1348
  },
  {
   "id": "żenić się",
@@ -2573,7 +807,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ożenić się",
-  "order": 1339
+  "order": 1349
  },
  {
   "id": "bukiet",
@@ -2606,7 +840,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1340
+  "order": 1350
  },
  {
   "id": "recepcja",
@@ -2640,7 +874,7 @@
     "nth": 1
    }
   ],
-  "order": 1341
+  "order": 1351
  },
  {
   "id": "formować",
@@ -2677,43 +911,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "uformować",
-  "order": 1342
- },
- {
-  "id": "przytulać",
-  "front": "przytulać",
-  "lemma": "przytulać",
-  "back": "hug",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "cuddle"
-  ],
-  "definition": "to hug",
-  "examples": [
-   "Babcia przytula wszystkich gości."
-  ],
-  "examples_en": [
-   "Grandma hugs all the guests."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.69,
-  "share": 98.0,
-  "hint": "embrace",
-  "hint_context": "give a hug",
-  "example_marks": [
-   {
-    "text": "przytula",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "przytulić",
-  "order": 1343
+  "order": 1352
  },
  {
   "id": "krawat",
@@ -2748,7 +946,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1344
+  "order": 1353
  },
  {
   "id": "wjeżdżać",
@@ -2785,7 +983,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wjechać",
-  "order": 1346
+  "order": 1355
  },
  {
   "id": "wybijać",
@@ -2822,42 +1020,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wybić",
-  "order": 1347
+  "order": 1356
  },
  {
-  "id": "pierścionek",
-  "front": "pierścionek",
-  "lemma": "pierścionek",
-  "back": "ring",
+  "id": "obrączka",
+  "front": "obrączka",
+  "lemma": "obrączka",
+  "back": "wedding ring",
   "band": 5,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "engagement ring"
+   "band"
   ],
-  "definition": "a ring with a stone; 'pierścionek zaręczynowy' = engagement ring",
+  "definition": "a wedding ring (an engagement ring is 'pierścionek')",
   "examples": [
-   "Dostała pierścionek zaręczynowy."
+   "Nosisz obrączkę na prawej ręce?"
   ],
   "examples_en": [
-   "She got an engagement ring."
+   "Do you wear your wedding ring on your right hand?"
   ],
   "claude": true,
   "topic": "wedding",
   "pos": "Noun",
-  "gender": "m",
+  "gender": "f",
   "zipf": 3.61,
   "share": 98.0,
-  "hint": "with a stone",
-  "hint_context": "an engagement ring",
+  "hint": "after the wedding",
+  "hint_context": "exchange rings",
   "example_marks": [
    {
-    "text": "pierścionek",
+    "text": "obrączkę",
     "nth": 1
    }
   ],
-  "animacy": "inan",
-  "order": 1348
+  "order": 1357
  },
  {
   "id": "sernik",
@@ -2890,41 +1087,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1349
- },
- {
-  "id": "obrączka",
-  "front": "obrączka",
-  "lemma": "obrączka",
-  "back": "wedding ring",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "band"
-  ],
-  "definition": "a wedding ring (an engagement ring is 'pierścionek')",
-  "examples": [
-   "Nosisz obrączkę na prawej ręce?"
-  ],
-  "examples_en": [
-   "Do you wear your wedding ring on your right hand?"
-  ],
-  "claude": true,
-  "topic": "wedding",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.6,
-  "share": 98.0,
-  "hint": "after the wedding",
-  "hint_context": "exchange rings",
-  "example_marks": [
-   {
-    "text": "obrączkę",
-    "nth": 1
-   }
-  ],
-  "order": 1350
+  "order": 1358
  },
  {
   "id": "teść",
@@ -2957,7 +1120,41 @@
    }
   ],
   "animacy": "pers",
-  "order": 1351
+  "order": 1359
+ },
+ {
+  "id": "smacznego",
+  "front": "Smacznego!",
+  "lemma": "smacznego",
+  "back": "Enjoy your meal!",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "Bon appétit!"
+  ],
+  "definition": "said before or at the start of a meal",
+  "examples": [
+   "Smacznego! – Dziękuję, nawzajem!"
+  ],
+  "examples_en": [
+   "Enjoy your meal! – Thanks, you too!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Expression",
+  "gender": "",
+  "zipf": 3.62,
+  "share": 98.0,
+  "hint": "before eating",
+  "hint_context": "enjoy your meal",
+  "example_marks": [
+   {
+    "text": "Smacznego",
+    "nth": 1
+   }
+  ],
+  "order": 1363
  },
  {
   "id": "zamek#3",
@@ -2996,42 +1193,6 @@
    }
   ],
   "animacy": "inan",
-  "order": 1376
- },
- {
-  "id": "para#3",
-  "front": "para",
-  "lemma": "para",
-  "back": "steam",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "water vapor",
-  "examples": [
-   "Z garnka leci para."
-  ],
-  "examples_en": [
-   "Steam is coming out of the pot."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.73,
-  "lemma_id": "para",
-  "sense_index": 3,
-  "sense_count": 3,
-  "cue": "Z garnka leci para.",
-  "share": 12.0,
-  "hint": "hot vapor",
-  "hint_context": "steam from the pot",
-  "example_marks": [
-   {
-    "text": "para",
-    "nth": 1
-   }
-  ],
-  "order": 1382
+  "order": 1385
  }
 ]

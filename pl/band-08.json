@@ -1,1046 +1,41 @@
 [
  {
-  "id": "wnuczek",
-  "front": "wnuczek",
-  "lemma": "wnuczek",
-  "back": "grandson",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "grandchild"
-  ],
-  "definition": "grandson (affectionate form of 'wnuk')",
-  "examples": [
-   "Babcia czeka na wnuczka z ciastem."
-  ],
-  "examples_en": [
-   "Grandma is waiting for her grandson with cake."
-  ],
-  "claude": true,
-  "topic": "family",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": -0.69,
-  "share": 98.0,
-  "hint": "grandchild, boy",
-  "hint_context": "her little grandson",
-  "example_marks": [
-   {
-    "text": "wnuczka",
-    "nth": 1
-   }
-  ],
-  "animacy": "pers",
-  "order": 67
- },
- {
-  "id": "gorzko",
+  "id": "gorzko#2",
   "front": "Gorzko, gorzko!",
   "lemma": "gorzko",
-  "back": "kiss! kiss!",
+  "back": "bitterly",
   "band": 8,
   "kind": "word",
   "register": "neutral",
-  "alts": [],
-  "definition": "guests shout it at weddings ('bitter!') until the couple kiss",
+  "alts": [
+   "bitter"
+  ],
+  "definition": "bitterly; bitter (taste)",
   "examples": [
-   "Goście krzyczą: „Gorzko, gorzko!”"
+   "Ta kawa smakuje gorzko."
   ],
   "examples_en": [
-   "The guests shout: 'Kiss, kiss!'"
+   "This coffee tastes bitter."
   ],
   "claude": true,
-  "topic": "wedding",
+  "topic": "",
   "pos": "Interjection",
   "gender": "",
-  "zipf": 1.87,
-  "share": 85.0,
-  "hint": "wedding chant",
-  "hint_context": "shout gorzko",
+  "zipf": 2.94,
+  "lemma_id": "gorzko",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Ta kawa smakuje gorzko.",
+  "share": 13.0,
+  "hint": "taste",
+  "hint_context": "taste bitter",
   "example_marks": [
    {
-    "text": "Gorzko",
+    "text": "gorzko",
     "nth": 1
    }
   ],
-  "order": 80
- },
- {
-  "id": "recepcjonistka",
-  "front": "recepcjonistka",
-  "lemma": "recepcjonistka",
-  "back": "receptionist",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a woman who works at a front desk",
-  "examples": [
-   "Recepcjonistka dała nam mapę miasta."
-  ],
-  "examples_en": [
-   "The receptionist gave us a map of the city."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.86,
-  "share": 98.0,
-  "hint": "at the front desk",
-  "hint_context": "ask the receptionist",
-  "example_marks": [
-   {
-    "text": "Recepcjonistka",
-    "nth": 1
-   }
-  ],
-  "order": 107
- },
- {
-  "id": "lody",
-  "front": "lody",
-  "lemma": "lody",
-  "back": "ice cream",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "ice cream (plural only)",
-  "examples": [
-   "Dzieci chcą lody czekoladowe."
-  ],
-  "examples_en": [
-   "The kids want chocolate ice cream."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": -0.76,
-  "share": 98.0,
-  "hint": "frozen dessert",
-  "hint_context": "an ice cream cone",
-  "example_marks": [
-   {
-    "text": "lody",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 114
- },
- {
-  "id": "bać się",
-  "front": "bać się",
-  "lemma": "bać się",
-  "back": "be afraid",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "fear"
-  ],
-  "definition": "to be afraid of (+ genitive)",
-  "examples": [
-   "Nie bój się, pies nie gryzie."
-  ],
-  "examples_en": [
-   "Don't be afraid, the dog doesn't bite."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": -0.02,
-  "share": 98.0,
-  "hint": "fear",
-  "hint_context": "afraid of the dark",
-  "example_marks": [
-   {
-    "text": "bój",
-    "nth": 1
-   },
-   {
-    "text": "się",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "order": 120
- },
- {
-  "id": "sprzedawczyni",
-  "front": "sprzedawczyni",
-  "lemma": "sprzedawczyni",
-  "back": "saleswoman",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "sales clerk"
-  ],
-  "definition": "a woman who sells in a store",
-  "examples": [
-   "Sprzedawczyni poleciła mi ten sweter."
-  ],
-  "examples_en": [
-   "The sales clerk recommended this sweater to me."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.97,
-  "share": 98.0,
-  "hint": "woman in a store",
-  "hint_context": "ask the sales clerk",
-  "example_marks": [
-   {
-    "text": "Sprzedawczyni",
-    "nth": 1
-   }
-  ],
-  "order": 223
- },
- {
-  "id": "kaszleć",
-  "front": "kaszleć",
-  "lemma": "kaszleć",
-  "back": "cough",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to cough",
-  "examples": [
-   "Od tygodnia kaszlę i mam katar."
-  ],
-  "examples_en": [
-   "I've been coughing and had a runny nose for a week."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.74,
-  "share": 98.0,
-  "hint": "illness",
-  "hint_context": "cough a lot",
-  "example_marks": [
-   {
-    "text": "kaszlę",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "kaszlnąć",
-  "order": 238
- },
- {
-  "id": "razowy",
-  "front": "razowy",
-  "lemma": "razowy",
-  "back": "wholemeal",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "wholegrain"
-  ],
-  "definition": "wholemeal, wholegrain (of bread)",
-  "examples": [
-   "Kupuję tylko chleb razowy."
-  ],
-  "examples_en": [
-   "I only buy wholemeal bread."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 2.56,
-  "share": 98.0,
-  "hint": "dark, healthy flour",
-  "hint_context": "wholemeal bread",
-  "example_marks": [
-   {
-    "text": "razowy",
-    "nth": 1
-   }
-  ],
-  "order": 366
- },
- {
-  "id": "ostrzyc się",
-  "front": "ostrzyc się",
-  "lemma": "ostrzyc się",
-  "back": "get a haircut",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "have one's hair cut"
-  ],
-  "definition": "to get a haircut",
-  "examples": [
-   "Muszę się ostrzyc przed weselem."
-  ],
-  "examples_en": [
-   "I need a haircut before the wedding."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.12,
-  "share": 98.0,
-  "hint": "at the hairdresser's",
-  "hint_context": "get a short haircut",
-  "example_marks": [
-   {
-    "text": "ostrzyc",
-    "nth": 1
-   }
-  ],
-  "aspect": "pf",
-  "aspect_pair": "strzyc się",
-  "order": 396
- },
- {
-  "id": "podobać się",
-  "front": "podobać się",
-  "lemma": "podobać się",
-  "back": "like",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "'podoba mi się' = I like it (lit. it pleases me)",
-  "examples": [
-   "Bardzo mi się tu podoba."
-  ],
-  "examples_en": [
-   "I really like it here."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": -0.4,
-  "share": 98.0,
-  "hint": "it pleases me",
-  "hint_context": "do you like it?",
-  "example_marks": [
-   {
-    "text": "podoba",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "spodobać się",
-  "order": 421
- },
- {
-  "id": "muchomor",
-  "front": "muchomor",
-  "lemma": "muchomor",
-  "back": "fly agaric",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "toadstool"
-  ],
-  "definition": "a fly agaric (red poisonous mushroom with white spots)",
-  "examples": [
-   "Muchomor jest piękny, ale trujący."
-  ],
-  "examples_en": [
-   "The fly agaric is pretty but poisonous."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 2.76,
-  "share": 98.0,
-  "hint": "red cap, white dots",
-  "hint_context": "don't eat a toadstool",
-  "example_marks": [
-   {
-    "text": "Muchomor",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 442
- },
- {
-  "id": "prawdziwek",
-  "front": "prawdziwek",
-  "lemma": "prawdziwek",
-  "back": "porcino",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "cep",
-   "porcini"
-  ],
-  "definition": "a porcino (cep), the king of Polish mushrooms",
-  "examples": [
-   "Znalazłem wielkiego prawdziwka!"
-  ],
-  "examples_en": [
-   "I found a huge porcino!"
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": -0.01,
-  "share": 98.0,
-  "hint": "best mushroom",
-  "hint_context": "dried porcini",
-  "example_marks": [
-   {
-    "text": "prawdziwka",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 455
- },
- {
-  "id": "strumyk",
-  "front": "strumyk",
-  "lemma": "strumyk",
-  "back": "stream",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "brook",
-   "creek"
-  ],
-  "definition": "a stream, brook",
-  "examples": [
-   "Przez łąkę płynie strumyk."
-  ],
-  "examples_en": [
-   "A stream flows through the meadow."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 2.99,
-  "share": 98.0,
-  "hint": "small river",
-  "hint_context": "a mountain stream",
-  "example_marks": [
-   {
-    "text": "strumyk",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 456
- },
- {
-  "id": "karkówka",
-  "front": "karkówka",
-  "lemma": "karkówka",
-  "back": "pork neck",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "pork shoulder"
-  ],
-  "definition": "pork neck (the classic Polish barbecue meat)",
-  "examples": [
-   "Karkówka z grilla jest bardzo soczysta."
-  ],
-  "examples_en": [
-   "Grilled pork neck is very juicy."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.77,
-  "share": 98.0,
-  "hint": "favourite barbecue meat",
-  "hint_context": "grilled pork neck",
-  "example_marks": [
-   {
-    "text": "Karkówka",
-    "nth": 1
-   }
-  ],
-  "order": 494
- },
- {
-  "id": "kiełbaska",
-  "front": "kiełbaska",
-  "lemma": "kiełbaska",
-  "back": "sausage",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "little sausage"
-  ],
-  "definition": "a (grilling) sausage",
-  "examples": [
-   "Kiełbaski z grilla są najlepsze."
-  ],
-  "examples_en": [
-   "Grilled sausages are the best."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 1.98,
-  "share": 98.0,
-  "hint": "small grilled sausage",
-  "hint_context": "grill sausages",
-  "example_marks": [
-   {
-    "text": "Kiełbaski",
-    "nth": 1
-   }
-  ],
-  "order": 496
- },
- {
-  "id": "szaszłyk",
-  "front": "szaszłyk",
-  "lemma": "szaszłyk",
-  "back": "kebab",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "skewer",
-   "shashlik"
-  ],
-  "definition": "a kebab on a skewer, shashlik",
-  "examples": [
-   "Robię szaszłyki z kurczaka i papryki."
-  ],
-  "examples_en": [
-   "I'm making chicken and pepper skewers."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 2.48,
-  "share": 98.0,
-  "hint": "meat on a stick",
-  "hint_context": "grilled skewers",
-  "example_marks": [
-   {
-    "text": "szaszłyki",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 506
- },
- {
-  "id": "zmoknąć",
-  "front": "zmoknąć",
-  "lemma": "zmoknąć",
-  "back": "get wet",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "get soaked"
-  ],
-  "definition": "to get wet (in the rain)",
-  "examples": [
-   "Zmokłem do suchej nitki."
-  ],
-  "examples_en": [
-   "I got soaked to the skin."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.25,
-  "share": 98.0,
-  "hint": "rain catches you",
-  "hint_context": "get wet in the rain",
-  "example_marks": [
-   {
-    "text": "Zmokłem",
-    "nth": 1
-   }
-  ],
-  "aspect": "pf",
-  "aspect_pair": "moknąć",
-  "order": 508
- },
- {
-  "id": "parapetówka",
-  "front": "parapetówka",
-  "lemma": "parapetówka",
-  "back": "housewarming",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "housewarming party"
-  ],
-  "definition": "a housewarming party (from 'parapet' = windowsill)",
-  "examples": [
-   "W sobotę robimy parapetówkę."
-  ],
-  "examples_en": [
-   "We're having a housewarming on Saturday."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.12,
-  "share": 98.0,
-  "hint": "party in a new flat",
-  "hint_context": "a housewarming party",
-  "example_marks": [
-   {
-    "text": "parapetówkę",
-    "nth": 1
-   }
-  ],
-  "order": 532
- },
- {
-  "id": "żaglówka",
-  "front": "żaglówka",
-  "lemma": "żaglówka",
-  "back": "sailing boat",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "sailboat"
-  ],
-  "definition": "a sailing boat",
-  "examples": [
-   "Pływamy żaglówką po jeziorze."
-  ],
-  "examples_en": [
-   "We sail a sailing boat on the lake."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.62,
-  "share": 98.0,
-  "hint": "boat with a sail",
-  "hint_context": "rent a sailboat",
-  "example_marks": [
-   {
-    "text": "żaglówką",
-    "nth": 1
-   }
-  ],
-  "order": 554
- },
- {
-  "id": "sandacz",
-  "front": "sandacz",
-  "lemma": "sandacz",
-  "back": "pike-perch",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "zander"
-  ],
-  "definition": "a pike-perch (zander), a popular lake fish",
-  "examples": [
-   "Sandacz to moja ulubiona ryba."
-  ],
-  "examples_en": [
-   "Pike-perch is my favourite fish."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 2.55,
-  "share": 98.0,
-  "hint": "white lake fish",
-  "hint_context": "fried zander",
-  "example_marks": [
-   {
-    "text": "Sandacz",
-    "nth": 1
-   }
-  ],
-  "animacy": "anim",
-  "order": 560
- },
- {
-  "id": "smażalnia",
-  "front": "smażalnia",
-  "lemma": "smażalnia",
-  "back": "fried-fish shack",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "fish bar"
-  ],
-  "definition": "a fried-fish bar (classic at Polish lakes and the seaside)",
-  "examples": [
-   "Nad morzem jemy w smażalni ryb."
-  ],
-  "examples_en": [
-   "At the seaside we eat at the fried-fish bar."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.25,
-  "share": 98.0,
-  "hint": "fish and chips stand",
-  "hint_context": "a fish bar by the lake",
-  "example_marks": [
-   {
-    "text": "smażalni",
-    "nth": 1
-   }
-  ],
-  "order": 562
- },
- {
-  "id": "wiosłować",
-  "front": "wiosłować",
-  "lemma": "wiosłować",
-  "back": "row",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "paddle"
-  ],
-  "definition": "to row, paddle",
-  "examples": [
-   "Wiosłujemy do brzegu."
-  ],
-  "examples_en": [
-   "We row to the shore."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.44,
-  "share": 98.0,
-  "hint": "move a boat with oars",
-  "hint_context": "row a boat",
-  "example_marks": [
-   {
-    "text": "Wiosłujemy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "order": 565
- },
- {
-  "id": "błyskać się",
-  "front": "błyskać się",
-  "lemma": "błyskać się",
-  "back": "flash",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "lightning"
-  ],
-  "definition": "(of lightning) to flash ('błyska się' = there's lightning)",
-  "examples": [
-   "Na niebie błyska się."
-  ],
-  "examples_en": [
-   "There's lightning in the sky."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.5,
-  "share": 98.0,
-  "hint": "light in a storm",
-  "hint_context": "thunder and lightning",
-  "example_marks": [
-   {
-    "text": "błyska",
-    "nth": 1
-   },
-   {
-    "text": "się",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "błysnąć",
-  "order": 581
- },
- {
-  "id": "grzmieć",
-  "front": "grzmieć",
-  "lemma": "grzmieć",
-  "back": "thunder",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to thunder ('grzmi' = it's thundering)",
-  "examples": [
-   "Słyszysz? Grzmi nad lasem!"
-  ],
-  "examples_en": [
-   "Do you hear? It's thundering over the forest!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.93,
-  "share": 98.0,
-  "hint": "sky rumbles",
-  "hint_context": "it's thundering",
-  "example_marks": [
-   {
-    "text": "Grzmi",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zagrzmieć",
-  "order": 584
- },
- {
-  "id": "stygnąć",
-  "front": "stygnąć",
-  "lemma": "stygnąć",
-  "back": "get cold",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "cool down"
-  ],
-  "definition": "(of food, drinks) to get cold, cool down",
-  "examples": [
-   "Jedz, zupa stygnie!"
-  ],
-  "examples_en": [
-   "Eat, the soup's getting cold!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.89,
-  "share": 98.0,
-  "hint": "lose heat",
-  "hint_context": "dinner's getting cold",
-  "example_marks": [
-   {
-    "text": "stygnie",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "wystygnąć",
-  "order": 606
- },
- {
-  "id": "bombka",
-  "front": "bombka",
-  "lemma": "bombka",
-  "back": "bauble",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "Christmas ornament"
-  ],
-  "definition": "a glass ball for the Christmas tree",
-  "examples": [
-   "Ta bombka jest ze szkła."
-  ],
-  "examples_en": [
-   "This bauble is made of glass."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.0,
-  "share": 98.0,
-  "hint": "on the tree",
-  "hint_context": "glass baubles",
-  "example_marks": [
-   {
-    "text": "bombka",
-    "nth": 1
-   }
-  ],
-  "order": 628
- },
- {
-  "id": "ozdabiać",
-  "front": "ozdabiać",
-  "lemma": "ozdabiać",
-  "back": "decorate",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "adorn"
-  ],
-  "definition": "to decorate, to make pretty",
-  "examples": [
-   "Dzieci ozdabiają pierniki lukrem."
-  ],
-  "examples_en": [
-   "The children decorate the gingerbread with icing."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.98,
-  "share": 98.0,
-  "hint": "make pretty",
-  "hint_context": "decorate cookies",
-  "example_marks": [
-   {
-    "text": "ozdabiają",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "ozdobić",
-  "order": 653
- },
- {
-  "id": "wałkować",
-  "front": "wałkować",
-  "lemma": "wałkować",
-  "back": "roll out",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to roll out dough with a rolling pin",
-  "examples": [
-   "Najpierw wałkujemy ciasto."
-  ],
-  "examples_en": [
-   "First we roll out the dough."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.79,
-  "share": 98.0,
-  "hint": "with a rolling pin",
-  "hint_context": "roll out the dough",
-  "example_marks": [
-   {
-    "text": "wałkujemy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "rozwałkować",
-  "order": 659
- },
- {
-  "id": "uszka",
-  "front": "uszka",
-  "lemma": "uszka",
-  "back": "little dumplings",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "mushroom dumplings"
-  ],
-  "definition": "tiny mushroom dumplings served in beet soup",
-  "examples": [
-   "Babcia lepi uszka z grzybami."
-  ],
-  "examples_en": [
-   "Grandma makes little mushroom dumplings."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 2.91,
-  "share": 98.0,
-  "hint": "in beet soup",
-  "hint_context": "barszcz with uszka",
-  "example_marks": [
-   {
-    "text": "uszka",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 674
- },
- {
-  "id": "Pasterka",
-  "front": "Pasterka",
-  "lemma": "Pasterka",
-  "back": "Midnight Mass",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "Christmas Mass at midnight",
-  "examples": [
-   "O północy idziemy na Pasterkę."
-  ],
-  "examples_en": [
-   "At midnight we go to Midnight Mass."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.74,
-  "share": 98.0,
-  "hint": "Christmas, midnight",
-  "hint_context": "go to Midnight Mass",
-  "example_marks": [
-   {
-    "text": "Pasterkę",
-    "nth": 1
-   }
-  ],
-  "order": 679
+  "order": 90
  },
  {
   "id": "kaszanka",
@@ -1074,7 +69,7 @@
     "nth": 1
    }
   ],
-  "order": 1383
+  "order": 1390
  },
  {
   "id": "drożdżówka",
@@ -1108,7 +103,7 @@
     "nth": 1
    }
   ],
-  "order": 1384
+  "order": 1391
  },
  {
   "id": "szwagierka",
@@ -1140,7 +135,7 @@
     "nth": 1
    }
   ],
-  "order": 1385
+  "order": 1392
  },
  {
   "id": "motorówka",
@@ -1174,7 +169,7 @@
     "nth": 1
    }
   ],
-  "order": 1386
+  "order": 1393
  },
  {
   "id": "nalewać",
@@ -1208,41 +203,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "nalać",
-  "order": 1387
+  "order": 1394
  },
  {
-  "id": "Niemka",
-  "front": "Niemka",
-  "lemma": "Niemka",
-  "back": "German",
+  "id": "stewardesa",
+  "front": "stewardesa",
+  "lemma": "stewardesa",
+  "back": "flight attendant",
   "band": 8,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "German woman"
+   "stewardess"
   ],
-  "definition": "a German woman",
+  "definition": "a flight attendant (female)",
   "examples": [
-   "Jego żona jest Niemką."
+   "Stewardesa podaje napoje."
   ],
   "examples_en": [
-   "His wife is German."
+   "The flight attendant serves drinks."
   ],
   "claude": true,
-  "topic": "",
+  "topic": "travel",
   "pos": "Noun",
   "gender": "f",
-  "zipf": 2.61,
+  "zipf": 2.65,
   "share": 98.0,
-  "hint": "person, female",
-  "hint_context": "a German woman",
+  "hint": "works on a plane",
+  "hint_context": "ask the flight attendant",
   "example_marks": [
    {
-    "text": "Niemką",
+    "text": "Stewardesa",
     "nth": 1
    }
   ],
-  "order": 1388
+  "order": 1395
  },
  {
   "id": "poprawiny",
@@ -1277,7 +272,7 @@
    }
   ],
   "number": "pl",
-  "order": 1389
+  "order": 1396
  },
  {
   "id": "suchar#2",
@@ -1316,75 +311,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1390
- },
- {
-  "id": "wzruszony",
-  "front": "wzruszony",
-  "lemma": "wzruszony",
-  "back": "moved",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "touched"
-  ],
-  "definition": "moved, touched (emotionally)",
-  "examples": [
-   "Tata panny młodej był bardzo wzruszony."
-  ],
-  "examples_en": [
-   "The bride's father was very moved."
-  ],
-  "claude": true,
-  "topic": "wedding",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 2.17,
-  "share": 98.0,
-  "hint": "tears of joy",
-  "hint_context": "deeply moved",
-  "example_marks": [
-   {
-    "text": "wzruszony",
-    "nth": 1
-   }
-  ],
-  "order": 1391
- },
- {
-  "id": "stewardesa",
-  "front": "stewardesa",
-  "lemma": "stewardesa",
-  "back": "flight attendant",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "stewardess"
-  ],
-  "definition": "a flight attendant (female)",
-  "examples": [
-   "Stewardesa podaje napoje."
-  ],
-  "examples_en": [
-   "The flight attendant serves drinks."
-  ],
-  "claude": true,
-  "topic": "travel",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.11,
-  "share": 98.0,
-  "hint": "works on a plane",
-  "hint_context": "ask the flight attendant",
-  "example_marks": [
-   {
-    "text": "Stewardesa",
-    "nth": 1
-   }
-  ],
-  "order": 1392
+  "order": 1397
  },
  {
   "id": "oczepiny",
@@ -1417,7 +344,7 @@
    }
   ],
   "number": "pl",
-  "order": 1393
+  "order": 1398
  },
  {
   "id": "świadkowa",
@@ -1451,148 +378,6 @@
     "nth": 1
    }
   ],
-  "order": 1394
- },
- {
-  "id": "ludzie",
-  "front": "ludzie",
-  "lemma": "ludzie",
-  "back": "people",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "people (plural of 'człowiek')",
-  "examples": [
-   "W kościele jest dużo ludzi."
-  ],
-  "examples_en": [
-   "There are a lot of people in the church."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 0.33,
-  "share": 98.0,
-  "hint": "persons",
-  "hint_context": "many people",
-  "example_marks": [
-   {
-    "text": "ludzi",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 1395
- },
- {
-  "id": "smażony",
-  "front": "smażony",
-  "lemma": "smażony",
-  "back": "fried",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "fried",
-  "examples": [
-   "Lubię smażoną rybę."
-  ],
-  "examples_en": [
-   "I like fried fish."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": -0.04,
-  "share": 98.0,
-  "hint": "cooked in oil",
-  "hint_context": "fried potatoes",
-  "example_marks": [
-   {
-    "text": "smażoną",
-    "nth": 1
-   }
-  ],
-  "order": 1396
- },
- {
-  "id": "kłaść się",
-  "front": "kłaść się",
-  "lemma": "kłaść się",
-  "back": "lie down",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "go to bed"
-  ],
-  "definition": "to lie down (in progress or regularly)",
-  "examples": [
-   "Zwykle kładę się spać o jedenastej."
-  ],
-  "examples_en": [
-   "I usually go to bed at eleven."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": -2.17,
-  "share": 98.0,
-  "hint": "lie down, go to bed",
-  "hint_context": "lie down",
-  "example_marks": [
-   {
-    "text": "kładę",
-    "nth": 1
-   },
-   {
-    "text": "się",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "położyć się",
-  "order": 1397
- },
- {
-  "id": "bawić się",
-  "front": "bawić się",
-  "lemma": "bawić się",
-  "back": "have fun",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "party",
-   "play"
-  ],
-  "definition": "to have a good time, to party; (children) to play",
-  "examples": [
-   "Bawimy się do rana!"
-  ],
-  "examples_en": [
-   "We're partying till morning!"
-  ],
-  "claude": true,
-  "topic": "wedding",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": -3.14,
-  "share": 98.0,
-  "hint": "enjoy oneself",
-  "hint_context": "have a great time",
-  "example_marks": [
-   {
-    "text": "Bawimy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "pobawić się",
-  "order": 1398
+  "order": 1399
  }
 ]
