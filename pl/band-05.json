@@ -63,7 +63,7 @@
   "sense_count": 2,
   "cue": "Kot śpi babci na kolanach.",
   "share": 13.0,
-  "hint": "na kolanach",
+  "hint": "on someone's lap",
   "hint_context": "sit on my lap",
   "example_marks": [
    {
@@ -72,84 +72,6 @@
    }
   ],
   "order": 353
- },
- {
-  "id": "ubierać#2",
-  "front": "ubierać",
-  "lemma": "ubierać",
-  "back": "dress",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "put on"
-  ],
-  "definition": "to dress someone; 'ubierać się' = to get dressed",
-  "examples": [
-   "Mama ubiera dziecko."
-  ],
-  "examples_en": [
-   "Mum is dressing the child."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.26,
-  "lemma_id": "ubierać",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Mama ubiera dziecko.",
-  "share": 38.0,
-  "hint": "put clothes on",
-  "hint_context": "get dressed",
-  "example_marks": [
-   {
-    "text": "ubiera",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "ubrać",
-  "order": 636
- },
- {
-  "id": "surowy#2",
-  "front": "surowy",
-  "lemma": "surowy",
-  "back": "strict",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "severe"
-  ],
-  "definition": "strict, severe",
-  "examples": [
-   "Nasz nauczyciel jest bardzo surowy."
-  ],
-  "examples_en": [
-   "Our teacher is very strict."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.43,
-  "lemma_id": "surowy",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Nasz nauczyciel jest bardzo surowy.",
-  "share": 28.0,
-  "hint": "a person",
-  "hint_context": "a strict teacher",
-  "example_marks": [
-   {
-    "text": "surowy",
-    "nth": 1
-   }
-  ],
-  "order": 662
  },
  {
   "id": "buzia",
@@ -183,7 +105,39 @@
     "nth": 1
    }
   ],
-  "order": 1329
+  "order": 1304
+ },
+ {
+  "id": "kapusta",
+  "front": "kapusta",
+  "lemma": "kapusta",
+  "back": "cabbage",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "cabbage (also sauerkraut: 'kiszona kapusta')",
+  "examples": [
+   "Pierogi z kapustą i grzybami są pyszne."
+  ],
+  "examples_en": [
+   "Pierogi with cabbage and mushrooms are delicious."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.9,
+  "share": 98.0,
+  "hint": "vegetable",
+  "hint_context": "cabbage with mushrooms",
+  "example_marks": [
+   {
+    "text": "kapustą",
+    "nth": 1
+   }
+  ],
+  "order": 1306
  },
  {
   "id": "odwracać się",
@@ -219,7 +173,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odwrócić się",
-  "order": 1331
+  "order": 1307
  },
  {
   "id": "pierścionek",
@@ -254,7 +208,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1332
+  "order": 1308
  },
  {
   "id": "cytryna",
@@ -286,7 +240,42 @@
     "nth": 1
    }
   ],
-  "order": 1333
+  "order": 1309
+ },
+ {
+  "id": "czubek",
+  "front": "czubek",
+  "lemma": "czubek",
+  "back": "tip",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "top"
+  ],
+  "definition": "the tip, the very top",
+  "examples": [
+   "Na czubku choinki jest gwiazda."
+  ],
+  "examples_en": [
+   "There's a star on the top of the tree."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.86,
+  "share": 98.0,
+  "hint": "pointed end",
+  "hint_context": "the tip of the tree",
+  "example_marks": [
+   {
+    "text": "czubku",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1310
  },
  {
   "id": "przytulać",
@@ -322,7 +311,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przytulić",
-  "order": 1335
+  "order": 1312
  },
  {
   "id": "masaż",
@@ -355,7 +344,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1336
+  "order": 1313
  },
  {
   "id": "jogurt",
@@ -388,7 +377,73 @@
    }
   ],
   "animacy": "inan",
-  "order": 1337
+  "order": 1314
+ },
+ {
+  "id": "pukać",
+  "front": "pukać",
+  "lemma": "pukać",
+  "back": "knock",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to knock (at a door)",
+  "examples": [
+   "Ktoś puka do drzwi."
+  ],
+  "examples_en": [
+   "Someone is knocking at the door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.81,
+  "share": 98.0,
+  "hint": "at the door",
+  "hint_context": "knock on the door",
+  "example_marks": [
+   {
+    "text": "puka",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "zapukać",
+  "order": 1315
+ },
+ {
+  "id": "siano",
+  "front": "siano",
+  "lemma": "siano",
+  "back": "hay",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "dried grass; on Wigilia a little goes under the tablecloth",
+  "examples": [
+   "Pod obrusem kładziemy trochę siana."
+  ],
+  "examples_en": [
+   "We put a little hay under the tablecloth."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.81,
+  "share": 98.0,
+  "hint": "dried grass",
+  "hint_context": "a little hay",
+  "example_marks": [
+   {
+    "text": "siana",
+    "nth": 1
+   }
+  ],
+  "order": 1316
  },
  {
   "id": "fontanna",
@@ -420,7 +475,7 @@
     "nth": 1
    }
   ],
-  "order": 1338
+  "order": 1317
  },
  {
   "id": "umawiać się",
@@ -460,7 +515,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "umówić się",
-  "order": 1339
+  "order": 1318
  },
  {
   "id": "rozkładać",
@@ -497,7 +552,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozłożyć",
-  "order": 1340
+  "order": 1319
  },
  {
   "id": "narzeczona",
@@ -529,7 +584,7 @@
     "nth": 1
    }
   ],
-  "order": 1341
+  "order": 1320
  },
  {
   "id": "teściowa",
@@ -561,7 +616,7 @@
     "nth": 1
    }
   ],
-  "order": 1342
+  "order": 1321
  },
  {
   "id": "wieszać",
@@ -597,7 +652,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "powiesić",
-  "order": 1343
+  "order": 1322
  },
  {
   "id": "kotlet",
@@ -632,7 +687,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1344
+  "order": 1323
  },
  {
   "id": "rozbijać",
@@ -669,7 +724,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozbić",
-  "order": 1345
+  "order": 1324
  },
  {
   "id": "szwagier",
@@ -702,7 +757,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1346
+  "order": 1325
  },
  {
   "id": "szampan",
@@ -735,7 +790,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1347
+  "order": 1326
  },
  {
   "id": "zasypiać",
@@ -771,7 +826,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zasnąć",
-  "order": 1348
+  "order": 1327
  },
  {
   "id": "żenić się",
@@ -807,7 +862,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ożenić się",
-  "order": 1349
+  "order": 1328
  },
  {
   "id": "bukiet",
@@ -840,7 +895,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1350
+  "order": 1329
  },
  {
   "id": "recepcja",
@@ -874,7 +929,41 @@
     "nth": 1
    }
   ],
-  "order": 1351
+  "order": 1330
+ },
+ {
+  "id": "kolęda",
+  "front": "kolęda",
+  "lemma": "kolęda",
+  "back": "Christmas carol",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "carol"
+  ],
+  "definition": "a Christmas carol",
+  "examples": [
+   "Śpiewamy kolędy przy choince."
+  ],
+  "examples_en": [
+   "We sing carols by the tree."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.7,
+  "share": 98.0,
+  "hint": "Christmas song",
+  "hint_context": "sing carols",
+  "example_marks": [
+   {
+    "text": "kolędy",
+    "nth": 1
+   }
+  ],
+  "order": 1331
  },
  {
   "id": "formować",
@@ -911,7 +1000,73 @@
   ],
   "aspect": "impf",
   "aspect_pair": "uformować",
-  "order": 1352
+  "order": 1332
+ },
+ {
+  "id": "piekarnik",
+  "front": "piekarnik",
+  "lemma": "piekarnik",
+  "back": "oven",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "an oven",
+  "examples": [
+   "Ciasto jest jeszcze w piekarniku."
+  ],
+  "examples_en": [
+   "The cake is still in the oven."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.69,
+  "share": 98.0,
+  "hint": "for baking",
+  "hint_context": "in the oven",
+  "example_marks": [
+   {
+    "text": "piekarniku",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1333
+ },
+ {
+  "id": "karp",
+  "front": "karp",
+  "lemma": "karp",
+  "back": "carp",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "carp – the Christmas Eve fish in Poland",
+  "examples": [
+   "Na Wigilię jemy smażonego karpia."
+  ],
+  "examples_en": [
+   "On Christmas Eve we eat fried carp."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.66,
+  "share": 98.0,
+  "hint": "Christmas Eve fish",
+  "hint_context": "fried carp",
+  "example_marks": [
+   {
+    "text": "karpia",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 1334
  },
  {
   "id": "krawat",
@@ -946,7 +1101,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1353
+  "order": 1335
  },
  {
   "id": "wjeżdżać",
@@ -983,7 +1138,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wjechać",
-  "order": 1355
+  "order": 1337
  },
  {
   "id": "wybijać",
@@ -1020,7 +1175,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wybić",
-  "order": 1356
+  "order": 1338
  },
  {
   "id": "obrączka",
@@ -1054,7 +1209,7 @@
     "nth": 1
    }
   ],
-  "order": 1357
+  "order": 1339
  },
  {
   "id": "sernik",
@@ -1087,7 +1242,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1358
+  "order": 1340
  },
  {
   "id": "teść",
@@ -1120,7 +1275,80 @@
    }
   ],
   "animacy": "pers",
-  "order": 1359
+  "order": 1341
+ },
+ {
+  "id": "światełka",
+  "front": "światełka",
+  "lemma": "światełka",
+  "back": "fairy lights",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "Christmas lights"
+  ],
+  "definition": "small lights on a tree or a window",
+  "examples": [
+   "Światełka świecą na choince."
+  ],
+  "examples_en": [
+   "The lights are shining on the tree."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "",
+  "zipf": 3.59,
+  "share": 98.0,
+  "hint": "on the tree",
+  "hint_context": "turn on the lights",
+  "example_marks": [
+   {
+    "text": "Światełka",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 1342
+ },
+ {
+  "id": "surowy#2",
+  "front": "surowy",
+  "lemma": "surowy",
+  "back": "strict",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "severe"
+  ],
+  "definition": "strict, severe",
+  "examples": [
+   "Nasz nauczyciel jest bardzo surowy."
+  ],
+  "examples_en": [
+   "Our teacher is very strict."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.43,
+  "lemma_id": "surowy",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Nasz nauczyciel jest bardzo surowy.",
+  "share": 28.0,
+  "hint": "a person",
+  "hint_context": "a strict teacher",
+  "example_marks": [
+   {
+    "text": "surowy",
+    "nth": 1
+   }
+  ],
+  "order": 1346
  },
  {
   "id": "smacznego",
@@ -1154,7 +1382,47 @@
     "nth": 1
    }
   ],
-  "order": 1363
+  "order": 1348
+ },
+ {
+  "id": "ubierać#2",
+  "front": "ubierać",
+  "lemma": "ubierać",
+  "back": "dress",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "put on"
+  ],
+  "definition": "to dress someone; 'ubierać się' = to get dressed",
+  "examples": [
+   "Mama ubiera dziecko."
+  ],
+  "examples_en": [
+   "Mum is dressing the child."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.26,
+  "lemma_id": "ubierać",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Mama ubiera dziecko.",
+  "share": 38.0,
+  "hint": "put clothes on",
+  "hint_context": "get dressed",
+  "example_marks": [
+   {
+    "text": "ubiera",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "ubrać",
+  "order": 1351
  },
  {
   "id": "zamek#3",
@@ -1193,6 +1461,6 @@
    }
   ],
   "animacy": "inan",
-  "order": 1385
+  "order": 1380
  }
 ]

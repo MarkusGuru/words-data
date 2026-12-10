@@ -6194,55 +6194,252 @@
   "order": 538
  },
  {
-  "id": "συμβόλαιο",
-  "front": "το συμβόλαιο",
-  "lemma": "συμβόλαιο",
-  "back": "contract",
+  "id": "πρόταση",
+  "front": "η πρόταση",
+  "lemma": "πρόταση",
+  "back": "sentence",
   "band": 2,
   "kind": "word",
   "register": "neutral",
   "alts": [
-   "lease",
-   "agreement"
+   "proposal",
+   "suggestion"
   ],
-  "definition": "a contract, lease",
+  "definition": "a sentence; a proposal, suggestion",
   "examples": [
-   "Διάβασε το συμβόλαιο πριν υπογράψεις."
+   "Γράψε μια πρόταση στα ελληνικά."
   ],
   "examples_en": [
-   "Read the contract before you sign."
+   "Write a sentence in Greek."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "words with a full stop",
+  "hint_context": "a good suggestion",
+  "example_marks": [
+   {
+    "text": "πρόταση",
+    "nth": 1
+   }
+  ],
+  "order": 786
+ },
+ {
+  "id": "σκύλος",
+  "front": "ο σκύλος",
+  "lemma": "σκύλος",
+  "back": "dog",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a dog (also 'το σκυλί')",
+  "examples": [
+   "Ο σκύλος γαβγίζει στην πόρτα."
+  ],
+  "examples_en": [
+   "The dog barks at the door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 5.0,
+  "share": 98.0,
+  "hint": "barks, man's best friend",
+  "hint_context": "walk the dog",
+  "example_marks": [
+   {
+    "text": "σκύλος",
+    "nth": 1
+   }
+  ],
+  "order": 787
+ },
+ {
+  "id": "Φεβρουάριος",
+  "front": "ο Φεβρουάριος",
+  "lemma": "Φεβρουάριος",
+  "back": "February",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "February",
+  "examples": [
+   "Ο Φεβρουάριος έχει είκοσι οκτώ μέρες."
+  ],
+  "examples_en": [
+   "February has twenty-eight days."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.99,
+  "share": 98.0,
+  "hint": "2nd month",
+  "hint_context": "in February",
+  "example_marks": [
+   {
+    "text": "Φεβρουάριος",
+    "nth": 1
+   }
+  ],
+  "order": 788
+ },
+ {
+  "id": "λύση",
+  "front": "η λύση",
+  "lemma": "λύση",
+  "back": "solution",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "answer"
+  ],
+  "definition": "a solution",
+  "examples": [
+   "Βρήκα τη λύση!"
+  ],
+  "examples_en": [
+   "I've found the solution!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.98,
+  "share": 98.0,
+  "hint": "answer to a problem",
+  "hint_context": "find a solution",
+  "example_marks": [
+   {
+    "text": "λύση",
+    "nth": 1
+   }
+  ],
+  "order": 789
+ },
+ {
+  "id": "ρούχα",
+  "front": "τα ρούχα",
+  "lemma": "ρούχα",
+  "back": "clothes",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "clothes (plural)",
+  "examples": [
+   "Πρέπει να πλύνω τα ρούχα μου."
+  ],
+  "examples_en": [
+   "I need to wash my clothes."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
   "gender": "n",
-  "zipf": 4.69,
+  "zipf": 4.98,
   "share": 98.0,
-  "hint": "signed agreement",
-  "hint_context": "sign a contract",
+  "hint": "what you wear",
+  "hint_context": "summer clothes",
   "example_marks": [
    {
-    "text": "συμβόλαιο",
+    "text": "ρούχα",
     "nth": 1
    }
   ],
-  "order": 545
+  "number": "pl",
+  "order": 790
  },
  {
-  "id": "υπογράφω",
-  "front": "υπογράφω",
-  "lemma": "υπογράφω",
-  "back": "sign",
+  "id": "τηλεόραση",
+  "front": "η τηλεόραση",
+  "lemma": "τηλεόραση",
+  "back": "television",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "TV"
+  ],
+  "definition": "television, TV",
+  "examples": [
+   "Βλέπουμε τηλεόραση το βράδυ."
+  ],
+  "examples_en": [
+   "We watch TV in the evening."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.98,
+  "share": 98.0,
+  "hint": "watch programmes on it",
+  "hint_context": "watch TV",
+  "example_marks": [
+   {
+    "text": "τηλεόραση",
+    "nth": 1
+   }
+  ],
+  "order": 791
+ },
+ {
+  "id": "Δευτέρα",
+  "front": "η Δευτέρα",
+  "lemma": "Δευτέρα",
+  "back": "Monday",
   "band": 2,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "to sign",
+  "definition": "Monday ('τη Δευτέρα' = on Monday)",
   "examples": [
-   "Υπογράψτε εδώ, παρακαλώ."
+   "Τη Δευτέρα γυρίζουμε στη Γερμανία."
   ],
   "examples_en": [
-   "Sign here, please."
+   "On Monday we go back to Germany."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.96,
+  "share": 98.0,
+  "hint": "day 1",
+  "hint_context": "on Monday",
+  "example_marks": [
+   {
+    "text": "Δευτέρα",
+    "nth": 1
+   }
+  ],
+  "order": 793
+ },
+ {
+  "id": "γεννιέμαι",
+  "front": "γεννιέμαι",
+  "lemma": "γεννιέμαι",
+  "back": "be born",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to be born",
+  "examples": [
+   "Γεννήθηκα στη Θεσσαλονίκη."
+  ],
+  "examples_en": [
+   "I was born in Thessaloniki."
   ],
   "claude": true,
   "topic": "",
@@ -6250,48 +6447,16 @@
   "gender": "",
   "zipf": 4.95,
   "share": 98.0,
-  "hint": "write your name on",
-  "hint_context": "sign the form",
+  "hint": "come into the world",
+  "hint_context": "born in 1990",
   "example_marks": [
    {
-    "text": "Υπογράψτε",
+    "text": "Γεννήθηκα",
     "nth": 1
    }
   ],
-  "aspect_pair": "υπογράψω",
-  "order": 546
- },
- {
-  "id": "κλειδί",
-  "front": "το κλειδί",
-  "lemma": "κλειδί",
-  "back": "key",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a key",
-  "examples": [
-   "Ξέχασα το κλειδί στο δωμάτιο."
-  ],
-  "examples_en": [
-   "I left the key in the room."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.77,
-  "share": 98.0,
-  "hint": "for a lock",
-  "hint_context": "the room key",
-  "example_marks": [
-   {
-    "text": "κλειδί",
-    "nth": 1
-   }
-  ],
-  "order": 553
+  "aspect_pair": "γεννηθώ",
+  "order": 794
  },
  {
   "id": "τάξη",
@@ -6326,493 +6491,23 @@
     "nth": 1
    }
   ],
-  "order": 561
+  "order": 795
  },
  {
-  "id": "δίκαιος",
-  "front": "δίκαιος",
-  "lemma": "δίκαιος",
-  "back": "fair",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "just"
-  ],
-  "definition": "fair, just",
-  "examples": [
-   "Αυτό δεν είναι δίκαιο!"
-  ],
-  "examples_en": [
-   "That's not fair!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.83,
-  "share": 98.0,
-  "hint": "treats everyone the same",
-  "hint_context": "a fair price",
-  "example_marks": [
-   {
-    "text": "δίκαιο",
-    "nth": 1
-   }
-  ],
-  "order": 571
- },
- {
-  "id": "καθαρίζω",
-  "front": "καθαρίζω",
-  "lemma": "καθαρίζω",
-  "back": "clean",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "peel"
-  ],
-  "definition": "to clean; to peel (fruit)",
-  "examples": [
-   "Το Σάββατο καθαρίζουμε το σπίτι."
-  ],
-  "examples_en": [
-   "On Saturday we clean the house."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.79,
-  "share": 98.0,
-  "hint": "make tidy",
-  "hint_context": "clean the house",
-  "example_marks": [
-   {
-    "text": "καθαρίζουμε",
-    "nth": 1
-   }
-  ],
-  "aspect_pair": "καθαρίσω",
-  "order": 578
- },
- {
-  "id": "προσθέτω",
-  "front": "προσθέτω",
-  "lemma": "προσθέτω",
-  "back": "add",
+  "id": "υπογράφω",
+  "front": "υπογράφω",
+  "lemma": "υπογράφω",
+  "back": "sign",
   "band": 2,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "to add",
+  "definition": "to sign",
   "examples": [
-   "Πρόσθεσε λίγο αλάτι στη σούπα."
+   "Υπογράψτε εδώ, παρακαλώ."
   ],
   "examples_en": [
-   "Add a little salt to the soup."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.87,
-  "share": 98.0,
-  "hint": "put in more",
-  "hint_context": "add sugar",
-  "example_marks": [
-   {
-    "text": "Πρόσθεσε",
-    "nth": 1
-   }
-  ],
-  "aspect_pair": "προσθέσω",
-  "order": 581
- },
- {
-  "id": "έγγραφο",
-  "front": "το έγγραφο",
-  "lemma": "έγγραφο",
-  "back": "document",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a (official) document",
-  "examples": [
-   "Φέρτε όλα τα έγγραφα μαζί σας."
-  ],
-  "examples_en": [
-   "Bring all the documents with you."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.79,
-  "share": 98.0,
-  "hint": "official paper",
-  "hint_context": "important documents",
-  "example_marks": [
-   {
-    "text": "έγγραφα",
-    "nth": 1
-   }
-  ],
-  "order": 596
- },
- {
-  "id": "υπάλληλος",
-  "front": "ο υπάλληλος",
-  "lemma": "υπάλληλος",
-  "back": "clerk",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "employee",
-   "official"
-  ],
-  "definition": "an employee, clerk, official (ο/η)",
-  "examples": [
-   "Η υπάλληλος της τράπεζας ήταν πολύ ευγενική."
-  ],
-  "examples_en": [
-   "The bank clerk was very polite."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.64,
-  "share": 98.0,
-  "hint": "works in an office",
-  "hint_context": "a bank clerk",
-  "example_marks": [
-   {
-    "text": "υπάλληλος",
-    "nth": 1
-   }
-  ],
-  "order": 600
- },
- {
-  "id": "διεύθυνση",
-  "front": "η διεύθυνση",
-  "lemma": "διεύθυνση",
-  "back": "address",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "direction",
-   "management"
-  ],
-  "definition": "an address; a direction; management",
-  "examples": [
-   "Ποια είναι η διεύθυνσή σου;"
-  ],
-  "examples_en": [
-   "What's your address?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.85,
-  "share": 98.0,
-  "hint": "where you live",
-  "hint_context": "email address",
-  "example_marks": [
-   {
-    "text": "διεύθυνσή",
-    "nth": 1
-   }
-  ],
-  "order": 605
- },
- {
-  "id": "χαρτί",
-  "front": "το χαρτί",
-  "lemma": "χαρτί",
-  "back": "paper",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "sheet of paper"
-  ],
-  "definition": "paper; a sheet of paper",
-  "examples": [
-   "Έχεις ένα χαρτί και ένα στυλό;"
-  ],
-  "examples_en": [
-   "Have you got a piece of paper and a pen?"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.88,
-  "share": 98.0,
-  "hint": "you write on it",
-  "hint_context": "a sheet of paper",
-  "example_marks": [
-   {
-    "text": "χαρτί",
-    "nth": 1
-   }
-  ],
-  "order": 609
- },
- {
-  "id": "πρόταση",
-  "front": "η πρόταση",
-  "lemma": "πρόταση",
-  "back": "sentence",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "proposal",
-   "suggestion"
-  ],
-  "definition": "a sentence; a proposal, suggestion",
-  "examples": [
-   "Γράψε μια πρόταση στα ελληνικά."
-  ],
-  "examples_en": [
-   "Write a sentence in Greek."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 5.0,
-  "share": 98.0,
-  "hint": "words with a full stop",
-  "hint_context": "a good suggestion",
-  "example_marks": [
-   {
-    "text": "πρόταση",
-    "nth": 1
-   }
-  ],
-  "order": 837
- },
- {
-  "id": "σκύλος",
-  "front": "ο σκύλος",
-  "lemma": "σκύλος",
-  "back": "dog",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a dog (also 'το σκυλί')",
-  "examples": [
-   "Ο σκύλος γαβγίζει στην πόρτα."
-  ],
-  "examples_en": [
-   "The dog barks at the door."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 5.0,
-  "share": 98.0,
-  "hint": "barks, man's best friend",
-  "hint_context": "walk the dog",
-  "example_marks": [
-   {
-    "text": "σκύλος",
-    "nth": 1
-   }
-  ],
-  "order": 838
- },
- {
-  "id": "Φεβρουάριος",
-  "front": "ο Φεβρουάριος",
-  "lemma": "Φεβρουάριος",
-  "back": "February",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "February",
-  "examples": [
-   "Ο Φεβρουάριος έχει είκοσι οκτώ μέρες."
-  ],
-  "examples_en": [
-   "February has twenty-eight days."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.99,
-  "share": 98.0,
-  "hint": "2nd month",
-  "hint_context": "in February",
-  "example_marks": [
-   {
-    "text": "Φεβρουάριος",
-    "nth": 1
-   }
-  ],
-  "order": 839
- },
- {
-  "id": "λύση",
-  "front": "η λύση",
-  "lemma": "λύση",
-  "back": "solution",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "answer"
-  ],
-  "definition": "a solution",
-  "examples": [
-   "Βρήκα τη λύση!"
-  ],
-  "examples_en": [
-   "I've found the solution!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.98,
-  "share": 98.0,
-  "hint": "answer to a problem",
-  "hint_context": "find a solution",
-  "example_marks": [
-   {
-    "text": "λύση",
-    "nth": 1
-   }
-  ],
-  "order": 840
- },
- {
-  "id": "ρούχα",
-  "front": "τα ρούχα",
-  "lemma": "ρούχα",
-  "back": "clothes",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "clothes (plural)",
-  "examples": [
-   "Πρέπει να πλύνω τα ρούχα μου."
-  ],
-  "examples_en": [
-   "I need to wash my clothes."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.98,
-  "share": 98.0,
-  "hint": "what you wear",
-  "hint_context": "summer clothes",
-  "example_marks": [
-   {
-    "text": "ρούχα",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 841
- },
- {
-  "id": "τηλεόραση",
-  "front": "η τηλεόραση",
-  "lemma": "τηλεόραση",
-  "back": "television",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "TV"
-  ],
-  "definition": "television, TV",
-  "examples": [
-   "Βλέπουμε τηλεόραση το βράδυ."
-  ],
-  "examples_en": [
-   "We watch TV in the evening."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.98,
-  "share": 98.0,
-  "hint": "watch programmes on it",
-  "hint_context": "watch TV",
-  "example_marks": [
-   {
-    "text": "τηλεόραση",
-    "nth": 1
-   }
-  ],
-  "order": 842
- },
- {
-  "id": "Δευτέρα",
-  "front": "η Δευτέρα",
-  "lemma": "Δευτέρα",
-  "back": "Monday",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "Monday ('τη Δευτέρα' = on Monday)",
-  "examples": [
-   "Τη Δευτέρα γυρίζουμε στη Γερμανία."
-  ],
-  "examples_en": [
-   "On Monday we go back to Germany."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.96,
-  "share": 98.0,
-  "hint": "day 1",
-  "hint_context": "on Monday",
-  "example_marks": [
-   {
-    "text": "Δευτέρα",
-    "nth": 1
-   }
-  ],
-  "order": 844
- },
- {
-  "id": "γεννιέμαι",
-  "front": "γεννιέμαι",
-  "lemma": "γεννιέμαι",
-  "back": "be born",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to be born",
-  "examples": [
-   "Γεννήθηκα στη Θεσσαλονίκη."
-  ],
-  "examples_en": [
-   "I was born in Thessaloniki."
+   "Sign here, please."
   ],
   "claude": true,
   "topic": "",
@@ -6820,16 +6515,16 @@
   "gender": "",
   "zipf": 4.95,
   "share": 98.0,
-  "hint": "come into the world",
-  "hint_context": "born in 1990",
+  "hint": "write your name on",
+  "hint_context": "sign the form",
   "example_marks": [
    {
-    "text": "Γεννήθηκα",
+    "text": "Υπογράψτε",
     "nth": 1
    }
   ],
-  "aspect_pair": "γεννηθώ",
-  "order": 845
+  "aspect_pair": "υπογράψω",
+  "order": 796
  },
  {
   "id": "χωρίζω",
@@ -6865,7 +6560,7 @@
    }
   ],
   "aspect_pair": "χωρίσω",
-  "order": 846
+  "order": 797
  },
  {
   "id": "μπάνιο",
@@ -6900,7 +6595,7 @@
     "nth": 1
    }
   ],
-  "order": 847
+  "order": 798
  },
  {
   "id": "τραπέζι",
@@ -6932,7 +6627,7 @@
     "nth": 1
    }
   ],
-  "order": 848
+  "order": 799
  },
  {
   "id": "Ιανουάριος",
@@ -6964,7 +6659,7 @@
     "nth": 1
    }
   ],
-  "order": 852
+  "order": 803
  },
  {
   "id": "λιμάνι",
@@ -6998,7 +6693,7 @@
     "nth": 1
    }
   ],
-  "order": 853
+  "order": 804
  },
  {
   "id": "στάση",
@@ -7032,7 +6727,7 @@
     "nth": 1
    }
   ],
-  "order": 854
+  "order": 805
  },
  {
   "id": "φίλη",
@@ -7066,7 +6761,7 @@
     "nth": 1
    }
   ],
-  "order": 855
+  "order": 806
  },
  {
   "id": "γιατί~noun",
@@ -7101,7 +6796,7 @@
    }
   ],
   "inflection": "indeclinable",
-  "order": 856
+  "order": 807
  },
  {
   "id": "Τρίτη",
@@ -7133,7 +6828,7 @@
     "nth": 1
    }
   ],
-  "order": 858
+  "order": 809
  },
  {
   "id": "ελπίδα",
@@ -7165,7 +6860,7 @@
     "nth": 1
    }
   ],
-  "order": 859
+  "order": 810
  },
  {
   "id": "νότιος",
@@ -7199,7 +6894,7 @@
     "nth": 1
    }
   ],
-  "order": 860
+  "order": 811
  },
  {
   "id": "λεφτά",
@@ -7232,7 +6927,7 @@
    }
   ],
   "number": "pl",
-  "order": 863
+  "order": 814
  },
  {
   "id": "παππούς",
@@ -7266,7 +6961,7 @@
     "nth": 1
    }
   ],
-  "order": 864
+  "order": 815
  },
  {
   "id": "περιοδικό",
@@ -7298,7 +6993,7 @@
     "nth": 1
    }
   ],
-  "order": 865
+  "order": 816
  },
  {
   "id": "πουλί",
@@ -7330,7 +7025,7 @@
     "nth": 1
    }
   ],
-  "order": 866
+  "order": 817
  },
  {
   "id": "φαγητό",
@@ -7366,7 +7061,7 @@
     "nth": 1
    }
   ],
-  "order": 868
+  "order": 819
  },
  {
   "id": "επισκέπτομαι",
@@ -7399,7 +7094,7 @@
    }
   ],
   "aspect_pair": "επισκεφτώ",
-  "order": 869
+  "order": 820
  },
  {
   "id": "παράδοση",
@@ -7433,7 +7128,7 @@
     "nth": 1
    }
   ],
-  "order": 870
+  "order": 821
  },
  {
   "id": "πράσινος",
@@ -7465,7 +7160,7 @@
     "nth": 1
    }
   ],
-  "order": 871
+  "order": 822
  },
  {
   "id": "πόνος",
@@ -7499,7 +7194,41 @@
     "nth": 1
    }
   ],
-  "order": 872
+  "order": 823
+ },
+ {
+  "id": "χαρτί",
+  "front": "το χαρτί",
+  "lemma": "χαρτί",
+  "back": "paper",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "sheet of paper"
+  ],
+  "definition": "paper; a sheet of paper",
+  "examples": [
+   "Έχεις ένα χαρτί και ένα στυλό;"
+  ],
+  "examples_en": [
+   "Have you got a piece of paper and a pen?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.88,
+  "share": 98.0,
+  "hint": "you write on it",
+  "hint_context": "a sheet of paper",
+  "example_marks": [
+   {
+    "text": "χαρτί",
+    "nth": 1
+   }
+  ],
+  "order": 824
  },
  {
   "id": "κατάστημα",
@@ -7533,7 +7262,7 @@
     "nth": 1
    }
   ],
-  "order": 874
+  "order": 826
  },
  {
   "id": "κλειστός",
@@ -7567,7 +7296,7 @@
     "nth": 1
    }
   ],
-  "order": 875
+  "order": 827
  },
  {
   "id": "παραλία",
@@ -7599,7 +7328,40 @@
     "nth": 1
    }
   ],
-  "order": 876
+  "order": 828
+ },
+ {
+  "id": "προσθέτω",
+  "front": "προσθέτω",
+  "lemma": "προσθέτω",
+  "back": "add",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to add",
+  "examples": [
+   "Πρόσθεσε λίγο αλάτι στη σούπα."
+  ],
+  "examples_en": [
+   "Add a little salt to the soup."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.87,
+  "share": 98.0,
+  "hint": "put in more",
+  "hint_context": "add sugar",
+  "example_marks": [
+   {
+    "text": "Πρόσθεσε",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "προσθέσω",
+  "order": 829
  },
  {
   "id": "σούπερ μάρκετ",
@@ -7631,7 +7393,7 @@
     "nth": 1
    }
   ],
-  "order": 877
+  "order": 830
  },
  {
   "id": "Πέμπτη",
@@ -7663,7 +7425,7 @@
     "nth": 1
    }
   ],
-  "order": 879
+  "order": 832
  },
  {
   "id": "εισιτήριο",
@@ -7695,7 +7457,42 @@
     "nth": 1
    }
   ],
-  "order": 880
+  "order": 833
+ },
+ {
+  "id": "διεύθυνση",
+  "front": "η διεύθυνση",
+  "lemma": "διεύθυνση",
+  "back": "address",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "direction",
+   "management"
+  ],
+  "definition": "an address; a direction; management",
+  "examples": [
+   "Ποια είναι η διεύθυνσή σου;"
+  ],
+  "examples_en": [
+   "What's your address?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.85,
+  "share": 98.0,
+  "hint": "where you live",
+  "hint_context": "email address",
+  "example_marks": [
+   {
+    "text": "διεύθυνσή",
+    "nth": 1
+   }
+  ],
+  "order": 834
  },
  {
   "id": "παπούτσια",
@@ -7728,7 +7525,7 @@
    }
   ],
   "number": "pl",
-  "order": 881
+  "order": 835
  },
  {
   "id": "ελευθερία",
@@ -7762,7 +7559,7 @@
     "nth": 1
    }
   ],
-  "order": 883
+  "order": 837
  },
  {
   "id": "παράθυρο",
@@ -7794,7 +7591,7 @@
     "nth": 1
    }
   ],
-  "order": 884
+  "order": 838
  },
  {
   "id": "υπολογιστής",
@@ -7826,7 +7623,7 @@
     "nth": 1
    }
   ],
-  "order": 885
+  "order": 839
  },
  {
   "id": "έξυπνος",
@@ -7861,7 +7658,7 @@
     "nth": 1
    }
   ],
-  "order": 886
+  "order": 840
  },
  {
   "id": "γλυκό",
@@ -7896,7 +7693,41 @@
     "nth": 1
    }
   ],
-  "order": 887
+  "order": 841
+ },
+ {
+  "id": "δίκαιος",
+  "front": "δίκαιος",
+  "lemma": "δίκαιος",
+  "back": "fair",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "just"
+  ],
+  "definition": "fair, just",
+  "examples": [
+   "Αυτό δεν είναι δίκαιο!"
+  ],
+  "examples_en": [
+   "That's not fair!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.83,
+  "share": 98.0,
+  "hint": "treats everyone the same",
+  "hint_context": "a fair price",
+  "example_marks": [
+   {
+    "text": "δίκαιο",
+    "nth": 1
+   }
+  ],
+  "order": 842
  },
  {
   "id": "μαγαζί",
@@ -7930,7 +7761,7 @@
     "nth": 1
    }
   ],
-  "order": 888
+  "order": 843
  },
  {
   "id": "πάρκο",
@@ -7962,7 +7793,7 @@
     "nth": 1
    }
   ],
-  "order": 889
+  "order": 844
  },
  {
   "id": "τρελός",
@@ -7996,7 +7827,7 @@
     "nth": 1
    }
   ],
-  "order": 890
+  "order": 845
  },
  {
   "id": "ίντερνετ",
@@ -8028,7 +7859,7 @@
     "nth": 1
    }
   ],
-  "order": 892
+  "order": 847
  },
  {
   "id": "λεωφορείο",
@@ -8060,7 +7891,7 @@
     "nth": 1
    }
   ],
-  "order": 893
+  "order": 848
  },
  {
   "id": "ταξιδεύω",
@@ -8093,7 +7924,7 @@
    }
   ],
   "aspect_pair": "ταξιδέψω",
-  "order": 894
+  "order": 849
  },
  {
   "id": "όχι~noun",
@@ -8127,7 +7958,7 @@
     "nth": 1
    }
   ],
-  "order": 897
+  "order": 852
  },
  {
   "id": "Τετάρτη",
@@ -8159,7 +7990,7 @@
     "nth": 1
    }
   ],
-  "order": 898
+  "order": 853
  },
  {
   "id": "ήλιος",
@@ -8191,7 +8022,7 @@
     "nth": 1
    }
   ],
-  "order": 899
+  "order": 854
  },
  {
   "id": "αριστερά",
@@ -8225,7 +8056,7 @@
     "nth": 1
    }
   ],
-  "order": 900
+  "order": 855
  },
  {
   "id": "φύση",
@@ -8257,7 +8088,7 @@
     "nth": 1
    }
   ],
-  "order": 901
+  "order": 856
  },
  {
   "id": "άντρας",
@@ -8293,7 +8124,74 @@
     "nth": 1
    }
   ],
-  "order": 902
+  "order": 857
+ },
+ {
+  "id": "έγγραφο",
+  "front": "το έγγραφο",
+  "lemma": "έγγραφο",
+  "back": "document",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a (official) document",
+  "examples": [
+   "Φέρτε όλα τα έγγραφα μαζί σας."
+  ],
+  "examples_en": [
+   "Bring all the documents with you."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.79,
+  "share": 98.0,
+  "hint": "official paper",
+  "hint_context": "important documents",
+  "example_marks": [
+   {
+    "text": "έγγραφα",
+    "nth": 1
+   }
+  ],
+  "order": 858
+ },
+ {
+  "id": "καθαρίζω",
+  "front": "καθαρίζω",
+  "lemma": "καθαρίζω",
+  "back": "clean",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "peel"
+  ],
+  "definition": "to clean; to peel (fruit)",
+  "examples": [
+   "Το Σάββατο καθαρίζουμε το σπίτι."
+  ],
+  "examples_en": [
+   "On Saturday we clean the house."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.79,
+  "share": 98.0,
+  "hint": "make tidy",
+  "hint_context": "clean the house",
+  "example_marks": [
+   {
+    "text": "καθαρίζουμε",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "καθαρίσω",
+  "order": 859
  },
  {
   "id": "υγρός",
@@ -8328,7 +8226,7 @@
     "nth": 1
    }
   ],
-  "order": 903
+  "order": 860
  },
  {
   "id": "γιαγιά",
@@ -8362,7 +8260,7 @@
     "nth": 1
    }
   ],
-  "order": 904
+  "order": 861
  },
  {
   "id": "λάθος",
@@ -8396,7 +8294,7 @@
     "nth": 1
    }
   ],
-  "order": 905
+  "order": 862
  },
  {
   "id": "λουλούδι",
@@ -8428,7 +8326,7 @@
     "nth": 1
    }
   ],
-  "order": 906
+  "order": 863
  },
  {
   "id": "πιάτο",
@@ -8462,7 +8360,7 @@
     "nth": 1
    }
   ],
-  "order": 907
+  "order": 864
  },
  {
   "id": "ψάρι",
@@ -8494,7 +8392,7 @@
     "nth": 1
    }
   ],
-  "order": 908
+  "order": 865
  },
  {
   "id": "αφεντικό",
@@ -8526,7 +8424,7 @@
     "nth": 1
    }
   ],
-  "order": 909
+  "order": 866
  },
  {
   "id": "κάρτα",
@@ -8561,7 +8459,39 @@
     "nth": 1
    }
   ],
-  "order": 910
+  "order": 867
+ },
+ {
+  "id": "κλειδί",
+  "front": "το κλειδί",
+  "lemma": "κλειδί",
+  "back": "key",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a key",
+  "examples": [
+   "Ξέχασα το κλειδί στο δωμάτιο."
+  ],
+  "examples_en": [
+   "I left the key in the room."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.77,
+  "share": 98.0,
+  "hint": "for a lock",
+  "hint_context": "the room key",
+  "example_marks": [
+   {
+    "text": "κλειδί",
+    "nth": 1
+   }
+  ],
+  "order": 868
  },
  {
   "id": "σύζυγος",
@@ -8596,7 +8526,7 @@
     "nth": 1
    }
   ],
-  "order": 911
+  "order": 869
  },
  {
   "id": "τέλος",
@@ -8628,7 +8558,7 @@
     "nth": 1
    }
   ],
-  "order": 912
+  "order": 870
  },
  {
   "id": "ειρήνη",
@@ -8660,7 +8590,7 @@
     "nth": 1
    }
   ],
-  "order": 914
+  "order": 873
  },
  {
   "id": "επτά",
@@ -8692,7 +8622,7 @@
     "nth": 1
    }
   ],
-  "order": 915
+  "order": 874
  },
  {
   "id": "κουζίνα",
@@ -8727,7 +8657,7 @@
     "nth": 1
    }
   ],
-  "order": 916
+  "order": 875
  },
  {
   "id": "αγγλικά",
@@ -8759,7 +8689,7 @@
     "nth": 1
    }
   ],
-  "order": 917
+  "order": 876
  },
  {
   "id": "ζεστός",
@@ -8793,7 +8723,7 @@
     "nth": 1
    }
   ],
-  "order": 918
+  "order": 877
  },
  {
   "id": "κρύος",
@@ -8825,7 +8755,7 @@
     "nth": 1
    }
   ],
-  "order": 919
+  "order": 878
  },
  {
   "id": "δεξιά",
@@ -8859,7 +8789,7 @@
     "nth": 1
    }
   ],
-  "order": 920
+  "order": 879
  },
  {
   "id": "ακριβός",
@@ -8891,7 +8821,7 @@
     "nth": 1
    }
   ],
-  "order": 923
+  "order": 882
  },
  {
   "id": "κλαίω",
@@ -8926,7 +8856,7 @@
    }
   ],
   "aspect_pair": "κλάψω",
-  "order": 924
+  "order": 883
  },
  {
   "id": "χειμώνας",
@@ -8958,7 +8888,7 @@
     "nth": 1
    }
   ],
-  "order": 925
+  "order": 884
  },
  {
   "id": "Σαββατοκύριακο",
@@ -8990,7 +8920,7 @@
     "nth": 1
    }
   ],
-  "order": 926
+  "order": 885
  },
  {
   "id": "αεροπλάνο",
@@ -9025,7 +8955,7 @@
     "nth": 1
    }
   ],
-  "order": 927
+  "order": 886
  },
  {
   "id": "δάσκαλος",
@@ -9059,7 +8989,7 @@
     "nth": 1
    }
   ],
-  "order": 928
+  "order": 887
  },
  {
   "id": "δευτερόλεπτο",
@@ -9091,7 +9021,7 @@
     "nth": 1
    }
   ],
-  "order": 929
+  "order": 888
  },
  {
   "id": "δόντι",
@@ -9123,7 +9053,7 @@
     "nth": 1
    }
   ],
-  "order": 930
+  "order": 889
  },
  {
   "id": "εστιατόριο",
@@ -9155,7 +9085,7 @@
     "nth": 1
    }
   ],
-  "order": 931
+  "order": 890
  },
  {
   "id": "πλάτη",
@@ -9187,7 +9117,7 @@
     "nth": 1
    }
   ],
-  "order": 932
+  "order": 891
  },
  {
   "id": "αδερφός",
@@ -9219,7 +9149,7 @@
     "nth": 1
    }
   ],
-  "order": 933
+  "order": 892
  },
  {
   "id": "αυγό",
@@ -9251,7 +9181,7 @@
     "nth": 1
    }
   ],
-  "order": 934
+  "order": 893
  },
  {
   "id": "γέφυρα",
@@ -9283,7 +9213,7 @@
     "nth": 1
    }
   ],
-  "order": 935
+  "order": 894
  },
  {
   "id": "διδάσκω",
@@ -9316,7 +9246,7 @@
    }
   ],
   "aspect_pair": "διδάξω",
-  "order": 936
+  "order": 895
  },
  {
   "id": "θείος",
@@ -9348,7 +9278,7 @@
     "nth": 1
    }
   ],
-  "order": 937
+  "order": 896
  },
  {
   "id": "ρολόι",
@@ -9382,7 +9312,7 @@
     "nth": 1
    }
   ],
-  "order": 938
+  "order": 897
  },
  {
   "id": "ανησυχώ",
@@ -9415,7 +9345,7 @@
    }
   ],
   "aspect_pair": "ανησυχήσω",
-  "order": 939
+  "order": 898
  },
  {
   "id": "μεσημέρι",
@@ -9450,7 +9380,7 @@
     "nth": 1
    }
   ],
-  "order": 940
+  "order": 899
  },
  {
   "id": "ποτάμι",
@@ -9482,7 +9412,7 @@
     "nth": 1
    }
   ],
-  "order": 941
+  "order": 900
  },
  {
   "id": "γάλα",
@@ -9514,7 +9444,7 @@
     "nth": 1
    }
   ],
-  "order": 943
+  "order": 902
  },
  {
   "id": "περπατάω",
@@ -9547,7 +9477,42 @@
    }
   ],
   "aspect_pair": "περπατήσω",
-  "order": 944
+  "order": 903
+ },
+ {
+  "id": "συμβόλαιο",
+  "front": "το συμβόλαιο",
+  "lemma": "συμβόλαιο",
+  "back": "contract",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "lease",
+   "agreement"
+  ],
+  "definition": "a contract, lease",
+  "examples": [
+   "Διάβασε το συμβόλαιο πριν υπογράψεις."
+  ],
+  "examples_en": [
+   "Read the contract before you sign."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.69,
+  "share": 98.0,
+  "hint": "signed agreement",
+  "hint_context": "sign a contract",
+  "example_marks": [
+   {
+    "text": "συμβόλαιο",
+    "nth": 1
+   }
+  ],
+  "order": 904
  },
  {
   "id": "ποτήρι",
@@ -9579,7 +9544,7 @@
     "nth": 1
    }
   ],
-  "order": 946
+  "order": 906
  },
  {
   "id": "συγγνώμη",
@@ -9615,7 +9580,7 @@
     "nth": 1
    }
   ],
-  "order": 947
+  "order": 907
  },
  {
   "id": "αυτί",
@@ -9647,7 +9612,7 @@
     "nth": 1
    }
   ],
-  "order": 948
+  "order": 908
  },
  {
   "id": "θεία",
@@ -9679,7 +9644,7 @@
     "nth": 1
    }
   ],
-  "order": 949
+  "order": 909
  },
  {
   "id": "χειρότερα",
@@ -9711,7 +9676,7 @@
     "nth": 1
    }
   ],
-  "order": 950
+  "order": 910
  },
  {
   "id": "παρακαλώ",
@@ -9747,7 +9712,7 @@
     "nth": 1
    }
   ],
-  "order": 951
+  "order": 911
  },
  {
   "id": "γεια",
@@ -9785,7 +9750,7 @@
     "nth": 1
    }
   ],
-  "order": 952
+  "order": 912
  },
  {
   "id": "λίμνη",
@@ -9817,7 +9782,7 @@
     "nth": 1
    }
   ],
-  "order": 953
+  "order": 913
  },
  {
   "id": "οκτώ",
@@ -9849,7 +9814,7 @@
     "nth": 1
    }
   ],
-  "order": 954
+  "order": 914
  },
  {
   "id": "άλογο",
@@ -9881,7 +9846,7 @@
     "nth": 1
    }
   ],
-  "order": 955
+  "order": 915
  },
  {
   "id": "γενέθλια",
@@ -9914,7 +9879,7 @@
    }
   ],
   "number": "pl",
-  "order": 956
+  "order": 916
  },
  {
   "id": "μπαμπάς",
@@ -9948,7 +9913,42 @@
     "nth": 1
    }
   ],
-  "order": 957
+  "order": 917
+ },
+ {
+  "id": "υπάλληλος",
+  "front": "ο υπάλληλος",
+  "lemma": "υπάλληλος",
+  "back": "clerk",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "employee",
+   "official"
+  ],
+  "definition": "an employee, clerk, official (ο/η)",
+  "examples": [
+   "Η υπάλληλος της τράπεζας ήταν πολύ ευγενική."
+  ],
+  "examples_en": [
+   "The bank clerk was very polite."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.64,
+  "share": 98.0,
+  "hint": "works in an office",
+  "hint_context": "a bank clerk",
+  "example_marks": [
+   {
+    "text": "υπάλληλος",
+    "nth": 1
+   }
+  ],
+  "order": 918
  },
  {
   "id": "κατεβάζω",
@@ -9984,7 +9984,7 @@
    }
   ],
   "aspect_pair": "κατεβάσω",
-  "order": 958
+  "order": 919
  },
  {
   "id": "κοστίζω",
@@ -10017,7 +10017,7 @@
    }
   ],
   "aspect_pair": "κοστίσω",
-  "order": 959
+  "order": 920
  },
  {
   "id": "σβήνω",
@@ -10054,7 +10054,7 @@
    }
   ],
   "aspect_pair": "σβήσω",
-  "order": 960
+  "order": 921
  },
  {
   "id": "φόρεμα",
@@ -10086,7 +10086,7 @@
     "nth": 1
    }
   ],
-  "order": 961
+  "order": 922
  },
  {
   "id": "χάρτης",
@@ -10118,7 +10118,7 @@
     "nth": 1
    }
   ],
-  "order": 962
+  "order": 923
  },
  {
   "id": "ψωμί",
@@ -10150,7 +10150,7 @@
     "nth": 1
    }
   ],
-  "order": 963
+  "order": 924
  },
  {
   "id": "δάχτυλο",
@@ -10184,7 +10184,7 @@
     "nth": 1
    }
   ],
-  "order": 964
+  "order": 925
  },
  {
   "id": "κήπος",
@@ -10218,7 +10218,7 @@
     "nth": 1
    }
   ],
-  "order": 965
+  "order": 926
  },
  {
   "id": "μαθητής",
@@ -10253,7 +10253,7 @@
     "nth": 1
    }
   ],
-  "order": 966
+  "order": 927
  },
  {
   "id": "τσάντα",
@@ -10287,7 +10287,7 @@
     "nth": 1
    }
   ],
-  "order": 967
+  "order": 928
  },
  {
   "id": "βαριέμαι",
@@ -10322,7 +10322,7 @@
    }
   ],
   "aspect_pair": "βαρεθώ",
-  "order": 968
+  "order": 929
  },
  {
   "id": "κρεμάω",
@@ -10357,7 +10357,7 @@
    }
   ],
   "aspect_pair": "κρεμάσω",
-  "order": 969
+  "order": 930
  },
  {
   "id": "λαιμός",
@@ -10391,7 +10391,7 @@
     "nth": 1
    }
   ],
-  "order": 970
+  "order": 931
  },
  {
   "id": "τρένο",
@@ -10423,7 +10423,7 @@
     "nth": 1
    }
   ],
-  "order": 971
+  "order": 932
  },
  {
   "id": "φθινόπωρο",
@@ -10457,7 +10457,7 @@
     "nth": 1
    }
   ],
-  "order": 972
+  "order": 933
  },
  {
   "id": "εξετάσεις",
@@ -10492,7 +10492,7 @@
    }
   ],
   "number": "pl",
-  "order": 974
+  "order": 935
  },
  {
   "id": "αγκαλιάζω",
@@ -10527,7 +10527,7 @@
    }
   ],
   "aspect_pair": "αγκαλιάσω",
-  "order": 975
+  "order": 936
  },
  {
   "id": "γερμανικά",
@@ -10559,7 +10559,7 @@
     "nth": 1
    }
   ],
-  "order": 976
+  "order": 937
  },
  {
   "id": "πάρτι",
@@ -10591,7 +10591,7 @@
     "nth": 1
    }
   ],
-  "order": 977
+  "order": 938
  },
  {
   "id": "χάπι",
@@ -10625,7 +10625,7 @@
     "nth": 1
    }
   ],
-  "order": 978
+  "order": 939
  },
  {
   "id": "καλησπέρα",
@@ -10659,7 +10659,7 @@
     "nth": 1
    }
   ],
-  "order": 979
+  "order": 940
  },
  {
   "id": "μαχαίρι",
@@ -10691,7 +10691,7 @@
     "nth": 1
    }
   ],
-  "order": 981
+  "order": 942
  },
  {
   "id": "μισθός",
@@ -10726,7 +10726,7 @@
     "nth": 1
    }
   ],
-  "order": 982
+  "order": 943
  },
  {
   "id": "μπίρα",
@@ -10758,7 +10758,7 @@
     "nth": 1
    }
   ],
-  "order": 983
+  "order": 944
  },
  {
   "id": "μύτη",
@@ -10790,7 +10790,7 @@
     "nth": 1
    }
   ],
-  "order": 984
+  "order": 945
  },
  {
   "id": "δρόμος#2",
@@ -10828,7 +10828,7 @@
     "nth": 1
    }
   ],
-  "order": 999
+  "order": 963
  },
  {
   "id": "εννέα",
@@ -10860,7 +10860,7 @@
     "nth": 1
    }
   ],
-  "order": 1009
+  "order": 974
  },
  {
   "id": "φίλος#2",
@@ -10896,7 +10896,7 @@
     "nth": 1
    }
   ],
-  "order": 1011
+  "order": 977
  },
  {
   "id": "καλά#2",
@@ -10934,7 +10934,7 @@
     "nth": 1
    }
   ],
-  "order": 1018
+  "order": 985
  },
  {
   "id": "φαγητό#2",
@@ -10973,7 +10973,7 @@
     "nth": 1
    }
   ],
-  "order": 1041
+  "order": 1014
  },
  {
   "id": "άντρας#2",
@@ -11009,7 +11009,7 @@
     "nth": 1
    }
   ],
-  "order": 1058
+  "order": 1033
  },
  {
   "id": "συγγνώμη#2",
@@ -11045,7 +11045,7 @@
     "nth": 1
    }
   ],
-  "order": 1063
+  "order": 1040
  },
  {
   "id": "πρώτος#3",
@@ -11084,7 +11084,7 @@
     "nth": 1
    }
   ],
-  "order": 1072
+  "order": 1051
  },
  {
   "id": "βλέπω#4",
@@ -11125,7 +11125,7 @@
   ],
   "aspect": "imperfective",
   "aspect_pair": "δω",
-  "order": 1110
+  "order": 1094
  },
  {
   "id": "πηγαίνω#4",
@@ -11164,7 +11164,7 @@
     "nth": 1
    }
   ],
-  "order": 1119
+  "order": 1104
  },
  {
   "id": "άλλος#5",
@@ -11202,7 +11202,7 @@
     "nth": 1
    }
   ],
-  "order": 1136
+  "order": 1126
  },
  {
   "id": "βλέπω#5",
@@ -11242,7 +11242,7 @@
   ],
   "aspect": "imperfective",
   "aspect_pair": "δω",
-  "order": 1141
+  "order": 1131
  },
  {
   "id": "μεγάλος#6",
@@ -11280,7 +11280,7 @@
     "nth": 1
    }
   ],
-  "order": 1146
+  "order": 1142
  },
  {
   "id": "άλλος#6",
@@ -11318,6 +11318,6 @@
     "nth": 1
    }
   ],
-  "order": 1147
+  "order": 1143
  }
 ]

@@ -212,7 +212,7 @@
   "sense_count": 2,
   "cue": "Łazienka jest na górze.",
   "share": 23.0,
-  "hint": "na górze",
+  "hint": "upper part, upstairs",
   "hint_context": "upstairs",
   "example_marks": [
    {
@@ -7100,1779 +7100,6 @@
   "order": 612
  },
  {
-  "id": "Mikołaj",
-  "front": "Mikołaj",
-  "lemma": "Mikołaj",
-  "back": "Santa Claus",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "St. Nicholas"
-  ],
-  "definition": "Santa Claus, St. Nicholas (also a first name)",
-  "examples": [
-   "Dzieci piszą listy do Mikołaja."
-  ],
-  "examples_en": [
-   "Children write letters to Santa."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.49,
-  "share": 98.0,
-  "hint": "brings presents",
-  "hint_context": "a letter to Santa",
-  "example_marks": [
-   {
-    "text": "Mikołaja",
-    "nth": 1
-   }
-  ],
-  "animacy": "pers",
-  "order": 614
- },
- {
-  "id": "Mikołajki",
-  "front": "Mikołajki",
-  "lemma": "Mikołajki",
-  "back": "St. Nicholas Day",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "December 6th, when children get small presents",
-  "examples": [
-   "Na Mikołajki dzieci dostają słodycze."
-  ],
-  "examples_en": [
-   "On St. Nicholas Day children get sweets."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.34,
-  "share": 98.0,
-  "hint": "December 6",
-  "hint_context": "on St. Nicholas Day",
-  "example_marks": [
-   {
-    "text": "Mikołajki",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 616
- },
- {
-  "id": "słodycze",
-  "front": "słodycze",
-  "lemma": "słodycze",
-  "back": "sweets",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "candy"
-  ],
-  "definition": "sweets, candy (plural only)",
-  "examples": [
-   "Za dużo słodyczy nie jest zdrowe."
-  ],
-  "examples_en": [
-   "Too many sweets aren't healthy."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 4.15,
-  "share": 98.0,
-  "hint": "candy",
-  "hint_context": "a bag of sweets",
-  "example_marks": [
-   {
-    "text": "słodyczy",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 618
- },
- {
-  "id": "worek",
-  "front": "worek",
-  "lemma": "worek",
-  "back": "sack",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a sack, a big bag",
-  "examples": [
-   "Mikołaj ma worek pełen prezentów."
-  ],
-  "examples_en": [
-   "Santa has a sack full of presents."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.41,
-  "share": 98.0,
-  "hint": "big bag",
-  "hint_context": "a sack of presents",
-  "example_marks": [
-   {
-    "text": "worek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 619
- },
- {
-  "id": "mandarynka",
-  "front": "mandarynka",
-  "lemma": "mandarynka",
-  "back": "tangerine",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "mandarin"
-  ],
-  "definition": "a tangerine – a classic Christmas fruit",
-  "examples": [
-   "Cały dom pachnie mandarynkami."
-  ],
-  "examples_en": [
-   "The whole house smells of tangerines."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.32,
-  "share": 98.0,
-  "hint": "fruit",
-  "hint_context": "a tangerine",
-  "example_marks": [
-   {
-    "text": "mandarynkami",
-    "nth": 1
-   }
-  ],
-  "order": 623
- },
- {
-  "id": "niesprawiedliwy",
-  "front": "niesprawiedliwy",
-  "lemma": "niesprawiedliwy",
-  "back": "unfair",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "unjust"
-  ],
-  "definition": "unfair, unjust",
-  "examples": [
-   "To jest niesprawiedliwe!"
-  ],
-  "examples_en": [
-   "That's not fair!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.07,
-  "share": 98.0,
-  "hint": "not fair",
-  "hint_context": "that's unfair",
-  "example_marks": [
-   {
-    "text": "niesprawiedliwe",
-    "nth": 1
-   }
-  ],
-  "order": 624
- },
- {
-  "id": "poduszka",
-  "front": "poduszka",
-  "lemma": "poduszka",
-  "back": "pillow",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "cushion"
-  ],
-  "definition": "a pillow or cushion",
-  "examples": [
-   "Kot śpi na mojej poduszce."
-  ],
-  "examples_en": [
-   "The cat is sleeping on my pillow."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.22,
-  "share": 98.0,
-  "hint": "in bed, on the sofa",
-  "hint_context": "a soft pillow",
-  "example_marks": [
-   {
-    "text": "poduszce",
-    "nth": 1
-   }
-  ],
-  "order": 625
- },
- {
-  "id": "stawiać",
-  "front": "stawiać",
-  "lemma": "stawiać",
-  "back": "put",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "place",
-   "stand"
-  ],
-  "definition": "to put something (upright)",
-  "examples": [
-   "Stawiam kubek na stole."
-  ],
-  "examples_en": [
-   "I put the mug on the table."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.03,
-  "lemma_id": "stawiać",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Stawiam kubek na stole.",
-  "share": 75.0,
-  "hint": "standing up",
-  "hint_context": "put on the table",
-  "example_marks": [
-   {
-    "text": "Stawiam",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "postawić",
-  "order": 626
- },
- {
-  "id": "bombka",
-  "front": "bombka",
-  "lemma": "bombka",
-  "back": "bauble",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "Christmas ornament"
-  ],
-  "definition": "a glass ball for the Christmas tree",
-  "examples": [
-   "Ta bombka jest ze szkła."
-  ],
-  "examples_en": [
-   "This bauble is made of glass."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.04,
-  "share": 98.0,
-  "hint": "on the tree",
-  "hint_context": "glass baubles",
-  "example_marks": [
-   {
-    "text": "bombka",
-    "nth": 1
-   }
-  ],
-  "order": 629
- },
- {
-  "id": "choinka",
-  "front": "choinka",
-  "lemma": "choinka",
-  "back": "Christmas tree",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a Christmas tree",
-  "examples": [
-   "Kupujemy choinkę na targu."
-  ],
-  "examples_en": [
-   "We buy a Christmas tree at the market."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.13,
-  "share": 98.0,
-  "hint": "decorated tree",
-  "hint_context": "decorate the tree",
-  "example_marks": [
-   {
-    "text": "choinkę",
-    "nth": 1
-   }
-  ],
-  "order": 630
- },
- {
-  "id": "czubek",
-  "front": "czubek",
-  "lemma": "czubek",
-  "back": "tip",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "top"
-  ],
-  "definition": "the tip, the very top",
-  "examples": [
-   "Na czubku choinki jest gwiazda."
-  ],
-  "examples_en": [
-   "There's a star on the top of the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.86,
-  "share": 98.0,
-  "hint": "pointed end",
-  "hint_context": "the tip of the tree",
-  "example_marks": [
-   {
-    "text": "czubku",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 631
- },
- {
-  "id": "piernik",
-  "front": "piernik",
-  "lemma": "piernik",
-  "back": "gingerbread",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "gingerbread cookie"
-  ],
-  "definition": "gingerbread (cake or cookie)",
-  "examples": [
-   "Toruń słynie z pierników."
-  ],
-  "examples_en": [
-   "Toruń is famous for its gingerbread."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.45,
-  "share": 98.0,
-  "hint": "spiced honey cake",
-  "hint_context": "gingerbread cookies",
-  "example_marks": [
-   {
-    "text": "pierników",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 632
- },
- {
-  "id": "ubierać",
-  "front": "ubierać",
-  "lemma": "ubierać",
-  "back": "decorate",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "trim"
-  ],
-  "definition": "to decorate (a Christmas tree: 'ubierać choinkę')",
-  "examples": [
-   "Kiedy ubieracie choinkę?"
-  ],
-  "examples_en": [
-   "When do you decorate the tree?"
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.26,
-  "lemma_id": "ubierać",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Kiedy ubieracie choinkę?",
-  "share": 60.0,
-  "hint": "the Christmas tree",
-  "hint_context": "decorate the tree",
-  "example_marks": [
-   {
-    "text": "ubieracie",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "ubrać",
-  "order": 634
- },
- {
-  "id": "ramię",
-  "front": "ramię",
-  "lemma": "ramię",
-  "back": "shoulder",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "arm"
-  ],
-  "definition": "the shoulder; also the (upper) arm",
-  "examples": [
-   "Boli mnie ramię."
-  ],
-  "examples_en": [
-   "My shoulder hurts."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 4.84,
-  "share": 98.0,
-  "hint": "body part",
-  "hint_context": "on his shoulder",
-  "example_marks": [
-   {
-    "text": "ramię",
-    "nth": 1
-   }
-  ],
-  "order": 637
- },
- {
-  "id": "sięgać",
-  "front": "sięgać",
-  "lemma": "sięgać",
-  "back": "reach",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to reach (up to something)",
-  "examples": [
-   "Nie sięgam do górnej półki."
-  ],
-  "examples_en": [
-   "I can't reach the top shelf."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.66,
-  "share": 98.0,
-  "hint": "stretch up to",
-  "hint_context": "reach the shelf",
-  "example_marks": [
-   {
-    "text": "sięgam",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "sięgnąć",
-  "order": 638
- },
- {
-  "id": "sufit",
-  "front": "sufit",
-  "lemma": "sufit",
-  "back": "ceiling",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the ceiling",
-  "examples": [
-   "Lampa wisi pod sufitem."
-  ],
-  "examples_en": [
-   "The lamp hangs from the ceiling."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.07,
-  "share": 98.0,
-  "hint": "top of a room",
-  "hint_context": "a high ceiling",
-  "example_marks": [
-   {
-    "text": "sufitem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 640
- },
- {
-  "id": "łańcuch",
-  "front": "łańcuch",
-  "lemma": "łańcuch",
-  "back": "chain",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "garland"
-  ],
-  "definition": "a chain; on a Christmas tree: a garland",
-  "examples": [
-   "Dzieci robią łańcuch z papieru."
-  ],
-  "examples_en": [
-   "The children make a paper garland."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.44,
-  "share": 98.0,
-  "hint": "links, garland",
-  "hint_context": "a paper chain",
-  "example_marks": [
-   {
-    "text": "łańcuch",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 642
- },
- {
-  "id": "światełka",
-  "front": "światełka",
-  "lemma": "światełka",
-  "back": "fairy lights",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "Christmas lights"
-  ],
-  "definition": "small lights on a tree or a window",
-  "examples": [
-   "Światełka świecą na choince."
-  ],
-  "examples_en": [
-   "The lights are shining on the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.59,
-  "share": 98.0,
-  "hint": "on the tree",
-  "hint_context": "turn on the lights",
-  "example_marks": [
-   {
-    "text": "Światełka",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 644
- },
- {
-  "id": "miód",
-  "front": "miód",
-  "lemma": "miód",
-  "back": "honey",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "honey",
-  "examples": [
-   "Piję herbatę z miodem."
-  ],
-  "examples_en": [
-   "I drink tea with honey."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.26,
-  "share": 98.0,
-  "hint": "from bees",
-  "hint_context": "tea with honey",
-  "example_marks": [
-   {
-    "text": "miodem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 646
- },
- {
-  "id": "piekarnik",
-  "front": "piekarnik",
-  "lemma": "piekarnik",
-  "back": "oven",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "an oven",
-  "examples": [
-   "Ciasto jest jeszcze w piekarniku."
-  ],
-  "examples_en": [
-   "The cake is still in the oven."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.69,
-  "share": 98.0,
-  "hint": "for baking",
-  "hint_context": "in the oven",
-  "example_marks": [
-   {
-    "text": "piekarniku",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 647
- },
- {
-  "id": "chować",
-  "front": "chować",
-  "lemma": "chować",
-  "back": "hide",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "put away"
-  ],
-  "definition": "to hide; to put away",
-  "examples": [
-   "Mama chowa prezenty w szafie."
-  ],
-  "examples_en": [
-   "Mum hides the presents in the wardrobe."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 4.18,
-  "share": 98.0,
-  "hint": "out of sight",
-  "hint_context": "hide the presents",
-  "example_marks": [
-   {
-    "text": "chowa",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "schować",
-  "order": 648
- },
- {
-  "id": "cynamon",
-  "front": "cynamon",
-  "lemma": "cynamon",
-  "back": "cinnamon",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "cinnamon",
-  "examples": [
-   "Szarlotka z cynamonem pachnie świętami."
-  ],
-  "examples_en": [
-   "Apple pie with cinnamon smells like Christmas."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.41,
-  "share": 98.0,
-  "hint": "spice",
-  "hint_context": "a pinch of cinnamon",
-  "example_marks": [
-   {
-    "text": "cynamonem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 649
- },
- {
-  "id": "gwiazdka",
-  "front": "gwiazdka",
-  "lemma": "gwiazdka",
-  "back": "first star",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "little star"
-  ],
-  "definition": "a little star; on Christmas Eve the first star in the sky",
-  "examples": [
-   "Dzieci czekają na pierwszą gwiazdkę."
-  ],
-  "examples_en": [
-   "The children are waiting for the first star."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.14,
-  "share": 98.0,
-  "hint": "Christmas Eve sky",
-  "hint_context": "the first star",
-  "example_marks": [
-   {
-    "text": "gwiazdkę",
-    "nth": 1
-   }
-  ],
-  "order": 650
- },
- {
-  "id": "kształt",
-  "front": "kształt",
-  "lemma": "kształt",
-  "back": "shape",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "form"
-  ],
-  "definition": "a shape ('w kształcie' = in the shape of)",
-  "examples": [
-   "Ta bombka ma kształt serca."
-  ],
-  "examples_en": [
-   "This bauble is in the shape of a heart."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.8,
-  "share": 98.0,
-  "hint": "outline",
-  "hint_context": "in the shape of",
-  "example_marks": [
-   {
-    "text": "kształt",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 652
- },
- {
-  "id": "lukier",
-  "front": "lukier",
-  "lemma": "lukier",
-  "back": "icing",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "frosting"
-  ],
-  "definition": "sugar icing",
-  "examples": [
-   "Pierniki z lukrem są najlepsze."
-  ],
-  "examples_en": [
-   "Gingerbread with icing is the best."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.12,
-  "share": 98.0,
-  "hint": "on cookies",
-  "hint_context": "white icing",
-  "example_marks": [
-   {
-    "text": "lukrem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 653
- },
- {
-  "id": "ozdabiać",
-  "front": "ozdabiać",
-  "lemma": "ozdabiać",
-  "back": "decorate",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "adorn"
-  ],
-  "definition": "to decorate, to make pretty",
-  "examples": [
-   "Dzieci ozdabiają pierniki lukrem."
-  ],
-  "examples_en": [
-   "The children decorate the gingerbread with icing."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.98,
-  "share": 98.0,
-  "hint": "make pretty",
-  "hint_context": "decorate cookies",
-  "example_marks": [
-   {
-    "text": "ozdabiają",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "ozdobić",
-  "order": 654
- },
- {
-  "id": "przyprawa",
-  "front": "przyprawa",
-  "lemma": "przyprawa",
-  "back": "spice",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "seasoning"
-  ],
-  "definition": "a spice or seasoning",
-  "examples": [
-   "Do pierników potrzebujesz dużo przypraw."
-  ],
-  "examples_en": [
-   "For gingerbread you need lots of spices."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.92,
-  "share": 98.0,
-  "hint": "for flavor",
-  "hint_context": "spices",
-  "example_marks": [
-   {
-    "text": "przypraw",
-    "nth": 1
-   }
-  ],
-  "order": 655
- },
- {
-  "id": "puszka",
-  "front": "puszka",
-  "lemma": "puszka",
-  "back": "tin",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "can"
-  ],
-  "definition": "a tin, can or metal box",
-  "examples": [
-   "Ciastka są w puszce na półce."
-  ],
-  "examples_en": [
-   "The cookies are in the tin on the shelf."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.27,
-  "share": 98.0,
-  "hint": "metal box",
-  "hint_context": "a cookie tin",
-  "example_marks": [
-   {
-    "text": "puszce",
-    "nth": 1
-   }
-  ],
-  "order": 656
- },
- {
-  "id": "surowy",
-  "front": "surowy",
-  "lemma": "surowy",
-  "back": "raw",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "raw, uncooked",
-  "examples": [
-   "Nie jedz surowego mięsa."
-  ],
-  "examples_en": [
-   "Don't eat raw meat."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.43,
-  "lemma_id": "surowy",
-  "sense_index": 1,
-  "sense_count": 2,
-  "cue": "Nie jedz surowego mięsa.",
-  "share": 70.0,
-  "hint": "not cooked",
-  "hint_context": "raw dough",
-  "example_marks": [
-   {
-    "text": "surowego",
-    "nth": 1
-   }
-  ],
-  "order": 658
- },
- {
-  "id": "twardy",
-  "front": "twardy",
-  "lemma": "twardy",
-  "back": "hard",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "firm",
-   "tough"
-  ],
-  "definition": "hard, firm (not soft)",
-  "examples": [
-   "Ten chleb jest twardy."
-  ],
-  "examples_en": [
-   "This bread is hard."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.71,
-  "share": 98.0,
-  "hint": "not soft",
-  "hint_context": "hard as stone",
-  "example_marks": [
-   {
-    "text": "twardy",
-    "nth": 1
-   }
-  ],
-  "order": 659
- },
- {
-  "id": "wałkować",
-  "front": "wałkować",
-  "lemma": "wałkować",
-  "back": "roll out",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to roll out dough with a rolling pin",
-  "examples": [
-   "Najpierw wałkujemy ciasto."
-  ],
-  "examples_en": [
-   "First we roll out the dough."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 2.79,
-  "share": 98.0,
-  "hint": "with a rolling pin",
-  "hint_context": "roll out the dough",
-  "example_marks": [
-   {
-    "text": "wałkujemy",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "rozwałkować",
-  "order": 660
- },
- {
-  "id": "wycinać",
-  "front": "wycinać",
-  "lemma": "wycinać",
-  "back": "cut out",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to cut out (shapes from paper or dough)",
-  "examples": [
-   "Dzieci wycinają gwiazdki z papieru."
-  ],
-  "examples_en": [
-   "The children cut stars out of paper."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.95,
-  "share": 98.0,
-  "hint": "shapes",
-  "hint_context": "cut out stars",
-  "example_marks": [
-   {
-    "text": "wycinają",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "wyciąć",
-  "order": 661
- },
- {
-  "id": "Wigilia",
-  "front": "Wigilia",
-  "lemma": "Wigilia",
-  "back": "Christmas Eve",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "December 24, with a meatless family supper",
-  "examples": [
-   "Na Wigilię zawsze jemy barszcz z uszkami."
-  ],
-  "examples_en": [
-   "On Christmas Eve we always eat borscht with mushroom dumplings."
-  ],
-  "claude": true,
-  "topic": "holidays",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.03,
-  "share": 90.0,
-  "hint": "Dec 24 supper",
-  "hint_context": "Christmas Eve dinner",
-  "example_marks": [
-   {
-    "text": "Wigilię",
-    "nth": 1
-   }
-  ],
-  "order": 664
- },
- {
-  "id": "karp",
-  "front": "karp",
-  "lemma": "karp",
-  "back": "carp",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "carp – the Christmas Eve fish in Poland",
-  "examples": [
-   "Na Wigilię jemy smażonego karpia."
-  ],
-  "examples_en": [
-   "On Christmas Eve we eat fried carp."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.66,
-  "share": 98.0,
-  "hint": "Christmas Eve fish",
-  "hint_context": "fried carp",
-  "example_marks": [
-   {
-    "text": "karpia",
-    "nth": 1
-   }
-  ],
-  "animacy": "anim",
-  "order": 665
- },
- {
-  "id": "opłatek",
-  "front": "opłatek",
-  "lemma": "opłatek",
-  "back": "Christmas wafer",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "wafer"
-  ],
-  "definition": "a thin wafer shared on Christmas Eve with wishes",
-  "examples": [
-   "Dzielimy się opłatkiem przed kolacją."
-  ],
-  "examples_en": [
-   "We share the wafer before supper."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.2,
-  "share": 98.0,
-  "hint": "shared on Wigilia",
-  "hint_context": "share the wafer",
-  "example_marks": [
-   {
-    "text": "opłatkiem",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 666
- },
- {
-  "id": "potrawa",
-  "front": "potrawa",
-  "lemma": "potrawa",
-  "back": "dish",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a dish, a prepared meal",
-  "examples": [
-   "Na Wigilię jest dwanaście potraw."
-  ],
-  "examples_en": [
-   "On Christmas Eve there are twelve dishes."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.14,
-  "share": 98.0,
-  "hint": "prepared food",
-  "hint_context": "a traditional dish",
-  "example_marks": [
-   {
-    "text": "potraw",
-    "nth": 1
-   }
-  ],
-  "order": 667
- },
- {
-  "id": "barszcz",
-  "front": "barszcz",
-  "lemma": "barszcz",
-  "back": "beet soup",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "borscht"
-  ],
-  "definition": "red beet soup (on Wigilia with uszka)",
-  "examples": [
-   "Barszcz z uszkami to moja ulubiona zupa."
-  ],
-  "examples_en": [
-   "Beet soup with little dumplings is my favorite soup."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.48,
-  "share": 98.0,
-  "hint": "red soup",
-  "hint_context": "beet soup with uszka",
-  "example_marks": [
-   {
-    "text": "Barszcz",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 668
- },
- {
-  "id": "kapusta",
-  "front": "kapusta",
-  "lemma": "kapusta",
-  "back": "cabbage",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "cabbage (also sauerkraut: 'kiszona kapusta')",
-  "examples": [
-   "Pierogi z kapustą i grzybami są pyszne."
-  ],
-  "examples_en": [
-   "Pierogi with cabbage and mushrooms are delicious."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.9,
-  "share": 98.0,
-  "hint": "vegetable",
-  "hint_context": "cabbage with mushrooms",
-  "example_marks": [
-   {
-    "text": "kapustą",
-    "nth": 1
-   }
-  ],
-  "order": 670
- },
- {
-  "id": "niespodziewany",
-  "front": "niespodziewany",
-  "lemma": "niespodziewany",
-  "back": "unexpected",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "unexpected",
-  "examples": [
-   "Mamy niespodziewanego gościa!"
-  ],
-  "examples_en": [
-   "We have an unexpected guest!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.02,
-  "share": 98.0,
-  "hint": "surprise",
-  "hint_context": "an unexpected visit",
-  "example_marks": [
-   {
-    "text": "niespodziewanego",
-    "nth": 1
-   }
-  ],
-  "order": 671
- },
- {
-  "id": "obrus",
-  "front": "obrus",
-  "lemma": "obrus",
-  "back": "tablecloth",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a tablecloth",
-  "examples": [
-   "Na stole leży biały obrus."
-  ],
-  "examples_en": [
-   "There's a white tablecloth on the table."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.14,
-  "share": 98.0,
-  "hint": "on the table",
-  "hint_context": "a white tablecloth",
-  "example_marks": [
-   {
-    "text": "obrus",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 672
- },
- {
-  "id": "pukać",
-  "front": "pukać",
-  "lemma": "pukać",
-  "back": "knock",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "to knock (at a door)",
-  "examples": [
-   "Ktoś puka do drzwi."
-  ],
-  "examples_en": [
-   "Someone is knocking at the door."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 3.81,
-  "share": 98.0,
-  "hint": "at the door",
-  "hint_context": "knock on the door",
-  "example_marks": [
-   {
-    "text": "puka",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "zapukać",
-  "order": 673
- },
- {
-  "id": "siano",
-  "front": "siano",
-  "lemma": "siano",
-  "back": "hay",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "dried grass; on Wigilia a little goes under the tablecloth",
-  "examples": [
-   "Pod obrusem kładziemy trochę siana."
-  ],
-  "examples_en": [
-   "We put a little hay under the tablecloth."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "n",
-  "zipf": 3.81,
-  "share": 98.0,
-  "hint": "dried grass",
-  "hint_context": "a little hay",
-  "example_marks": [
-   {
-    "text": "siana",
-    "nth": 1
-   }
-  ],
-  "order": 674
- },
- {
-  "id": "uszka",
-  "front": "uszka",
-  "lemma": "uszka",
-  "back": "little dumplings",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "mushroom dumplings"
-  ],
-  "definition": "tiny mushroom dumplings served in beet soup",
-  "examples": [
-   "Babcia lepi uszka z grzybami."
-  ],
-  "examples_en": [
-   "Grandma makes little mushroom dumplings."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 3.11,
-  "share": 98.0,
-  "hint": "in beet soup",
-  "hint_context": "barszcz with uszka",
-  "example_marks": [
-   {
-    "text": "uszka",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 676
- },
- {
-  "id": "zaspa",
-  "front": "zaspa",
-  "lemma": "zaspa",
-  "back": "snowdrift",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a snowdrift",
-  "examples": [
-   "Samochód utknął w zaspie."
-  ],
-  "examples_en": [
-   "The car got stuck in a snowdrift."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.03,
-  "share": 98.0,
-  "hint": "pile of snow",
-  "hint_context": "stuck in a snowdrift",
-  "example_marks": [
-   {
-    "text": "zaspie",
-    "nth": 1
-   }
-  ],
-  "order": 678
- },
- {
-  "id": "Pasterka",
-  "front": "Pasterka",
-  "lemma": "Pasterka",
-  "back": "Midnight Mass",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "Christmas Mass at midnight",
-  "examples": [
-   "O północy idziemy na Pasterkę."
-  ],
-  "examples_en": [
-   "At midnight we go to Midnight Mass."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 2.74,
-  "share": 98.0,
-  "hint": "Christmas, midnight",
-  "hint_context": "go to Midnight Mass",
-  "example_marks": [
-   {
-    "text": "Pasterkę",
-    "nth": 1
-   }
-  ],
-  "order": 680
- },
- {
-  "id": "Wesołych Świąt",
-  "front": "Wesołych Świąt!",
-  "lemma": "Wesołych Świąt",
-  "back": "Merry Christmas!",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "Happy holidays!"
-  ],
-  "definition": "the usual Christmas greeting",
-  "examples": [
-   "Wesołych Świąt i szczęśliwego Nowego Roku!"
-  ],
-  "examples_en": [
-   "Merry Christmas and a happy New Year!"
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Expression",
-  "gender": "",
-  "zipf": 4.42,
-  "share": 98.0,
-  "hint": "greeting",
-  "hint_context": "say Merry Christmas",
-  "example_marks": [
-   {
-    "text": "Wesołych Świąt",
-    "nth": 1
-   }
-  ],
-  "order": 682
- },
- {
-  "id": "kolęda",
-  "front": "kolęda",
-  "lemma": "kolęda",
-  "back": "Christmas carol",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "carol"
-  ],
-  "definition": "a Christmas carol",
-  "examples": [
-   "Śpiewamy kolędy przy choince."
-  ],
-  "examples_en": [
-   "We sing carols by the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.7,
-  "share": 98.0,
-  "hint": "Christmas song",
-  "hint_context": "sing carols",
-  "example_marks": [
-   {
-    "text": "kolędy",
-    "nth": 1
-   }
-  ],
-  "order": 683
- },
- {
-  "id": "zmęczony",
-  "front": "zmęczony",
-  "lemma": "zmęczony",
-  "back": "tired",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "tired",
-  "examples": [
-   "Jestem bardzo zmęczona po podróży."
-  ],
-  "examples_en": [
-   "I'm very tired after the journey."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.52,
-  "share": 98.0,
-  "hint": "need rest",
-  "hint_context": "too tired",
-  "example_marks": [
-   {
-    "text": "zmęczona",
-    "nth": 1
-   }
-  ],
-  "order": 684
- },
- {
-  "id": "mróz",
-  "front": "mróz",
-  "lemma": "mróz",
-  "back": "frost",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "freezing cold"
-  ],
-  "definition": "frost, freezing weather",
-  "examples": [
-   "Dzisiaj jest dziesięć stopni mrozu."
-  ],
-  "examples_en": [
-   "It's ten degrees below zero today."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.93,
-  "share": 98.0,
-  "hint": "below zero",
-  "hint_context": "a hard frost",
-  "example_marks": [
-   {
-    "text": "mrozu",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 686
- },
- {
-  "id": "organy",
-  "front": "organy",
-  "lemma": "organy",
-  "back": "organ",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "the (pipe) organ; plural only",
-  "examples": [
-   "W kościele grają organy."
-  ],
-  "examples_en": [
-   "The organ is playing in the church."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "",
-  "zipf": 4.54,
-  "share": 98.0,
-  "hint": "instrument in church",
-  "hint_context": "play the organ",
-  "example_marks": [
-   {
-    "text": "organy",
-    "nth": 1
-   }
-  ],
-  "number": "pl",
-  "order": 688
- },
- {
-  "id": "przyszły",
-  "front": "przyszły",
-  "lemma": "przyszły",
-  "back": "next",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "future"
-  ],
-  "definition": "next (week, year), future",
-  "examples": [
-   "W przyszłym tygodniu mam urlop."
-  ],
-  "examples_en": [
-   "Next week I'm on vacation."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
-  "zipf": 4.98,
-  "share": 98.0,
-  "hint": "w przyszłym…",
-  "hint_context": "next year",
-  "example_marks": [
-   {
-    "text": "przyszłym",
-    "nth": 1
-   }
-  ],
-  "order": 690
- },
- {
-  "id": "zwrotka",
-  "front": "zwrotka",
-  "lemma": "zwrotka",
-  "back": "verse",
-  "band": 2,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "stanza"
-  ],
-  "definition": "a verse of a song",
-  "examples": [
-   "Znam tylko pierwszą zwrotkę."
-  ],
-  "examples_en": [
-   "I only know the first verse."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.43,
-  "share": 98.0,
-  "hint": "part of a song",
-  "hint_context": "the first verse",
-  "example_marks": [
-   {
-    "text": "zwrotkę",
-    "nth": 1
-   }
-  ],
-  "order": 692
- },
- {
   "id": "bo~particle",
   "front": "bo",
   "lemma": "bo",
@@ -8937,7 +7164,7 @@
     "nth": 1
    }
   ],
-  "order": 1119
+  "order": 1063
  },
  {
   "id": "rzeka",
@@ -8969,7 +7196,7 @@
     "nth": 1
    }
   ],
-  "order": 1120
+  "order": 1064
  },
  {
   "id": "pić",
@@ -9003,7 +7230,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wypić",
-  "order": 1121
+  "order": 1065
+ },
+ {
+  "id": "przyszły",
+  "front": "przyszły",
+  "lemma": "przyszły",
+  "back": "next",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "future"
+  ],
+  "definition": "next (week, year), future",
+  "examples": [
+   "W przyszłym tygodniu mam urlop."
+  ],
+  "examples_en": [
+   "Next week I'm on vacation."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.98,
+  "share": 98.0,
+  "hint": "the coming one (week, year)",
+  "hint_context": "next year",
+  "example_marks": [
+   {
+    "text": "przyszłym",
+    "nth": 1
+   }
+  ],
+  "order": 1066
  },
  {
   "id": "piątek",
@@ -9036,7 +7297,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1124
+  "order": 1069
  },
  {
   "id": "zdrowy",
@@ -9071,7 +7332,7 @@
     "nth": 1
    }
   ],
-  "order": 1127
+  "order": 1072
  },
  {
   "id": "życzyć",
@@ -9104,7 +7365,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1128
+  "order": 1073
  },
  {
   "id": "kupować",
@@ -9138,7 +7399,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "kupić",
-  "order": 1129
+  "order": 1074
  },
  {
   "id": "przychodzić",
@@ -9174,7 +7435,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjść",
-  "order": 1130
+  "order": 1075
  },
  {
   "id": "zjeść",
@@ -9210,7 +7471,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "jeść",
-  "order": 1131
+  "order": 1076
  },
  {
   "id": "autobus",
@@ -9243,7 +7504,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1134
+  "order": 1079
  },
  {
   "id": "bawić się",
@@ -9280,7 +7541,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pobawić się",
-  "order": 1135
+  "order": 1080
  },
  {
   "id": "sprzedać",
@@ -9314,7 +7575,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "sprzedawać",
-  "order": 1136
+  "order": 1081
  },
  {
   "id": "strach",
@@ -9347,7 +7608,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1137
+  "order": 1082
  },
  {
   "id": "weekend",
@@ -9380,7 +7641,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1138
+  "order": 1083
  },
  {
   "id": "zbierać",
@@ -9417,7 +7678,48 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zebrać",
-  "order": 1139
+  "order": 1084
+ },
+ {
+  "id": "stawiać",
+  "front": "stawiać",
+  "lemma": "stawiać",
+  "back": "put",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "place",
+   "stand"
+  ],
+  "definition": "to put something (upright)",
+  "examples": [
+   "Stawiam kubek na stole."
+  ],
+  "examples_en": [
+   "I put the mug on the table."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.03,
+  "lemma_id": "stawiać",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Stawiam kubek na stole.",
+  "share": 75.0,
+  "hint": "standing up",
+  "hint_context": "put on the table",
+  "example_marks": [
+   {
+    "text": "Stawiam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "postawić",
+  "order": 1085
  },
  {
   "id": "interesować się",
@@ -9451,7 +7753,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zainteresować się",
-  "order": 1140
+  "order": 1086
  },
  {
   "id": "adres",
@@ -9484,7 +7786,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1143
+  "order": 1089
  },
  {
   "id": "gorący",
@@ -9516,7 +7818,7 @@
     "nth": 1
    }
   ],
-  "order": 1144
+  "order": 1090
  },
  {
   "id": "kwiat",
@@ -9549,7 +7851,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1145
+  "order": 1091
  },
  {
   "id": "piwo",
@@ -9581,7 +7883,7 @@
     "nth": 1
    }
   ],
-  "order": 1147
+  "order": 1093
  },
  {
   "id": "płakać",
@@ -9616,7 +7918,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1148
+  "order": 1094
  },
  {
   "id": "dochodzić",
@@ -9652,7 +7954,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "dojść",
-  "order": 1149
+  "order": 1095
  },
  {
   "id": "świadek",
@@ -9687,7 +7989,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1150
+  "order": 1096
  },
  {
   "id": "mięso",
@@ -9719,7 +8021,7 @@
     "nth": 1
    }
   ],
-  "order": 1152
+  "order": 1098
  },
  {
   "id": "sekunda",
@@ -9753,7 +8055,7 @@
     "nth": 1
    }
   ],
-  "order": 1153
+  "order": 1099
  },
  {
   "id": "ślub",
@@ -9788,7 +8090,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1154
+  "order": 1100
  },
  {
   "id": "dziadek",
@@ -9823,7 +8125,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1155
+  "order": 1101
  },
  {
   "id": "tani",
@@ -9857,7 +8159,7 @@
     "nth": 1
    }
   ],
-  "order": 1156
+  "order": 1102
  },
  {
   "id": "śpiewać",
@@ -9891,7 +8193,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaśpiewać",
-  "order": 1157
+  "order": 1103
  },
  {
   "id": "para",
@@ -9927,7 +8229,7 @@
     "nth": 1
    }
   ],
-  "order": 1159
+  "order": 1105
  },
  {
   "id": "cześć",
@@ -9962,7 +8264,7 @@
     "nth": 1
    }
   ],
-  "order": 1160
+  "order": 1106
  },
  {
   "id": "krzyczeć",
@@ -9999,7 +8301,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "krzyknąć",
-  "order": 1161
+  "order": 1107
+ },
+ {
+  "id": "ramię",
+  "front": "ramię",
+  "lemma": "ramię",
+  "back": "shoulder",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "arm"
+  ],
+  "definition": "the shoulder; also the (upper) arm",
+  "examples": [
+   "Boli mnie ramię."
+  ],
+  "examples_en": [
+   "My shoulder hurts."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.84,
+  "share": 98.0,
+  "hint": "body part",
+  "hint_context": "on his shoulder",
+  "example_marks": [
+   {
+    "text": "ramię",
+    "nth": 1
+   }
+  ],
+  "order": 1108
  },
  {
   "id": "rower",
@@ -10034,7 +8370,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1162
+  "order": 1109
  },
  {
   "id": "sąsiad",
@@ -10067,7 +8403,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1163
+  "order": 1110
  },
  {
   "id": "wiosna",
@@ -10099,7 +8435,7 @@
     "nth": 1
    }
   ],
-  "order": 1164
+  "order": 1111
  },
  {
   "id": "czwarty",
@@ -10131,7 +8467,7 @@
     "nth": 1
    }
   ],
-  "order": 1167
+  "order": 1114
  },
  {
   "id": "nos",
@@ -10164,7 +8500,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1170
+  "order": 1117
  },
  {
   "id": "otwierać",
@@ -10198,7 +8534,42 @@
   ],
   "aspect": "impf",
   "aspect_pair": "otworzyć",
-  "order": 1171
+  "order": 1118
+ },
+ {
+  "id": "kształt",
+  "front": "kształt",
+  "lemma": "kształt",
+  "back": "shape",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "form"
+  ],
+  "definition": "a shape ('w kształcie' = in the shape of)",
+  "examples": [
+   "Ta bombka ma kształt serca."
+  ],
+  "examples_en": [
+   "This bauble is in the shape of a heart."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.8,
+  "share": 98.0,
+  "hint": "outline",
+  "hint_context": "in the shape of",
+  "example_marks": [
+   {
+    "text": "kształt",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1121
  },
  {
   "id": "wysoko",
@@ -10232,7 +8603,7 @@
     "nth": 1
    }
   ],
-  "order": 1174
+  "order": 1122
  },
  {
   "id": "wychodzić za mąż",
@@ -10266,7 +8637,7 @@
     "nth": 1
    }
   ],
-  "order": 1175
+  "order": 1123
  },
  {
   "id": "klucz",
@@ -10299,7 +8670,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1176
+  "order": 1124
  },
  {
   "id": "mleko",
@@ -10331,7 +8702,7 @@
     "nth": 1
    }
   ],
-  "order": 1177
+  "order": 1125
  },
  {
   "id": "zakupy",
@@ -10366,7 +8737,7 @@
    }
   ],
   "number": "pl",
-  "order": 1178
+  "order": 1126
  },
  {
   "id": "siedem",
@@ -10398,7 +8769,7 @@
     "nth": 1
    }
   ],
-  "order": 1179
+  "order": 1127
  },
  {
   "id": "przyjemność",
@@ -10430,7 +8801,7 @@
     "nth": 1
    }
   ],
-  "order": 1181
+  "order": 1129
  },
  {
   "id": "taniec",
@@ -10463,7 +8834,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1182
+  "order": 1130
  },
  {
   "id": "deszcz",
@@ -10496,7 +8867,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1183
+  "order": 1131
  },
  {
   "id": "zabierać",
@@ -10533,7 +8904,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zabrać",
-  "order": 1184
+  "order": 1132
  },
  {
   "id": "jasne",
@@ -10567,7 +8938,7 @@
     "nth": 1
    }
   ],
-  "order": 1186
+  "order": 1134
  },
  {
   "id": "oddawać",
@@ -10603,7 +8974,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "oddać",
-  "order": 1187
+  "order": 1135
  },
  {
   "id": "pogoda",
@@ -10635,7 +9006,42 @@
     "nth": 1
    }
   ],
-  "order": 1188
+  "order": 1136
+ },
+ {
+  "id": "twardy",
+  "front": "twardy",
+  "lemma": "twardy",
+  "back": "hard",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "firm",
+   "tough"
+  ],
+  "definition": "hard, firm (not soft)",
+  "examples": [
+   "Ten chleb jest twardy."
+  ],
+  "examples_en": [
+   "This bread is hard."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.71,
+  "share": 98.0,
+  "hint": "not soft",
+  "hint_context": "hard as stone",
+  "example_marks": [
+   {
+    "text": "twardy",
+    "nth": 1
+   }
+  ],
+  "order": 1140
  },
  {
   "id": "piąty",
@@ -10667,7 +9073,7 @@
     "nth": 1
    }
   ],
-  "order": 1192
+  "order": 1142
  },
  {
   "id": "chętnie",
@@ -10702,7 +9108,7 @@
     "nth": 1
    }
   ],
-  "order": 1193
+  "order": 1143
  },
  {
   "id": "zero",
@@ -10737,7 +9143,7 @@
     "nth": 1
    }
   ],
-  "order": 1196
+  "order": 1146
  },
  {
   "id": "miło",
@@ -10763,7 +9169,7 @@
   "gender": "",
   "zipf": 4.82,
   "share": 98.0,
-  "hint": "Miło mi…",
+  "hint": "pleasantly; used in 'nice to meet you'",
   "hint_context": "nice to meet you",
   "example_marks": [
    {
@@ -10771,7 +9177,7 @@
     "nth": 1
    }
   ],
-  "order": 1200
+  "order": 1150
  },
  {
   "id": "uśmiech",
@@ -10804,7 +9210,41 @@
    }
   ],
   "animacy": "inan",
-  "order": 1201
+  "order": 1151
+ },
+ {
+  "id": "sięgać",
+  "front": "sięgać",
+  "lemma": "sięgać",
+  "back": "reach",
+  "band": 2,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to reach (up to something)",
+  "examples": [
+   "Nie sięgam do górnej półki."
+  ],
+  "examples_en": [
+   "I can't reach the top shelf."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.66,
+  "share": 98.0,
+  "hint": "stretch up to",
+  "hint_context": "reach the shelf",
+  "example_marks": [
+   {
+    "text": "sięgam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "sięgnąć",
+  "order": 1152
  },
  {
   "id": "osiem",
@@ -10836,7 +9276,7 @@
     "nth": 1
    }
   ],
-  "order": 1202
+  "order": 1153
  },
  {
   "id": "sto",
@@ -10870,7 +9310,7 @@
     "nth": 1
    }
   ],
-  "order": 1203
+  "order": 1154
  },
  {
   "id": "pizza",
@@ -10902,7 +9342,7 @@
     "nth": 1
    }
   ],
-  "order": 1204
+  "order": 1155
  },
  {
   "id": "ratować",
@@ -10938,7 +9378,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "uratować",
-  "order": 1205
+  "order": 1156
  },
  {
   "id": "łazienka",
@@ -10970,7 +9410,7 @@
     "nth": 1
    }
   ],
-  "order": 1206
+  "order": 1157
  },
  {
   "id": "jesień",
@@ -11004,7 +9444,7 @@
     "nth": 1
    }
   ],
-  "order": 1207
+  "order": 1158
  },
  {
   "id": "chleb",
@@ -11037,7 +9477,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1210
+  "order": 1161
  },
  {
   "id": "dziesięć",
@@ -11069,7 +9509,7 @@
     "nth": 1
    }
   ],
-  "order": 1211
+  "order": 1162
  },
  {
   "id": "wesoły",
@@ -11104,7 +9544,7 @@
     "nth": 1
    }
   ],
-  "order": 1212
+  "order": 1163
  },
  {
   "id": "iść#2",
@@ -11144,7 +9584,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pójść",
-  "order": 1213
+  "order": 1164
  },
  {
   "id": "gratulacje",
@@ -11177,7 +9617,7 @@
    }
   ],
   "number": "pl",
-  "order": 1214
+  "order": 1165
  },
  {
   "id": "turysta",
@@ -11210,7 +9650,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1215
+  "order": 1166
  },
  {
   "id": "gratulować",
@@ -11244,7 +9684,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pogratulować",
-  "order": 1216
+  "order": 1167
  },
  {
   "id": "piętro",
@@ -11278,7 +9718,7 @@
     "nth": 1
    }
   ],
-  "order": 1217
+  "order": 1168
  },
  {
   "id": "przystanek",
@@ -11313,7 +9753,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1218
+  "order": 1169
  },
  {
   "id": "zamek",
@@ -11350,7 +9790,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1219
+  "order": 1170
  },
  {
   "id": "dziura",
@@ -11382,7 +9822,7 @@
     "nth": 1
    }
   ],
-  "order": 1220
+  "order": 1171
  },
  {
   "id": "łamać",
@@ -11416,7 +9856,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "złamać",
-  "order": 1221
+  "order": 1172
  },
  {
   "id": "mały#2",
@@ -11454,7 +9894,7 @@
     "nth": 1
    }
   ],
-  "order": 1226
+  "order": 1178
  },
  {
   "id": "dobranoc",
@@ -11486,7 +9926,7 @@
     "nth": 1
    }
   ],
-  "order": 1230
+  "order": 1183
  },
  {
   "id": "język#2",
@@ -11523,7 +9963,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1233
+  "order": 1186
  },
  {
   "id": "prosto",
@@ -11557,7 +9997,7 @@
     "nth": 1
    }
   ],
-  "order": 1235
+  "order": 1188
  },
  {
   "id": "ręka#2",
@@ -11593,7 +10033,7 @@
     "nth": 1
    }
   ],
-  "order": 1236
+  "order": 1189
  },
  {
   "id": "zobaczyć#2",
@@ -11621,7 +10061,7 @@
   "sense_count": 2,
   "cue": "Zobacz, jaki piękny zachód słońca!",
   "share": 13.0,
-  "hint": "zobacz! – look!",
+  "hint": "as a command: look!",
   "hint_context": "look at that",
   "example_marks": [
    {
@@ -11631,7 +10071,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "widzieć",
-  "order": 1247
+  "order": 1201
  },
  {
   "id": "dziewięć",
@@ -11663,7 +10103,7 @@
     "nth": 1
    }
   ],
-  "order": 1250
+  "order": 1205
  },
  {
   "id": "pani#2",
@@ -11701,7 +10141,7 @@
     "nth": 1
    }
   ],
-  "order": 1253
+  "order": 1209
  },
  {
   "id": "pewnie#2",
@@ -11739,7 +10179,7 @@
     "nth": 1
    }
   ],
-  "order": 1254
+  "order": 1210
  },
  {
   "id": "duży#2",
@@ -11777,7 +10217,7 @@
     "nth": 1
    }
   ],
-  "order": 1256
+  "order": 1212
  },
  {
   "id": "drogi#2",
@@ -11813,7 +10253,7 @@
     "nth": 1
    }
   ],
-  "order": 1267
+  "order": 1223
  },
  {
   "id": "klasa#2",
@@ -11851,7 +10291,7 @@
     "nth": 1
    }
   ],
-  "order": 1268
+  "order": 1224
  },
  {
   "id": "reszta#2",
@@ -11887,7 +10327,7 @@
     "nth": 1
    }
   ],
-  "order": 1269
+  "order": 1225
  },
  {
   "id": "para#2",
@@ -11923,7 +10363,7 @@
     "nth": 1
    }
   ],
-  "order": 1273
+  "order": 1229
  },
  {
   "id": "pokój#2",
@@ -11960,7 +10400,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1282
+  "order": 1242
  },
  {
   "id": "pan#3",
@@ -11999,7 +10439,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1301
+  "order": 1267
  },
  {
   "id": "pani#3",
@@ -12037,6 +10477,6 @@
     "nth": 1
    }
   ],
-  "order": 1311
+  "order": 1279
  }
 ]

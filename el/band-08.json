@@ -204,6 +204,106 @@
   "order": 369
  },
  {
+  "id": "επιπλωμένος",
+  "front": "επιπλωμένος",
+  "lemma": "επιπλωμένος",
+  "back": "furnished",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "furnished",
+  "examples": [
+   "Ψάχνω επιπλωμένο διαμέρισμα."
+  ],
+  "examples_en": [
+   "I'm looking for a furnished flat."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "comes with furniture",
+  "hint_context": "a furnished room",
+  "example_marks": [
+   {
+    "text": "επιπλωμένο",
+    "nth": 1
+   }
+  ],
+  "order": 1145
+ },
+ {
+  "id": "παζαρεύω",
+  "front": "παζαρεύω",
+  "lemma": "παζαρεύω",
+  "back": "haggle",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bargain"
+  ],
+  "definition": "to haggle, bargain",
+  "examples": [
+   "Στη λαϊκή όλοι παζαρεύουν."
+  ],
+  "examples_en": [
+   "At the market everyone haggles."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "argue about the price",
+  "hint_context": "haggle over the price",
+  "example_marks": [
+   {
+    "text": "παζαρεύουν",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "παζαρέψω",
+  "order": 1146
+ },
+ {
+  "id": "πανικοβάλλομαι",
+  "front": "πανικοβάλλομαι",
+  "lemma": "πανικοβάλλομαι",
+  "back": "panic",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to panic",
+  "examples": [
+   "Μην πανικοβάλλεσαι, όλα θα πάνε καλά."
+  ],
+  "examples_en": [
+   "Don't panic, everything will be fine."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "lose your calm",
+  "hint_context": "don't panic",
+  "example_marks": [
+   {
+    "text": "πανικοβάλλεσαι",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "πανικοβληθώ",
+  "order": 1147
+ },
+ {
   "id": "ίσως",
   "front": "ίσως",
   "lemma": "ίσως",
@@ -235,7 +335,7 @@
     "nth": 1
    }
   ],
-  "order": 1149
+  "order": 1148
  },
  {
   "id": "αμέσως",
@@ -267,6 +367,38 @@
   "example_marks": [
    {
     "text": "αμέσως",
+    "nth": 1
+   }
+  ],
+  "order": 1149
+ },
+ {
+  "id": "νωρίς",
+  "front": "νωρίς",
+  "lemma": "νωρίς",
+  "back": "early",
+  "band": 8,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "early",
+  "examples": [
+   "Αύριο ξυπνάμε νωρίς."
+  ],
+  "examples_en": [
+   "Tomorrow we're getting up early."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 0.0,
+  "share": 98.0,
+  "hint": "before the usual time",
+  "hint_context": "early in the morning",
+  "example_marks": [
+   {
+    "text": "νωρίς",
     "nth": 1
    }
   ],

@@ -1,5 +1,39 @@
 [
  {
+  "id": "θρανίο",
+  "front": "το θρανίο",
+  "lemma": "θρανίο",
+  "back": "school desk",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "desk"
+  ],
+  "definition": "a school desk",
+  "examples": [
+   "Κάθομαι στο πρώτο θρανίο."
+  ],
+  "examples_en": [
+   "I sit at the front desk."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.58,
+  "share": 98.0,
+  "hint": "desk in a classroom",
+  "hint_context": "the back desk",
+  "example_marks": [
+   {
+    "text": "θρανίο",
+    "nth": 1
+   }
+  ],
+  "order": 1115
+ },
+ {
   "id": "κάλτσα",
   "front": "η κάλτσα",
   "lemma": "κάλτσα",
@@ -29,7 +63,41 @@
     "nth": 1
    }
   ],
-  "order": 1129
+  "order": 1118
+ },
+ {
+  "id": "αόριστος",
+  "front": "ο αόριστος",
+  "lemma": "αόριστος",
+  "back": "aorist",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "simple past"
+  ],
+  "definition": "the aorist (simple past tense); (adj.) vague",
+  "examples": [
+   "Ο αόριστος του «τρώω» είναι «έφαγα»."
+  ],
+  "examples_en": [
+   "The aorist of 'τρώω' is 'έφαγα'."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.5,
+  "share": 98.0,
+  "hint": "the simple past tense",
+  "hint_context": "learn the aorist",
+  "example_marks": [
+   {
+    "text": "αόριστος",
+    "nth": 1
+   }
+  ],
+  "order": 1119
  },
  {
   "id": "ενενήντα",
@@ -61,7 +129,7 @@
     "nth": 1
    }
   ],
-  "order": 1135
+  "order": 1125
  },
  {
   "id": "στενοχωριέμαι",
@@ -96,7 +164,7 @@
    }
   ],
   "aspect_pair": "στενοχωρηθώ",
-  "order": 1138
+  "order": 1128
  },
  {
   "id": "κρυολόγημα",
@@ -130,7 +198,7 @@
     "nth": 1
    }
   ],
-  "order": 1139
+  "order": 1129
  },
  {
   "id": "ποτηράκι",
@@ -164,7 +232,42 @@
     "nth": 1
    }
   ],
-  "order": 1140
+  "order": 1130
+ },
+ {
+  "id": "ανακατεύω",
+  "front": "ανακατεύω",
+  "lemma": "ανακατεύω",
+  "back": "stir",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "mix"
+  ],
+  "definition": "to stir, mix",
+  "examples": [
+   "Ανακάτευε τη σούπα για να μην κολλήσει."
+  ],
+  "examples_en": [
+   "Keep stirring the soup so it doesn't stick."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.32,
+  "share": 98.0,
+  "hint": "move a spoon round",
+  "hint_context": "stir the sauce",
+  "example_marks": [
+   {
+    "text": "Ανακάτευε",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "ανακατέψω",
+  "order": 1132
  },
  {
   "id": "δεκαεπτά",
@@ -196,6 +299,41 @@
     "nth": 1
    }
   ],
-  "order": 1143
+  "order": 1134
+ },
+ {
+  "id": "βεβαίωση",
+  "front": "η βεβαίωση",
+  "lemma": "βεβαίωση",
+  "back": "certificate",
+  "band": 6,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "confirmation",
+   "proof"
+  ],
+  "definition": "a certificate, confirmation",
+  "examples": [
+   "Χρειάζομαι βεβαίωση από τον εργοδότη."
+  ],
+  "examples_en": [
+   "I need a certificate from my employer."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.3,
+  "share": 98.0,
+  "hint": "official paper confirming something",
+  "hint_context": "a certificate of address",
+  "example_marks": [
+   {
+    "text": "βεβαίωση",
+    "nth": 1
+   }
+  ],
+  "order": 1135
  }
 ]

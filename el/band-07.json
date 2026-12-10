@@ -1,5 +1,106 @@
 [
  {
+  "id": "νοίκι",
+  "front": "το νοίκι",
+  "lemma": "νοίκι",
+  "back": "rent",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "rent ('ενοίκιο' formal)",
+  "examples": [
+   "Το νοίκι πληρώνεται στην αρχή του μήνα."
+  ],
+  "examples_en": [
+   "The rent is paid at the start of the month."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.27,
+  "share": 98.0,
+  "hint": "monthly payment for a flat",
+  "hint_context": "pay the rent",
+  "example_marks": [
+   {
+    "text": "νοίκι",
+    "nth": 1
+   }
+  ],
+  "order": 1136
+ },
+ {
+  "id": "δυόσμος",
+  "front": "ο δυόσμος",
+  "lemma": "δυόσμος",
+  "back": "mint",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "spearmint"
+  ],
+  "definition": "mint (herb)",
+  "examples": [
+   "Βάζω δυόσμο στους κεφτέδες."
+  ],
+  "examples_en": [
+   "I put mint in the meatballs."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.24,
+  "share": 98.0,
+  "hint": "fresh green herb",
+  "hint_context": "fresh mint",
+  "example_marks": [
+   {
+    "text": "δυόσμο",
+    "nth": 1
+   }
+  ],
+  "order": 1137
+ },
+ {
+  "id": "ενθουσιάζομαι",
+  "front": "ενθουσιάζομαι",
+  "lemma": "ενθουσιάζομαι",
+  "back": "be thrilled",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "be excited"
+  ],
+  "definition": "to get excited, be thrilled",
+  "examples": [
+   "Τα παιδιά ενθουσιάστηκαν με τη θάλασσα."
+  ],
+  "examples_en": [
+   "The children were thrilled with the sea."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.17,
+  "share": 98.0,
+  "hint": "feel great excitement",
+  "hint_context": "really excited",
+  "example_marks": [
+   {
+    "text": "ενθουσιάστηκαν",
+    "nth": 1
+   }
+  ],
+  "aspect_pair": "ενθουσιαστώ",
+  "order": 1138
+ },
+ {
   "id": "διψασμένος",
   "front": "διψασμένος",
   "lemma": "διψασμένος",
@@ -29,7 +130,39 @@
     "nth": 1
    }
   ],
-  "order": 1144
+  "order": 1139
+ },
+ {
+  "id": "τετρακόσια",
+  "front": "τετρακόσια",
+  "lemma": "τετρακόσια",
+  "back": "four hundred",
+  "band": 7,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "four hundred",
+  "examples": [
+   "Το εισιτήριο κοστίζει τετρακόσια ευρώ."
+  ],
+  "examples_en": [
+   "The ticket costs four hundred euros."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 3.19,
+  "share": 98.0,
+  "hint": "400",
+  "hint_context": "four hundred euros",
+  "example_marks": [
+   {
+    "text": "τετρακόσια",
+    "nth": 1
+   }
+  ],
+  "order": 1141
  },
  {
   "id": "δεκαεννέα",
@@ -61,6 +194,6 @@
     "nth": 1
    }
   ],
-  "order": 1148
+  "order": 1144
  }
 ]

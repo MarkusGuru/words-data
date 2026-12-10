@@ -142,7 +142,7 @@
   "sense_count": 2,
   "cue": "Tu nie wolno palić.",
   "share": 33.0,
-  "hint": "permitted, nie wolno",
+  "hint": "it is permitted (negative: not allowed)",
   "hint_context": "not allowed",
   "example_marks": [
    {
@@ -305,46 +305,6 @@
   "order": 418
  },
  {
-  "id": "stawiać#2",
-  "front": "stawiać",
-  "lemma": "stawiać",
-  "back": "treat",
-  "band": 3,
-  "kind": "word",
-  "register": "informal",
-  "alts": [
-   "buy a round"
-  ],
-  "definition": "to treat someone ('stawiam' = it's on me)",
-  "examples": [
-   "Dziś ja stawiam!"
-  ],
-  "examples_en": [
-   "Today it's on me!"
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 5.03,
-  "lemma_id": "stawiać",
-  "sense_index": 2,
-  "sense_count": 2,
-  "cue": "Dziś ja stawiam!",
-  "share": 23.0,
-  "hint": "pay for others",
-  "hint_context": "it's my treat",
-  "example_marks": [
-   {
-    "text": "stawiam",
-    "nth": 1
-   }
-  ],
-  "aspect": "impf",
-  "aspect_pair": "postawić",
-  "order": 628
- },
- {
   "id": "dookoła",
   "front": "dookoła",
   "lemma": "dookoła",
@@ -408,7 +368,7 @@
     "nth": 1
    }
   ],
-  "order": 1222
+  "order": 1173
  },
  {
   "id": "biegać",
@@ -443,7 +403,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1224
+  "order": 1175
  },
  {
   "id": "gotować",
@@ -479,7 +439,40 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ugotować",
-  "order": 1225
+  "order": 1176
+ },
+ {
+  "id": "organy",
+  "front": "organy",
+  "lemma": "organy",
+  "back": "organ",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the (pipe) organ; plural only",
+  "examples": [
+   "W kościele grają organy."
+  ],
+  "examples_en": [
+   "The organ is playing in the church."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "",
+  "zipf": 4.54,
+  "share": 98.0,
+  "hint": "instrument in church",
+  "hint_context": "play the organ",
+  "example_marks": [
+   {
+    "text": "organy",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 1177
  },
  {
   "id": "wujek",
@@ -512,7 +505,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1227
+  "order": 1179
  },
  {
   "id": "rano~noun",
@@ -536,7 +529,7 @@
   "gender": "n",
   "zipf": 5.26,
   "share": 18.0,
-  "hint": "do rana",
+  "hint": "the morning (noun); 'until morning' = until …",
   "hint_context": "until morning",
   "example_marks": [
    {
@@ -544,7 +537,7 @@
     "nth": 1
    }
   ],
-  "order": 1228
+  "order": 1180
  },
  {
   "id": "kolorowy",
@@ -576,7 +569,39 @@
     "nth": 1
    }
   ],
-  "order": 1229
+  "order": 1181
+ },
+ {
+  "id": "zmęczony",
+  "front": "zmęczony",
+  "lemma": "zmęczony",
+  "back": "tired",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "tired",
+  "examples": [
+   "Jestem bardzo zmęczona po podróży."
+  ],
+  "examples_en": [
+   "I'm very tired after the journey."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.52,
+  "share": 98.0,
+  "hint": "need rest",
+  "hint_context": "too tired",
+  "example_marks": [
+   {
+    "text": "zmęczona",
+    "nth": 1
+   }
+  ],
+  "order": 1182
  },
  {
   "id": "fotograf",
@@ -609,7 +634,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1231
+  "order": 1184
  },
  {
   "id": "powtórzyć",
@@ -645,7 +670,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "powtarzać",
-  "order": 1232
+  "order": 1185
  },
  {
   "id": "podchodzić",
@@ -682,7 +707,42 @@
   ],
   "aspect": "impf",
   "aspect_pair": "podejść",
-  "order": 1234
+  "order": 1187
+ },
+ {
+  "id": "Mikołaj",
+  "front": "Mikołaj",
+  "lemma": "Mikołaj",
+  "back": "Santa Claus",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "St. Nicholas"
+  ],
+  "definition": "Santa Claus, St. Nicholas (also a first name)",
+  "examples": [
+   "Dzieci piszą listy do Mikołaja."
+  ],
+  "examples_en": [
+   "Children write letters to Santa."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.49,
+  "share": 98.0,
+  "hint": "brings presents",
+  "hint_context": "a letter to Santa",
+  "example_marks": [
+   {
+    "text": "Mikołaja",
+    "nth": 1
+   }
+  ],
+  "animacy": "pers",
+  "order": 1190
  },
  {
   "id": "podróżować",
@@ -715,7 +775,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1237
+  "order": 1191
  },
  {
   "id": "życzenia",
@@ -750,7 +810,7 @@
    }
   ],
   "number": "pl",
-  "order": 1238
+  "order": 1192
  },
  {
   "id": "włączać",
@@ -786,7 +846,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "włączyć",
-  "order": 1239
+  "order": 1193
  },
  {
   "id": "kuzyn",
@@ -819,7 +879,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1240
+  "order": 1194
  },
  {
   "id": "olej",
@@ -854,7 +914,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1241
+  "order": 1195
  },
  {
   "id": "wyciągać",
@@ -890,7 +950,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciągnąć",
-  "order": 1242
+  "order": 1196
  },
  {
   "id": "zaproszenie",
@@ -922,7 +982,7 @@
     "nth": 1
    }
   ],
-  "order": 1243
+  "order": 1197
  },
  {
   "id": "gol",
@@ -957,7 +1017,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1244
+  "order": 1198
  },
  {
   "id": "kurczak",
@@ -990,7 +1050,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1245
+  "order": 1199
  },
  {
   "id": "sól",
@@ -1022,7 +1082,7 @@
     "nth": 1
    }
   ],
-  "order": 1246
+  "order": 1200
  },
  {
   "id": "prysznic",
@@ -1055,7 +1115,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1248
+  "order": 1202
  },
  {
   "id": "przyjeżdżać",
@@ -1091,7 +1151,42 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjechać",
-  "order": 1249
+  "order": 1203
+ },
+ {
+  "id": "łańcuch",
+  "front": "łańcuch",
+  "lemma": "łańcuch",
+  "back": "chain",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "garland"
+  ],
+  "definition": "a chain; on a Christmas tree: a garland",
+  "examples": [
+   "Dzieci robią łańcuch z papieru."
+  ],
+  "examples_en": [
+   "The children make a paper garland."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.44,
+  "share": 98.0,
+  "hint": "links, garland",
+  "hint_context": "a paper chain",
+  "example_marks": [
+   {
+    "text": "łańcuch",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1204
  },
  {
   "id": "oddychać",
@@ -1125,7 +1220,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odetchnąć",
-  "order": 1251
+  "order": 1206
  },
  {
   "id": "szósty",
@@ -1157,7 +1252,40 @@
     "nth": 1
    }
   ],
-  "order": 1252
+  "order": 1207
+ },
+ {
+  "id": "worek",
+  "front": "worek",
+  "lemma": "worek",
+  "back": "sack",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a sack, a big bag",
+  "examples": [
+   "Mikołaj ma worek pełen prezentów."
+  ],
+  "examples_en": [
+   "Santa has a sack full of presents."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.41,
+  "share": 98.0,
+  "hint": "big bag",
+  "hint_context": "a sack of presents",
+  "example_marks": [
+   {
+    "text": "worek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1208
  },
  {
   "id": "sok",
@@ -1190,7 +1318,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1255
+  "order": 1211
  },
  {
   "id": "dwadzieścia",
@@ -1222,7 +1350,7 @@
     "nth": 1
    }
   ],
-  "order": 1257
+  "order": 1213
  },
  {
   "id": "nawzajem",
@@ -1257,7 +1385,7 @@
     "nth": 1
    }
   ],
-  "order": 1258
+  "order": 1214
  },
  {
   "id": "woda gazowana",
@@ -1289,7 +1417,7 @@
     "nth": 1
    }
   ],
-  "order": 1259
+  "order": 1215
  },
  {
   "id": "toaleta",
@@ -1323,7 +1451,7 @@
     "nth": 1
    }
   ],
-  "order": 1260
+  "order": 1216
  },
  {
   "id": "kilogram",
@@ -1358,7 +1486,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1261
+  "order": 1217
  },
  {
   "id": "wisieć",
@@ -1393,7 +1521,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1262
+  "order": 1218
  },
  {
   "id": "wódka",
@@ -1425,7 +1553,7 @@
     "nth": 1
    }
   ],
-  "order": 1263
+  "order": 1219
  },
  {
   "id": "zgubić",
@@ -1459,7 +1587,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "gubić",
-  "order": 1264
+  "order": 1220
  },
  {
   "id": "zupa",
@@ -1491,7 +1619,7 @@
     "nth": 1
    }
   ],
-  "order": 1265
+  "order": 1221
  },
  {
   "id": "zimno",
@@ -1523,7 +1651,7 @@
     "nth": 1
    }
   ],
-  "order": 1266
+  "order": 1222
  },
  {
   "id": "całować",
@@ -1557,7 +1685,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pocałować",
-  "order": 1270
+  "order": 1226
  },
  {
   "id": "gotówka",
@@ -1589,7 +1717,7 @@
     "nth": 1
    }
   ],
-  "order": 1271
+  "order": 1227
  },
  {
   "id": "wnuk",
@@ -1624,7 +1752,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1272
+  "order": 1228
  },
  {
   "id": "ryż",
@@ -1657,7 +1785,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1274
+  "order": 1230
  },
  {
   "id": "skrzyżowanie",
@@ -1691,7 +1819,43 @@
     "nth": 1
    }
   ],
-  "order": 1275
+  "order": 1231
+ },
+ {
+  "id": "surowy",
+  "front": "surowy",
+  "lemma": "surowy",
+  "back": "raw",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "raw, uncooked",
+  "examples": [
+   "Nie jedz surowego mięsa."
+  ],
+  "examples_en": [
+   "Don't eat raw meat."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.43,
+  "lemma_id": "surowy",
+  "sense_index": 1,
+  "sense_count": 2,
+  "cue": "Nie jedz surowego mięsa.",
+  "share": 70.0,
+  "hint": "not cooked",
+  "hint_context": "raw dough",
+  "example_marks": [
+   {
+    "text": "surowego",
+    "nth": 1
+   }
+  ],
+  "order": 1232
  },
  {
   "id": "siódmy",
@@ -1723,7 +1887,7 @@
     "nth": 1
    }
   ],
-  "order": 1276
+  "order": 1233
  },
  {
   "id": "wypić",
@@ -1759,7 +1923,41 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wypijać",
-  "order": 1277
+  "order": 1234
+ },
+ {
+  "id": "Wesołych Świąt",
+  "front": "Wesołych Świąt!",
+  "lemma": "Wesołych Świąt",
+  "back": "Merry Christmas!",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "Happy holidays!"
+  ],
+  "definition": "the usual Christmas greeting",
+  "examples": [
+   "Wesołych Świąt i szczęśliwego Nowego Roku!"
+  ],
+  "examples_en": [
+   "Merry Christmas and a happy New Year!"
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Expression",
+  "gender": "",
+  "zipf": 4.42,
+  "share": 98.0,
+  "hint": "greeting",
+  "hint_context": "say Merry Christmas",
+  "example_marks": [
+   {
+    "text": "Wesołych Świąt",
+    "nth": 1
+   }
+  ],
+  "order": 1235
  },
  {
   "id": "puszczać",
@@ -1795,7 +1993,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "puścić",
-  "order": 1278
+  "order": 1236
+ },
+ {
+  "id": "puszka",
+  "front": "puszka",
+  "lemma": "puszka",
+  "back": "tin",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "can"
+  ],
+  "definition": "a tin, can or metal box",
+  "examples": [
+   "Ciastka są w puszce na półce."
+  ],
+  "examples_en": [
+   "The cookies are in the tin on the shelf."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.27,
+  "share": 98.0,
+  "hint": "metal box",
+  "hint_context": "a cookie tin",
+  "example_marks": [
+   {
+    "text": "puszce",
+    "nth": 1
+   }
+  ],
+  "order": 1237
  },
  {
   "id": "smaczny",
@@ -1829,7 +2061,40 @@
     "nth": 1
    }
   ],
-  "order": 1279
+  "order": 1238
+ },
+ {
+  "id": "miód",
+  "front": "miód",
+  "lemma": "miód",
+  "back": "honey",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "honey",
+  "examples": [
+   "Piję herbatę z miodem."
+  ],
+  "examples_en": [
+   "I drink tea with honey."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.26,
+  "share": 98.0,
+  "hint": "from bees",
+  "hint_context": "tea with honey",
+  "example_marks": [
+   {
+    "text": "miodem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1240
  },
  {
   "id": "świecić",
@@ -1863,7 +2128,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaświecić",
-  "order": 1281
+  "order": 1241
  },
  {
   "id": "wspaniale",
@@ -1898,7 +2163,7 @@
     "nth": 1
    }
   ],
-  "order": 1299
+  "order": 1264
  },
  {
   "id": "dwanaście",
@@ -1930,7 +2195,47 @@
     "nth": 1
    }
   ],
-  "order": 1303
+  "order": 1269
+ },
+ {
+  "id": "stawiać#2",
+  "front": "stawiać",
+  "lemma": "stawiać",
+  "back": "treat",
+  "band": 3,
+  "kind": "word",
+  "register": "informal",
+  "alts": [
+   "buy a round"
+  ],
+  "definition": "to treat someone ('stawiam' = it's on me)",
+  "examples": [
+   "Dziś ja stawiam!"
+  ],
+  "examples_en": [
+   "Today it's on me!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 5.03,
+  "lemma_id": "stawiać",
+  "sense_index": 2,
+  "sense_count": 2,
+  "cue": "Dziś ja stawiam!",
+  "share": 23.0,
+  "hint": "pay for others",
+  "hint_context": "it's my treat",
+  "example_marks": [
+   {
+    "text": "stawiam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "postawić",
+  "order": 1290
  },
  {
   "id": "odpowiadać#2",
@@ -1970,7 +2275,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odpowiedzieć",
-  "order": 1327
+  "order": 1301
  },
  {
   "id": "zamek#2",
@@ -2007,6 +2312,6 @@
    }
   ],
   "animacy": "inan",
-  "order": 1330
+  "order": 1305
  }
 ]
