@@ -44,6 +44,24 @@
     "u-el-L1-30",
     "cp-el-L1-6"
    ]
+  },
+  {
+   "level": 2,
+   "title": "Επίπεδο 2",
+   "units": [
+    "u-el-L2-01",
+    "u-el-L2-02",
+    "u-el-L2-03",
+    "u-el-L2-04",
+    "u-el-L2-05",
+    "cp-el-L2-1",
+    "u-el-L2-06",
+    "u-el-L2-07",
+    "u-el-L2-08",
+    "u-el-L2-09",
+    "u-el-L2-10",
+    "cp-el-L2-2"
+   ]
   }
  ],
  "units": [
@@ -2232,6 +2250,736 @@
       "u-el-L1-28",
       "u-el-L1-29",
       "u-el-L1-30"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-01",
+   "level": 2,
+   "index": 37,
+   "title": "Ένα σπίτι στην Αθήνα",
+   "title_en": "A home in Athens",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-01:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-01",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-01:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A1",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "el-L2-01:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-01"
+    },
+    {
+     "id": "el-L2-01:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-01",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-01:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "moving",
+     "targets": [
+      "το νοίκι",
+      "το διαμέρισμα",
+      "το κλειδί"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-01:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-01",
+     "prompt_en": "Describe your home in 3–4 Greek sentences (use the past tense once).",
+     "use": [
+      "το διαμέρισμα",
+      "το δωμάτιο"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-02",
+   "level": 2,
+   "index": 38,
+   "title": "Στο φροντιστήριο",
+   "title_en": "At the language school",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-02:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-02",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-02:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A1",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "el-L2-02:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-02"
+    },
+    {
+     "id": "el-L2-02:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-02",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-02:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "hotel",
+     "targets": [
+      "χθες",
+      "έκανα",
+      "μαθαίνω"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-02:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-02",
+     "prompt_en": "Write 3–4 Greek sentences about what you did yesterday (aorist!).",
+     "use": [
+      "χθες",
+      "μετά"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-03",
+   "level": 2,
+   "index": 39,
+   "title": "Στην κουζίνα της ταβέρνας",
+   "title_en": "In the taverna kitchen",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-03:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-03",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-03:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A2",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "el-L2-03:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-03"
+    },
+    {
+     "id": "el-L2-03:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-03",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-03:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "restaurant",
+     "targets": [
+      "παραγγέλνω",
+      "η συνταγή",
+      "νόστιμος"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-03:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-03",
+     "prompt_en": "Write 3–4 Greek sentences about a dish you once cooked (past tense).",
+     "use": [
+      "μαγείρεψα",
+      "η συνταγή"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-04",
+   "level": 2,
+   "index": 40,
+   "title": "Στη λαϊκή",
+   "title_en": "At the street market",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-04:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-04",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-04:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A2",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "el-L2-04:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-04"
+    },
+    {
+     "id": "el-L2-04:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-04",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-04:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "market",
+     "targets": [
+      "πόσο κάνει",
+      "το κιλό",
+      "φτηνός"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-04:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-04",
+     "prompt_en": "Write a short Greek dialogue at a market stall (4 lines).",
+     "use": [
+      "πόσο",
+      "το κιλό"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-05",
+   "level": 2,
+   "index": 41,
+   "title": "Στην εφορία",
+   "title_en": "At the tax office",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-05:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-05",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-05:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A3",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "el-L2-05:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-05"
+    },
+    {
+     "id": "el-L2-05:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-05",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-05:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "hotel",
+     "targets": [
+      "χρειάζομαι",
+      "το έγγραφο",
+      "η ουρά"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-05:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-05",
+     "prompt_en": "Write 3–4 Greek sentences about a time you had to wait in a long queue.",
+     "use": [
+      "η ουρά",
+      "περίμενα"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-el-L2-1",
+   "level": 2,
+   "index": 42,
+   "title": "Επανάληψη",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-el-L2-1:test",
+     "type": "checkpoint",
+     "title": "Επανάληψη",
+     "units": [
+      "u-el-L2-01",
+      "u-el-L2-02",
+      "u-el-L2-03",
+      "u-el-L2-04",
+      "u-el-L2-05"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-06",
+   "level": 2,
+   "index": 43,
+   "title": "Στον γιατρό",
+   "title_en": "At the doctor's",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-06:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-06",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-06:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A3",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "el-L2-06:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-06"
+    },
+    {
+     "id": "el-L2-06:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-06",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-06:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "doctor",
+     "targets": [
+      "ο πυρετός",
+      "το ραντεβού",
+      "η συνταγή"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-06:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-06",
+     "prompt_en": "Describe in 3–4 Greek sentences the last time you were ill (past tense).",
+     "use": [
+      "ο πυρετός",
+      "ο γιατρός"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-07",
+   "level": 2,
+   "index": 44,
+   "title": "Απεργία",
+   "title_en": "Strike day",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-07:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-07",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-07:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A4",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "el-L2-07:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-07"
+    },
+    {
+     "id": "el-L2-07:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-07",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-07:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "train_station",
+     "targets": [
+      "η απεργία",
+      "το ταξί",
+      "το μετρό"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-07:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-07",
+     "prompt_en": "Write 3–4 Greek sentences about a day when something went wrong on your way somewhere.",
+     "use": [
+      "η απεργία",
+      "έφτασα"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-08",
+   "level": 2,
+   "index": 45,
+   "title": "Οι εξετάσεις",
+   "title_en": "The exam",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-08:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-08",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-08:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A4",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "el-L2-08:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-08"
+    },
+    {
+     "id": "el-L2-08:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-08",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-08:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "cafe",
+     "targets": [
+      "οι εξετάσεις",
+      "πέρασα",
+      "γιορτάζω"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-08:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-08",
+     "prompt_en": "Write 3–4 Greek sentences about an exam you took (past tense).",
+     "use": [
+      "οι εξετάσεις",
+      "πέρασα"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-09",
+   "level": 2,
+   "index": 46,
+   "title": "Ο πρώτος μισθός",
+   "title_en": "The first pay day",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-09:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-09",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-09:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A5",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "el-L2-09:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-09"
+    },
+    {
+     "id": "el-L2-09:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-09",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-09:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "market",
+     "targets": [
+      "ο μισθός",
+      "η τράπεζα",
+      "ο λογαριασμός"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-09:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-09",
+     "prompt_en": "Write 3–4 Greek sentences: what did you buy with your first salary – or what would you buy?",
+     "use": [
+      "ο μισθός",
+      "αγόρασα"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-10",
+   "level": 2,
+   "index": 47,
+   "title": "Στην Αίγινα",
+   "title_en": "A day on Aegina",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-10:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-10",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-10:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "past:A5",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "el-L2-10:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-10"
+    },
+    {
+     "id": "el-L2-10:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-10",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-10:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "beach",
+     "targets": [
+      "το πλοίο",
+      "η παραλία",
+      "φιστίκια"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-10:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-10",
+     "prompt_en": "Describe a day trip in 3–4 Greek sentences (past tense).",
+     "use": [
+      "το πλοίο",
+      "κολύμπησα"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-el-L2-2",
+   "level": 2,
+   "index": 48,
+   "title": "Επανάληψη",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-el-L2-2:test",
+     "type": "checkpoint",
+     "title": "Επανάληψη",
+     "units": [
+      "u-el-L2-06",
+      "u-el-L2-07",
+      "u-el-L2-08",
+      "u-el-L2-09",
+      "u-el-L2-10"
      ],
      "count": 15
     }

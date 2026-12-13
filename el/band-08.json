@@ -31,7 +31,7 @@
     "nth": 1
    }
   ],
-  "order": 498
+  "order": 499
  },
  {
   "id": "προς",
@@ -65,7 +65,7 @@
     "nth": 1
    }
   ],
-  "order": 503
+  "order": 504
  },
  {
   "id": "χωρίς",
@@ -97,7 +97,7 @@
     "nth": 1
    }
   ],
-  "order": 509
+  "order": 510
  },
  {
   "id": "όμως",
@@ -132,7 +132,7 @@
     "nth": 1
    }
   ],
-  "order": 514
+  "order": 515
  },
  {
   "id": "όπως",
@@ -167,7 +167,7 @@
     "nth": 1
    }
   ],
-  "order": 518
+  "order": 519
  },
  {
   "id": "εσείς",
@@ -201,107 +201,71 @@
     "nth": 1
    }
   ],
-  "order": 522
+  "order": 523
  },
  {
-  "id": "επιπλωμένος",
-  "front": "επιπλωμένος",
-  "lemma": "επιπλωμένος",
-  "back": "furnished",
+  "id": "παρακεταμόλη",
+  "front": "η παρακεταμόλη",
+  "lemma": "παρακεταμόλη",
+  "back": "paracetamol",
   "band": 8,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "furnished",
+  "definition": "paracetamol",
   "examples": [
-   "Ψάχνω επιπλωμένο διαμέρισμα."
+   "Πάρε μία παρακεταμόλη."
   ],
   "examples_en": [
-   "I'm looking for a furnished flat."
+   "Take a paracetamol."
   ],
   "claude": true,
-  "topic": "",
-  "pos": "Adjective",
-  "gender": "",
+  "topic": "health",
+  "pos": "Noun",
+  "gender": "f",
   "zipf": 0.0,
   "share": 98.0,
-  "hint": "comes with furniture",
-  "hint_context": "a furnished room",
+  "hint": "for pain and fever",
+  "hint_context": "a box of paracetamol",
   "example_marks": [
    {
-    "text": "επιπλωμένο",
+    "text": "παρακεταμόλη",
     "nth": 1
    }
   ],
-  "order": 1145
+  "order": 1186
  },
  {
-  "id": "παζαρεύω",
-  "front": "παζαρεύω",
-  "lemma": "παζαρεύω",
-  "back": "haggle",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "bargain"
-  ],
-  "definition": "to haggle, bargain",
-  "examples": [
-   "Στη λαϊκή όλοι παζαρεύουν."
-  ],
-  "examples_en": [
-   "At the market everyone haggles."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
-  "zipf": 0.0,
-  "share": 98.0,
-  "hint": "argue about the price",
-  "hint_context": "haggle over the price",
-  "example_marks": [
-   {
-    "text": "παζαρεύουν",
-    "nth": 1
-   }
-  ],
-  "aspect_pair": "παζαρέψω",
-  "order": 1146
- },
- {
-  "id": "πανικοβάλλομαι",
-  "front": "πανικοβάλλομαι",
-  "lemma": "πανικοβάλλομαι",
-  "back": "panic",
+  "id": "ταβερνάκι",
+  "front": "το ταβερνάκι",
+  "lemma": "ταβερνάκι",
+  "back": "little taverna",
   "band": 8,
   "kind": "word",
   "register": "neutral",
   "alts": [],
-  "definition": "to panic",
+  "definition": "little taverna (small, cosy)",
   "examples": [
-   "Μην πανικοβάλλεσαι, όλα θα πάνε καλά."
+   "Φάγαμε σε ένα ταβερνάκι στο λιμάνι."
   ],
   "examples_en": [
-   "Don't panic, everything will be fine."
+   "We ate at a little taverna by the harbour."
   ],
   "claude": true,
-  "topic": "",
-  "pos": "Verb",
-  "gender": "",
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "n",
   "zipf": 0.0,
   "share": 98.0,
-  "hint": "lose your calm",
-  "hint_context": "don't panic",
+  "hint": "small family restaurant",
+  "hint_context": "a cosy little taverna",
   "example_marks": [
    {
-    "text": "πανικοβάλλεσαι",
+    "text": "ταβερνάκι",
     "nth": 1
    }
   ],
-  "aspect_pair": "πανικοβληθώ",
-  "order": 1147
+  "order": 1187
  },
  {
   "id": "ίσως",
@@ -335,7 +299,7 @@
     "nth": 1
    }
   ],
-  "order": 1148
+  "order": 1188
  },
  {
   "id": "αμέσως",
@@ -370,39 +334,7 @@
     "nth": 1
    }
   ],
-  "order": 1149
- },
- {
-  "id": "νωρίς",
-  "front": "νωρίς",
-  "lemma": "νωρίς",
-  "back": "early",
-  "band": 8,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "early",
-  "examples": [
-   "Αύριο ξυπνάμε νωρίς."
-  ],
-  "examples_en": [
-   "Tomorrow we're getting up early."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Adverb",
-  "gender": "",
-  "zipf": 0.0,
-  "share": 98.0,
-  "hint": "before the usual time",
-  "hint_context": "early in the morning",
-  "example_marks": [
-   {
-    "text": "νωρίς",
-    "nth": 1
-   }
-  ],
-  "order": 1150
+  "order": 1189
  },
  {
   "id": "χαίρετε",
@@ -436,7 +368,7 @@
     "nth": 1
    }
   ],
-  "order": 1151
+  "order": 1190
  },
  {
   "id": "χθες",
@@ -468,7 +400,7 @@
     "nth": 1
    }
   ],
-  "order": 1152
+  "order": 1191
  },
  {
   "id": "επίσης",
@@ -503,7 +435,7 @@
     "nth": 1
    }
   ],
-  "order": 1153
+  "order": 1192
  },
  {
   "id": "πώς",
@@ -535,6 +467,6 @@
     "nth": 1
    }
   ],
-  "order": 1154
+  "order": 1193
  }
 ]
