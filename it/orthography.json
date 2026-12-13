@@ -1,0 +1,271 @@
+{
+ "schema": 1,
+ "lang": "it",
+ "note": "Use this before (or instead of) the AI: compare each original word with the corrected word. If they are equal after removing accents → accent rule; equal after collapsing double letters → double rule; differ only in case → capital rule; only in apostrophe → apostrophe rule. Only real grammar/vocabulary changes need an AI explanation.",
+ "accent_pairs": [
+  {
+   "plain": "e",
+   "accented": "è",
+   "accent_meaning": "is (from essere)",
+   "plain_meaning": "and"
+  },
+  {
+   "plain": "se",
+   "accented": "sé",
+   "accent_meaning": "oneself (stressed pronoun)",
+   "plain_meaning": "if"
+  },
+  {
+   "plain": "si",
+   "accented": "sì",
+   "accent_meaning": "yes",
+   "plain_meaning": "oneself / one (pronoun)"
+  },
+  {
+   "plain": "la",
+   "accented": "là",
+   "accent_meaning": "there",
+   "plain_meaning": "the / her"
+  },
+  {
+   "plain": "li",
+   "accented": "lì",
+   "accent_meaning": "there",
+   "plain_meaning": "them"
+  },
+  {
+   "plain": "da",
+   "accented": "dà",
+   "accent_meaning": "gives (from dare)",
+   "plain_meaning": "from / at"
+  },
+  {
+   "plain": "ne",
+   "accented": "né",
+   "accent_meaning": "neither … nor",
+   "plain_meaning": "of it / some"
+  },
+  {
+   "plain": "te",
+   "accented": "tè",
+   "accent_meaning": "tea",
+   "plain_meaning": "you (object)"
+  },
+  {
+   "plain": "di",
+   "accented": "dì",
+   "accent_meaning": "day (poetic); say! (imperative of dire)",
+   "plain_meaning": "of"
+  }
+ ],
+ "accented_words": [
+  "affinché",
+  "andrà",
+  "andrò",
+  "andò",
+  "attività",
+  "avrà",
+  "avrò",
+  "bebè",
+  "benché",
+  "caffè",
+  "capì",
+  "cioè",
+  "città",
+  "ciò",
+  "così",
+  "dà",
+  "età",
+  "farà",
+  "farò",
+  "felicità",
+  "finché",
+  "finì",
+  "giovedì",
+  "gioventù",
+  "già",
+  "giù",
+  "libertà",
+  "lunedì",
+  "là",
+  "lì",
+  "martedì",
+  "menù",
+  "mercoledì",
+  "novità",
+  "né",
+  "papà",
+  "parlerà",
+  "parlerò",
+  "parlò",
+  "perché",
+  "però",
+  "più",
+  "poiché",
+  "potrò",
+  "purché",
+  "può",
+  "qualità",
+  "sarà",
+  "sarò",
+  "sicché",
+  "società",
+  "sì",
+  "tivù",
+  "trentatré",
+  "tribù",
+  "tè",
+  "università",
+  "venerdì",
+  "ventitré",
+  "verità",
+  "virtù",
+  "vorrò",
+  "è"
+ ],
+ "double_fixes": {
+  "azurro": "azzurro",
+  "pizeria": "pizzeria",
+  "machina": "macchina",
+  "dopio": "doppio",
+  "ragazo": "ragazzo",
+  "piaza": "piazza",
+  "belo": "bello",
+  "bela": "bella",
+  "tuto": "tutto",
+  "setimana": "settimana",
+  "fato": "fatto",
+  "leto": "letto",
+  "camino": "cammino",
+  "ano": "anno",
+  "atenzione": "attenzione",
+  "aqua": "acqua",
+  "squola": "scuola",
+  "acua": "acqua",
+  "mezo": "mezzo",
+  "prezo": "prezzo",
+  "spagetti": "spaghetti",
+  "gelatto": "gelato",
+  "capucino": "cappuccino",
+  "capuccino": "cappuccino",
+  "espreso": "espresso",
+  "ciocolato": "cioccolato",
+  "sabia": "sabbia",
+  "stela": "stella",
+  "spiagia": "spiaggia"
+ },
+ "double_pairs": [
+  {
+   "single": "caro",
+   "double": "carro",
+   "single_meaning": "dear / expensive",
+   "double_meaning": "cart"
+  },
+  {
+   "single": "pena",
+   "double": "penna",
+   "single_meaning": "pain, penalty",
+   "double_meaning": "pen"
+  },
+  {
+   "single": "nono",
+   "double": "nonno",
+   "single_meaning": "ninth",
+   "double_meaning": "grandfather"
+  },
+  {
+   "single": "sono",
+   "double": "sonno",
+   "single_meaning": "I am / they are",
+   "double_meaning": "sleep"
+  },
+  {
+   "single": "capello",
+   "double": "cappello",
+   "single_meaning": "(a) hair",
+   "double_meaning": "hat"
+  },
+  {
+   "single": "copia",
+   "double": "coppia",
+   "single_meaning": "copy",
+   "double_meaning": "couple"
+  },
+  {
+   "single": "dita",
+   "double": "ditta",
+   "single_meaning": "fingers",
+   "double_meaning": "company, firm"
+  },
+  {
+   "single": "note",
+   "double": "notte",
+   "single_meaning": "notes",
+   "double_meaning": "night"
+  },
+  {
+   "single": "pala",
+   "double": "palla",
+   "single_meaning": "shovel",
+   "double_meaning": "ball"
+  },
+  {
+   "single": "camino",
+   "double": "cammino",
+   "single_meaning": "fireplace",
+   "double_meaning": "path, walk"
+  }
+ ],
+ "apostrophe": [
+  {
+   "form": "c'è",
+   "meaning": "there is"
+  },
+  {
+   "form": "c'era",
+   "meaning": "there was"
+  },
+  {
+   "form": "dov'è",
+   "meaning": "where is"
+  },
+  {
+   "form": "com'è",
+   "meaning": "how is"
+  },
+  {
+   "form": "cos'è",
+   "meaning": "what is"
+  },
+  {
+   "form": "l'acqua",
+   "meaning": "the water (lo/la before a vowel → l')"
+  },
+  {
+   "form": "un'amica",
+   "meaning": "a friend (f.) – un' only before feminine nouns"
+  },
+  {
+   "form": "un amico",
+   "meaning": "a friend (m.) – no apostrophe"
+  },
+  {
+   "form": "po'",
+   "meaning": "a bit (un po' – apostrophe, never ò)"
+  },
+  {
+   "form": "qual è",
+   "meaning": "which is – never with apostrophe"
+  }
+ ],
+ "rules": {
+  "accent.missing": "Accent missing: {wrong} → {right}. In Italian the accent is part of the spelling.",
+  "accent.pair": "{wrong} → {right}: without the accent '{wrong}' means '{plain_meaning}'; '{right}' means '{accent_meaning}'.",
+  "accent.wrong": "Wrong accent: {wrong} → {right}. Final -é (closed e) in perché, né, -tré; final -è (open e) in è, caffè, cioè.",
+  "double": "Spelling: {wrong} → {right} (double consonant). Double consonants are pronounced longer.",
+  "double.pair": "{wrong} → {right}: '{wrong}' means '{wrong_meaning}', '{right}' means '{right_meaning}'.",
+  "apostrophe": "Apostrophe: {wrong} → {right}.",
+  "capital": "Names start with a capital letter: {wrong} → {right}.",
+  "typo": "Spelling: {wrong} → {right}."
+ }
+}
