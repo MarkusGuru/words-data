@@ -35,7 +35,7 @@
     "nth": 1
    }
   ],
-  "order": 430
+  "order": 432
  },
  {
   "id": "kolano#2",
@@ -63,7 +63,7 @@
   "sense_count": 2,
   "cue": "Kot śpi babci na kolanach.",
   "share": 13.0,
-  "hint": "on someone's lap",
+  "hint": "na kolanach",
   "hint_context": "sit on my lap",
   "example_marks": [
    {
@@ -71,41 +71,46 @@
     "nth": 1
    }
   ],
-  "order": 544
+  "order": 545
  },
  {
-  "id": "buzia",
-  "front": "buzia",
-  "lemma": "buzia",
-  "back": "mouth",
+  "id": "zamek#3",
+  "front": "zamek",
+  "lemma": "zamek",
+  "back": "zipper",
   "band": 5,
   "kind": "word",
-  "register": "informal",
+  "register": "neutral",
   "alts": [
-   "face"
+   "zip"
   ],
-  "definition": "mouth or face (affectionate, often to children)",
+  "definition": "a fastener with interlocking teeth on clothes or bags",
   "examples": [
-   "Nie mów z pełną buzią!"
+   "Zepsuł mi się zamek w kurtce."
   ],
   "examples_en": [
-   "Don't talk with your mouth full!"
+   "The zipper on my jacket broke."
   ],
   "claude": true,
   "topic": "",
   "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.91,
-  "share": 98.0,
-  "hint": "affectionate, kids",
-  "hint_context": "open your mouth",
+  "gender": "m",
+  "zipf": 4.82,
+  "lemma_id": "zamek",
+  "sense_index": 3,
+  "sense_count": 3,
+  "cue": "Zepsuł mi się zamek w kurtce.",
+  "share": 12.0,
+  "hint": "on a jacket",
+  "hint_context": "zip up a jacket",
   "example_marks": [
    {
-    "text": "buzią",
+    "text": "zamek",
     "nth": 1
    }
   ],
-  "order": 1389
+  "animacy": "inan",
+  "order": 944
  },
  {
   "id": "odwracać się",
@@ -141,7 +146,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odwrócić się",
-  "order": 1391
+  "order": 1479
  },
  {
   "id": "pierścionek",
@@ -176,7 +181,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1392
+  "order": 1480
  },
  {
   "id": "cytryna",
@@ -208,7 +213,42 @@
     "nth": 1
    }
   ],
-  "order": 1394
+  "order": 1482
+ },
+ {
+  "id": "hokej",
+  "front": "hokej",
+  "lemma": "hokej",
+  "back": "hockey",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "ice hockey"
+  ],
+  "definition": "(ice) hockey",
+  "examples": [
+   "W zimie gramy w hokeja."
+  ],
+  "examples_en": [
+   "In winter we play hockey."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.87,
+  "share": 98.0,
+  "hint": "sport with sticks on ice",
+  "hint_context": "play hockey",
+  "example_marks": [
+   {
+    "text": "hokeja",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1483
  },
  {
   "id": "czubek",
@@ -243,7 +283,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1395
+  "order": 1484
  },
  {
   "id": "przytulać",
@@ -279,7 +319,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przytulić",
-  "order": 1397
+  "order": 1486
  },
  {
   "id": "ugotować",
@@ -313,7 +353,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "gotować",
-  "order": 1398
+  "order": 1487
  },
  {
   "id": "masaż",
@@ -346,7 +386,43 @@
    }
   ],
   "animacy": "inan",
-  "order": 1399
+  "order": 1488
+ },
+ {
+  "id": "zawołać",
+  "front": "zawołać",
+  "lemma": "zawołać",
+  "back": "call out",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "shout for"
+  ],
+  "definition": "to call (out to someone)",
+  "examples": [
+   "Mama zawołała dzieci na obiad."
+  ],
+  "examples_en": [
+   "Mum called the children for lunch."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.82,
+  "share": 98.0,
+  "hint": "raise the voice for someone",
+  "hint_context": "call someone over",
+  "example_marks": [
+   {
+    "text": "zawołała",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "wołać",
+  "order": 1489
  },
  {
   "id": "jogurt",
@@ -379,7 +455,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1400
+  "order": 1490
  },
  {
   "id": "pukać",
@@ -413,7 +489,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zapukać",
-  "order": 1401
+  "order": 1491
  },
  {
   "id": "siano",
@@ -445,7 +521,7 @@
     "nth": 1
    }
   ],
-  "order": 1402
+  "order": 1492
  },
  {
   "id": "fontanna",
@@ -477,7 +553,7 @@
     "nth": 1
    }
   ],
-  "order": 1403
+  "order": 1493
  },
  {
   "id": "umawiać się",
@@ -517,7 +593,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "umówić się",
-  "order": 1404
+  "order": 1494
  },
  {
   "id": "wędrować",
@@ -554,7 +630,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "powędrować",
-  "order": 1405
+  "order": 1495
  },
  {
   "id": "rozkładać",
@@ -591,7 +667,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozłożyć",
-  "order": 1406
+  "order": 1496
  },
  {
   "id": "narzeczona",
@@ -623,7 +699,7 @@
     "nth": 1
    }
   ],
-  "order": 1407
+  "order": 1497
  },
  {
   "id": "teściowa",
@@ -655,7 +731,7 @@
     "nth": 1
    }
   ],
-  "order": 1408
+  "order": 1498
  },
  {
   "id": "wieszać",
@@ -691,7 +767,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "powiesić",
-  "order": 1409
+  "order": 1499
  },
  {
   "id": "kotlet",
@@ -726,7 +802,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1410
+  "order": 1500
  },
  {
   "id": "rozbijać",
@@ -763,7 +839,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozbić",
-  "order": 1411
+  "order": 1501
  },
  {
   "id": "szwagier",
@@ -796,7 +872,40 @@
    }
   ],
   "animacy": "pers",
-  "order": 1412
+  "order": 1502
+ },
+ {
+  "id": "balet",
+  "front": "balet",
+  "lemma": "balet",
+  "back": "ballet",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "ballet",
+  "examples": [
+   "Moja córka chodzi na balet."
+  ],
+  "examples_en": [
+   "My daughter goes to ballet."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "classical dance",
+  "hint_context": "a ballet dancer",
+  "example_marks": [
+   {
+    "text": "balet",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 1503
  },
  {
   "id": "szampan",
@@ -829,7 +938,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1413
+  "order": 1504
  },
  {
   "id": "zasypiać",
@@ -865,7 +974,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zasnąć",
-  "order": 1414
+  "order": 1505
  },
  {
   "id": "żenić się",
@@ -901,7 +1010,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ożenić się",
-  "order": 1415
+  "order": 1506
  },
  {
   "id": "recepcja",
@@ -935,41 +1044,7 @@
     "nth": 1
    }
   ],
-  "order": 1416
- },
- {
-  "id": "kolęda",
-  "front": "kolęda",
-  "lemma": "kolęda",
-  "back": "Christmas carol",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "carol"
-  ],
-  "definition": "a Christmas carol",
-  "examples": [
-   "Śpiewamy kolędy przy choince."
-  ],
-  "examples_en": [
-   "We sing carols by the tree."
-  ],
-  "claude": true,
-  "topic": "christmas",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.7,
-  "share": 98.0,
-  "hint": "Christmas song",
-  "hint_context": "sing carols",
-  "example_marks": [
-   {
-    "text": "kolędy",
-    "nth": 1
-   }
-  ],
-  "order": 1417
+  "order": 1507
  },
  {
   "id": "formować",
@@ -1006,7 +1081,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "uformować",
-  "order": 1418
+  "order": 1508
  },
  {
   "id": "piekarnik",
@@ -1039,7 +1114,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1419
+  "order": 1509
  },
  {
   "id": "karp",
@@ -1072,7 +1147,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1420
+  "order": 1510
  },
  {
   "id": "maleńki",
@@ -1104,7 +1179,7 @@
     "nth": 1
    }
   ],
-  "order": 1421
+  "order": 1511
  },
  {
   "id": "krawat",
@@ -1139,7 +1214,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1422
+  "order": 1512
  },
  {
   "id": "wjeżdżać",
@@ -1176,7 +1251,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wjechać",
-  "order": 1424
+  "order": 1514
  },
  {
   "id": "wybijać",
@@ -1213,7 +1288,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wybić",
-  "order": 1425
+  "order": 1515
  },
  {
   "id": "obrączka",
@@ -1247,7 +1322,7 @@
     "nth": 1
    }
   ],
-  "order": 1426
+  "order": 1516
  },
  {
   "id": "teść",
@@ -1280,7 +1355,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1427
+  "order": 1517
  },
  {
   "id": "światełka",
@@ -1315,7 +1390,7 @@
    }
   ],
   "number": "pl",
-  "order": 1428
+  "order": 1518
  },
  {
   "id": "surowy#2",
@@ -1353,7 +1428,7 @@
     "nth": 1
    }
   ],
-  "order": 1432
+  "order": 1522
  },
  {
   "id": "smacznego",
@@ -1387,7 +1462,7 @@
     "nth": 1
    }
   ],
-  "order": 1434
+  "order": 1524
  },
  {
   "id": "ubierać#2",
@@ -1427,45 +1502,6 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ubrać",
-  "order": 1437
- },
- {
-  "id": "zamek#3",
-  "front": "zamek",
-  "lemma": "zamek",
-  "back": "zipper",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "zip"
-  ],
-  "definition": "a fastener with interlocking teeth on clothes or bags",
-  "examples": [
-   "Zepsuł mi się zamek w kurtce."
-  ],
-  "examples_en": [
-   "The zipper on my jacket broke."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.82,
-  "lemma_id": "zamek",
-  "sense_index": 3,
-  "sense_count": 3,
-  "cue": "Zepsuł mi się zamek w kurtce.",
-  "share": 12.0,
-  "hint": "on a jacket",
-  "hint_context": "zip up a jacket",
-  "example_marks": [
-   {
-    "text": "zamek",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 1467
+  "order": 1527
  }
 ]

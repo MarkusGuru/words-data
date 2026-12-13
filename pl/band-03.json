@@ -35,7 +35,7 @@
     "nth": 1
    }
   ],
-  "order": 126
+  "order": 128
  },
  {
   "id": "gość#2",
@@ -74,7 +74,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 138
+  "order": 140
  },
  {
   "id": "światło#2",
@@ -112,7 +112,7 @@
     "nth": 1
    }
   ],
-  "order": 162
+  "order": 164
  },
  {
   "id": "wolno#2",
@@ -150,7 +150,7 @@
     "nth": 1
    }
   ],
-  "order": 296
+  "order": 298
  },
  {
   "id": "kasa#3",
@@ -189,7 +189,7 @@
     "nth": 1
    }
   ],
-  "order": 354
+  "order": 356
  },
  {
   "id": "południe#2",
@@ -225,7 +225,7 @@
     "nth": 1
    }
   ],
-  "order": 454
+  "order": 456
  },
  {
   "id": "młody#2",
@@ -263,7 +263,7 @@
     "nth": 1
    }
   ],
-  "order": 595
+  "order": 596
  },
  {
   "id": "przepis#2",
@@ -302,7 +302,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 596
+  "order": 597
  },
  {
   "id": "czynsz",
@@ -335,7 +335,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 762
+  "order": 763
  },
  {
   "id": "garnek",
@@ -1866,6 +1866,1292 @@
   "order": 853
  },
  {
+  "id": "apteka",
+  "front": "apteka",
+  "lemma": "apteka",
+  "back": "pharmacy",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "chemist's"
+  ],
+  "definition": "pharmacy, chemist's",
+  "examples": [
+   "Apteka jest otwarta do dwudziestej."
+  ],
+  "examples_en": [
+   "The pharmacy is open until eight."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.23,
+  "share": 98.0,
+  "hint": "where you buy medicine",
+  "hint_context": "at the pharmacy",
+  "example_marks": [
+   {
+    "text": "Apteka",
+    "nth": 1
+   }
+  ],
+  "order": 855
+ },
+ {
+  "id": "pielęgniarka",
+  "front": "pielęgniarka",
+  "lemma": "pielęgniarka",
+  "back": "nurse",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "nurse (woman)",
+  "examples": [
+   "Pielęgniarka mierzy mi ciśnienie."
+  ],
+  "examples_en": [
+   "The nurse takes my blood pressure."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.32,
+  "share": 98.0,
+  "hint": "works with doctors in a clinic",
+  "hint_context": "ask the nurse",
+  "example_marks": [
+   {
+    "text": "Pielęgniarka",
+    "nth": 1
+   }
+  ],
+  "order": 857
+ },
+ {
+  "id": "garnitur",
+  "front": "garnitur",
+  "lemma": "garnitur",
+  "back": "suit",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a man's suit",
+  "examples": [
+   "Na wesele zakładam ciemny garnitur."
+  ],
+  "examples_en": [
+   "For the wedding I'm wearing a dark suit."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.06,
+  "share": 98.0,
+  "hint": "jacket and trousers",
+  "hint_context": "a dark suit",
+  "example_marks": [
+   {
+    "text": "garnitur",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 860
+ },
+ {
+  "id": "gorączka",
+  "front": "gorączka",
+  "lemma": "gorączka",
+  "back": "fever",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "temperature"
+  ],
+  "definition": "fever, high temperature",
+  "examples": [
+   "Dziecko ma gorączkę."
+  ],
+  "examples_en": [
+   "The child has a fever."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.28,
+  "share": 98.0,
+  "hint": "body too hot when ill",
+  "hint_context": "a high fever",
+  "example_marks": [
+   {
+    "text": "gorączkę",
+    "nth": 1
+   }
+  ],
+  "order": 861
+ },
+ {
+  "id": "laska",
+  "front": "laska",
+  "lemma": "laska",
+  "back": "walking stick",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cane"
+  ],
+  "definition": "walking stick, cane",
+  "examples": [
+   "Dziadek chodzi z laską."
+  ],
+  "examples_en": [
+   "Grandpa walks with a stick."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.53,
+  "share": 98.0,
+  "hint": "helps an old person walk",
+  "hint_context": "walk with a stick",
+  "example_marks": [
+   {
+    "text": "laską",
+    "nth": 1
+   }
+  ],
+  "order": 863
+ },
+ {
+  "id": "lekarstwo",
+  "front": "lekarstwo",
+  "lemma": "lekarstwo",
+  "back": "medicine",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "medication"
+  ],
+  "definition": "medicine, medication",
+  "examples": [
+   "Proszę brać to lekarstwo trzy razy dziennie."
+  ],
+  "examples_en": [
+   "Please take this medicine three times a day."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.24,
+  "share": 98.0,
+  "hint": "what the doctor prescribes",
+  "hint_context": "take medicine",
+  "example_marks": [
+   {
+    "text": "lekarstwo",
+    "nth": 1
+   }
+  ],
+  "order": 864
+ },
+ {
+  "id": "przeziębienie",
+  "front": "przeziębienie",
+  "lemma": "przeziębienie",
+  "back": "cold",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "common cold"
+  ],
+  "definition": "a cold (illness)",
+  "examples": [
+   "Mam lekkie przeziębienie."
+  ],
+  "examples_en": [
+   "I have a slight cold."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.61,
+  "share": 98.0,
+  "hint": "runny nose and cough illness",
+  "hint_context": "catch a cold",
+  "example_marks": [
+   {
+    "text": "przeziębienie",
+    "nth": 1
+   }
+  ],
+  "order": 866
+ },
+ {
+  "id": "przeziębić się",
+  "front": "przeziębić się",
+  "lemma": "przeziębić się",
+  "back": "catch a cold",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to catch a cold",
+  "examples": [
+   "Przeziębiłem się na meczu."
+  ],
+  "examples_en": [
+   "I caught a cold at the match."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.58,
+  "share": 98.0,
+  "hint": "get ill from the cold",
+  "hint_context": "catch a cold in winter",
+  "example_marks": [
+   {
+    "text": "Przeziębiłem",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "przeziębiać się",
+  "order": 867
+ },
+ {
+  "id": "syrop",
+  "front": "syrop",
+  "lemma": "syrop",
+  "back": "syrup",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cough syrup"
+  ],
+  "definition": "syrup, cough syrup",
+  "examples": [
+   "Ten syrop jest słodki."
+  ],
+  "examples_en": [
+   "This syrup is sweet."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.64,
+  "share": 98.0,
+  "hint": "sweet medicine for a cough",
+  "hint_context": "cough syrup",
+  "example_marks": [
+   {
+    "text": "syrop",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 868
+ },
+ {
+  "id": "zbadać",
+  "front": "zbadać",
+  "lemma": "zbadać",
+  "back": "examine",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "check"
+  ],
+  "definition": "to examine (a patient), investigate",
+  "examples": [
+   "Lekarz zbadał pacjenta."
+  ],
+  "examples_en": [
+   "The doctor examined the patient."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.23,
+  "share": 98.0,
+  "hint": "what a doctor does to a patient",
+  "hint_context": "examine a patient",
+  "example_marks": [
+   {
+    "text": "zbadał",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "badać",
+  "order": 870
+ },
+ {
+  "id": "zmierzyć",
+  "front": "zmierzyć",
+  "lemma": "zmierzyć",
+  "back": "measure",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "take (temperature)"
+  ],
+  "definition": "to measure; to take (a temperature)",
+  "examples": [
+   "Zmierz temperaturę, jeśli źle się czujesz."
+  ],
+  "examples_en": [
+   "Take your temperature if you feel unwell."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.26,
+  "share": 98.0,
+  "hint": "find out how much",
+  "hint_context": "measure the room",
+  "example_marks": [
+   {
+    "text": "Zmierz",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "mierzyć",
+  "order": 871
+ },
+ {
+  "id": "pamiątka",
+  "front": "pamiątka",
+  "lemma": "pamiątka",
+  "back": "souvenir",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "memento"
+  ],
+  "definition": "souvenir, keepsake",
+  "examples": [
+   "Przywiozłem pamiątkę z Krakowa."
+  ],
+  "examples_en": [
+   "I brought a souvenir from Kraków."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "reminder from a trip",
+  "hint_context": "a souvenir shop",
+  "example_marks": [
+   {
+    "text": "pamiątkę",
+    "nth": 1
+   }
+  ],
+  "order": 872
+ },
+ {
+  "id": "smok",
+  "front": "smok",
+  "lemma": "smok",
+  "back": "dragon",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "dragon",
+  "examples": [
+   "Smok wawelski mieszkał w jaskini."
+  ],
+  "examples_en": [
+   "The Wawel dragon lived in a cave."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.38,
+  "share": 98.0,
+  "hint": "fire-breathing beast of legend",
+  "hint_context": "a red dragon",
+  "example_marks": [
+   {
+    "text": "Smok",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 874
+ },
+ {
+  "id": "drewniany",
+  "front": "drewniany",
+  "lemma": "drewniany",
+  "back": "wooden",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "wooden, made of wood",
+  "examples": [
+   "W ogrodzie stoi drewniany stół."
+  ],
+  "examples_en": [
+   "There is a wooden table in the garden."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.55,
+  "share": 98.0,
+  "hint": "made from trees",
+  "hint_context": "a wooden house",
+  "example_marks": [
+   {
+    "text": "drewniany",
+    "nth": 1
+   }
+  ],
+  "order": 876
+ },
+ {
+  "id": "hejnał",
+  "front": "hejnał",
+  "lemma": "hejnał",
+  "back": "bugle call",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "trumpet call"
+  ],
+  "definition": "bugle call (played every hour from St Mary's in Kraków)",
+  "examples": [
+   "Hejnał gra się co godzinę."
+  ],
+  "examples_en": [
+   "The bugle call is played every hour."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 2.65,
+  "share": 98.0,
+  "hint": "tune from a Kraków tower",
+  "hint_context": "the Kraków bugle call",
+  "example_marks": [
+   {
+    "text": "Hejnał",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 878
+ },
+ {
+  "id": "kolczyk",
+  "front": "kolczyk",
+  "lemma": "kolczyk",
+  "back": "earring",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "earring",
+  "examples": [
+   "Zgubiłam jeden kolczyk."
+  ],
+  "examples_en": [
+   "I've lost one earring."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.89,
+  "share": 98.0,
+  "hint": "jewellery for the ear",
+  "hint_context": "silver earrings",
+  "example_marks": [
+   {
+    "text": "kolczyk",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 880
+ },
+ {
+  "id": "obwarzanek",
+  "front": "obwarzanek",
+  "lemma": "obwarzanek",
+  "back": "ring bread",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bagel",
+   "pretzel ring"
+  ],
+  "definition": "obwarzanek, a ring-shaped Kraków bread (like a bagel)",
+  "examples": [
+   "Na rogu kupiłem obwarzanek z makiem."
+  ],
+  "examples_en": [
+   "On the corner I bought an obwarzanek with poppy seeds."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 2.42,
+  "share": 98.0,
+  "hint": "Kraków street snack",
+  "hint_context": "a bagel with sesame",
+  "example_marks": [
+   {
+    "text": "obwarzanek",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 881
+ },
+ {
+  "id": "ostrzegać",
+  "front": "ostrzegać",
+  "lemma": "ostrzegać",
+  "back": "warn",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to warn",
+  "examples": [
+   "Ostrzegam cię: ten pies gryzie."
+  ],
+  "examples_en": [
+   "I'm warning you: this dog bites."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.26,
+  "share": 98.0,
+  "hint": "tell about a danger",
+  "hint_context": "warn about the storm",
+  "example_marks": [
+   {
+    "text": "Ostrzegam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "ostrzec",
+  "order": 882
+ },
+ {
+  "id": "strzała",
+  "front": "strzała",
+  "lemma": "strzała",
+  "back": "arrow",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "arrow",
+  "examples": [
+   "Strzała trafiła w środek tarczy."
+  ],
+  "examples_en": [
+   "The arrow hit the centre of the target."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.11,
+  "share": 98.0,
+  "hint": "shot from a bow",
+  "hint_context": "bow and arrow",
+  "example_marks": [
+   {
+    "text": "Strzała",
+    "nth": 1
+   }
+  ],
+  "order": 883
+ },
+ {
+  "id": "trębacz",
+  "front": "trębacz",
+  "lemma": "trębacz",
+  "back": "trumpeter",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "trumpeter",
+  "examples": [
+   "Trębacz zagrał hejnał."
+  ],
+  "examples_en": [
+   "The trumpeter played the bugle call."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 2.81,
+  "share": 98.0,
+  "hint": "musician with a brass horn",
+  "hint_context": "a famous trumpeter",
+  "example_marks": [
+   {
+    "text": "Trębacz",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 884
+ },
+ {
+  "id": "urwać się",
+  "front": "urwać się",
+  "lemma": "urwać się",
+  "back": "break off",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stop suddenly"
+  ],
+  "definition": "to break off, stop suddenly",
+  "examples": [
+   "Rozmowa nagle się urwała."
+  ],
+  "examples_en": [
+   "The conversation suddenly broke off."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.7,
+  "share": 98.0,
+  "hint": "end abruptly",
+  "hint_context": "the call broke off",
+  "example_marks": [
+   {
+    "text": "urwała",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "urywać się",
+  "order": 886
+ },
+ {
+  "id": "zgłodnieć",
+  "front": "zgłodnieć",
+  "lemma": "zgłodnieć",
+  "back": "get hungry",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to get hungry",
+  "examples": [
+   "Po spacerze wszyscy zgłodnieli."
+  ],
+  "examples_en": [
+   "After the walk everyone got hungry."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.71,
+  "share": 98.0,
+  "hint": "start to need food",
+  "hint_context": "get hungry after a walk",
+  "example_marks": [
+   {
+    "text": "zgłodnieli",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "głodnieć",
+  "order": 888
+ },
+ {
+  "id": "ziać",
+  "front": "ziać",
+  "lemma": "ziać",
+  "back": "breathe (fire)",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to breathe out (fire), gape (ziać ogniem = breathe fire)",
+  "examples": [
+   "Smok zieje ogniem."
+  ],
+  "examples_en": [
+   "The dragon breathes fire."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.63,
+  "share": 98.0,
+  "hint": "what a dragon does with fire",
+  "hint_context": "breathe fire",
+  "example_marks": [
+   {
+    "text": "zieje",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "order": 889
+ },
+ {
+  "id": "średniowiecze",
+  "front": "średniowiecze",
+  "lemma": "średniowiecze",
+  "back": "Middle Ages",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "the Middle Ages",
+  "examples": [
+   "W średniowieczu Kraków był stolicą Polski."
+  ],
+  "examples_en": [
+   "In the Middle Ages Kraków was the capital of Poland."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.19,
+  "share": 98.0,
+  "hint": "time of knights and castles",
+  "hint_context": "in the Middle Ages",
+  "example_marks": [
+   {
+    "text": "średniowieczu",
+    "nth": 1
+   }
+  ],
+  "order": 890
+ },
+ {
+  "id": "lodowisko",
+  "front": "lodowisko",
+  "lemma": "lodowisko",
+  "back": "ice rink",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "skating rink"
+  ],
+  "definition": "ice rink, skating rink",
+  "examples": [
+   "Lodowisko jest otwarte do dwudziestej drugiej."
+  ],
+  "examples_en": [
+   "The ice rink is open until ten."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 3.52,
+  "share": 98.0,
+  "hint": "place for skating",
+  "hint_context": "go to the ice rink",
+  "example_marks": [
+   {
+    "text": "Lodowisko",
+    "nth": 1
+   }
+  ],
+  "order": 893
+ },
+ {
+  "id": "łyżwa",
+  "front": "łyżwa",
+  "lemma": "łyżwa",
+  "back": "ice skate",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "ice skate ('jeździć na łyżwach' = to ice-skate)",
+  "examples": [
+   "Zimą jeździmy na łyżwach."
+  ],
+  "examples_en": [
+   "In winter we go ice skating."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.41,
+  "share": 98.0,
+  "hint": "boot with a blade",
+  "hint_context": "go skating",
+  "example_marks": [
+   {
+    "text": "łyżwach",
+    "nth": 1
+   }
+  ],
+  "order": 895
+ },
+ {
+  "id": "banda",
+  "front": "banda",
+  "lemma": "banda",
+  "back": "barrier",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "boards (of a rink)"
+  ],
+  "definition": "barrier, boards (around an ice rink)",
+  "examples": [
+   "Krążek uderzył w bandę."
+  ],
+  "examples_en": [
+   "The puck hit the boards."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.45,
+  "share": 98.0,
+  "hint": "wall around a rink",
+  "hint_context": "hold the barrier",
+  "example_marks": [
+   {
+    "text": "bandę",
+    "nth": 1
+   }
+  ],
+  "order": 896
+ },
+ {
+  "id": "bocian",
+  "front": "bocian",
+  "lemma": "bocian",
+  "back": "stork",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "stork",
+  "examples": [
+   "Na dachu mieszka bocian."
+  ],
+  "examples_en": [
+   "A stork lives on the roof."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.65,
+  "share": 98.0,
+  "hint": "big white bird with long legs",
+  "hint_context": "a stork's nest",
+  "example_marks": [
+   {
+    "text": "bocian",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 898
+ },
+ {
+  "id": "kask",
+  "front": "kask",
+  "lemma": "kask",
+  "back": "helmet",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "helmet",
+  "examples": [
+   "Na rowerze zawsze noszę kask."
+  ],
+  "examples_en": [
+   "I always wear a helmet on my bike."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.97,
+  "share": 98.0,
+  "hint": "protects your head",
+  "hint_context": "a bike helmet",
+  "example_marks": [
+   {
+    "text": "kask",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 899
+ },
+ {
+  "id": "kółko",
+  "front": "kółko",
+  "lemma": "kółko",
+  "back": "circle",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "little wheel"
+  ],
+  "definition": "small circle, little wheel ('w kółko' = round and round, over and over)",
+  "examples": [
+   "Dzieci tańczyły w kółku."
+  ],
+  "examples_en": [
+   "The children danced in a circle."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.45,
+  "share": 98.0,
+  "hint": "small round shape",
+  "hint_context": "over and over",
+  "example_marks": [
+   {
+    "text": "kółku",
+    "nth": 1
+   }
+  ],
+  "order": 900
+ },
+ {
+  "id": "skromnie",
+  "front": "skromnie",
+  "lemma": "skromnie",
+  "back": "modestly",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "humbly"
+  ],
+  "definition": "modestly, humbly",
+  "examples": [
+   "Odpowiedział skromnie, że to nic takiego."
+  ],
+  "examples_en": [
+   "He answered modestly that it was nothing."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 3.55,
+  "share": 98.0,
+  "hint": "without showing off",
+  "hint_context": "live modestly",
+  "example_marks": [
+   {
+    "text": "skromnie",
+    "nth": 1
+   }
+  ],
+  "order": 902
+ },
+ {
+  "id": "wypożyczalnia",
+  "front": "wypożyczalnia",
+  "lemma": "wypożyczalnia",
+  "back": "rental shop",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hire place"
+  ],
+  "definition": "rental shop, hire place",
+  "examples": [
+   "W wypożyczalni rowerów była długa kolejka."
+  ],
+  "examples_en": [
+   "There was a long queue at the bike rental."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.55,
+  "share": 98.0,
+  "hint": "where you hire things",
+  "hint_context": "a car rental",
+  "example_marks": [
+   {
+    "text": "wypożyczalni",
+    "nth": 1
+   }
+  ],
+  "order": 905
+ },
+ {
+  "id": "zdziwiony",
+  "front": "zdziwiony",
+  "lemma": "zdziwiony",
+  "back": "surprised",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "astonished"
+  ],
+  "definition": "surprised, astonished",
+  "examples": [
+   "Była zdziwiona, że przyszedł."
+  ],
+  "examples_en": [
+   "She was surprised that he came."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.01,
+  "share": 98.0,
+  "hint": "did not expect it",
+  "hint_context": "a surprised face",
+  "example_marks": [
+   {
+    "text": "zdziwiona",
+    "nth": 1
+   }
+  ],
+  "order": 907
+ },
+ {
+  "id": "lepić",
+  "front": "lepić",
+  "lemma": "lepić",
+  "back": "make",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "mold",
+   "build"
+  ],
+  "definition": "to shape with the hands (pierogi, a snowman)",
+  "examples": [
+   "Babcia lepi pierogi w kuchni."
+  ],
+  "examples_en": [
+   "Grandma is making pierogi in the kitchen."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.08,
+  "share": 98.0,
+  "hint": "shape by hand",
+  "hint_context": "make pierogi",
+  "example_marks": [
+   {
+    "text": "lepi",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "ulepić",
+  "order": 910
+ },
+ {
+  "id": "wykład",
+  "front": "wykład",
+  "lemma": "wykład",
+  "back": "lecture",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "lecture",
+  "examples": [
+   "Wykład zaczyna się o dziewiątej."
+  ],
+  "examples_en": [
+   "The lecture starts at nine."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.49,
+  "share": 98.0,
+  "hint": "university talk",
+  "hint_context": "a long lecture",
+  "example_marks": [
+   {
+    "text": "Wykład",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 911
+ },
+ {
+  "id": "hol",
+  "front": "hol",
+  "lemma": "hol",
+  "back": "lobby",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hall"
+  ],
+  "definition": "lobby, hall, entrance hall",
+  "examples": [
+   "Czekam na ciebie w holu hotelu."
+  ],
+  "examples_en": [
+   "I'm waiting for you in the hotel lobby."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.82,
+  "share": 98.0,
+  "hint": "room by the entrance",
+  "hint_context": "the hotel lobby",
+  "example_marks": [
+   {
+    "text": "holu",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 912
+ },
+ {
+  "id": "kabina",
+  "front": "kabina",
+  "lemma": "kabina",
+  "back": "booth",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cabin"
+  ],
+  "definition": "booth, cabin; (interpreting) booth",
+  "examples": [
+   "Tłumacze siedzą w kabinie."
+  ],
+  "examples_en": [
+   "The interpreters sit in the booth."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.09,
+  "share": 98.0,
+  "hint": "small closed room",
+  "hint_context": "a phone booth",
+  "example_marks": [
+   {
+    "text": "kabinie",
+    "nth": 1
+   }
+  ],
+  "order": 913
+ },
+ {
+  "id": "kaloria",
+  "front": "kaloria",
+  "lemma": "kaloria",
+  "back": "calorie",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "calorie",
+  "examples": [
+   "Ten deser ma dużo kalorii."
+  ],
+  "examples_en": [
+   "This dessert has a lot of calories."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "unit of food energy",
+  "hint_context": "count calories",
+  "example_marks": [
+   {
+    "text": "kalorii",
+    "nth": 1
+   }
+  ],
+  "order": 914
+ },
+ {
   "id": "dookoła",
   "front": "dookoła",
   "lemma": "dookoła",
@@ -1897,7 +3183,690 @@
     "nth": 1
    }
   ],
-  "order": 864
+  "order": 915
+ },
+ {
+  "id": "notatka",
+  "front": "notatka",
+  "lemma": "notatka",
+  "back": "note",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "note (written)",
+  "examples": [
+   "Robię notatki na każdej lekcji."
+  ],
+  "examples_en": [
+   "I take notes in every lesson."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.33,
+  "share": 98.0,
+  "hint": "short written reminder",
+  "hint_context": "take notes",
+  "example_marks": [
+   {
+    "text": "notatki",
+    "nth": 1
+   }
+  ],
+  "order": 917
+ },
+ {
+  "id": "publiczność",
+  "front": "publiczność",
+  "lemma": "publiczność",
+  "back": "audience",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "public"
+  ],
+  "definition": "audience, the public",
+  "examples": [
+   "Publiczność długo biła brawo."
+  ],
+  "examples_en": [
+   "The audience applauded for a long time."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.47,
+  "share": 98.0,
+  "hint": "people watching a show",
+  "hint_context": "a live audience",
+  "example_marks": [
+   {
+    "text": "Publiczność",
+    "nth": 1
+   }
+  ],
+  "order": 919
+ },
+ {
+  "id": "szepnąć",
+  "front": "szepnąć",
+  "lemma": "szepnąć",
+  "back": "whisper",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to whisper (once)",
+  "examples": [
+   "Szepnęła mi coś do ucha."
+  ],
+  "examples_en": [
+   "She whispered something in my ear."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.0,
+  "share": 98.0,
+  "hint": "say one quiet thing (once)",
+  "hint_context": "whisper a secret",
+  "example_marks": [
+   {
+    "text": "Szepnęła",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "szeptać",
+  "order": 920
+ },
+ {
+  "id": "słuchawki",
+  "front": "słuchawki",
+  "lemma": "słuchawki",
+  "back": "headphones",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "earphones"
+  ],
+  "definition": "headphones, earphones",
+  "examples": [
+   "Słucham muzyki w słuchawkach."
+  ],
+  "examples_en": [
+   "I listen to music on headphones."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.21,
+  "share": 98.0,
+  "hint": "worn to listen privately",
+  "hint_context": "wireless headphones",
+  "example_marks": [
+   {
+    "text": "słuchawkach",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 921
+ },
+ {
+  "id": "tłuszcz",
+  "front": "tłuszcz",
+  "lemma": "tłuszcz",
+  "back": "fat",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "grease"
+  ],
+  "definition": "fat, grease",
+  "examples": [
+   "To mięso ma dużo tłuszczu."
+  ],
+  "examples_en": [
+   "This meat has a lot of fat."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "oily part of food",
+  "hint_context": "low in fat",
+  "example_marks": [
+   {
+    "text": "tłuszczu",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 922
+ },
+ {
+  "id": "uważnie",
+  "front": "uważnie",
+  "lemma": "uważnie",
+  "back": "carefully",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "attentively"
+  ],
+  "definition": "carefully, attentively",
+  "examples": [
+   "Proszę uważnie słuchać."
+  ],
+  "examples_en": [
+   "Please listen carefully."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 4.08,
+  "share": 98.0,
+  "hint": "paying close attention",
+  "hint_context": "read carefully",
+  "example_marks": [
+   {
+    "text": "uważnie",
+    "nth": 1
+   }
+  ],
+  "order": 924
+ },
+ {
+  "id": "zeszyt",
+  "front": "zeszyt",
+  "lemma": "zeszyt",
+  "back": "notebook",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "exercise book"
+  ],
+  "definition": "notebook, exercise book",
+  "examples": [
+   "Zapisz to w zeszycie."
+  ],
+  "examples_en": [
+   "Write it down in your notebook."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.25,
+  "share": 98.0,
+  "hint": "school book for writing",
+  "hint_context": "a school notebook",
+  "example_marks": [
+   {
+    "text": "zeszycie",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 926
+ },
+ {
+  "id": "góral",
+  "front": "góral",
+  "lemma": "góral",
+  "back": "highlander",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "highlander (from the Polish mountains, e.g. Zakopane)",
+  "examples": [
+   "Górale mówią gwarą."
+  ],
+  "examples_en": [
+   "The highlanders speak a dialect."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.71,
+  "share": 98.0,
+  "hint": "man from the Tatra mountains",
+  "hint_context": "a highlander from Zakopane",
+  "example_marks": [
+   {
+    "text": "Górale",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 927
+ },
+ {
+  "id": "kiwnąć",
+  "front": "kiwnąć",
+  "lemma": "kiwnąć",
+  "back": "nod",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "wave"
+  ],
+  "definition": "to nod (kiwnąć głową); to wave",
+  "examples": [
+   "Kiwnął głową na powitanie."
+  ],
+  "examples_en": [
+   "He nodded in greeting."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.94,
+  "share": 98.0,
+  "hint": "move the head to say yes",
+  "hint_context": "nod your head",
+  "example_marks": [
+   {
+    "text": "Kiwnął",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "kiwać",
+  "order": 928
+ },
+ {
+  "id": "kolęda",
+  "front": "kolęda",
+  "lemma": "kolęda",
+  "back": "Christmas carol",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "carol"
+  ],
+  "definition": "a Christmas carol",
+  "examples": [
+   "Śpiewamy kolędy przy choince."
+  ],
+  "examples_en": [
+   "We sing carols by the tree."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.7,
+  "share": 98.0,
+  "hint": "Christmas song",
+  "hint_context": "sing carols",
+  "example_marks": [
+   {
+    "text": "kolędy",
+    "nth": 1
+   }
+  ],
+  "order": 929
+ },
+ {
+  "id": "buzia",
+  "front": "buzia",
+  "lemma": "buzia",
+  "back": "mouth",
+  "band": 3,
+  "kind": "word",
+  "register": "informal",
+  "alts": [
+   "face"
+  ],
+  "definition": "mouth or face (affectionate, often to children)",
+  "examples": [
+   "Nie mów z pełną buzią!"
+  ],
+  "examples_en": [
+   "Don't talk with your mouth full!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.91,
+  "share": 98.0,
+  "hint": "affectionate, kids",
+  "hint_context": "open your mouth",
+  "example_marks": [
+   {
+    "text": "buzią",
+    "nth": 1
+   }
+  ],
+  "order": 930
+ },
+ {
+  "id": "chór",
+  "front": "chór",
+  "lemma": "chór",
+  "back": "choir",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "choir",
+  "examples": [
+   "Śpiewam w chórze kościelnym."
+  ],
+  "examples_en": [
+   "I sing in the church choir."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.09,
+  "share": 98.0,
+  "hint": "group of singers",
+  "hint_context": "a church choir",
+  "example_marks": [
+   {
+    "text": "chórze",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 931
+ },
+ {
+  "id": "grzany",
+  "front": "grzany",
+  "lemma": "grzany",
+  "back": "mulled",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "heated"
+  ],
+  "definition": "heated, mulled (grzane wino = mulled wine)",
+  "examples": [
+   "Zimą pijemy grzane wino."
+  ],
+  "examples_en": [
+   "In winter we drink mulled wine."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 2.51,
+  "share": 98.0,
+  "hint": "warmed with spices",
+  "hint_context": "mulled wine",
+  "example_marks": [
+   {
+    "text": "grzane",
+    "nth": 1
+   }
+  ],
+  "order": 932
+ },
+ {
+  "id": "kapelusz",
+  "front": "kapelusz",
+  "lemma": "kapelusz",
+  "back": "hat",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "hat (with a brim)",
+  "examples": [
+   "Dziadek nosi kapelusz."
+  ],
+  "examples_en": [
+   "Grandpa wears a hat."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "worn on the head, with a brim",
+  "hint_context": "a straw hat",
+  "example_marks": [
+   {
+    "text": "kapelusz",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 933
+ },
+ {
+  "id": "oscypek",
+  "front": "oscypek",
+  "lemma": "oscypek",
+  "back": "oscypek",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "smoked cheese"
+  ],
+  "definition": "oscypek, smoked sheep's cheese from the Tatra mountains",
+  "examples": [
+   "Oscypki są najlepsze z grilla."
+  ],
+  "examples_en": [
+   "Oscypki are best grilled."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 2.41,
+  "share": 98.0,
+  "hint": "mountain cheese",
+  "hint_context": "grilled oscypek",
+  "example_marks": [
+   {
+    "text": "Oscypki",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 935
+ },
+ {
+  "id": "owca",
+  "front": "owca",
+  "lemma": "owca",
+  "back": "sheep",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "sheep",
+  "examples": [
+   "Na łące pasą się owce."
+  ],
+  "examples_en": [
+   "Sheep are grazing in the meadow."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "animal that gives wool",
+  "hint_context": "a flock of sheep",
+  "example_marks": [
+   {
+    "text": "owce",
+    "nth": 1
+   }
+  ],
+  "order": 936
+ },
+ {
+  "id": "ozdoba",
+  "front": "ozdoba",
+  "lemma": "ozdoba",
+  "back": "decoration",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "ornament"
+  ],
+  "definition": "decoration, ornament",
+  "examples": [
+   "Dzieci robią ozdoby na choinkę."
+  ],
+  "examples_en": [
+   "The children are making decorations for the tree."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "makes something pretty",
+  "hint_context": "Christmas decorations",
+  "example_marks": [
+   {
+    "text": "ozdoby",
+    "nth": 1
+   }
+  ],
+  "order": 937
+ },
+ {
+  "id": "piernik",
+  "front": "piernik",
+  "lemma": "piernik",
+  "back": "gingerbread",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "gingerbread cookie"
+  ],
+  "definition": "gingerbread (cake or cookie)",
+  "examples": [
+   "Toruń słynie z pierników."
+  ],
+  "examples_en": [
+   "Toruń is famous for its gingerbread."
+  ],
+  "claude": true,
+  "topic": "christmas",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.45,
+  "share": 98.0,
+  "hint": "spiced honey cake",
+  "hint_context": "gingerbread cookies",
+  "example_marks": [
+   {
+    "text": "pierników",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 938
+ },
+ {
+  "id": "żurawina",
+  "front": "żurawina",
+  "lemma": "żurawina",
+  "back": "cranberry",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cranberries"
+  ],
+  "definition": "cranberry; cranberry sauce",
+  "examples": [
+   "Oscypek z żurawiną to klasyka."
+  ],
+  "examples_en": [
+   "Oscypek with cranberry is a classic."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.01,
+  "share": 98.0,
+  "hint": "small red sour berry",
+  "hint_context": "cranberry sauce",
+  "example_marks": [
+   {
+    "text": "żurawiną",
+    "nth": 1
+   }
+  ],
+  "order": 942
+ },
+ {
+  "id": "zamek#2",
+  "front": "zamek",
+  "lemma": "zamek",
+  "back": "lock",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a device that locks a door, lid or case",
+  "examples": [
+   "Klucz utknął w zamku i nie mogę otworzyć drzwi."
+  ],
+  "examples_en": [
+   "The key got stuck in the lock and I can't open the door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.82,
+  "lemma_id": "zamek",
+  "sense_index": 2,
+  "sense_count": 3,
+  "cue": "Klucz utknął w zamku i nie mogę otworzyć drzwi.",
+  "share": 30.0,
+  "hint": "on a door",
+  "hint_context": "key in the lock",
+  "example_marks": [
+   {
+    "text": "zamku",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 943
  },
  {
   "id": "sukienka",
@@ -1929,7 +3898,7 @@
     "nth": 1
    }
   ],
-  "order": 1255
+  "order": 1342
  },
  {
   "id": "wstać",
@@ -1965,7 +3934,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wstawać",
-  "order": 1256
+  "order": 1343
  },
  {
   "id": "biegać",
@@ -2000,7 +3969,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1258
+  "order": 1345
  },
  {
   "id": "gotować",
@@ -2036,7 +4005,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ugotować",
-  "order": 1259
+  "order": 1346
  },
  {
   "id": "organy",
@@ -2069,7 +4038,7 @@
    }
   ],
   "number": "pl",
-  "order": 1260
+  "order": 1347
  },
  {
   "id": "wujek",
@@ -2102,7 +4071,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1262
+  "order": 1349
  },
  {
   "id": "rano~noun",
@@ -2126,7 +4095,7 @@
   "gender": "n",
   "zipf": 5.26,
   "share": 18.0,
-  "hint": "the morning (noun); 'until morning' = until …",
+  "hint": "do rana",
   "hint_context": "until morning",
   "example_marks": [
    {
@@ -2134,7 +4103,7 @@
     "nth": 1
    }
   ],
-  "order": 1263
+  "order": 1350
  },
  {
   "id": "kolorowy",
@@ -2166,7 +4135,7 @@
     "nth": 1
    }
   ],
-  "order": 1264
+  "order": 1351
  },
  {
   "id": "zmęczony",
@@ -2198,7 +4167,7 @@
     "nth": 1
    }
   ],
-  "order": 1265
+  "order": 1352
  },
  {
   "id": "fotograf",
@@ -2231,7 +4200,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1267
+  "order": 1354
  },
  {
   "id": "powtórzyć",
@@ -2267,7 +4236,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "powtarzać",
-  "order": 1268
+  "order": 1355
  },
  {
   "id": "podchodzić",
@@ -2304,7 +4273,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "podejść",
-  "order": 1270
+  "order": 1357
  },
  {
   "id": "Mikołaj",
@@ -2339,7 +4308,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1273
+  "order": 1360
  },
  {
   "id": "podróżować",
@@ -2372,7 +4341,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1274
+  "order": 1361
  },
  {
   "id": "życzenia",
@@ -2407,7 +4376,7 @@
    }
   ],
   "number": "pl",
-  "order": 1275
+  "order": 1362
  },
  {
   "id": "włączać",
@@ -2443,7 +4412,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "włączyć",
-  "order": 1276
+  "order": 1363
  },
  {
   "id": "kuzyn",
@@ -2476,7 +4445,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1277
+  "order": 1364
  },
  {
   "id": "olej",
@@ -2511,7 +4480,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1278
+  "order": 1365
  },
  {
   "id": "wyciągać",
@@ -2547,7 +4516,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciągnąć",
-  "order": 1279
+  "order": 1366
  },
  {
   "id": "zaproszenie",
@@ -2579,7 +4548,7 @@
     "nth": 1
    }
   ],
-  "order": 1280
+  "order": 1367
  },
  {
   "id": "gol",
@@ -2614,7 +4583,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1281
+  "order": 1368
  },
  {
   "id": "kurczak",
@@ -2647,7 +4616,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1282
+  "order": 1369
  },
  {
   "id": "sól",
@@ -2679,7 +4648,73 @@
     "nth": 1
    }
   ],
-  "order": 1283
+  "order": 1370
+ },
+ {
+  "id": "tabletka",
+  "front": "tabletka",
+  "lemma": "tabletka",
+  "back": "tablet",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "pill"
+  ],
+  "definition": "tablet, pill",
+  "examples": [
+   "Wziąłem tabletkę na ból głowy."
+  ],
+  "examples_en": [
+   "I took a pill for my headache."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.45,
+  "share": 98.0,
+  "hint": "small medicine you swallow",
+  "hint_context": "a pill for a headache",
+  "example_marks": [
+   {
+    "text": "tabletkę",
+    "nth": 1
+   }
+  ],
+  "order": 1371
+ },
+ {
+  "id": "gardło",
+  "front": "gardło",
+  "lemma": "gardło",
+  "back": "throat",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "throat",
+  "examples": [
+   "Boli mnie gardło."
+  ],
+  "examples_en": [
+   "I have a sore throat."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.44,
+  "share": 98.0,
+  "hint": "inside the neck",
+  "hint_context": "a sore throat",
+  "example_marks": [
+   {
+    "text": "gardło",
+    "nth": 1
+   }
+  ],
+  "order": 1373
  },
  {
   "id": "prysznic",
@@ -2712,7 +4747,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1285
+  "order": 1374
  },
  {
   "id": "przyjeżdżać",
@@ -2748,7 +4783,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjechać",
-  "order": 1286
+  "order": 1375
  },
  {
   "id": "łańcuch",
@@ -2783,7 +4818,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1287
+  "order": 1376
  },
  {
   "id": "oddychać",
@@ -2817,7 +4852,42 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odetchnąć",
-  "order": 1289
+  "order": 1378
+ },
+ {
+  "id": "świąteczny",
+  "front": "świąteczny",
+  "lemma": "świąteczny",
+  "back": "Christmas (adj.)",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "festive",
+   "holiday"
+  ],
+  "definition": "Christmas, festive, holiday (adj.)",
+  "examples": [
+   "Mam dla ciebie świąteczny prezent."
+  ],
+  "examples_en": [
+   "I have a Christmas present for you."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 4.43,
+  "share": 98.0,
+  "hint": "for the holidays",
+  "hint_context": "a festive mood",
+  "example_marks": [
+   {
+    "text": "świąteczny",
+    "nth": 1
+   }
+  ],
+  "order": 1379
  },
  {
   "id": "szósty",
@@ -2849,7 +4919,7 @@
     "nth": 1
    }
   ],
-  "order": 1290
+  "order": 1380
  },
  {
   "id": "worek",
@@ -2882,7 +4952,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1291
+  "order": 1381
  },
  {
   "id": "sok",
@@ -2915,7 +4985,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1294
+  "order": 1385
  },
  {
   "id": "dwadzieścia",
@@ -2947,7 +5017,7 @@
     "nth": 1
    }
   ],
-  "order": 1296
+  "order": 1386
  },
  {
   "id": "nawzajem",
@@ -2982,7 +5052,7 @@
     "nth": 1
    }
   ],
-  "order": 1297
+  "order": 1387
  },
  {
   "id": "woda gazowana",
@@ -3014,7 +5084,7 @@
     "nth": 1
    }
   ],
-  "order": 1298
+  "order": 1388
  },
  {
   "id": "toaleta",
@@ -3048,7 +5118,7 @@
     "nth": 1
    }
   ],
-  "order": 1299
+  "order": 1389
  },
  {
   "id": "kilogram",
@@ -3083,7 +5153,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1300
+  "order": 1390
  },
  {
   "id": "wisieć",
@@ -3118,7 +5188,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1301
+  "order": 1391
  },
  {
   "id": "wódka",
@@ -3150,7 +5220,7 @@
     "nth": 1
    }
   ],
-  "order": 1302
+  "order": 1392
  },
  {
   "id": "zgubić",
@@ -3184,7 +5254,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "gubić",
-  "order": 1303
+  "order": 1393
  },
  {
   "id": "zupa",
@@ -3216,7 +5286,7 @@
     "nth": 1
    }
   ],
-  "order": 1304
+  "order": 1394
  },
  {
   "id": "zimno",
@@ -3248,7 +5318,7 @@
     "nth": 1
    }
   ],
-  "order": 1305
+  "order": 1395
  },
  {
   "id": "całować",
@@ -3282,7 +5352,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pocałować",
-  "order": 1309
+  "order": 1399
  },
  {
   "id": "gotówka",
@@ -3314,7 +5384,7 @@
     "nth": 1
    }
   ],
-  "order": 1310
+  "order": 1400
  },
  {
   "id": "wnuk",
@@ -3349,7 +5419,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1311
+  "order": 1401
  },
  {
   "id": "ryż",
@@ -3382,7 +5452,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1313
+  "order": 1403
  },
  {
   "id": "skrzyżowanie",
@@ -3416,7 +5486,7 @@
     "nth": 1
    }
   ],
-  "order": 1314
+  "order": 1404
  },
  {
   "id": "surowy",
@@ -3452,7 +5522,7 @@
     "nth": 1
    }
   ],
-  "order": 1315
+  "order": 1405
  },
  {
   "id": "siódmy",
@@ -3484,7 +5554,7 @@
     "nth": 1
    }
   ],
-  "order": 1316
+  "order": 1406
  },
  {
   "id": "wypić",
@@ -3520,7 +5590,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wypijać",
-  "order": 1317
+  "order": 1407
  },
  {
   "id": "Wesołych Świąt",
@@ -3554,7 +5624,7 @@
     "nth": 1
    }
   ],
-  "order": 1318
+  "order": 1408
  },
  {
   "id": "puszczać",
@@ -3590,7 +5660,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "puścić",
-  "order": 1319
+  "order": 1409
  },
  {
   "id": "puszka",
@@ -3624,7 +5694,7 @@
     "nth": 1
    }
   ],
-  "order": 1320
+  "order": 1410
  },
  {
   "id": "smaczny",
@@ -3658,7 +5728,7 @@
     "nth": 1
    }
   ],
-  "order": 1321
+  "order": 1411
  },
  {
   "id": "miód",
@@ -3691,7 +5761,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1323
+  "order": 1413
  },
  {
   "id": "świecić",
@@ -3725,7 +5795,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaświecić",
-  "order": 1324
+  "order": 1414
  },
  {
   "id": "wspaniale",
@@ -3760,7 +5830,7 @@
     "nth": 1
    }
   ],
-  "order": 1348
+  "order": 1438
  },
  {
   "id": "dwanaście",
@@ -3792,7 +5862,7 @@
     "nth": 1
    }
   ],
-  "order": 1353
+  "order": 1444
  },
  {
   "id": "stawiać#2",
@@ -3832,7 +5902,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "postawić",
-  "order": 1373
+  "order": 1463
  },
  {
   "id": "odpowiadać#2",
@@ -3872,43 +5942,6 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odpowiedzieć",
-  "order": 1386
- },
- {
-  "id": "zamek#2",
-  "front": "zamek",
-  "lemma": "zamek",
-  "back": "lock",
-  "band": 3,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a device that locks a door, lid or case",
-  "examples": [
-   "Klucz utknął w zamku i nie mogę otworzyć drzwi."
-  ],
-  "examples_en": [
-   "The key got stuck in the lock and I can't open the door."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.82,
-  "lemma_id": "zamek",
-  "sense_index": 2,
-  "sense_count": 3,
-  "cue": "Klucz utknął w zamku i nie mogę otworzyć drzwi.",
-  "share": 30.0,
-  "hint": "on a door",
-  "hint_context": "key in the lock",
-  "example_marks": [
-   {
-    "text": "zamku",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 1390
+  "order": 1476
  }
 ]

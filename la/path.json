@@ -44,6 +44,18 @@
     "u-la-L1-30",
     "cp-la-L1-6"
    ]
+  },
+  {
+   "level": 2,
+   "title": "Gradus II",
+   "units": [
+    "u-la-L2-01",
+    "u-la-L2-02",
+    "u-la-L2-03",
+    "u-la-L2-04",
+    "u-la-L2-05",
+    "cp-la-L2-1"
+   ]
   }
  ],
  "units": [
@@ -2232,6 +2244,371 @@
       "u-la-L1-28",
       "u-la-L1-29",
       "u-la-L1-30"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-01",
+   "level": 2,
+   "index": 37,
+   "title": "Augusta Vindelicum",
+   "title_en": "Roman Augsburg",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-01:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-01",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-01:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:I1",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "la-L2-01:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-01"
+    },
+    {
+     "id": "la-L2-01:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-01",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-01:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "park",
+     "targets": [
+      "videō, vidēre, vīdī, vīsum",
+      "veniō, venīre, vēnī, ventum",
+      "sum, esse, fuī, futūrus"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-01:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-01",
+     "prompt_en": "Tell in 2–3 Latin sentences where you went yesterday and what you saw (vēnī, vīdī …).",
+     "use": [
+      "veniō, venīre, vēnī, ventum",
+      "videō, vidēre, vīdī, vīsum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-02",
+   "level": 2,
+   "index": 38,
+   "title": "In Castrīs",
+   "title_en": "In the camp",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-02:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-02",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-02:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:I1",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "la-L2-02:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-02"
+    },
+    {
+     "id": "la-L2-02:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-02",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-02:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "restaurant",
+     "targets": [
+      "coquō, coquere, coxī, coctum",
+      "cibus, cibī",
+      "sāl, salis"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-02:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-02",
+     "prompt_en": "Describe a meal you cooked in 2–3 Latin sentences (coxī, addidī …).",
+     "use": [
+      "coquō, coquere, coxī, coctum",
+      "cibus, cibī"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-03",
+   "level": 2,
+   "index": 39,
+   "title": "Ad Flūmen",
+   "title_en": "At the river",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-03:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-03",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-03:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:I2",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "la-L2-03:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-03"
+    },
+    {
+     "id": "la-L2-03:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-03",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-03:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "market",
+     "targets": [
+      "emō, emere, ēmī, ēmptum",
+      "cārus, cāra, cārum",
+      "quantī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-03:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-03",
+     "prompt_en": "Write 2–3 Latin sentences about something you bought: what, where and for how much (ēmī …).",
+     "use": [
+      "emō, emere, ēmī, ēmptum",
+      "cārus, cāra, cārum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-04",
+   "level": 2,
+   "index": 40,
+   "title": "Hiems",
+   "title_en": "Winter",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-04:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-04",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-04:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:I2",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "la-L2-04:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-04"
+    },
+    {
+     "id": "la-L2-04:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-04",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-04:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "winter",
+     "targets": [
+      "nix, nivis",
+      "frīgidus, frīgida, frīgidum",
+      "calidus, calida, calidum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-04:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-04",
+     "prompt_en": "Describe a winter day in 2–3 Latin sentences: what was the weather like, what did you do? (erat …, fēcī …)",
+     "use": [
+      "nix, nivis",
+      "maneō, manēre, mānsī, mānsum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-05",
+   "level": 2,
+   "index": 41,
+   "title": "Fūr",
+   "title_en": "The thief",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-05:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-05",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-05:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:F1",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "la-L2-05:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-05"
+    },
+    {
+     "id": "la-L2-05:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-05",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-05:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "park",
+     "targets": [
+      "silva, silvae",
+      "animal, animālis",
+      "videō, vidēre, vīdī, vīsum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-05:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-05",
+     "prompt_en": "Tell a short story in 2–3 Latin sentences: something went missing – what happened? (vīdī, invēnī …)",
+     "use": [
+      "inveniō, invenīre, invēnī, inventum",
+      "videō, vidēre, vīdī, vīsum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-la-L2-1",
+   "level": 2,
+   "index": 42,
+   "title": "Repetītiō",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-la-L2-1:test",
+     "type": "checkpoint",
+     "title": "Repetītiō",
+     "units": [
+      "u-la-L2-01",
+      "u-la-L2-02",
+      "u-la-L2-03",
+      "u-la-L2-04",
+      "u-la-L2-05"
      ],
      "count": 15
     }

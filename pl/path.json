@@ -54,7 +54,13 @@
     "u-pl-L2-03",
     "u-pl-L2-04",
     "u-pl-L2-05",
-    "cp-pl-L2-1"
+    "cp-pl-L2-1",
+    "u-pl-L2-06",
+    "u-pl-L2-07",
+    "u-pl-L2-08",
+    "u-pl-L2-09",
+    "u-pl-L2-10",
+    "cp-pl-L2-2"
    ]
   }
  ],
@@ -2639,6 +2645,371 @@
       "u-pl-L2-03",
       "u-pl-L2-04",
       "u-pl-L2-05"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-06",
+   "level": 2,
+   "index": 43,
+   "title": "W przychodni",
+   "title_en": "At the clinic",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-06:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-06",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-06:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I3",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-06:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-06"
+    },
+    {
+     "id": "pl-L2-06:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-06",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-06:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "doctor",
+     "targets": [
+      "gardło",
+      "gorączka",
+      "lekarz"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-06:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-06",
+     "prompt_en": "Write 3–4 Polish sentences about the last time you were ill: what hurt, where did you go?",
+     "use": [
+      "boleć",
+      "lekarz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-07",
+   "level": 2,
+   "index": 44,
+   "title": "Weekend w Krakowie",
+   "title_en": "A weekend in Kraków",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-07:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-07",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-07:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I4",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-07:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-07"
+    },
+    {
+     "id": "pl-L2-07:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-07",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-07:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "train",
+     "targets": [
+      "bilet",
+      "pociąg",
+      "hotel"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-07:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-07",
+     "prompt_en": "Write 3–4 Polish sentences about a weekend trip: where were you, what did you see and eat?",
+     "use": [
+      "być",
+      "widzieć"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-08",
+   "level": 2,
+   "index": 45,
+   "title": "Na lodowisku",
+   "title_en": "At the ice rink",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-08:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-08",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-08:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I4",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-08:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-08"
+    },
+    {
+     "id": "pl-L2-08:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-08",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-08:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "winter",
+     "targets": [
+      "śnieg",
+      "zimno",
+      "łyżwy"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-08:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-08",
+     "prompt_en": "Write 3–4 Polish sentences about a winter day: where were you and what did you do?",
+     "use": [
+      "śnieg",
+      "być"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-09",
+   "level": 2,
+   "index": 46,
+   "title": "Na konferencji",
+   "title_en": "At the conference",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-09:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-09",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-09:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I5",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-09:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-09"
+    },
+    {
+     "id": "pl-L2-09:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-09",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-09:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "restaurant",
+     "targets": [
+      "jedzenie",
+      "zdrowy",
+      "cukier"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-09:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-09",
+     "prompt_en": "Write 3–4 Polish sentences about a lecture, meeting or course you went to: where was it, what was it about?",
+     "use": [
+      "być",
+      "o"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-10",
+   "level": 2,
+   "index": 47,
+   "title": "Jarmark świąteczny",
+   "title_en": "The Christmas market",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-10:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-10",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-10:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I5",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-10:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-10"
+    },
+    {
+     "id": "pl-L2-10:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-10",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-10:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "market",
+     "targets": [
+      "prezent",
+      "kupić",
+      "ile"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-10:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-10",
+     "prompt_en": "Write 3–4 Polish sentences about a market or a Christmas market you visited: where was it, what did you buy?",
+     "use": [
+      "kupić",
+      "prezent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-pl-L2-2",
+   "level": 2,
+   "index": 48,
+   "title": "Powtórka",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-pl-L2-2:test",
+     "type": "checkpoint",
+     "title": "Powtórka",
+     "units": [
+      "u-pl-L2-06",
+      "u-pl-L2-07",
+      "u-pl-L2-08",
+      "u-pl-L2-09",
+      "u-pl-L2-10"
      ],
      "count": 15
     }

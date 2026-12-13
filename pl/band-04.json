@@ -33,7 +33,7 @@
     "nth": 1
    }
   ],
-  "order": 102
+  "order": 104
  },
  {
   "id": "rachunek#2",
@@ -100,7 +100,7 @@
   "sense_count": 3,
   "cue": "Po południu idziemy na spacer.",
   "share": 18.0,
-  "hint": "after noon; 'in the afternoon' = after …",
+  "hint": "po południu",
   "hint_context": "in the afternoon",
   "example_marks": [
    {
@@ -108,7 +108,7 @@
     "nth": 1
    }
   ],
-  "order": 456
+  "order": 458
  },
  {
   "id": "lekki#2",
@@ -146,7 +146,7 @@
     "nth": 1
    }
   ],
-  "order": 488
+  "order": 490
  },
  {
   "id": "piec~noun",
@@ -181,7 +181,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 551
+  "order": 552
  },
  {
   "id": "wyrzucać",
@@ -217,7 +217,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyrzucić",
-  "order": 1326
+  "order": 1416
  },
  {
   "id": "umyć",
@@ -251,7 +251,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "myć",
-  "order": 1327
+  "order": 1417
  },
  {
   "id": "Polka",
@@ -285,7 +285,7 @@
     "nth": 1
    }
   ],
-  "order": 1328
+  "order": 1418
  },
  {
   "id": "ciocia",
@@ -319,7 +319,7 @@
     "nth": 1
    }
   ],
-  "order": 1329
+  "order": 1419
  },
  {
   "id": "kłaść się",
@@ -359,7 +359,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "położyć się",
-  "order": 1330
+  "order": 1420
  },
  {
   "id": "poduszka",
@@ -393,7 +393,7 @@
     "nth": 1
    }
   ],
-  "order": 1331
+  "order": 1421
  },
  {
   "id": "orkiestra",
@@ -427,7 +427,7 @@
     "nth": 1
    }
   ],
-  "order": 1332
+  "order": 1422
  },
  {
   "id": "rowerowy",
@@ -462,7 +462,7 @@
     "nth": 1
    }
   ],
-  "order": 1333
+  "order": 1423
  },
  {
   "id": "wnieść",
@@ -498,7 +498,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wnosić",
-  "order": 1334
+  "order": 1424
  },
  {
   "id": "cebula",
@@ -530,7 +530,7 @@
     "nth": 1
    }
   ],
-  "order": 1335
+  "order": 1425
  },
  {
   "id": "chować",
@@ -566,7 +566,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "schować",
-  "order": 1337
+  "order": 1427
  },
  {
   "id": "siadać",
@@ -602,7 +602,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "usiąść",
-  "order": 1338
+  "order": 1428
  },
  {
   "id": "hobby",
@@ -634,7 +634,7 @@
     "nth": 1
    }
   ],
-  "order": 1339
+  "order": 1429
  },
  {
   "id": "szafka",
@@ -669,7 +669,7 @@
     "nth": 1
    }
   ],
-  "order": 1340
+  "order": 1430
  },
  {
   "id": "taksówka",
@@ -703,7 +703,7 @@
     "nth": 1
    }
   ],
-  "order": 1341
+  "order": 1431
  },
  {
   "id": "pomidor",
@@ -736,7 +736,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1343
+  "order": 1433
  },
  {
   "id": "słodycze",
@@ -771,7 +771,7 @@
    }
   ],
   "number": "pl",
-  "order": 1344
+  "order": 1434
  },
  {
   "id": "dziesiąty",
@@ -803,7 +803,7 @@
     "nth": 1
    }
   ],
-  "order": 1345
+  "order": 1435
  },
  {
   "id": "gwiazdka",
@@ -837,7 +837,7 @@
     "nth": 1
    }
   ],
-  "order": 1346
+  "order": 1436
  },
  {
   "id": "potrawa",
@@ -869,7 +869,7 @@
     "nth": 1
    }
   ],
-  "order": 1347
+  "order": 1437
  },
  {
   "id": "choinka",
@@ -901,7 +901,7 @@
     "nth": 1
    }
   ],
-  "order": 1349
+  "order": 1439
  },
  {
   "id": "wagon",
@@ -937,7 +937,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1350
+  "order": 1440
  },
  {
   "id": "fizyk",
@@ -970,7 +970,41 @@
    }
   ],
   "animacy": "pers",
-  "order": 1352
+  "order": 1442
+ },
+ {
+  "id": "melodia",
+  "front": "melodia",
+  "lemma": "melodia",
+  "back": "melody",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "tune"
+  ],
+  "definition": "melody, tune",
+  "examples": [
+   "Ta melodia jest bardzo smutna."
+  ],
+  "examples_en": [
+   "This melody is very sad."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.11,
+  "share": 98.0,
+  "hint": "notes of a song",
+  "hint_context": "a beautiful tune",
+  "example_marks": [
+   {
+    "text": "melodia",
+    "nth": 1
+   }
+  ],
+  "order": 1443
  },
  {
   "id": "balkon",
@@ -1003,7 +1037,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1354
+  "order": 1445
  },
  {
   "id": "krzywy",
@@ -1037,7 +1071,7 @@
     "nth": 1
    }
   ],
-  "order": 1355
+  "order": 1446
  },
  {
   "id": "suknia",
@@ -1071,7 +1105,7 @@
     "nth": 1
    }
   ],
-  "order": 1356
+  "order": 1447
  },
  {
   "id": "frytki",
@@ -1107,7 +1141,7 @@
    }
   ],
   "number": "pl",
-  "order": 1357
+  "order": 1448
  },
  {
   "id": "niesprawiedliwy",
@@ -1141,7 +1175,7 @@
     "nth": 1
    }
   ],
-  "order": 1358
+  "order": 1449
  },
  {
   "id": "sufit",
@@ -1174,7 +1208,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1359
+  "order": 1450
  },
  {
   "id": "trzydzieści",
@@ -1206,40 +1240,7 @@
     "nth": 1
    }
   ],
-  "order": 1360
- },
- {
-  "id": "garnitur",
-  "front": "garnitur",
-  "lemma": "garnitur",
-  "back": "suit",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a man's suit",
-  "examples": [
-   "Na wesele zakładam ciemny garnitur."
-  ],
-  "examples_en": [
-   "For the wedding I'm wearing a dark suit."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 4.06,
-  "share": 98.0,
-  "hint": "jacket and trousers",
-  "hint_context": "a dark suit",
-  "example_marks": [
-   {
-    "text": "garnitur",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 1361
+  "order": 1451
  },
  {
   "id": "dziewiąty",
@@ -1271,7 +1272,7 @@
     "nth": 1
    }
   ],
-  "order": 1363
+  "order": 1453
  },
  {
   "id": "smutno",
@@ -1305,7 +1306,7 @@
     "nth": 1
    }
   ],
-  "order": 1364
+  "order": 1454
  },
  {
   "id": "zaśpiewać",
@@ -1339,7 +1340,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "śpiewać",
-  "order": 1365
+  "order": 1455
  },
  {
   "id": "zwiedzać",
@@ -1375,7 +1376,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zwiedzić",
-  "order": 1366
+  "order": 1456
  },
  {
   "id": "ubierać",
@@ -1415,7 +1416,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ubrać",
-  "order": 1367
+  "order": 1457
  },
  {
   "id": "bułka",
@@ -1450,7 +1451,7 @@
     "nth": 1
    }
   ],
-  "order": 1368
+  "order": 1458
  },
  {
   "id": "elegancki",
@@ -1484,7 +1485,7 @@
     "nth": 1
    }
   ],
-  "order": 1369
+  "order": 1459
  },
  {
   "id": "niespodziewany",
@@ -1516,7 +1517,7 @@
     "nth": 1
    }
   ],
-  "order": 1370
+  "order": 1460
  },
  {
   "id": "przysięga",
@@ -1550,7 +1551,7 @@
     "nth": 1
    }
   ],
-  "order": 1371
+  "order": 1461
  },
  {
   "id": "deser",
@@ -1583,7 +1584,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1372
+  "order": 1462
  },
  {
   "id": "Wigilia",
@@ -1615,7 +1616,7 @@
     "nth": 1
    }
   ],
-  "order": 1374
+  "order": 1464
  },
  {
   "id": "kuzynka",
@@ -1647,7 +1648,7 @@
     "nth": 1
    }
   ],
-  "order": 1375
+  "order": 1465
  },
  {
   "id": "brew",
@@ -1679,7 +1680,7 @@
     "nth": 1
    }
   ],
-  "order": 1376
+  "order": 1466
  },
  {
   "id": "czosnek",
@@ -1712,7 +1713,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1377
+  "order": 1467
  },
  {
   "id": "narzeczony",
@@ -1745,7 +1746,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1378
+  "order": 1468
  },
  {
   "id": "czekoladowy",
@@ -1777,7 +1778,7 @@
     "nth": 1
    }
   ],
-  "order": 1379
+  "order": 1469
  },
  {
   "id": "uśmiechnąć się",
@@ -1811,7 +1812,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "uśmiechać się",
-  "order": 1380
+  "order": 1470
  },
  {
   "id": "wielkanocny",
@@ -1843,7 +1844,7 @@
     "nth": 1
    }
   ],
-  "order": 1381
+  "order": 1471
  },
  {
   "id": "burak",
@@ -1878,7 +1879,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1382
+  "order": 1472
  },
  {
   "id": "wycinać",
@@ -1912,7 +1913,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciąć",
-  "order": 1383
+  "order": 1473
  },
  {
   "id": "cukierek",
@@ -1947,7 +1948,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1384
+  "order": 1474
  },
  {
   "id": "mróz",
@@ -1982,7 +1983,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1385
+  "order": 1475
  },
  {
   "id": "przyprawa",
@@ -2016,7 +2017,7 @@
     "nth": 1
    }
   ],
-  "order": 1387
+  "order": 1477
  },
  {
   "id": "truskawka",
@@ -2048,7 +2049,7 @@
     "nth": 1
    }
   ],
-  "order": 1388
+  "order": 1478
  },
  {
   "id": "czterdzieści",
@@ -2080,7 +2081,7 @@
     "nth": 1
    }
   ],
-  "order": 1393
+  "order": 1481
  },
  {
   "id": "piętnaście",
@@ -2112,7 +2113,7 @@
     "nth": 1
    }
   ],
-  "order": 1396
+  "order": 1485
  },
  {
   "id": "para#3",
@@ -2148,6 +2149,6 @@
     "nth": 1
    }
   ],
-  "order": 1442
+  "order": 1532
  }
 ]
