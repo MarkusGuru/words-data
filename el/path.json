@@ -60,7 +60,13 @@
     "u-el-L2-08",
     "u-el-L2-09",
     "u-el-L2-10",
-    "cp-el-L2-2"
+    "cp-el-L2-2",
+    "u-el-L2-11",
+    "u-el-L2-12",
+    "u-el-L2-13",
+    "u-el-L2-14",
+    "u-el-L2-15",
+    "cp-el-L2-3"
    ]
   }
  ],
@@ -1712,7 +1718,7 @@
      "targets": [
       "το αυτοκίνητο",
       "η βλάβη",
-      "βοήθεια"
+      "η βοήθεια"
      ],
      "turns": 5
     },
@@ -2980,6 +2986,371 @@
       "u-el-L2-08",
       "u-el-L2-09",
       "u-el-L2-10"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-11",
+   "level": 2,
+   "index": 49,
+   "title": "Στο Ναύπλιο",
+   "title_en": "In Nafplio",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-11:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-11",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-11:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "future:F1",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "el-L2-11:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-11"
+    },
+    {
+     "id": "el-L2-11:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-11",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-11:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "train",
+     "targets": [
+      "το εισιτήριο",
+      "το λεωφορείο",
+      "η εκδρομή"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-11:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-11",
+     "prompt_en": "Write 3–4 Greek sentences about a trip you will take: where will you go, what will you see? (θα πάω, θα δω …)",
+     "use": [
+      "η εκδρομή",
+      "πάω"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-12",
+   "level": 2,
+   "index": 50,
+   "title": "Μάθημα μαγειρικής",
+   "title_en": "The cooking lesson",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-12:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-12",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-12:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "future:F1",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "el-L2-12:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-12"
+    },
+    {
+     "id": "el-L2-12:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-12",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-12:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "restaurant",
+     "targets": [
+      "φτιάχνω",
+      "η ζύμη",
+      "ο φούρνος"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-12:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-12",
+     "prompt_en": "Write a short recipe in 3–4 Greek sentences using the future: Πρώτα θα …, μετά θα …",
+     "use": [
+      "φτιάχνω",
+      "βράζω"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-13",
+   "level": 2,
+   "index": 51,
+   "title": "Η μετακόμιση",
+   "title_en": "The move",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-13:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-13",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-13:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "future:F2",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "el-L2-13:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-13"
+    },
+    {
+     "id": "el-L2-13:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-13",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-13:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "moving",
+     "targets": [
+      "η μετακόμιση",
+      "η κούτα",
+      "η βοήθεια"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-13:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-13",
+     "prompt_en": "Write 3–4 Greek sentences: a friend is moving – how will you help? (θα έρθω, θα κουβαλήσω …)",
+     "use": [
+      "η βοήθεια",
+      "έρχομαι"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-14",
+   "level": 2,
+   "index": 52,
+   "title": "Το λιομάζωμα",
+   "title_en": "The olive harvest",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-14:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-14",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-14:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "future:F2",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "el-L2-14:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-14"
+    },
+    {
+     "id": "el-L2-14:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-14",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-14:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "market",
+     "targets": [
+      "το λάδι",
+      "ελιές",
+      "το ψωμί"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-14:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-14",
+     "prompt_en": "Write 3–4 Greek sentences about work you did outdoors, or will do (past or future).",
+     "use": [
+      "δουλεύω",
+      "μαζεύω"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-el-L2-15",
+   "level": 2,
+   "index": 53,
+   "title": "Σχέδια για τον χειμώνα",
+   "title_en": "Plans for the winter",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "el-L2-15:words",
+     "type": "words",
+     "title": "Λέξεις",
+     "story": "el-L2-15",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "el-L2-15:grammar",
+     "type": "grammar",
+     "title": "Γραμματική",
+     "ref": "future:F3",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "el-L2-15:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-15"
+    },
+    {
+     "id": "el-L2-15:sentences",
+     "type": "sentences",
+     "title": "Προτάσεις",
+     "story": "el-L2-15",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "el-L2-15:speak",
+     "type": "speak",
+     "title": "Μίλα",
+     "scenario": "cafe",
+     "targets": [
+      "το σχέδιο",
+      "ο χειμώνας",
+      "το ταξίδι"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "el-L2-15:write",
+     "type": "write",
+     "title": "Γράψε",
+     "story": "el-L2-15",
+     "prompt_en": "Write your own list for the next two months: 4–5 Greek sentences with θα (θα πάω, θα μάθω, θα φάω …).",
+     "use": [
+      "μαθαίνω",
+      "πάω"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-el-L2-3",
+   "level": 2,
+   "index": 54,
+   "title": "Επανάληψη",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-el-L2-3:test",
+     "type": "checkpoint",
+     "title": "Επανάληψη",
+     "units": [
+      "u-el-L2-11",
+      "u-el-L2-12",
+      "u-el-L2-13",
+      "u-el-L2-14",
+      "u-el-L2-15"
      ],
      "count": 15
     }
