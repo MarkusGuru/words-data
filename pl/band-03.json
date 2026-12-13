@@ -35,7 +35,7 @@
     "nth": 1
    }
   ],
-  "order": 120
+  "order": 126
  },
  {
   "id": "gość#2",
@@ -74,7 +74,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 132
+  "order": 138
  },
  {
   "id": "światło#2",
@@ -112,7 +112,7 @@
     "nth": 1
    }
   ],
-  "order": 156
+  "order": 162
  },
  {
   "id": "wolno#2",
@@ -142,7 +142,7 @@
   "sense_count": 2,
   "cue": "Tu nie wolno palić.",
   "share": 33.0,
-  "hint": "it is permitted (negative: not allowed)",
+  "hint": "permitted, nie wolno",
   "hint_context": "not allowed",
   "example_marks": [
    {
@@ -150,7 +150,7 @@
     "nth": 1
    }
   ],
-  "order": 290
+  "order": 296
  },
  {
   "id": "kasa#3",
@@ -189,7 +189,7 @@
     "nth": 1
    }
   ],
-  "order": 350
+  "order": 354
  },
  {
   "id": "południe#2",
@@ -225,7 +225,7 @@
     "nth": 1
    }
   ],
-  "order": 448
+  "order": 454
  },
  {
   "id": "młody#2",
@@ -263,7 +263,7 @@
     "nth": 1
    }
   ],
-  "order": 594
+  "order": 595
  },
  {
   "id": "przepis#2",
@@ -302,7 +302,1568 @@
    }
   ],
   "animacy": "inan",
-  "order": 595
+  "order": 596
+ },
+ {
+  "id": "czynsz",
+  "front": "czynsz",
+  "lemma": "czynsz",
+  "back": "rent",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "monthly rent for a flat",
+  "examples": [
+   "Czynsz płacimy do dziesiątego."
+  ],
+  "examples_en": [
+   "We pay the rent by the tenth."
+  ],
+  "claude": true,
+  "topic": "money",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.08,
+  "share": 98.0,
+  "hint": "monthly payment for a flat",
+  "hint_context": "pay the rent",
+  "example_marks": [
+   {
+    "text": "Czynsz",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 762
+ },
+ {
+  "id": "garnek",
+  "front": "garnek",
+  "lemma": "garnek",
+  "back": "pot",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "saucepan"
+  ],
+  "definition": "cooking pot, saucepan",
+  "examples": [
+   "Zupa jest w garnku na kuchence."
+  ],
+  "examples_en": [
+   "The soup is in the pot on the stove."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "for cooking soup",
+  "hint_context": "a pot of soup",
+  "example_marks": [
+   {
+    "text": "garnku",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 764
+ },
+ {
+  "id": "emerytowany",
+  "front": "emerytowany",
+  "lemma": "emerytowany",
+  "back": "retired",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "retired (no longer working)",
+  "examples": [
+   "Mój ojciec jest emerytowanym nauczycielem."
+  ],
+  "examples_en": [
+   "My father is a retired teacher."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.66,
+  "share": 98.0,
+  "hint": "no longer working",
+  "hint_context": "a retired teacher",
+  "example_marks": [
+   {
+    "text": "emerytowanym",
+    "nth": 1
+   }
+  ],
+  "order": 770
+ },
+ {
+  "id": "kamienica",
+  "front": "kamienica",
+  "lemma": "kamienica",
+  "back": "tenement house",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "apartment building"
+  ],
+  "definition": "old city apartment building, tenement house",
+  "examples": [
+   "Mieszkamy w starej kamienicy."
+  ],
+  "examples_en": [
+   "We live in an old tenement house."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.36,
+  "share": 98.0,
+  "hint": "old city building with flats",
+  "hint_context": "an old tenement",
+  "example_marks": [
+   {
+    "text": "kamienicy",
+    "nth": 1
+   }
+  ],
+  "order": 771
+ },
+ {
+  "id": "kaucja",
+  "front": "kaucja",
+  "lemma": "kaucja",
+  "back": "deposit",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "security deposit"
+  ],
+  "definition": "deposit (for a flat, a bike, a bottle)",
+  "examples": [
+   "Kaucja wynosi tyle samo co czynsz."
+  ],
+  "examples_en": [
+   "The deposit is the same as the rent."
+  ],
+  "claude": true,
+  "topic": "money",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.82,
+  "share": 98.0,
+  "hint": "money you get back",
+  "hint_context": "pay a deposit",
+  "example_marks": [
+   {
+    "text": "Kaucja",
+    "nth": 1
+   }
+  ],
+  "order": 772
+ },
+ {
+  "id": "kuchenka",
+  "front": "kuchenka",
+  "lemma": "kuchenka",
+  "back": "stove",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "cooker"
+  ],
+  "definition": "stove, cooker ('kuchenka mikrofalowa' = microwave)",
+  "examples": [
+   "Garnek stoi na kuchence."
+  ],
+  "examples_en": [
+   "The pot is on the stove."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.41,
+  "share": 98.0,
+  "hint": "for cooking in the kitchen",
+  "hint_context": "a gas stove",
+  "example_marks": [
+   {
+    "text": "kuchence",
+    "nth": 1
+   }
+  ],
+  "order": 773
+ },
+ {
+  "id": "palnik",
+  "front": "palnik",
+  "lemma": "palnik",
+  "back": "burner",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "gas ring"
+  ],
+  "definition": "burner, gas ring (on a stove)",
+  "examples": [
+   "Działa tylko jeden palnik."
+  ],
+  "examples_en": [
+   "Only one burner works."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.21,
+  "share": 98.0,
+  "hint": "where the flame is",
+  "hint_context": "turn on the burner",
+  "example_marks": [
+   {
+    "text": "palnik",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 774
+ },
+ {
+  "id": "tramwajarz",
+  "front": "tramwajarz",
+  "lemma": "tramwajarz",
+  "back": "tram driver",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "tram driver",
+  "examples": [
+   "Mój dziadek był tramwajarzem."
+  ],
+  "examples_en": [
+   "My grandfather was a tram driver."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 1.88,
+  "share": 98.0,
+  "hint": "drives a tram",
+  "hint_context": "a retired tram driver",
+  "example_marks": [
+   {
+    "text": "tramwajarzem",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 777
+ },
+ {
+  "id": "troska",
+  "front": "troska",
+  "lemma": "troska",
+  "back": "concern",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "care",
+   "worry"
+  ],
+  "definition": "care, concern ('z troską' = with concern)",
+  "examples": [
+   "Spojrzała na niego z troską."
+  ],
+  "examples_en": [
+   "She looked at him with concern."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.34,
+  "share": 98.0,
+  "hint": "caring worry",
+  "hint_context": "with great care",
+  "example_marks": [
+   {
+    "text": "troską",
+    "nth": 1
+   }
+  ],
+  "order": 778
+ },
+ {
+  "id": "umeblowany",
+  "front": "umeblowany",
+  "lemma": "umeblowany",
+  "back": "furnished",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "furnished",
+  "examples": [
+   "Szukam umeblowanego mieszkania."
+  ],
+  "examples_en": [
+   "I'm looking for a furnished flat."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 2.69,
+  "share": 98.0,
+  "hint": "with furniture",
+  "hint_context": "a furnished flat",
+  "example_marks": [
+   {
+    "text": "umeblowanego",
+    "nth": 1
+   }
+  ],
+  "order": 779
+ },
+ {
+  "id": "zachwyt",
+  "front": "zachwyt",
+  "lemma": "zachwyt",
+  "back": "delight",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "admiration"
+  ],
+  "definition": "delight, admiration ('z zachwytem' = in delight)",
+  "examples": [
+   "Patrzyła na morze z zachwytem."
+  ],
+  "examples_en": [
+   "She looked at the sea in delight."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.82,
+  "share": 98.0,
+  "hint": "great joy and admiration",
+  "hint_context": "with delight",
+  "example_marks": [
+   {
+    "text": "zachwytem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 782
+ },
+ {
+  "id": "zamieszkać",
+  "front": "zamieszkać",
+  "lemma": "zamieszkać",
+  "back": "move in",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "settle"
+  ],
+  "definition": "to move in, settle (start living somewhere)",
+  "examples": [
+   "Zamieszkali w Krakowie."
+  ],
+  "examples_en": [
+   "They settled in Kraków."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.16,
+  "share": 98.0,
+  "hint": "start living there",
+  "hint_context": "move to the city",
+  "example_marks": [
+   {
+    "text": "Zamieszkali",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "mieszkać",
+  "order": 783
+ },
+ {
+  "id": "zapukać",
+  "front": "zapukać",
+  "lemma": "zapukać",
+  "back": "knock",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to knock (once)",
+  "examples": [
+   "Ktoś zapukał do drzwi."
+  ],
+  "examples_en": [
+   "Someone knocked on the door."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.27,
+  "share": 98.0,
+  "hint": "on the door",
+  "hint_context": "knock on the door",
+  "example_marks": [
+   {
+    "text": "zapukał",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "pukać",
+  "order": 784
+ },
+ {
+  "id": "szefowa",
+  "front": "szefowa",
+  "lemma": "szefowa",
+  "back": "boss (f.)",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "manager"
+  ],
+  "definition": "female boss, manager",
+  "examples": [
+   "Moja szefowa jest bardzo miła."
+  ],
+  "examples_en": [
+   "My boss is very nice."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.04,
+  "share": 98.0,
+  "hint": "woman in charge",
+  "hint_context": "my new boss",
+  "example_marks": [
+   {
+    "text": "szefowa",
+    "nth": 1
+   }
+  ],
+  "order": 786
+ },
+ {
+  "id": "tłumacz",
+  "front": "tłumacz",
+  "lemma": "tłumacz",
+  "back": "translator",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "interpreter"
+  ],
+  "definition": "translator, interpreter",
+  "examples": [
+   "Max pracuje jako tłumacz."
+  ],
+  "examples_en": [
+   "Max works as a translator."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.5,
+  "share": 98.0,
+  "hint": "translates texts",
+  "hint_context": "work as a translator",
+  "example_marks": [
+   {
+    "text": "tłumacz",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 788
+ },
+ {
+  "id": "biurko",
+  "front": "biurko",
+  "lemma": "biurko",
+  "back": "desk",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "desk",
+  "examples": [
+   "Na biurku leży komputer."
+  ],
+  "examples_en": [
+   "There's a computer on the desk."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "n",
+  "zipf": 4.22,
+  "share": 98.0,
+  "hint": "table for working",
+  "hint_context": "at my desk",
+  "example_marks": [
+   {
+    "text": "biurku",
+    "nth": 1
+   }
+  ],
+  "order": 790
+ },
+ {
+  "id": "informatyk",
+  "front": "informatyk",
+  "lemma": "informatyk",
+  "back": "IT specialist",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "computer scientist"
+  ],
+  "definition": "IT specialist, computer scientist",
+  "examples": [
+   "Mój brat jest informatykiem."
+  ],
+  "examples_en": [
+   "My brother is an IT specialist."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.28,
+  "share": 98.0,
+  "hint": "works with computers",
+  "hint_context": "ask the IT guy",
+  "example_marks": [
+   {
+    "text": "informatykiem",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 791
+ },
+ {
+  "id": "przetłumaczyć",
+  "front": "przetłumaczyć",
+  "lemma": "przetłumaczyć",
+  "back": "translate",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to translate (and finish)",
+  "examples": [
+   "Czy możesz to przetłumaczyć?"
+  ],
+  "examples_en": [
+   "Can you translate this?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.33,
+  "share": 98.0,
+  "hint": "into another language",
+  "hint_context": "translate a text",
+  "example_marks": [
+   {
+    "text": "przetłumaczyć",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "tłumaczyć",
+  "order": 794
+ },
+ {
+  "id": "roześmiać się",
+  "front": "roześmiać się",
+  "lemma": "roześmiać się",
+  "back": "burst out laughing",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to burst out laughing",
+  "examples": [
+   "Wszyscy się roześmiali."
+  ],
+  "examples_en": [
+   "Everyone burst out laughing."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.52,
+  "share": 98.0,
+  "hint": "everyone at once",
+  "hint_context": "burst out laughing",
+  "example_marks": [
+   {
+    "text": "roześmiali",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "śmiać się",
+  "order": 795
+ },
+ {
+  "id": "sernik",
+  "front": "sernik",
+  "lemma": "sernik",
+  "back": "cheesecake",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "Polish cheesecake (made with twaróg)",
+  "examples": [
+   "Sernik babci jest najlepszy."
+  ],
+  "examples_en": [
+   "Grandma's cheesecake is the best."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.61,
+  "share": 98.0,
+  "hint": "cake with cheese",
+  "hint_context": "a piece of cheesecake",
+  "example_marks": [
+   {
+    "text": "Sernik",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 796
+ },
+ {
+  "id": "ulotka",
+  "front": "ulotka",
+  "lemma": "ulotka",
+  "back": "leaflet",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "flyer"
+  ],
+  "definition": "leaflet, flyer",
+  "examples": [
+   "Dostałem ulotkę o koncercie."
+  ],
+  "examples_en": [
+   "I got a leaflet about the concert."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.2,
+  "share": 98.0,
+  "hint": "small printed paper",
+  "hint_context": "hand out leaflets",
+  "example_marks": [
+   {
+    "text": "ulotkę",
+    "nth": 1
+   }
+  ],
+  "order": 800
+ },
+ {
+  "id": "mak",
+  "front": "mak",
+  "lemma": "mak",
+  "back": "poppy seed",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "poppy"
+  ],
+  "definition": "poppy; poppy seed",
+  "examples": [
+   "Bułki z makiem są pyszne."
+  ],
+  "examples_en": [
+   "Poppy-seed rolls are delicious."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.04,
+  "share": 98.0,
+  "hint": "tiny black seeds",
+  "hint_context": "poppy-seed cake",
+  "example_marks": [
+   {
+    "text": "makiem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 802
+ },
+ {
+  "id": "pomocnik",
+  "front": "pomocnik",
+  "lemma": "pomocnik",
+  "back": "helper",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "assistant"
+  ],
+  "definition": "helper, assistant",
+  "examples": [
+   "Szukamy pomocnika do kuchni."
+  ],
+  "examples_en": [
+   "We're looking for a kitchen helper."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.1,
+  "share": 98.0,
+  "hint": "helps someone",
+  "hint_context": "a helper in the kitchen",
+  "example_marks": [
+   {
+    "text": "pomocnika",
+    "nth": 1
+   }
+  ],
+  "animacy": "anim",
+  "order": 803
+ },
+ {
+  "id": "policzyć",
+  "front": "policzyć",
+  "lemma": "policzyć",
+  "back": "count (up)",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "add up"
+  ],
+  "definition": "to count (up), add up",
+  "examples": [
+   "Policz pieniądze."
+  ],
+  "examples_en": [
+   "Count the money."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.97,
+  "share": 98.0,
+  "hint": "find out how many",
+  "hint_context": "count the rolls",
+  "example_marks": [
+   {
+    "text": "Policz",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "liczyć",
+  "order": 806
+ },
+ {
+  "id": "posypywać",
+  "front": "posypywać",
+  "lemma": "posypywać",
+  "back": "sprinkle",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to sprinkle (with)",
+  "examples": [
+   "Posypuję bułki makiem."
+  ],
+  "examples_en": [
+   "I sprinkle the rolls with poppy seeds."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.4,
+  "share": 98.0,
+  "hint": "scatter on top",
+  "hint_context": "sprinkle with sugar",
+  "example_marks": [
+   {
+    "text": "Posypuję",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "posypać",
+  "order": 807
+ },
+ {
+  "id": "rogalik",
+  "front": "rogalik",
+  "lemma": "rogalik",
+  "back": "croissant",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "crescent roll"
+  ],
+  "definition": "croissant, crescent roll",
+  "examples": [
+   "Na śniadanie jem rogalik."
+  ],
+  "examples_en": [
+   "I eat a croissant for breakfast."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 2.86,
+  "share": 98.0,
+  "hint": "Polish crescent roll",
+  "hint_context": "a croissant with jam",
+  "example_marks": [
+   {
+    "text": "rogalik",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 808
+ },
+ {
+  "id": "ugniatać",
+  "front": "ugniatać",
+  "lemma": "ugniatać",
+  "back": "knead",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to knead (dough)",
+  "examples": [
+   "Ugniatam ciasto rękami."
+  ],
+  "examples_en": [
+   "I knead the dough by hand."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.04,
+  "share": 98.0,
+  "hint": "press dough",
+  "hint_context": "knead the dough",
+  "example_marks": [
+   {
+    "text": "Ugniatam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "ugnieść",
+  "order": 811
+ },
+ {
+  "id": "zapał",
+  "front": "zapał",
+  "lemma": "zapał",
+  "back": "enthusiasm",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "zeal"
+  ],
+  "definition": "enthusiasm, zeal ('z zapałem' = enthusiastically)",
+  "examples": [
+   "Pracuje z wielkim zapałem."
+  ],
+  "examples_en": [
+   "He works with great enthusiasm."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.82,
+  "share": 98.0,
+  "hint": "eager energy",
+  "hint_context": "with enthusiasm",
+  "example_marks": [
+   {
+    "text": "zapałem",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 814
+ },
+ {
+  "id": "zblednąć",
+  "front": "zblednąć",
+  "lemma": "zblednąć",
+  "back": "turn pale",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to turn pale",
+  "examples": [
+   "Zbladł ze strachu."
+  ],
+  "examples_en": [
+   "He turned pale with fear."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.3,
+  "share": 98.0,
+  "hint": "face goes white",
+  "hint_context": "turn pale",
+  "example_marks": [
+   {
+    "text": "Zbladł",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "blednąć",
+  "order": 815
+ },
+ {
+  "id": "zmarszczyć",
+  "front": "zmarszczyć",
+  "lemma": "zmarszczyć",
+  "back": "wrinkle",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "frown"
+  ],
+  "definition": "to wrinkle ('zmarszczyć brwi' = to frown)",
+  "examples": [
+   "Zmarszczyła czoło."
+  ],
+  "examples_en": [
+   "She wrinkled her forehead."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 2.66,
+  "share": 98.0,
+  "hint": "make lines",
+  "hint_context": "frown",
+  "example_marks": [
+   {
+    "text": "Zmarszczyła",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "marszczyć",
+  "order": 817
+ },
+ {
+  "id": "żytni",
+  "front": "żytni",
+  "lemma": "żytni",
+  "back": "rye",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "rye ('chleb żytni' = rye bread)",
+  "examples": [
+   "Kupiłem chleb żytni."
+  ],
+  "examples_en": [
+   "I bought rye bread."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.08,
+  "share": 98.0,
+  "hint": "made from rye",
+  "hint_context": "rye bread",
+  "example_marks": [
+   {
+    "text": "żytni",
+    "nth": 1
+   }
+  ],
+  "order": 819
+ },
+ {
+  "id": "kiełbasa",
+  "front": "kiełbasa",
+  "lemma": "kiełbasa",
+  "back": "sausage",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "kielbasa"
+  ],
+  "definition": "sausage, especially Polish smoked sausage",
+  "examples": [
+   "Na grillu jest kiełbasa i chleb."
+  ],
+  "examples_en": [
+   "There's sausage and bread on the grill."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.07,
+  "share": 98.0,
+  "hint": "Polish sausage",
+  "hint_context": "grilled sausage",
+  "example_marks": [
+   {
+    "text": "kiełbasa",
+    "nth": 1
+   }
+  ],
+  "order": 823
+ },
+ {
+  "id": "barwa",
+  "front": "barwa",
+  "lemma": "barwa",
+  "back": "colour",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "team colours"
+  ],
+  "definition": "colour; (plural) team colours ('w barwach klubu' = in the club colours)",
+  "examples": [
+   "Kibice przyszli w barwach klubu."
+  ],
+  "examples_en": [
+   "The fans came in the club's colours."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.55,
+  "share": 98.0,
+  "hint": "colour of a team",
+  "hint_context": "club colours",
+  "example_marks": [
+   {
+    "text": "barwach",
+    "nth": 1
+   }
+  ],
+  "order": 825
+ },
+ {
+  "id": "bezalkoholowy",
+  "front": "bezalkoholowy",
+  "lemma": "bezalkoholowy",
+  "back": "alcohol-free",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "non-alcoholic"
+  ],
+  "definition": "non-alcoholic, alcohol-free",
+  "examples": [
+   "Poproszę piwo bezalkoholowe."
+  ],
+  "examples_en": [
+   "An alcohol-free beer, please."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.01,
+  "share": 98.0,
+  "hint": "without alcohol",
+  "hint_context": "non-alcoholic drinks",
+  "example_marks": [
+   {
+    "text": "bezalkoholowe",
+    "nth": 1
+   }
+  ],
+  "order": 826
+ },
+ {
+  "id": "machać",
+  "front": "machać",
+  "lemma": "machać",
+  "back": "wave",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to wave",
+  "examples": [
+   "Dzieci machały do nas."
+  ],
+  "examples_en": [
+   "The children waved at us."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.8,
+  "share": 98.0,
+  "hint": "move your hand",
+  "hint_context": "wave goodbye",
+  "example_marks": [
+   {
+    "text": "machały",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "machnąć",
+  "order": 831
+ },
+ {
+  "id": "powtórka",
+  "front": "powtórka",
+  "lemma": "powtórka",
+  "back": "replay",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "revision",
+   "repeat"
+  ],
+  "definition": "replay; repeat; revision (before an exam)",
+  "examples": [
+   "Obejrzyjmy powtórkę."
+  ],
+  "examples_en": [
+   "Let's watch the replay."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.02,
+  "share": 98.0,
+  "hint": "shown again",
+  "hint_context": "exam revision",
+  "example_marks": [
+   {
+    "text": "powtórkę",
+    "nth": 1
+   }
+  ],
+  "order": 832
+ },
+ {
+  "id": "imieniny",
+  "front": "imieniny",
+  "lemma": "imieniny",
+  "back": "name day",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "name day (celebrated like a birthday)",
+  "examples": [
+   "Kiedy masz imieniny?"
+  ],
+  "examples_en": [
+   "When is your name day?"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.75,
+  "share": 98.0,
+  "hint": "the day of your first name",
+  "hint_context": "happy name day",
+  "example_marks": [
+   {
+    "text": "imieniny",
+    "nth": 1
+   }
+  ],
+  "number": "pl",
+  "order": 839
+ },
+ {
+  "id": "upiec",
+  "front": "upiec",
+  "lemma": "upiec",
+  "back": "bake (and finish)",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to bake (and finish)",
+  "examples": [
+   "Upiekłam sernik na święta."
+  ],
+  "examples_en": [
+   "I baked a cheesecake for the holidays."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "finished in the oven",
+  "hint_context": "bake a cake",
+  "example_marks": [
+   {
+    "text": "Upiekłam",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "piec",
+  "order": 842
+ },
+ {
+  "id": "bukiet",
+  "front": "bukiet",
+  "lemma": "bukiet",
+  "back": "bouquet",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a bouquet of flowers",
+  "examples": [
+   "Kupiłem bukiet róż dla mamy."
+  ],
+  "examples_en": [
+   "I bought a bouquet of roses for Mum."
+  ],
+  "claude": true,
+  "topic": "wedding",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 3.71,
+  "share": 98.0,
+  "hint": "flowers tied together",
+  "hint_context": "the bride's bouquet",
+  "example_marks": [
+   {
+    "text": "bukiet",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 843
+ },
+ {
+  "id": "doceniać",
+  "front": "doceniać",
+  "lemma": "doceniać",
+  "back": "appreciate",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to appreciate, value",
+  "examples": [
+   "Doceniam twoją pomoc."
+  ],
+  "examples_en": [
+   "I appreciate your help."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.54,
+  "share": 98.0,
+  "hint": "value something",
+  "hint_context": "appreciate the help",
+  "example_marks": [
+   {
+    "text": "Doceniam",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "docenić",
+  "order": 844
+ },
+ {
+  "id": "kapusta",
+  "front": "kapusta",
+  "lemma": "kapusta",
+  "back": "cabbage",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "cabbage (also sauerkraut: 'kiszona kapusta')",
+  "examples": [
+   "Pierogi z kapustą i grzybami są pyszne."
+  ],
+  "examples_en": [
+   "Pierogi with cabbage and mushrooms are delicious."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.9,
+  "share": 98.0,
+  "hint": "vegetable",
+  "hint_context": "cabbage with mushrooms",
+  "example_marks": [
+   {
+    "text": "kapustą",
+    "nth": 1
+   }
+  ],
+  "order": 845
+ },
+ {
+  "id": "nałożyć",
+  "front": "nałożyć",
+  "lemma": "nałożyć",
+  "back": "put on (a plate)",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "serve"
+  ],
+  "definition": "to put on (a plate), serve; to put on (clothes)",
+  "examples": [
+   "Nałóż sobie więcej sałatki."
+  ],
+  "examples_en": [
+   "Help yourself to more salad."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.18,
+  "share": 98.0,
+  "hint": "onto a plate",
+  "hint_context": "help yourself",
+  "example_marks": [
+   {
+    "text": "Nałóż",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "nakładać",
+  "order": 847
+ },
+ {
+  "id": "pieszo",
+  "front": "pieszo",
+  "lemma": "pieszo",
+  "back": "on foot",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "on foot",
+  "examples": [
+   "Do pracy chodzę pieszo."
+  ],
+  "examples_en": [
+   "I walk to work."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Adverb",
+  "gender": "",
+  "zipf": 3.97,
+  "share": 98.0,
+  "hint": "walking, not driving",
+  "hint_context": "go on foot",
+  "example_marks": [
+   {
+    "text": "pieszo",
+    "nth": 1
+   }
+  ],
+  "order": 848
+ },
+ {
+  "id": "róża",
+  "front": "róża",
+  "lemma": "róża",
+  "back": "rose",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "rose",
+  "examples": [
+   "Kupiłem bukiet róż."
+  ],
+  "examples_en": [
+   "I bought a bunch of roses."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.49,
+  "share": 98.0,
+  "hint": "red flower with thorns",
+  "hint_context": "a red rose",
+  "example_marks": [
+   {
+    "text": "róż",
+    "nth": 1
+   }
+  ],
+  "order": 849
+ },
+ {
+  "id": "sałatka",
+  "front": "sałatka",
+  "lemma": "sałatka",
+  "back": "salad",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "a salad",
+  "examples": [
+   "Do obiadu jest sałatka."
+  ],
+  "examples_en": [
+   "There's a salad with lunch."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 4.04,
+  "share": 98.0,
+  "hint": "vegetables",
+  "hint_context": "a salad",
+  "example_marks": [
+   {
+    "text": "sałatka",
+    "nth": 1
+   }
+  ],
+  "order": 850
+ },
+ {
+  "id": "śledź",
+  "front": "śledź",
+  "lemma": "śledź",
+  "back": "herring",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "herring ('śledź w śmietanie' = herring in cream)",
+  "examples": [
+   "Na Wigilię jemy śledzie."
+  ],
+  "examples_en": [
+   "On Christmas Eve we eat herring."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Noun",
+  "gender": "m",
+  "zipf": 4.08,
+  "share": 98.0,
+  "hint": "small sea fish",
+  "hint_context": "herring in oil",
+  "example_marks": [
+   {
+    "text": "śledzie",
+    "nth": 1
+   }
+  ],
+  "animacy": "inan",
+  "order": 853
  },
  {
   "id": "dookoła",
@@ -336,7 +1897,7 @@
     "nth": 1
    }
   ],
-  "order": 787
+  "order": 864
  },
  {
   "id": "sukienka",
@@ -368,7 +1929,43 @@
     "nth": 1
    }
   ],
-  "order": 1173
+  "order": 1255
+ },
+ {
+  "id": "wstać",
+  "front": "wstać",
+  "lemma": "wstać",
+  "back": "get up",
+  "band": 3,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "stand up"
+  ],
+  "definition": "to get up (once); to stand up",
+  "examples": [
+   "Dziś wstałem o piątej."
+  ],
+  "examples_en": [
+   "Today I got up at five."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.55,
+  "share": 98.0,
+  "hint": "leave bed, today",
+  "hint_context": "get up early",
+  "example_marks": [
+   {
+    "text": "wstałem",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "wstawać",
+  "order": 1256
  },
  {
   "id": "biegać",
@@ -403,7 +2000,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1175
+  "order": 1258
  },
  {
   "id": "gotować",
@@ -439,7 +2036,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ugotować",
-  "order": 1176
+  "order": 1259
  },
  {
   "id": "organy",
@@ -472,7 +2069,7 @@
    }
   ],
   "number": "pl",
-  "order": 1177
+  "order": 1260
  },
  {
   "id": "wujek",
@@ -505,7 +2102,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1179
+  "order": 1262
  },
  {
   "id": "rano~noun",
@@ -537,7 +2134,7 @@
     "nth": 1
    }
   ],
-  "order": 1180
+  "order": 1263
  },
  {
   "id": "kolorowy",
@@ -569,7 +2166,7 @@
     "nth": 1
    }
   ],
-  "order": 1181
+  "order": 1264
  },
  {
   "id": "zmęczony",
@@ -601,7 +2198,7 @@
     "nth": 1
    }
   ],
-  "order": 1182
+  "order": 1265
  },
  {
   "id": "fotograf",
@@ -634,7 +2231,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1184
+  "order": 1267
  },
  {
   "id": "powtórzyć",
@@ -670,7 +2267,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "powtarzać",
-  "order": 1185
+  "order": 1268
  },
  {
   "id": "podchodzić",
@@ -707,7 +2304,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "podejść",
-  "order": 1187
+  "order": 1270
  },
  {
   "id": "Mikołaj",
@@ -742,7 +2339,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1190
+  "order": 1273
  },
  {
   "id": "podróżować",
@@ -775,7 +2372,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1191
+  "order": 1274
  },
  {
   "id": "życzenia",
@@ -810,7 +2407,7 @@
    }
   ],
   "number": "pl",
-  "order": 1192
+  "order": 1275
  },
  {
   "id": "włączać",
@@ -846,7 +2443,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "włączyć",
-  "order": 1193
+  "order": 1276
  },
  {
   "id": "kuzyn",
@@ -879,7 +2476,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1194
+  "order": 1277
  },
  {
   "id": "olej",
@@ -914,7 +2511,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1195
+  "order": 1278
  },
  {
   "id": "wyciągać",
@@ -950,7 +2547,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciągnąć",
-  "order": 1196
+  "order": 1279
  },
  {
   "id": "zaproszenie",
@@ -982,7 +2579,7 @@
     "nth": 1
    }
   ],
-  "order": 1197
+  "order": 1280
  },
  {
   "id": "gol",
@@ -1017,7 +2614,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1198
+  "order": 1281
  },
  {
   "id": "kurczak",
@@ -1050,7 +2647,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1199
+  "order": 1282
  },
  {
   "id": "sól",
@@ -1082,7 +2679,7 @@
     "nth": 1
    }
   ],
-  "order": 1200
+  "order": 1283
  },
  {
   "id": "prysznic",
@@ -1115,7 +2712,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1202
+  "order": 1285
  },
  {
   "id": "przyjeżdżać",
@@ -1151,7 +2748,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przyjechać",
-  "order": 1203
+  "order": 1286
  },
  {
   "id": "łańcuch",
@@ -1186,7 +2783,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1204
+  "order": 1287
  },
  {
   "id": "oddychać",
@@ -1220,7 +2817,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odetchnąć",
-  "order": 1206
+  "order": 1289
  },
  {
   "id": "szósty",
@@ -1252,7 +2849,7 @@
     "nth": 1
    }
   ],
-  "order": 1207
+  "order": 1290
  },
  {
   "id": "worek",
@@ -1285,7 +2882,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1208
+  "order": 1291
  },
  {
   "id": "sok",
@@ -1318,7 +2915,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1211
+  "order": 1294
  },
  {
   "id": "dwadzieścia",
@@ -1350,7 +2947,7 @@
     "nth": 1
    }
   ],
-  "order": 1213
+  "order": 1296
  },
  {
   "id": "nawzajem",
@@ -1385,7 +2982,7 @@
     "nth": 1
    }
   ],
-  "order": 1214
+  "order": 1297
  },
  {
   "id": "woda gazowana",
@@ -1417,7 +3014,7 @@
     "nth": 1
    }
   ],
-  "order": 1215
+  "order": 1298
  },
  {
   "id": "toaleta",
@@ -1451,7 +3048,7 @@
     "nth": 1
    }
   ],
-  "order": 1216
+  "order": 1299
  },
  {
   "id": "kilogram",
@@ -1486,7 +3083,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1217
+  "order": 1300
  },
  {
   "id": "wisieć",
@@ -1521,7 +3118,7 @@
    }
   ],
   "aspect": "impf",
-  "order": 1218
+  "order": 1301
  },
  {
   "id": "wódka",
@@ -1553,7 +3150,7 @@
     "nth": 1
    }
   ],
-  "order": 1219
+  "order": 1302
  },
  {
   "id": "zgubić",
@@ -1587,7 +3184,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "gubić",
-  "order": 1220
+  "order": 1303
  },
  {
   "id": "zupa",
@@ -1619,7 +3216,7 @@
     "nth": 1
    }
   ],
-  "order": 1221
+  "order": 1304
  },
  {
   "id": "zimno",
@@ -1651,7 +3248,7 @@
     "nth": 1
    }
   ],
-  "order": 1222
+  "order": 1305
  },
  {
   "id": "całować",
@@ -1685,7 +3282,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "pocałować",
-  "order": 1226
+  "order": 1309
  },
  {
   "id": "gotówka",
@@ -1717,7 +3314,7 @@
     "nth": 1
    }
   ],
-  "order": 1227
+  "order": 1310
  },
  {
   "id": "wnuk",
@@ -1752,7 +3349,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1228
+  "order": 1311
  },
  {
   "id": "ryż",
@@ -1785,7 +3382,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1230
+  "order": 1313
  },
  {
   "id": "skrzyżowanie",
@@ -1819,7 +3416,7 @@
     "nth": 1
    }
   ],
-  "order": 1231
+  "order": 1314
  },
  {
   "id": "surowy",
@@ -1855,7 +3452,7 @@
     "nth": 1
    }
   ],
-  "order": 1232
+  "order": 1315
  },
  {
   "id": "siódmy",
@@ -1887,7 +3484,7 @@
     "nth": 1
    }
   ],
-  "order": 1233
+  "order": 1316
  },
  {
   "id": "wypić",
@@ -1923,7 +3520,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "wypijać",
-  "order": 1234
+  "order": 1317
  },
  {
   "id": "Wesołych Świąt",
@@ -1957,7 +3554,7 @@
     "nth": 1
    }
   ],
-  "order": 1235
+  "order": 1318
  },
  {
   "id": "puszczać",
@@ -1993,7 +3590,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "puścić",
-  "order": 1236
+  "order": 1319
  },
  {
   "id": "puszka",
@@ -2027,7 +3624,7 @@
     "nth": 1
    }
   ],
-  "order": 1237
+  "order": 1320
  },
  {
   "id": "smaczny",
@@ -2061,7 +3658,7 @@
     "nth": 1
    }
   ],
-  "order": 1238
+  "order": 1321
  },
  {
   "id": "miód",
@@ -2094,7 +3691,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1240
+  "order": 1323
  },
  {
   "id": "świecić",
@@ -2128,7 +3725,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zaświecić",
-  "order": 1241
+  "order": 1324
  },
  {
   "id": "wspaniale",
@@ -2163,7 +3760,7 @@
     "nth": 1
    }
   ],
-  "order": 1264
+  "order": 1348
  },
  {
   "id": "dwanaście",
@@ -2195,7 +3792,7 @@
     "nth": 1
    }
   ],
-  "order": 1269
+  "order": 1353
  },
  {
   "id": "stawiać#2",
@@ -2235,7 +3832,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "postawić",
-  "order": 1290
+  "order": 1373
  },
  {
   "id": "odpowiadać#2",
@@ -2275,7 +3872,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odpowiedzieć",
-  "order": 1301
+  "order": 1386
  },
  {
   "id": "zamek#2",
@@ -2312,6 +3909,6 @@
    }
   ],
   "animacy": "inan",
-  "order": 1305
+  "order": 1390
  }
 ]

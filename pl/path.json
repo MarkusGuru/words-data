@@ -44,6 +44,18 @@
     "u-pl-L1-30",
     "cp-pl-L1-6"
    ]
+  },
+  {
+   "level": 2,
+   "title": "Poziom 2",
+   "units": [
+    "u-pl-L2-01",
+    "u-pl-L2-02",
+    "u-pl-L2-03",
+    "u-pl-L2-04",
+    "u-pl-L2-05",
+    "cp-pl-L2-1"
+   ]
   }
  ],
  "units": [
@@ -2262,6 +2274,371 @@
       "u-pl-L1-28",
       "u-pl-L1-29",
       "u-pl-L1-30"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-01",
+   "level": 2,
+   "index": 37,
+   "title": "Mieszkanie na Pradze",
+   "title_en": "A flat in Praga",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-01:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-01",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-01:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I1",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-01:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-01"
+    },
+    {
+     "id": "pl-L2-01:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-01",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-01:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "moving",
+     "targets": [
+      "czynsz",
+      "umowa",
+      "klucz"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-01:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-01",
+     "prompt_en": "Describe your home in 3–4 Polish sentences (use the past tense once).",
+     "use": [
+      "mieszkanie",
+      "pokój"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-02",
+   "level": 2,
+   "index": 38,
+   "title": "Pierwszy dzień w pracy",
+   "title_en": "First day at work",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-02:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-02",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-02:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I1",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-02:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-02"
+    },
+    {
+     "id": "pl-L2-02:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-02",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-02:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "cafe",
+     "targets": [
+      "praca",
+      "biuro",
+      "zespół"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-02:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-02",
+     "prompt_en": "Describe your first day at a job or a school in 3–4 Polish sentences (past tense).",
+     "use": [
+      "pracowałem",
+      "biuro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-03",
+   "level": 2,
+   "index": 39,
+   "title": "W piekarni",
+   "title_en": "At the bakery",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-03:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-03",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-03:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I2",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-03:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-03"
+    },
+    {
+     "id": "pl-L2-03:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-03",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-03:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "market",
+     "targets": [
+      "chleb",
+      "bułka",
+      "piekarnia"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-03:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-03",
+     "prompt_en": "Write 3–4 Polish sentences about the best bakery or café you know.",
+     "use": [
+      "piekarnia",
+      "świeży"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-04",
+   "level": 2,
+   "index": 40,
+   "title": "Mecz",
+   "title_en": "The match",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-04:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-04",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-04:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I2",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-04:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-04"
+    },
+    {
+     "id": "pl-L2-04:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-04",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-04:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "park",
+     "targets": [
+      "mecz",
+      "kibic",
+      "bilet"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-04:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-04",
+     "prompt_en": "Write 3–4 Polish sentences about a match or a concert you went to.",
+     "use": [
+      "mecz",
+      "kibice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-pl-L2-05",
+   "level": 2,
+   "index": 41,
+   "title": "Imieniny babci Zosi",
+   "title_en": "Grandma Zosia's name day",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "pl-L2-05:words",
+     "type": "words",
+     "title": "Słowa",
+     "story": "pl-L2-05",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "pl-L2-05:grammar",
+     "type": "grammar",
+     "title": "Gramatyka",
+     "ref": "instrumental:I3",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "pl-L2-05:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-05"
+    },
+    {
+     "id": "pl-L2-05:sentences",
+     "type": "sentences",
+     "title": "Zdania",
+     "story": "pl-L2-05",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "pl-L2-05:speak",
+     "type": "speak",
+     "title": "Mów",
+     "scenario": "birthday",
+     "targets": [
+      "imieniny",
+      "tort",
+      "prezent"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "pl-L2-05:write",
+     "type": "write",
+     "title": "Pisz",
+     "story": "pl-L2-05",
+     "prompt_en": "Write 3–4 Polish sentences about a family celebration you remember (past tense).",
+     "use": [
+      "urodziny",
+      "tort"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-pl-L2-1",
+   "level": 2,
+   "index": 42,
+   "title": "Powtórka",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-pl-L2-1:test",
+     "type": "checkpoint",
+     "title": "Powtórka",
+     "units": [
+      "u-pl-L2-01",
+      "u-pl-L2-02",
+      "u-pl-L2-03",
+      "u-pl-L2-04",
+      "u-pl-L2-05"
      ],
      "count": 15
     }

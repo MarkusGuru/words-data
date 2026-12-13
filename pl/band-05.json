@@ -35,7 +35,7 @@
     "nth": 1
    }
   ],
-  "order": 424
+  "order": 430
  },
  {
   "id": "kolano#2",
@@ -71,7 +71,7 @@
     "nth": 1
    }
   ],
-  "order": 543
+  "order": 544
  },
  {
   "id": "buzia",
@@ -105,39 +105,7 @@
     "nth": 1
    }
   ],
-  "order": 1304
- },
- {
-  "id": "kapusta",
-  "front": "kapusta",
-  "lemma": "kapusta",
-  "back": "cabbage",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "cabbage (also sauerkraut: 'kiszona kapusta')",
-  "examples": [
-   "Pierogi z kapustą i grzybami są pyszne."
-  ],
-  "examples_en": [
-   "Pierogi with cabbage and mushrooms are delicious."
-  ],
-  "claude": true,
-  "topic": "",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 3.9,
-  "share": 98.0,
-  "hint": "vegetable",
-  "hint_context": "cabbage with mushrooms",
-  "example_marks": [
-   {
-    "text": "kapustą",
-    "nth": 1
-   }
-  ],
-  "order": 1306
+  "order": 1389
  },
  {
   "id": "odwracać się",
@@ -173,7 +141,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "odwrócić się",
-  "order": 1307
+  "order": 1391
  },
  {
   "id": "pierścionek",
@@ -208,7 +176,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1308
+  "order": 1392
  },
  {
   "id": "cytryna",
@@ -240,7 +208,7 @@
     "nth": 1
    }
   ],
-  "order": 1309
+  "order": 1394
  },
  {
   "id": "czubek",
@@ -275,7 +243,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1310
+  "order": 1395
  },
  {
   "id": "przytulać",
@@ -311,7 +279,41 @@
   ],
   "aspect": "impf",
   "aspect_pair": "przytulić",
-  "order": 1312
+  "order": 1397
+ },
+ {
+  "id": "ugotować",
+  "front": "ugotować",
+  "lemma": "ugotować",
+  "back": "cook",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to cook (and finish)",
+  "examples": [
+   "Babcia ugotowała rosół."
+  ],
+  "examples_en": [
+   "Grandma cooked chicken soup."
+  ],
+  "claude": true,
+  "topic": "food",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.84,
+  "share": 98.0,
+  "hint": "have it ready",
+  "hint_context": "cook dinner",
+  "example_marks": [
+   {
+    "text": "ugotowała",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "gotować",
+  "order": 1398
  },
  {
   "id": "masaż",
@@ -344,7 +346,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1313
+  "order": 1399
  },
  {
   "id": "jogurt",
@@ -377,7 +379,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1314
+  "order": 1400
  },
  {
   "id": "pukać",
@@ -411,7 +413,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zapukać",
-  "order": 1315
+  "order": 1401
  },
  {
   "id": "siano",
@@ -443,7 +445,7 @@
     "nth": 1
    }
   ],
-  "order": 1316
+  "order": 1402
  },
  {
   "id": "fontanna",
@@ -475,7 +477,7 @@
     "nth": 1
    }
   ],
-  "order": 1317
+  "order": 1403
  },
  {
   "id": "umawiać się",
@@ -515,7 +517,44 @@
   ],
   "aspect": "impf",
   "aspect_pair": "umówić się",
-  "order": 1318
+  "order": 1404
+ },
+ {
+  "id": "wędrować",
+  "front": "wędrować",
+  "lemma": "wędrować",
+  "back": "wander",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "hike",
+   "travel"
+  ],
+  "definition": "to wander, travel; to hike",
+  "examples": [
+   "Latem wędrujemy po górach."
+  ],
+  "examples_en": [
+   "In summer we hike in the mountains."
+  ],
+  "claude": true,
+  "topic": "travel",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.8,
+  "share": 98.0,
+  "hint": "walk a long way",
+  "hint_context": "hike in the mountains",
+  "example_marks": [
+   {
+    "text": "wędrujemy",
+    "nth": 1
+   }
+  ],
+  "aspect": "impf",
+  "aspect_pair": "powędrować",
+  "order": 1405
  },
  {
   "id": "rozkładać",
@@ -552,7 +591,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozłożyć",
-  "order": 1319
+  "order": 1406
  },
  {
   "id": "narzeczona",
@@ -584,7 +623,7 @@
     "nth": 1
    }
   ],
-  "order": 1320
+  "order": 1407
  },
  {
   "id": "teściowa",
@@ -616,7 +655,7 @@
     "nth": 1
    }
   ],
-  "order": 1321
+  "order": 1408
  },
  {
   "id": "wieszać",
@@ -652,7 +691,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "powiesić",
-  "order": 1322
+  "order": 1409
  },
  {
   "id": "kotlet",
@@ -687,7 +726,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1323
+  "order": 1410
  },
  {
   "id": "rozbijać",
@@ -724,7 +763,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "rozbić",
-  "order": 1324
+  "order": 1411
  },
  {
   "id": "szwagier",
@@ -757,7 +796,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1325
+  "order": 1412
  },
  {
   "id": "szampan",
@@ -790,7 +829,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1326
+  "order": 1413
  },
  {
   "id": "zasypiać",
@@ -826,7 +865,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zasnąć",
-  "order": 1327
+  "order": 1414
  },
  {
   "id": "żenić się",
@@ -862,40 +901,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ożenić się",
-  "order": 1328
- },
- {
-  "id": "bukiet",
-  "front": "bukiet",
-  "lemma": "bukiet",
-  "back": "bouquet",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a bouquet of flowers",
-  "examples": [
-   "Kupiłem bukiet róż dla mamy."
-  ],
-  "examples_en": [
-   "I bought a bouquet of roses for Mum."
-  ],
-  "claude": true,
-  "topic": "wedding",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.71,
-  "share": 98.0,
-  "hint": "flowers tied together",
-  "hint_context": "the bride's bouquet",
-  "example_marks": [
-   {
-    "text": "bukiet",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 1329
+  "order": 1415
  },
  {
   "id": "recepcja",
@@ -929,7 +935,7 @@
     "nth": 1
    }
   ],
-  "order": 1330
+  "order": 1416
  },
  {
   "id": "kolęda",
@@ -963,7 +969,7 @@
     "nth": 1
    }
   ],
-  "order": 1331
+  "order": 1417
  },
  {
   "id": "formować",
@@ -1000,7 +1006,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "uformować",
-  "order": 1332
+  "order": 1418
  },
  {
   "id": "piekarnik",
@@ -1033,7 +1039,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1333
+  "order": 1419
  },
  {
   "id": "karp",
@@ -1066,7 +1072,39 @@
    }
   ],
   "animacy": "anim",
-  "order": 1334
+  "order": 1420
+ },
+ {
+  "id": "maleńki",
+  "front": "maleńki",
+  "lemma": "maleńki",
+  "back": "tiny",
+  "band": 5,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "tiny, very small",
+  "examples": [
+   "Mamy maleńką kuchnię."
+  ],
+  "examples_en": [
+   "We have a tiny kitchen."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Adjective",
+  "gender": "",
+  "zipf": 3.66,
+  "share": 98.0,
+  "hint": "very small",
+  "hint_context": "a tiny room",
+  "example_marks": [
+   {
+    "text": "maleńką",
+    "nth": 1
+   }
+  ],
+  "order": 1421
  },
  {
   "id": "krawat",
@@ -1101,7 +1139,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1335
+  "order": 1422
  },
  {
   "id": "wjeżdżać",
@@ -1138,7 +1176,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wjechać",
-  "order": 1337
+  "order": 1424
  },
  {
   "id": "wybijać",
@@ -1175,7 +1213,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wybić",
-  "order": 1338
+  "order": 1425
  },
  {
   "id": "obrączka",
@@ -1209,40 +1247,7 @@
     "nth": 1
    }
   ],
-  "order": 1339
- },
- {
-  "id": "sernik",
-  "front": "sernik",
-  "lemma": "sernik",
-  "back": "cheesecake",
-  "band": 5,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "Polish cheesecake (made with twaróg)",
-  "examples": [
-   "Sernik babci jest najlepszy."
-  ],
-  "examples_en": [
-   "Grandma's cheesecake is the best."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "m",
-  "zipf": 3.61,
-  "share": 98.0,
-  "hint": "cake with cheese",
-  "hint_context": "a piece of cheesecake",
-  "example_marks": [
-   {
-    "text": "Sernik",
-    "nth": 1
-   }
-  ],
-  "animacy": "inan",
-  "order": 1340
+  "order": 1426
  },
  {
   "id": "teść",
@@ -1275,7 +1280,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1341
+  "order": 1427
  },
  {
   "id": "światełka",
@@ -1310,7 +1315,7 @@
    }
   ],
   "number": "pl",
-  "order": 1342
+  "order": 1428
  },
  {
   "id": "surowy#2",
@@ -1348,7 +1353,7 @@
     "nth": 1
    }
   ],
-  "order": 1346
+  "order": 1432
  },
  {
   "id": "smacznego",
@@ -1382,7 +1387,7 @@
     "nth": 1
    }
   ],
-  "order": 1348
+  "order": 1434
  },
  {
   "id": "ubierać#2",
@@ -1422,7 +1427,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ubrać",
-  "order": 1351
+  "order": 1437
  },
  {
   "id": "zamek#3",
@@ -1461,6 +1466,6 @@
    }
   ],
   "animacy": "inan",
-  "order": 1380
+  "order": 1467
  }
 ]

@@ -33,7 +33,7 @@
     "nth": 1
    }
   ],
-  "order": 96
+  "order": 102
  },
  {
   "id": "rachunek#2",
@@ -72,7 +72,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 240
+  "order": 246
  },
  {
   "id": "południe#3",
@@ -108,7 +108,7 @@
     "nth": 1
    }
   ],
-  "order": 450
+  "order": 456
  },
  {
   "id": "lekki#2",
@@ -146,7 +146,7 @@
     "nth": 1
    }
   ],
-  "order": 482
+  "order": 488
  },
  {
   "id": "piec~noun",
@@ -181,7 +181,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 550
+  "order": 551
  },
  {
   "id": "wyrzucać",
@@ -217,7 +217,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyrzucić",
-  "order": 1243
+  "order": 1326
  },
  {
   "id": "umyć",
@@ -251,7 +251,7 @@
   ],
   "aspect": "pf",
   "aspect_pair": "myć",
-  "order": 1244
+  "order": 1327
  },
  {
   "id": "Polka",
@@ -285,7 +285,7 @@
     "nth": 1
    }
   ],
-  "order": 1245
+  "order": 1328
  },
  {
   "id": "ciocia",
@@ -319,7 +319,7 @@
     "nth": 1
    }
   ],
-  "order": 1246
+  "order": 1329
  },
  {
   "id": "kłaść się",
@@ -359,7 +359,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "położyć się",
-  "order": 1247
+  "order": 1330
  },
  {
   "id": "poduszka",
@@ -393,7 +393,7 @@
     "nth": 1
    }
   ],
-  "order": 1248
+  "order": 1331
  },
  {
   "id": "orkiestra",
@@ -427,7 +427,7 @@
     "nth": 1
    }
   ],
-  "order": 1249
+  "order": 1332
  },
  {
   "id": "rowerowy",
@@ -462,7 +462,43 @@
     "nth": 1
    }
   ],
-  "order": 1250
+  "order": 1333
+ },
+ {
+  "id": "wnieść",
+  "front": "wnieść",
+  "lemma": "wnieść",
+  "back": "carry in",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [
+   "bring in"
+  ],
+  "definition": "to carry in, bring in",
+  "examples": [
+   "Wnieśli tort do pokoju."
+  ],
+  "examples_en": [
+   "They carried the cake into the room."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.21,
+  "share": 98.0,
+  "hint": "bring into a room",
+  "hint_context": "carry in the bags",
+  "example_marks": [
+   {
+    "text": "Wnieśli",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "wnosić",
+  "order": 1334
  },
  {
   "id": "cebula",
@@ -494,7 +530,7 @@
     "nth": 1
    }
   ],
-  "order": 1251
+  "order": 1335
  },
  {
   "id": "chować",
@@ -530,7 +566,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "schować",
-  "order": 1253
+  "order": 1337
  },
  {
   "id": "siadać",
@@ -566,7 +602,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "usiąść",
-  "order": 1254
+  "order": 1338
  },
  {
   "id": "hobby",
@@ -598,7 +634,7 @@
     "nth": 1
    }
   ],
-  "order": 1255
+  "order": 1339
  },
  {
   "id": "szafka",
@@ -633,7 +669,7 @@
     "nth": 1
    }
   ],
-  "order": 1256
+  "order": 1340
  },
  {
   "id": "taksówka",
@@ -667,7 +703,7 @@
     "nth": 1
    }
   ],
-  "order": 1257
+  "order": 1341
  },
  {
   "id": "pomidor",
@@ -700,7 +736,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1259
+  "order": 1343
  },
  {
   "id": "słodycze",
@@ -735,7 +771,7 @@
    }
   ],
   "number": "pl",
-  "order": 1260
+  "order": 1344
  },
  {
   "id": "dziesiąty",
@@ -767,7 +803,7 @@
     "nth": 1
    }
   ],
-  "order": 1261
+  "order": 1345
  },
  {
   "id": "gwiazdka",
@@ -801,7 +837,7 @@
     "nth": 1
    }
   ],
-  "order": 1262
+  "order": 1346
  },
  {
   "id": "potrawa",
@@ -833,7 +869,7 @@
     "nth": 1
    }
   ],
-  "order": 1263
+  "order": 1347
  },
  {
   "id": "choinka",
@@ -865,7 +901,7 @@
     "nth": 1
    }
   ],
-  "order": 1265
+  "order": 1349
  },
  {
   "id": "wagon",
@@ -901,7 +937,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1266
+  "order": 1350
  },
  {
   "id": "fizyk",
@@ -934,7 +970,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1268
+  "order": 1352
  },
  {
   "id": "balkon",
@@ -967,7 +1003,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1270
+  "order": 1354
  },
  {
   "id": "krzywy",
@@ -1001,7 +1037,7 @@
     "nth": 1
    }
   ],
-  "order": 1271
+  "order": 1355
  },
  {
   "id": "suknia",
@@ -1035,7 +1071,7 @@
     "nth": 1
    }
   ],
-  "order": 1272
+  "order": 1356
  },
  {
   "id": "frytki",
@@ -1071,41 +1107,7 @@
    }
   ],
   "number": "pl",
-  "order": 1273
- },
- {
-  "id": "kiełbasa",
-  "front": "kiełbasa",
-  "lemma": "kiełbasa",
-  "back": "sausage",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [
-   "kielbasa"
-  ],
-  "definition": "sausage, especially Polish smoked sausage",
-  "examples": [
-   "Na grillu jest kiełbasa i chleb."
-  ],
-  "examples_en": [
-   "There's sausage and bread on the grill."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.07,
-  "share": 98.0,
-  "hint": "Polish sausage",
-  "hint_context": "grilled sausage",
-  "example_marks": [
-   {
-    "text": "kiełbasa",
-    "nth": 1
-   }
-  ],
-  "order": 1274
+  "order": 1357
  },
  {
   "id": "niesprawiedliwy",
@@ -1139,7 +1141,7 @@
     "nth": 1
    }
   ],
-  "order": 1275
+  "order": 1358
  },
  {
   "id": "sufit",
@@ -1172,7 +1174,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1276
+  "order": 1359
  },
  {
   "id": "trzydzieści",
@@ -1204,7 +1206,7 @@
     "nth": 1
    }
   ],
-  "order": 1277
+  "order": 1360
  },
  {
   "id": "garnitur",
@@ -1237,7 +1239,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1278
+  "order": 1361
  },
  {
   "id": "dziewiąty",
@@ -1269,7 +1271,7 @@
     "nth": 1
    }
   ],
-  "order": 1280
+  "order": 1363
  },
  {
   "id": "smutno",
@@ -1303,7 +1305,41 @@
     "nth": 1
    }
   ],
-  "order": 1281
+  "order": 1364
+ },
+ {
+  "id": "zaśpiewać",
+  "front": "zaśpiewać",
+  "lemma": "zaśpiewać",
+  "back": "sing (a song)",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to sing (a song, once)",
+  "examples": [
+   "Zaśpiewajmy „Sto lat”!"
+  ],
+  "examples_en": [
+   "Let's sing \"Sto lat\"!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 4.05,
+  "share": 98.0,
+  "hint": "one song",
+  "hint_context": "sing happy birthday",
+  "example_marks": [
+   {
+    "text": "Zaśpiewajmy",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "śpiewać",
+  "order": 1365
  },
  {
   "id": "zwiedzać",
@@ -1339,7 +1375,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "zwiedzić",
-  "order": 1282
+  "order": 1366
  },
  {
   "id": "ubierać",
@@ -1379,7 +1415,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "ubrać",
-  "order": 1283
+  "order": 1367
  },
  {
   "id": "bułka",
@@ -1414,39 +1450,7 @@
     "nth": 1
    }
   ],
-  "order": 1284
- },
- {
-  "id": "sałatka",
-  "front": "sałatka",
-  "lemma": "sałatka",
-  "back": "salad",
-  "band": 4,
-  "kind": "word",
-  "register": "neutral",
-  "alts": [],
-  "definition": "a salad",
-  "examples": [
-   "Do obiadu jest sałatka."
-  ],
-  "examples_en": [
-   "There's a salad with lunch."
-  ],
-  "claude": true,
-  "topic": "food",
-  "pos": "Noun",
-  "gender": "f",
-  "zipf": 4.04,
-  "share": 98.0,
-  "hint": "vegetables",
-  "hint_context": "a salad",
-  "example_marks": [
-   {
-    "text": "sałatka",
-    "nth": 1
-   }
-  ],
-  "order": 1285
+  "order": 1368
  },
  {
   "id": "elegancki",
@@ -1480,7 +1484,7 @@
     "nth": 1
    }
   ],
-  "order": 1286
+  "order": 1369
  },
  {
   "id": "niespodziewany",
@@ -1512,7 +1516,7 @@
     "nth": 1
    }
   ],
-  "order": 1287
+  "order": 1370
  },
  {
   "id": "przysięga",
@@ -1546,7 +1550,7 @@
     "nth": 1
    }
   ],
-  "order": 1288
+  "order": 1371
  },
  {
   "id": "deser",
@@ -1579,7 +1583,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1289
+  "order": 1372
  },
  {
   "id": "Wigilia",
@@ -1611,7 +1615,7 @@
     "nth": 1
    }
   ],
-  "order": 1291
+  "order": 1374
  },
  {
   "id": "kuzynka",
@@ -1643,7 +1647,39 @@
     "nth": 1
    }
   ],
-  "order": 1292
+  "order": 1375
+ },
+ {
+  "id": "brew",
+  "front": "brew",
+  "lemma": "brew",
+  "back": "eyebrow",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "eyebrow ('zmarszczyć brwi' = to frown)",
+  "examples": [
+   "Zmarszczył brwi."
+  ],
+  "examples_en": [
+   "He frowned."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Noun",
+  "gender": "f",
+  "zipf": 3.97,
+  "share": 98.0,
+  "hint": "hair above the eye",
+  "hint_context": "raise your eyebrows",
+  "example_marks": [
+   {
+    "text": "brwi",
+    "nth": 1
+   }
+  ],
+  "order": 1376
  },
  {
   "id": "czosnek",
@@ -1676,7 +1712,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1293
+  "order": 1377
  },
  {
   "id": "narzeczony",
@@ -1709,7 +1745,7 @@
    }
   ],
   "animacy": "pers",
-  "order": 1294
+  "order": 1378
  },
  {
   "id": "czekoladowy",
@@ -1741,7 +1777,41 @@
     "nth": 1
    }
   ],
-  "order": 1295
+  "order": 1379
+ },
+ {
+  "id": "uśmiechnąć się",
+  "front": "uśmiechnąć się",
+  "lemma": "uśmiechnąć się",
+  "back": "smile",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "to smile (once)",
+  "examples": [
+   "Uśmiechnij się do zdjęcia!"
+  ],
+  "examples_en": [
+   "Smile for the photo!"
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Verb",
+  "gender": "",
+  "zipf": 3.96,
+  "share": 98.0,
+  "hint": "a smile, just now",
+  "hint_context": "smile at someone",
+  "example_marks": [
+   {
+    "text": "Uśmiechnij",
+    "nth": 1
+   }
+  ],
+  "aspect": "pf",
+  "aspect_pair": "uśmiechać się",
+  "order": 1380
  },
  {
   "id": "wielkanocny",
@@ -1773,7 +1843,7 @@
     "nth": 1
    }
   ],
-  "order": 1296
+  "order": 1381
  },
  {
   "id": "burak",
@@ -1808,7 +1878,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1297
+  "order": 1382
  },
  {
   "id": "wycinać",
@@ -1842,7 +1912,7 @@
   ],
   "aspect": "impf",
   "aspect_pair": "wyciąć",
-  "order": 1298
+  "order": 1383
  },
  {
   "id": "cukierek",
@@ -1877,7 +1947,7 @@
    }
   ],
   "animacy": "anim",
-  "order": 1299
+  "order": 1384
  },
  {
   "id": "mróz",
@@ -1912,7 +1982,7 @@
    }
   ],
   "animacy": "inan",
-  "order": 1300
+  "order": 1385
  },
  {
   "id": "przyprawa",
@@ -1946,7 +2016,7 @@
     "nth": 1
    }
   ],
-  "order": 1302
+  "order": 1387
  },
  {
   "id": "truskawka",
@@ -1978,7 +2048,39 @@
     "nth": 1
    }
   ],
-  "order": 1303
+  "order": 1388
+ },
+ {
+  "id": "czterdzieści",
+  "front": "czterdzieści",
+  "lemma": "czterdzieści",
+  "back": "forty",
+  "band": 4,
+  "kind": "word",
+  "register": "neutral",
+  "alts": [],
+  "definition": "forty (40)",
+  "examples": [
+   "Mam czterdzieści lat."
+  ],
+  "examples_en": [
+   "I'm forty."
+  ],
+  "claude": true,
+  "topic": "",
+  "pos": "Numeral",
+  "gender": "",
+  "zipf": 4.03,
+  "share": 98.0,
+  "hint": "4 × 10",
+  "hint_context": "forty minutes",
+  "example_marks": [
+   {
+    "text": "czterdzieści",
+    "nth": 1
+   }
+  ],
+  "order": 1393
  },
  {
   "id": "piętnaście",
@@ -2010,7 +2112,7 @@
     "nth": 1
    }
   ],
-  "order": 1311
+  "order": 1396
  },
  {
   "id": "para#3",
@@ -2046,6 +2148,6 @@
     "nth": 1
    }
   ],
-  "order": 1356
+  "order": 1442
  }
 ]
