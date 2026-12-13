@@ -54,7 +54,13 @@
     "u-la-L2-03",
     "u-la-L2-04",
     "u-la-L2-05",
-    "cp-la-L2-1"
+    "cp-la-L2-1",
+    "u-la-L2-06",
+    "u-la-L2-07",
+    "u-la-L2-08",
+    "u-la-L2-09",
+    "u-la-L2-10",
+    "cp-la-L2-2"
    ]
   }
  ],
@@ -2609,6 +2615,371 @@
       "u-la-L2-03",
       "u-la-L2-04",
       "u-la-L2-05"
+     ],
+     "count": 15
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-06",
+   "level": 2,
+   "index": 43,
+   "title": "Epistula",
+   "title_en": "The letter",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-06:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-06",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-06:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:F1",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "la-L2-06:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-06"
+    },
+    {
+     "id": "la-L2-06:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-06",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-06:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "hotel",
+     "targets": [
+      "epistula, epistulae",
+      "scrībō, scrībere, scrīpsī, scrīptum",
+      "salvē"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-06:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-06",
+     "prompt_en": "Write a short Roman letter (3–4 Latin sentences): start with '… salūtem dīcit …' and say what you did yesterday.",
+     "use": [
+      "scrībō, scrībere, scrīpsī, scrīptum",
+      "salūs, salūtis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-07",
+   "level": 2,
+   "index": 44,
+   "title": "Aper",
+   "title_en": "The boar",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-07:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-07",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-07:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:F2",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "la-L2-07:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-07"
+    },
+    {
+     "id": "la-L2-07:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-07",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-07:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "park",
+     "targets": [
+      "silva, silvae",
+      "animal, animālis",
+      "fugiō, fugere, fūgī, fugitum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-07:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-07",
+     "prompt_en": "Tell a short adventure in 3–4 Latin sentences, using the perfect (vīdī, fūgī, cēpī …).",
+     "use": [
+      "videō, vidēre, vīdī, vīsum",
+      "fugiō, fugere, fūgī, fugitum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-08",
+   "level": 2,
+   "index": 45,
+   "title": "Via Claudia",
+   "title_en": "The Via Claudia",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-08:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-08",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-08:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:F2",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "la-L2-08:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-08"
+    },
+    {
+     "id": "la-L2-08:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-08",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-08:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "train",
+     "targets": [
+      "iter, itineris",
+      "via, viae",
+      "caupōna, caupōnae"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-08:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-08",
+     "prompt_en": "Describe a journey in 3–4 Latin sentences: where did you go, what was the road like? (iter fēcī, via erat …)",
+     "use": [
+      "iter, itineris",
+      "via, viae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-09",
+   "level": 2,
+   "index": 46,
+   "title": "Latrōnēs",
+   "title_en": "The robbers",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-09:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-09",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-09:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:F3",
+     "mode": "learn",
+     "count": 6
+    },
+    {
+     "id": "la-L2-09:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-09"
+    },
+    {
+     "id": "la-L2-09:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-09",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-09:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "hotel",
+     "targets": [
+      "latrō, latrōnis",
+      "pecūnia, pecūniae",
+      "fugiō, fugere, fūgī, fugitum"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-09:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-09",
+     "prompt_en": "Write 3–4 Latin sentences: what happened, and where were you? Use the imperfect for the background (erat, latēbam …) and the perfect for the events.",
+     "use": [
+      "sum, esse, fuī, futūrus",
+      "fugiō, fugere, fūgī, fugitum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u-la-L2-10",
+   "level": 2,
+   "index": 47,
+   "title": "Vēr",
+   "title_en": "Spring",
+   "series": null,
+   "part": null,
+   "nodes": [
+    {
+     "id": "la-L2-10:words",
+     "type": "words",
+     "title": "Verba",
+     "story": "la-L2-10",
+     "items": "preteach+level",
+     "count": 8
+    },
+    {
+     "id": "la-L2-10:grammar",
+     "type": "grammar",
+     "title": "Grammatica",
+     "ref": "past:F3",
+     "mode": "practice",
+     "count": 6
+    },
+    {
+     "id": "la-L2-10:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-10"
+    },
+    {
+     "id": "la-L2-10:sentences",
+     "type": "sentences",
+     "title": "Sententiae",
+     "story": "la-L2-10",
+     "modes": [
+      "build",
+      "dictation",
+      "translate"
+     ],
+     "count": 5
+    },
+    {
+     "id": "la-L2-10:speak",
+     "type": "speak",
+     "title": "Loquere",
+     "scenario": "birthday",
+     "targets": [
+      "cēna, cēnae",
+      "amīcus, amīcī",
+      "gaudium, gaudiī"
+     ],
+     "turns": 5
+    },
+    {
+     "id": "la-L2-10:write",
+     "type": "write",
+     "title": "Scrībe",
+     "story": "la-L2-10",
+     "prompt_en": "Describe a celebration in 3–4 Latin sentences: who came, what did you eat? (vēnērunt, ēdimus …)",
+     "use": [
+      "cēna, cēnae",
+      "veniō, venīre, vēnī, ventum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-la-L2-2",
+   "level": 2,
+   "index": 48,
+   "title": "Repetītiō",
+   "title_en": "Checkpoint",
+   "series": null,
+   "part": null,
+   "checkpoint": true,
+   "nodes": [
+    {
+     "id": "cp-la-L2-2:test",
+     "type": "checkpoint",
+     "title": "Repetītiō",
+     "units": [
+      "u-la-L2-06",
+      "u-la-L2-07",
+      "u-la-L2-08",
+      "u-la-L2-09",
+      "u-la-L2-10"
      ],
      "count": 15
     }
