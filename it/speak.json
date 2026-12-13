@@ -1,7 +1,14 @@
 {
  "schema": 1,
  "lang": "it",
+ "flow_en": "Partner turn = ack (from the answered step, {value} filled from the learner's message; if no value, use an ack without {value}) + the persona's 'share' for that step + the next open step's 'ask'. All of this is built in code from this file. The AI is only used to (a) detect which step keys the learner's message answered and extract their values, and (b) correct the learner's sentence. The AI never writes the partner's sentences, so it cannot narrate or repeat the learner.",
  "instructions_en": "You are {name} ({role}). Speak only Italian, at the learner's level (A1–B1): short sentences, max 2 sentences per turn. Never use the learner's words as your own. Each turn: (1) react to what the learner just said, using their content; (2) if useful, share your own answer from 'share'; (3) ask ONLY the next open question given to you. Never ask about something already answered. Greet only in the opening line.",
+ "generic_acks": [
+  "Ah, capisco.",
+  "Perfetto.",
+  "Va bene.",
+  "Benissimo."
+ ],
  "scenarios": [
   {
    "id": "smallTalk",
@@ -24,7 +31,11 @@
       "Mi chiamo …",
       "Sono …"
      ],
-     "en": "name"
+     "en": "name",
+     "ack": [
+      "Piacere, {value}!",
+      "Che bel nome, {value}!"
+     ]
     },
     {
      "key": "origin",
@@ -34,7 +45,11 @@
       "Sono tedesco/tedesca.",
       "Sono di Augusta, in Germania."
      ],
-     "en": "where they are from"
+     "en": "where they are from",
+     "ack": [
+      "Ah, sei di {value}! Bello!",
+      "{value}? Non ci sono mai stato!"
+     ]
     },
     {
      "key": "home",
@@ -44,7 +59,11 @@
       "Abito a …",
       "Vivo in Germania."
      ],
-     "en": "where they live now"
+     "en": "where they live now",
+     "ack": [
+      "Ah, abiti a {value}. Ti piace?",
+      "{value}! Interessante."
+     ]
     },
     {
      "key": "job",
@@ -55,7 +74,11 @@
       "Lavoro in un ufficio.",
       "Sono in pensione."
      ],
-     "en": "job"
+     "en": "job",
+     "ack": [
+      "Ah, interessante! Che bel lavoro.",
+      "Che bel lavoro!"
+     ]
     },
     {
      "key": "free_time",
@@ -66,7 +89,11 @@
       "Faccio sport.",
       "Imparo l'italiano!"
      ],
-     "en": "free time"
+     "en": "free time",
+     "ack": [
+      "Che bello!",
+      "Anche a me piace molto!"
+     ]
     },
     {
      "key": "why_italy",
@@ -77,7 +104,11 @@
       "Per le vacanze.",
       "Per lavoro."
      ],
-     "en": "why they learn Italian"
+     "en": "why they learn Italian",
+     "ack": [
+      "Bravo, parli già bene!",
+      "Ottimo motivo!"
+     ]
     }
    ],
    "closing": "È stato un piacere, {name}! Buona giornata e a presto!"
@@ -104,7 +135,13 @@
       "Un cappuccino, grazie.",
       "Un tè caldo."
      ],
-     "en": "drink"
+     "en": "drink",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "order_food",
@@ -114,7 +151,13 @@
       "Sì, un cornetto alla crema.",
       "No, grazie."
      ],
-     "en": "food"
+     "en": "food",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "here_or_away",
@@ -124,7 +167,13 @@
       "Al banco.",
       "Al tavolo, grazie."
      ],
-     "en": "at the counter or at a table"
+     "en": "at the counter or at a table",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "pay",
@@ -135,7 +184,13 @@
       "In contanti.",
       "Ecco a lei."
      ],
-     "en": "payment"
+     "en": "payment",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     }
    ],
    "closing": "Grazie a lei, buona giornata!"
@@ -161,7 +216,13 @@
       "Vorrei delle pesche.",
       "Mi dà dei pomodori?"
      ],
-     "en": "what they want"
+     "en": "what they want",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "quantity",
@@ -172,7 +233,13 @@
       "Mezzo chilo.",
       "Tre o quattro."
      ],
-     "en": "how much"
+     "en": "how much",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "more",
@@ -182,7 +249,13 @@
       "Sì, anche un po' di basilico.",
       "No, basta così."
      ],
-     "en": "anything else"
+     "en": "anything else",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "pay",
@@ -192,7 +265,13 @@
       "Ecco.",
       "Posso pagare con la carta?"
      ],
-     "en": "payment"
+     "en": "payment",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     }
    ],
    "closing": "Grazie e buona giornata! Alla prossima!"
@@ -218,7 +297,13 @@
       "Siamo in due.",
       "Sono da solo/sola."
      ],
-     "en": "how many people"
+     "en": "how many people",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "drinks",
@@ -228,7 +313,13 @@
       "Un'acqua frizzante.",
       "Un quarto di vino rosso."
      ],
-     "en": "drinks"
+     "en": "drinks",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "main",
@@ -238,7 +329,13 @@
       "Per me la carbonara.",
       "Vorrei un piatto vegetariano."
      ],
-     "en": "main course"
+     "en": "main course",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "dessert",
@@ -248,7 +345,13 @@
       "Un tiramisù, per favore.",
       "Solo un caffè."
      ],
-     "en": "dessert"
+     "en": "dessert",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "bill",
@@ -258,7 +361,13 @@
       "Sì, il conto, per favore.",
       "Possiamo pagare con la carta?"
      ],
-     "en": "the bill"
+     "en": "the bill",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     }
    ],
    "closing": "Grazie mille, buona serata e tornate a trovarci!"
@@ -284,7 +393,13 @@
       "Vorrei un biglietto per Firenze.",
       "Per Venezia, per favore."
      ],
-     "en": "destination"
+     "en": "destination",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "when",
@@ -294,7 +409,13 @@
       "Oggi, il prima possibile.",
       "Domani mattina."
      ],
-     "en": "when"
+     "en": "when",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "return",
@@ -304,7 +425,13 @@
       "Andata e ritorno.",
       "Solo andata."
      ],
-     "en": "one way or return"
+     "en": "one way or return",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "class",
@@ -314,7 +441,13 @@
       "Seconda classe.",
       "Prima classe, per favore."
      ],
-     "en": "class"
+     "en": "class",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "platform",
@@ -324,7 +457,13 @@
       "Da che binario parte?",
       "Devo convalidare il biglietto?"
      ],
-     "en": "questions"
+     "en": "questions",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     }
    ],
    "closing": "Ecco il biglietto. Buon viaggio!"
@@ -350,7 +489,13 @@
       "Sì, a nome …",
       "No, avete una camera libera?"
      ],
-     "en": "booking / name"
+     "en": "booking / name",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "nights",
@@ -360,7 +505,13 @@
       "Per tre notti.",
       "Solo per stanotte."
      ],
-     "en": "how many nights"
+     "en": "how many nights",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "document",
@@ -370,7 +521,13 @@
       "Ecco il passaporto.",
       "Ecco la carta d'identità."
      ],
-     "en": "ID"
+     "en": "ID",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "breakfast",
@@ -380,7 +537,13 @@
       "C'è il wifi?",
       "A che ora devo lasciare la camera?"
      ],
-     "en": "questions"
+     "en": "questions",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     }
    ],
    "closing": "Ecco la chiave, camera 12, al secondo piano. Buona permanenza!"
@@ -406,7 +569,13 @@
       "Cerco la stazione.",
       "Dov'è il museo?"
      ],
-     "en": "where to"
+     "en": "where to",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "how",
@@ -416,7 +585,13 @@
       "A piedi.",
       "Con l'autobus."
      ],
-     "en": "on foot or by bus"
+     "en": "on foot or by bus",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "understood",
@@ -427,7 +602,13 @@
       "Può ripetere, per favore?",
       "A destra o a sinistra?"
      ],
-     "en": "understood"
+     "en": "understood",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     }
    ],
    "closing": "Prego! E se passa, provi le arancine del bar all'angolo!"
@@ -454,7 +635,13 @@
       "Ho il raffreddore.",
       "Mi fa male la gola."
      ],
-     "en": "the problem"
+     "en": "the problem",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "since",
@@ -464,7 +651,13 @@
       "Da ieri.",
       "Da due giorni."
      ],
-     "en": "since when"
+     "en": "since when",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "other",
@@ -474,7 +667,13 @@
       "No, solo questo.",
       "Sì, un po' di febbre."
      ],
-     "en": "other symptoms"
+     "en": "other symptoms",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     },
     {
      "key": "medicine",
@@ -485,7 +684,13 @@
       "Sì, prendo …",
       "Quanto costa?"
      ],
-     "en": "other medicines"
+     "en": "other medicines",
+     "ack": [
+      "Ah, capisco.",
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ]
     }
    ],
    "closing": "Ecco a lei. Se non passa in tre giorni, vada dal medico. Guarisca presto!"
