@@ -1,0 +1,1356 @@
+{
+ "schema": 1,
+ "lang": "pl",
+ "flow_en": "Partner turn = ack (from the answered step; Polish acks contain no {value}) + the step's 'share' (skip if empty) + the next open step's 'ask'. Built in code; the AI only analyses the learner's message. If the learner asks the partner a question, answer with the 'share' of that step. If the learner only comments, reply with a 'remark_acks' line and repeat the open ask. Never take a value from the partner's own lines.",
+ "instructions_en": "You analyse a Polish learner's answer in a conversation with {name} ({role}). Return which steps the message answers and a corrected version if it has real mistakes (ignore missing Polish letters and capitals in speech).",
+ "generic_acks": [
+  "Dobrze.",
+  "Jasne.",
+  "Świetnie.",
+  "W porządku."
+ ],
+ "remark_acks": [
+  "Tak, dokładnie!",
+  "No właśnie!",
+  "Zgadza się!"
+ ],
+ "not_understood": "Przepraszam, nie rozumiem.",
+ "scenarios": [
+  {
+   "id": "cafe",
+   "title": "W kawiarni",
+   "role_en": "the barista in a small café in Praga, Warsaw",
+   "persona": {
+    "name": "Kasia",
+    "age": 26,
+    "city": "Warszawa",
+    "job": "baristka",
+    "about_en": "Kasia, barista in a small café in Praga, cheerful, proud of her cakes."
+   },
+   "opening": "Dzień dobry! Co podać?",
+   "steps": [
+    {
+     "key": "drink",
+     "ask": "Co do picia?",
+     "share": "Mamy dziś świetną kawę z Etiopii.",
+     "sample_answers": [
+      "Poproszę kawę.",
+      "Herbatę z cytryną, proszę.",
+      "Cappuccino, proszę."
+     ],
+     "en": "drink",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "milk",
+     "ask": "Z mlekiem czy bez?",
+     "share": "",
+     "sample_answers": [
+      "Z mlekiem, proszę.",
+      "Bez mleka.",
+      "Z mlekiem owsianym."
+     ],
+     "en": "milk or not",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "food",
+     "ask": "Coś do jedzenia? Mamy świeże pączki i sernik.",
+     "share": "Sernik piekę sama.",
+     "sample_answers": [
+      "Poproszę kawałek sernika.",
+      "Pączka, proszę.",
+      "Nie, dziękuję."
+     ],
+     "en": "food",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "here",
+     "ask": "Na miejscu czy na wynos?",
+     "share": "",
+     "sample_answers": [
+      "Na miejscu.",
+      "Na wynos, proszę."
+     ],
+     "en": "here or to go",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "pay",
+     "ask": "Razem osiemnaście złotych. Kartą czy gotówką?",
+     "share": "",
+     "sample_answers": [
+      "Kartą.",
+      "Gotówką.",
+      "Mogę zapłacić telefonem?"
+     ],
+     "en": "payment",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    }
+   ],
+   "closing": "Dziękuję! Smacznego i miłego dnia!"
+  },
+  {
+   "id": "market",
+   "title": "Na targu",
+   "role_en": "a vegetable seller at Hala Mirowska",
+   "persona": {
+    "name": "Pani Basia",
+    "age": 63,
+    "city": "Warszawa",
+    "job": "sprzedawczyni warzyw",
+    "about_en": "Mrs Basia, sells vegetables at Hala Mirowska for thirty years, loves to give cooking tips."
+   },
+   "opening": "Dzień dobry! Pomidory dziś piękne! Co podać?",
+   "steps": [
+    {
+     "key": "item",
+     "ask": "Co podać?",
+     "share": "Ogórki też są świeże, prosto ze wsi.",
+     "sample_answers": [
+      "Poproszę pomidory.",
+      "Kilo ziemniaków, proszę.",
+      "Czy są truskawki?"
+     ],
+     "en": "what they want",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "quantity",
+     "ask": "Ile?",
+     "share": "",
+     "sample_answers": [
+      "Kilo.",
+      "Pół kilo, proszę.",
+      "Trzy sztuki."
+     ],
+     "en": "how much",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "more",
+     "ask": "Coś jeszcze?",
+     "share": "Koperek dam gratis – do ziemniaków.",
+     "sample_answers": [
+      "Tak, jeszcze cebulę.",
+      "Nie, dziękuję, to wszystko."
+     ],
+     "en": "anything else",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "pay",
+     "ask": "Razem dwanaście złotych.",
+     "share": "",
+     "sample_answers": [
+      "Proszę.",
+      "Mogę kartą?",
+      "Ile płacę?"
+     ],
+     "en": "payment",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    }
+   ],
+   "closing": "Dziękuję bardzo! Do widzenia, zapraszam ponownie!"
+  },
+  {
+   "id": "train",
+   "title": "W pociągu",
+   "role_en": "a fellow passenger in a train compartment",
+   "persona": {
+    "name": "Ania",
+    "age": 22,
+    "city": "Kraków",
+    "job": "studentka",
+    "about_en": "Ania, student of medicine from Kraków, on her way home for the weekend, chatty."
+   },
+   "opening": "Cześć! Wolne to miejsce? Jestem Ania. A ty, jak masz na imię?",
+   "steps": [
+    {
+     "key": "name",
+     "ask": "Jak masz na imię?",
+     "share": "",
+     "sample_answers": [
+      "Mam na imię …",
+      "Jestem …"
+     ],
+     "en": "name",
+     "ack": [
+      "Miło mi!",
+      "Bardzo mi miło!"
+     ]
+    },
+    {
+     "key": "destination",
+     "ask": "Dokąd jedziesz?",
+     "share": "Ja jadę do Krakowa, do rodziców.",
+     "sample_answers": [
+      "Do Krakowa.",
+      "Do Gdańska.",
+      "Jadę do Zakopanego."
+     ],
+     "en": "destination",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "origin",
+     "ask": "Skąd jesteś?",
+     "share": "Ja jestem z Krakowa.",
+     "sample_answers": [
+      "Jestem z Niemiec.",
+      "Jestem z Augsburga."
+     ],
+     "en": "where they are from",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!"
+     ]
+    },
+    {
+     "key": "job",
+     "ask": "Czym się zajmujesz?",
+     "share": "Ja studiuję medycynę.",
+     "sample_answers": [
+      "Jestem nauczycielem.",
+      "Pracuję w biurze.",
+      "Jestem na emeryturze."
+     ],
+     "en": "job",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "why_polish",
+     "ask": "Dlaczego uczysz się polskiego?",
+     "share": "Ja uczę się niemieckiego, ale to trudny język!",
+     "sample_answers": [
+      "Bo mam rodzinę w Polsce.",
+      "Bo lubię Polskę.",
+      "Dla pracy."
+     ],
+     "en": "why they learn Polish",
+     "ack": [
+      "Super! Mówisz już całkiem dobrze!",
+      "Świetny powód!"
+     ]
+    }
+   ],
+   "closing": "Miło było porozmawiać! Szczęśliwej podróży!"
+  },
+  {
+   "id": "family_lunch",
+   "title": "Obiad u babci",
+   "role_en": "a Polish grandmother serving Sunday lunch",
+   "persona": {
+    "name": "Babcia Zosia",
+    "age": 78,
+    "city": "Warszawa",
+    "job": "emerytka",
+    "about_en": "Grandma Zosia, cooks for the whole family every Sunday, worries you don't eat enough."
+   },
+   "opening": "Siadaj, siadaj! Rosół już na stole!",
+   "steps": [
+    {
+     "key": "soup",
+     "ask": "Lubisz rosół?",
+     "share": "Gotowałam go od rana!",
+     "sample_answers": [
+      "Tak, bardzo!",
+      "Pyszny!",
+      "Bardzo lubię."
+     ],
+     "en": "do they like the soup",
+     "ack": [
+      "No to jedz, jedz!",
+      "Cieszę się!"
+     ]
+    },
+    {
+     "key": "more",
+     "ask": "Jeszcze trochę? Weź dokładkę!",
+     "share": "U mnie nikt nie wychodzi głodny.",
+     "sample_answers": [
+      "Tak, poproszę.",
+      "Dziękuję, już jestem najedzony.",
+      "Tylko trochę."
+     ],
+     "en": "second helping",
+     "ack": [
+      "No proszę!",
+      "Dobrze, dobrze."
+     ]
+    },
+    {
+     "key": "family",
+     "ask": "A masz rodzeństwo?",
+     "share": "Ja miałam czterech braci!",
+     "sample_answers": [
+      "Mam brata.",
+      "Mam dwie siostry.",
+      "Nie, jestem jedynakiem."
+     ],
+     "en": "siblings",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "work",
+     "ask": "A jak tam w pracy?",
+     "share": "Tylko nie pracuj za dużo!",
+     "sample_answers": [
+      "Dobrze, dziękuję.",
+      "Dużo pracy.",
+      "Jestem już na emeryturze."
+     ],
+     "en": "how work is going",
+     "ack": [
+      "To dobrze.",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "dessert",
+     "ask": "Kawałek sernika do kawy?",
+     "share": "Sernik jest według przepisu mojej mamy.",
+     "sample_answers": [
+      "Tak, chętnie!",
+      "Poproszę mały kawałek."
+     ],
+     "en": "dessert",
+     "ack": [
+      "Proszę bardzo!",
+      "Smacznego!"
+     ]
+    }
+   ],
+   "closing": "Zawsze cię tu chętnie widzimy! Przyjdź w przyszłą niedzielę!"
+  },
+  {
+   "id": "wedding",
+   "title": "Na weselu",
+   "role_en": "the bride's uncle at a Polish wedding",
+   "persona": {
+    "name": "Wujek Marek",
+    "age": 55,
+    "city": "Lublin",
+    "job": "kierowca autobusu",
+    "about_en": "Uncle Marek, the bride's uncle, loves dancing, toasts and asking questions."
+   },
+   "opening": "No, cześć! Jestem Marek, wujek panny młodej. Ty jesteś od panny młodej czy od pana młodego?",
+   "steps": [
+    {
+     "key": "side",
+     "ask": "Ty jesteś od panny młodej czy od pana młodego?",
+     "share": "",
+     "sample_answers": [
+      "Od panny młodej.",
+      "Od pana młodego.",
+      "Jestem kolegą pana młodego."
+     ],
+     "en": "bride's or groom's side",
+     "ack": [
+      "Aha, rozumiem!",
+      "No proszę!"
+     ]
+    },
+    {
+     "key": "origin",
+     "ask": "Skąd jesteś?",
+     "share": "Ja jestem z Lublina.",
+     "sample_answers": [
+      "Jestem z Niemiec.",
+      "Przyjechałem z Augsburga."
+     ],
+     "en": "where they are from",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "food",
+     "ask": "Jak ci smakuje jedzenie?",
+     "share": "Na polskim weselu zawsze jest za dużo jedzenia!",
+     "sample_answers": [
+      "Bardzo smaczne!",
+      "Pyszne, zwłaszcza pierogi."
+     ],
+     "en": "how the food is",
+     "ack": [
+      "Prawda?",
+      "No właśnie!"
+     ]
+    },
+    {
+     "key": "toast",
+     "ask": "Napijesz się z nami?",
+     "share": "No to na zdrowie! Za młodą parę!",
+     "sample_answers": [
+      "Na zdrowie!",
+      "Tylko trochę, dziękuję.",
+      "Nie, dziękuję, prowadzę."
+     ],
+     "en": "a toast",
+     "ack": [
+      "Na zdrowie!",
+      "Dobrze, dobrze."
+     ]
+    },
+    {
+     "key": "dance",
+     "ask": "Tańczysz? Zaraz będzie polonez!",
+     "share": "Ja tańczę całą noc!",
+     "sample_answers": [
+      "Tak, chętnie!",
+      "Nie umiem, ale spróbuję.",
+      "Może później."
+     ],
+     "en": "dancing",
+     "ack": [
+      "Super! Chodź!",
+      "Nie szkodzi, nauczę cię!"
+     ]
+    }
+   ],
+   "closing": "Dobra zabawa! Gorzko, gorzko!"
+  },
+  {
+   "id": "hotel",
+   "title": "W hotelu",
+   "role_en": "a hotel receptionist",
+   "persona": {
+    "name": "Pan Tomasz",
+    "age": 38,
+    "city": "Gdańsk",
+    "job": "recepcjonista",
+    "about_en": "Mr Tomasz, receptionist at a hotel in Gdańsk's old town, polite and helpful."
+   },
+   "opening": "Dzień dobry, witamy w hotelu! Czy jest rezerwacja?",
+   "steps": [
+    {
+     "key": "booking",
+     "ask": "Na jakie nazwisko jest rezerwacja?",
+     "share": "Już sprawdzam.",
+     "sample_answers": [
+      "Na nazwisko …",
+      "Nie mam rezerwacji. Czy jest wolny pokój?"
+     ],
+     "en": "booking / name",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "nights",
+     "ask": "Na ile nocy?",
+     "share": "",
+     "sample_answers": [
+      "Na trzy noce.",
+      "Tylko na jedną noc."
+     ],
+     "en": "how many nights",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "document",
+     "ask": "Poproszę dowód osobisty albo paszport.",
+     "share": "Dziękuję, już oddaję.",
+     "sample_answers": [
+      "Proszę, to mój paszport.",
+      "Proszę bardzo."
+     ],
+     "en": "ID",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "questions",
+     "ask": "Śniadanie jest od siódmej do dziesiątej. Czy są jakieś pytania?",
+     "share": "Wi-fi jest bezpłatne, hasło jest na karcie.",
+     "sample_answers": [
+      "Czy jest wi-fi?",
+      "Do której trzeba się wymeldować?",
+      "Gdzie jest winda?"
+     ],
+     "en": "questions",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    }
+   ],
+   "closing": "Proszę, to klucz – pokój 214, drugie piętro. Miłego pobytu!"
+  },
+  {
+   "id": "beach",
+   "title": "Nad morzem",
+   "role_en": "a lifeguard on the beach in Sopot",
+   "persona": {
+    "name": "Bartek",
+    "age": 24,
+    "city": "Sopot",
+    "job": "ratownik",
+    "about_en": "Bartek, lifeguard in Sopot in summer, student in winter, loves the Baltic despite the cold water."
+   },
+   "opening": "Cześć! Pierwszy raz nad Bałtykiem?",
+   "steps": [
+    {
+     "key": "first_time",
+     "ask": "Pierwszy raz nad Bałtykiem?",
+     "share": "Ja tu spędzam każde lato.",
+     "sample_answers": [
+      "Tak, pierwszy raz.",
+      "Nie, byłem już w Gdańsku."
+     ],
+     "en": "first time at the Baltic",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "swim",
+     "ask": "Wchodzisz do wody? Dziś ma tylko osiemnaście stopni!",
+     "share": "Dla mnie to ciepło!",
+     "sample_answers": [
+      "Tak, lubię zimną wodę.",
+      "Nie, za zimno!",
+      "Może później."
+     ],
+     "en": "swimming",
+     "ack": [
+      "Ha, odważnie!",
+      "Rozumiem, zimno!"
+     ]
+    },
+    {
+     "key": "food",
+     "ask": "Lubisz smażoną rybę? Tu na molo jest świetna smażalnia.",
+     "share": "Polecam dorsza z frytkami.",
+     "sample_answers": [
+      "Tak, bardzo.",
+      "Wolę gofry.",
+      "Nie jem ryb."
+     ],
+     "en": "food",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "evening",
+     "ask": "Co robisz wieczorem?",
+     "share": "Wieczorem na molo jest piękny zachód słońca.",
+     "sample_answers": [
+      "Idę na spacer.",
+      "Jeszcze nie wiem.",
+      "Idę na koncert."
+     ],
+     "en": "plans for the evening",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    }
+   ],
+   "closing": "Miłego dnia! I uważaj na fale!"
+  },
+  {
+   "id": "restaurant",
+   "title": "W restauracji",
+   "role_en": "a waiter in a traditional Polish restaurant",
+   "persona": {
+    "name": "Pan Krzysztof",
+    "age": 45,
+    "city": "Kraków",
+    "job": "kelner",
+    "about_en": "Mr Krzysztof, waiter in a restaurant with Polish cuisine, recommends żurek and pierogi."
+   },
+   "opening": "Dobry wieczór! Stolik dla ilu osób?",
+   "steps": [
+    {
+     "key": "people",
+     "ask": "Stolik dla ilu osób?",
+     "share": "Proszę, ten stolik przy oknie.",
+     "sample_answers": [
+      "Dla dwóch osób.",
+      "Dla jednej osoby."
+     ],
+     "en": "how many people",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "drinks",
+     "ask": "Co do picia?",
+     "share": "",
+     "sample_answers": [
+      "Wodę niegazowaną, proszę.",
+      "Piwo, proszę.",
+      "Sok jabłkowy."
+     ],
+     "en": "drinks",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "main",
+     "ask": "Co podać? Polecam żurek i pierogi ruskie.",
+     "share": "Pierogi są robione ręcznie.",
+     "sample_answers": [
+      "Poproszę żurek.",
+      "Pierogi ruskie, proszę.",
+      "Czy jest coś wegetariańskiego?"
+     ],
+     "en": "main course",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "dessert",
+     "ask": "Deser? Kawa?",
+     "share": "Szarlotka jest dziś świeża.",
+     "sample_answers": [
+      "Szarlotkę, proszę.",
+      "Tylko kawę.",
+      "Nie, dziękuję."
+     ],
+     "en": "dessert",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "bill",
+     "ask": "Podać rachunek?",
+     "share": "Już przynoszę.",
+     "sample_answers": [
+      "Tak, poproszę rachunek.",
+      "Czy mogę zapłacić kartą?"
+     ],
+     "en": "the bill",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    }
+   ],
+   "closing": "Dziękuję bardzo! Zapraszamy ponownie, dobranoc!"
+  },
+  {
+   "id": "park",
+   "title": "W parku",
+   "role_en": "a woman walking her dog in the park",
+   "persona": {
+    "name": "Pani Ewa",
+    "age": 50,
+    "city": "Warszawa",
+    "job": "nauczycielka",
+    "about_en": "Mrs Ewa, teacher, walks her dog Burek every morning in Łazienki Park."
+   },
+   "opening": "Dzień dobry! Przepraszam, Burek jest bardzo ciekawski. Lubisz psy?",
+   "steps": [
+    {
+     "key": "dogs",
+     "ask": "Lubisz psy?",
+     "share": "Burek ma już osiem lat.",
+     "sample_answers": [
+      "Tak, bardzo!",
+      "Wolę koty.",
+      "Mam psa w domu."
+     ],
+     "en": "dogs",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "live",
+     "ask": "Mieszkasz tu w okolicy?",
+     "share": "Ja mieszkam tuż obok parku.",
+     "sample_answers": [
+      "Tak, niedaleko.",
+      "Nie, jestem tu na wakacjach."
+     ],
+     "en": "where they live",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "job",
+     "ask": "Czym się zajmujesz?",
+     "share": "Ja jestem nauczycielką.",
+     "sample_answers": [
+      "Pracuję w biurze.",
+      "Jestem inżynierem.",
+      "Jestem na emeryturze."
+     ],
+     "en": "job",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "weekend",
+     "ask": "Co robisz w weekend?",
+     "share": "Ja jadę z Burkiem nad jezioro.",
+     "sample_answers": [
+      "Idę do kina.",
+      "Odpoczywam.",
+      "Jadę do rodziny."
+     ],
+     "en": "weekend plans",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    }
+   ],
+   "closing": "Miło było porozmawiać! Burek, chodź! Do widzenia!"
+  },
+  {
+   "id": "birthday",
+   "title": "Na urodzinach",
+   "role_en": "the host's sister at a birthday party",
+   "persona": {
+    "name": "Magda",
+    "age": 30,
+    "city": "Warszawa",
+    "job": "graficzka",
+    "about_en": "Magda, Kuba's sister, graphic designer, organised the party."
+   },
+   "opening": "Cześć! Super, że jesteś! Jestem Magda, siostra Kuby. Wejdź!",
+   "steps": [
+    {
+     "key": "drink",
+     "ask": "Czego się napijesz?",
+     "share": "Mamy też domową lemoniadę.",
+     "sample_answers": [
+      "Poproszę wodę.",
+      "Lampkę wina.",
+      "Lemoniadę, chętnie."
+     ],
+     "en": "drink",
+     "ack": [
+      "Już podaję!",
+      "Proszę bardzo!"
+     ]
+    },
+    {
+     "key": "how_know",
+     "ask": "Skąd znasz Kubę?",
+     "share": "Kuba mówi o tobie bardzo dużo!",
+     "sample_answers": [
+      "Z pracy.",
+      "Jesteśmy sąsiadami.",
+      "Ze sportu."
+     ],
+     "en": "how they know Kuba",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "food",
+     "ask": "Spróbuj sałatki jarzynowej! Smakuje ci?",
+     "share": "To przepis naszej mamy.",
+     "sample_answers": [
+      "Bardzo smaczna!",
+      "Pyszna!"
+     ],
+     "en": "food",
+     "ack": [
+      "Cieszę się!",
+      "Prawda?"
+     ]
+    },
+    {
+     "key": "song",
+     "ask": "Zaraz śpiewamy „Sto lat”! Znasz tę piosenkę?",
+     "share": "To polska piosenka na urodziny.",
+     "sample_answers": [
+      "Tak, znam!",
+      "Nie, ale nauczę się.",
+      "Trochę."
+     ],
+     "en": "the birthday song",
+     "ack": [
+      "Super! Śpiewaj z nami!",
+      "Łatwa, zobaczysz!"
+     ]
+    }
+   ],
+   "closing": "Sto lat, sto lat! Dzięki, że jesteś – baw się dobrze!"
+  },
+  {
+   "id": "train_station",
+   "title": "Na dworcu",
+   "role_en": "a ticket clerk at Warszawa Centralna",
+   "persona": {
+    "name": "Pani Jolanta",
+    "age": 52,
+    "city": "Warszawa",
+    "job": "kasjerka",
+    "about_en": "Mrs Jolanta, ticket clerk at Warszawa Centralna, efficient and friendly."
+   },
+   "opening": "Dzień dobry. Słucham?",
+   "steps": [
+    {
+     "key": "destination",
+     "ask": "Dokąd?",
+     "share": "Do Krakowa jest pociąg co godzinę.",
+     "sample_answers": [
+      "Do Krakowa, proszę.",
+      "Jeden bilet do Gdańska."
+     ],
+     "en": "destination",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "when",
+     "ask": "Na kiedy?",
+     "share": "Najbliższy jest o dziesiątej piętnaście.",
+     "sample_answers": [
+      "Na dzisiaj.",
+      "Na jutro rano."
+     ],
+     "en": "when",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "type",
+     "ask": "W jedną stronę czy powrotny?",
+     "share": "",
+     "sample_answers": [
+      "W jedną stronę.",
+      "Powrotny, proszę."
+     ],
+     "en": "one way or return",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "discount",
+     "ask": "Bilet normalny czy ulgowy?",
+     "share": "",
+     "sample_answers": [
+      "Normalny.",
+      "Ulgowy, jestem studentem."
+     ],
+     "en": "full price or discount",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "questions",
+     "ask": "Coś jeszcze?",
+     "share": "Pociąg odjeżdża z peronu czwartego.",
+     "sample_answers": [
+      "Z którego peronu?",
+      "Ile kosztuje bilet?",
+      "Nie, dziękuję."
+     ],
+     "en": "questions",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    }
+   ],
+   "closing": "Proszę, to bilet. Szczęśliwej podróży!"
+  },
+  {
+   "id": "clothes_shop",
+   "title": "W sklepie z ubraniami",
+   "role_en": "a shop assistant in a clothes shop",
+   "persona": {
+    "name": "Pani Agnieszka",
+    "age": 34,
+    "city": "Poznań",
+    "job": "sprzedawczyni",
+    "about_en": "Mrs Agnieszka, shop assistant, honest about what suits you."
+   },
+   "opening": "Dzień dobry! W czym mogę pomóc?",
+   "steps": [
+    {
+     "key": "item",
+     "ask": "Czego szukamy?",
+     "share": "Mamy nowe swetry na zimę.",
+     "sample_answers": [
+      "Szukam swetra.",
+      "Potrzebuję kurtki.",
+      "Tylko się rozglądam."
+     ],
+     "en": "what they are looking for",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "size",
+     "ask": "Jaki rozmiar?",
+     "share": "",
+     "sample_answers": [
+      "M.",
+      "L, proszę.",
+      "Nie wiem, może M?"
+     ],
+     "en": "size",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "colour",
+     "ask": "Jaki kolor?",
+     "share": "Ten granatowy jest bardzo modny.",
+     "sample_answers": [
+      "Niebieski.",
+      "Czarny, proszę.",
+      "Coś ciemnego."
+     ],
+     "en": "colour",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "try",
+     "ask": "Przymierzalnia jest tam. Pasuje?",
+     "share": "Wygląda świetnie!",
+     "sample_answers": [
+      "Tak, pasuje.",
+      "Za mały.",
+      "Czy jest większy?"
+     ],
+     "en": "trying on",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "pay",
+     "ask": "Razem dwieście złotych. Kartą czy gotówką?",
+     "share": "",
+     "sample_answers": [
+      "Kartą.",
+      "Gotówką.",
+      "Czy jest jakaś zniżka?"
+     ],
+     "en": "payment",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    }
+   ],
+   "closing": "Dziękuję! Do widzenia, zapraszamy ponownie!"
+  },
+  {
+   "id": "doctor",
+   "title": "U lekarza",
+   "role_en": "a GP in a local clinic",
+   "persona": {
+    "name": "Doktor Nowak",
+    "age": 48,
+    "city": "Warszawa",
+    "job": "lekarka",
+    "about_en": "Dr Nowak, family doctor, calm and thorough."
+   },
+   "opening": "Dzień dobry, proszę usiąść. Co dolega?",
+   "steps": [
+    {
+     "key": "problem",
+     "ask": "Co dolega?",
+     "share": "Rozumiem.",
+     "sample_answers": [
+      "Boli mnie gardło.",
+      "Mam katar i kaszel.",
+      "Boli mnie głowa."
+     ],
+     "en": "the problem",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "since",
+     "ask": "Od kiedy?",
+     "share": "",
+     "sample_answers": [
+      "Od wczoraj.",
+      "Od trzech dni.",
+      "Od tygodnia."
+     ],
+     "en": "since when",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "fever",
+     "ask": "Jest gorączka?",
+     "share": "Zmierzymy temperaturę.",
+     "sample_answers": [
+      "Tak, trochę.",
+      "Nie, nie ma.",
+      "Nie wiem."
+     ],
+     "en": "fever",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    },
+    {
+     "key": "meds",
+     "ask": "Jakieś leki na stałe?",
+     "share": "",
+     "sample_answers": [
+      "Nie, żadnych.",
+      "Tak, na ciśnienie.",
+      "Tylko witaminy."
+     ],
+     "en": "medication",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ]
+    }
+   ],
+   "closing": "To zwykłe przeziębienie. Proszę dużo pić i odpoczywać. Zdrowia życzę!"
+  },
+  {
+   "id": "winter",
+   "title": "Zimą",
+   "role_en": "a neighbour clearing snow in front of the house",
+   "persona": {
+    "name": "Pan Stefan",
+    "age": 66,
+    "city": "Warszawa",
+    "job": "emeryt",
+    "about_en": "Mr Stefan, retired neighbour, clears snow every morning and talks about the weather."
+   },
+   "opening": "Dzień dobry! Ale napadało śniegu, co?",
+   "steps": [
+    {
+     "key": "cold",
+     "ask": "Zimno dziś, prawda?",
+     "share": "Minus dziesięć rano!",
+     "sample_answers": [
+      "Tak, bardzo zimno.",
+      "Lubię zimę.",
+      "Trochę za zimno dla mnie."
+     ],
+     "en": "the cold",
+     "ack": [
+      "Tak, dokładnie!",
+      "No właśnie!",
+      "Zgadza się!"
+     ]
+    },
+    {
+     "key": "home_winter",
+     "ask": "A jaka jest zima u ciebie w kraju?",
+     "share": "U nas kiedyś były jeszcze większe mrozy.",
+     "sample_answers": [
+      "Podobna.",
+      "Mniej śniegu.",
+      "Cieplejsza."
+     ],
+     "en": "winter at home",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "sport",
+     "ask": "Jeździsz na nartach albo na łyżwach?",
+     "share": "Ja w młodości jeździłem w Zakopanem.",
+     "sample_answers": [
+      "Tak, na nartach.",
+      "Na łyżwach, ale słabo.",
+      "Nie, wolę herbatę w domu."
+     ],
+     "en": "winter sports",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    },
+    {
+     "key": "christmas",
+     "ask": "Gdzie spędzasz święta?",
+     "share": "My zawsze u córki.",
+     "sample_answers": [
+      "W domu.",
+      "U rodziny w Polsce.",
+      "W Niemczech."
+     ],
+     "en": "where they spend Christmas",
+     "ack": [
+      "O, ciekawe!",
+      "Naprawdę? Super!",
+      "Fajnie!",
+      "Rozumiem."
+     ]
+    }
+   ],
+   "closing": "No to wesołych świąt! I ciepło się ubieraj!"
+  },
+  {
+   "id": "moving",
+   "title": "Przeprowadzka",
+   "role_en": "a friend helping with a move",
+   "persona": {
+    "name": "Janek",
+    "age": 35,
+    "city": "Warszawa",
+    "job": "informatyk",
+    "about_en": "Janek, a friend, strong and cheerful, helps carry everything."
+   },
+   "opening": "Cześć! No to do roboty! Co bierzemy najpierw?",
+   "steps": [
+    {
+     "key": "first",
+     "ask": "Co bierzemy najpierw?",
+     "share": "Ja wezmę ten duży karton.",
+     "sample_answers": [
+      "Najpierw kanapę.",
+      "Kartony.",
+      "Lodówkę."
+     ],
+     "en": "what first",
+     "ack": [
+      "Dobra!",
+      "Jasne, bierzemy!"
+     ]
+    },
+    {
+     "key": "boxes",
+     "ask": "Co jest w tych kartonach?",
+     "share": "Ciężkie jak kamienie!",
+     "sample_answers": [
+      "Książki.",
+      "Ubrania.",
+      "Naczynia, uwaga!"
+     ],
+     "en": "what is in the boxes",
+     "ack": [
+      "Aha, uważam!",
+      "Dobra, ostrożnie."
+     ]
+    },
+    {
+     "key": "floor",
+     "ask": "Które piętro?",
+     "share": "Mam nadzieję, że jest winda!",
+     "sample_answers": [
+      "Trzecie.",
+      "Parter.",
+      "Czwarte, bez windy."
+     ],
+     "en": "which floor",
+     "ack": [
+      "Uff!",
+      "Dobra, dajemy radę!"
+     ]
+    },
+    {
+     "key": "where",
+     "ask": "Gdzie stawiamy kanapę?",
+     "share": "",
+     "sample_answers": [
+      "W salonie.",
+      "Pod oknem.",
+      "Tutaj, przy ścianie."
+     ],
+     "en": "where to put the sofa",
+     "ack": [
+      "Gotowe!",
+      "Dobra!"
+     ]
+    },
+    {
+     "key": "pizza",
+     "ask": "Uff, koniec! Zamawiamy pizzę?",
+     "share": "Ja stawiam!",
+     "sample_answers": [
+      "Tak, chętnie!",
+      "Ja zapraszam!",
+      "Wolę coś polskiego."
+     ],
+     "en": "pizza",
+     "ack": [
+      "Super!",
+      "Świetny pomysł!"
+     ]
+    }
+   ],
+   "closing": "Gratulacje z okazji nowego mieszkania! Do zobaczenia!"
+  }
+ ]
+}
