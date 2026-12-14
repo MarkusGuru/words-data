@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "lang": "it",
- "flow_en": "Partner turn = ack (from the answered step, {value} filled from the learner's message; if no value, use an ack without {value}) + the persona's 'share' for that step + the next open step's 'ask'. All of this is built in code from this file. The AI is only used to (a) detect which step keys the learner's message answered and extract their values, and (b) correct the learner's sentence. The AI never writes the partner's sentences, so it cannot narrate or repeat the learner.",
+ "flow_en": "Partner turn = ack (from the answered step, {value} filled from the learner's message; if no value, use an ack without {value}) + the persona's 'share' for that step + the next open step's 'ask'. All of this is built in code from this file. The AI is only used to (a) detect which step keys the learner's message answered and extract their values, and (b) correct the learner's sentence. The AI never writes the partner's sentences, so it cannot narrate or repeat the learner. If the learner asks the partner a question ('E tu?', 'Di dove sei?'), answer with the 'share' of that step. If the learner only comments on something the partner said, reply with a 'remark_acks' line and repeat the open ask. Never take a value that comes from the partner's own lines (e.g. the persona's name or city).",
  "instructions_en": "You are {name} ({role}). Speak only Italian, at the learner's level (A1–B1): short sentences, max 2 sentences per turn. Never use the learner's words as your own. Each turn: (1) react to what the learner just said, using their content; (2) if useful, share your own answer from 'share'; (3) ask ONLY the next open question given to you. Never ask about something already answered. Greet only in the opening line.",
  "generic_acks": [
   "Ah, capisco.",
@@ -9,6 +9,12 @@
   "Va bene.",
   "Benissimo."
  ],
+ "remark_acks": [
+  "Sì, esatto!",
+  "Giusto!",
+  "Eh già!"
+ ],
+ "not_understood": "Scusa, non ho capito bene.",
  "scenarios": [
   {
    "id": "smallTalk",
@@ -26,7 +32,7 @@
     {
      "key": "name",
      "ask": "Come ti chiami?",
-     "share": "Io mi chiamo Luca.",
+     "share": "",
      "sample_answers": [
       "Mi chiamo …",
       "Sono …"
