@@ -89,18 +89,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-01:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-01"
+    },
+    {
+     "id": "el-L1-01:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-01",
+     "items": "cards",
+     "cards": [
+      "στο μεταξύ",
+      "φορά",
+      "φέρνω",
+      "κερδίζω",
+      "στόμα",
+      "κερνάω",
+      "λάμπω",
+      "διπλανός"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-01:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-01:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-01"
     },
     {
      "id": "el-L1-01:sentences",
@@ -136,6 +155,12 @@
       "ο καφές",
       "θέλω"
      ]
+    },
+    {
+     "id": "el-L1-01:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-01"
     }
    ]
   },
@@ -149,6 +174,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-02:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-01"
+     ],
+     "story": "el-L1-01",
+     "count": 8
+    },
+    {
      "id": "el-L1-02:words",
      "type": "words",
      "title": "Λέξεις",
@@ -157,18 +192,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-02:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-02"
+    },
+    {
+     "id": "el-L1-02:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-02",
+     "items": "cards",
+     "cards": [
+      "λείπω",
+      "φωνάζω",
+      "γεμίζω",
+      "βαρύς",
+      "γειτονιά",
+      "φρέσκος",
+      "δοκιμή",
+      "κουβαλάω"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-02:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-02:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-02"
     },
     {
      "id": "el-L1-02:sentences",
@@ -204,6 +258,12 @@
       "θέλω",
       "πόσο"
      ]
+    },
+    {
+     "id": "el-L1-02:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-02"
     }
    ]
   },
@@ -217,6 +277,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-03:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-02"
+     ],
+     "story": "el-L1-02",
+     "count": 8
+    },
+    {
      "id": "el-L1-03:words",
      "type": "words",
      "title": "Λέξεις",
@@ -225,18 +295,36 @@
      "count": 8
     },
     {
+     "id": "el-L1-03:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-03"
+    },
+    {
+     "id": "el-L1-03:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-03",
+     "items": "cards",
+     "cards": [
+      "πάω",
+      "απλώνω",
+      "επιβάτης",
+      "φυσάω",
+      "κατάστρωμα",
+      "πεινασμένος",
+      "χειροκροτώ"
+     ],
+     "count": 7,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-03:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-03:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-03"
     },
     {
      "id": "el-L1-03:sentences",
@@ -272,6 +360,12 @@
       "το πλοίο",
       "φεύγει"
      ]
+    },
+    {
+     "id": "el-L1-03:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-03"
     }
    ]
   },
@@ -285,6 +379,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-04:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-03"
+     ],
+     "story": "el-L1-03",
+     "count": 8
+    },
+    {
      "id": "el-L1-04:words",
      "type": "words",
      "title": "Λέξεις",
@@ -293,18 +397,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-04:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-04"
+    },
+    {
+     "id": "el-L1-04:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-04",
+     "items": "cards",
+     "cards": [
+      "κυρία",
+      "υπέροχος",
+      "δίπλα",
+      "μακρύς",
+      "μυρίζω",
+      "χαμόγελο",
+      "μενού",
+      "ξανάρχομαι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-04:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-04:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-04"
     },
     {
      "id": "el-L1-04:sentences",
@@ -340,6 +463,12 @@
       "θέλω",
       "ο λογαριασμός"
      ]
+    },
+    {
+     "id": "el-L1-04:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-04"
     }
    ]
   },
@@ -353,6 +482,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-05:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-04"
+     ],
+     "story": "el-L1-04",
+     "count": 8
+    },
+    {
      "id": "el-L1-05:words",
      "type": "words",
      "title": "Λέξεις",
@@ -361,18 +500,35 @@
      "count": 8
     },
     {
+     "id": "el-L1-05:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-05"
+    },
+    {
+     "id": "el-L1-05:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-05",
+     "items": "cards",
+     "cards": [
+      "βάζω",
+      "επόμενος",
+      "δυνατός",
+      "τρέχω",
+      "καίω",
+      "ξαπλώνω"
+     ],
+     "count": 6,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-05:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-05:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-05"
     },
     {
      "id": "el-L1-05:sentences",
@@ -408,6 +564,12 @@
       "η παραλία",
       "η θάλασσα"
      ]
+    },
+    {
+     "id": "el-L1-05:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-05"
     }
    ]
   },
@@ -432,7 +594,13 @@
       "u-el-L1-04",
       "u-el-L1-05"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -446,6 +614,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-06:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-05"
+     ],
+     "story": "el-L1-05",
+     "count": 8
+    },
+    {
      "id": "el-L1-06:words",
      "type": "words",
      "title": "Λέξεις",
@@ -454,18 +632,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-06:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-06"
+    },
+    {
+     "id": "el-L1-06:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-06",
+     "items": "cards",
+     "cards": [
+      "αρχίζω",
+      "πραγματικός",
+      "σχεδόν",
+      "στενός",
+      "θαύμα",
+      "χιλιάδα",
+      "πίτα",
+      "δρομάκι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-06:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-06:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-06"
     },
     {
      "id": "el-L1-06:sentences",
@@ -501,6 +698,12 @@
       "η πόλη",
       "όμορφος"
      ]
+    },
+    {
+     "id": "el-L1-06:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-06"
     }
    ]
   },
@@ -514,6 +717,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-07:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-06"
+     ],
+     "story": "el-L1-06",
+     "count": 8
+    },
+    {
      "id": "el-L1-07:words",
      "type": "words",
      "title": "Λέξεις",
@@ -522,18 +735,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-07:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-07"
+    },
+    {
+     "id": "el-L1-07:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-07",
+     "items": "cards",
+     "cards": [
+      "γίνομαι",
+      "δεύτερος",
+      "κρατάω",
+      "τρίτος",
+      "τέσσερα",
+      "κοιτάζω",
+      "οδηγός",
+      "βράχος"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-07:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P4",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-07:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-07"
     },
     {
      "id": "el-L1-07:sentences",
@@ -569,6 +801,12 @@
       "το λεωφορείο",
       "ο δρόμος"
      ]
+    },
+    {
+     "id": "el-L1-07:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-07"
     }
    ]
   },
@@ -582,6 +820,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-08:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-07"
+     ],
+     "story": "el-L1-07",
+     "count": 8
+    },
+    {
      "id": "el-L1-08:words",
      "type": "words",
      "title": "Λέξεις",
@@ -590,18 +838,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-08:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-08"
+    },
+    {
+     "id": "el-L1-08:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-08",
+     "items": "cards",
+     "cards": [
+      "φτάνω",
+      "τρώω",
+      "φτιάχνω",
+      "δέντρο",
+      "ευτυχισμένος",
+      "φούρνος",
+      "βάζο",
+      "πέτρινος"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-08:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P4",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-08:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-08"
     },
     {
      "id": "el-L1-08:sentences",
@@ -637,6 +904,12 @@
       "ευχαριστώ",
       "νόστιμος"
      ]
+    },
+    {
+     "id": "el-L1-08:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-08"
     }
    ]
   },
@@ -650,6 +923,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-09:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-08"
+     ],
+     "story": "el-L1-08",
+     "count": 8
+    },
+    {
      "id": "el-L1-09:words",
      "type": "words",
      "title": "Λέξεις",
@@ -658,18 +941,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-09:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-09"
+    },
+    {
+     "id": "el-L1-09:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-09",
+     "items": "cards",
+     "cards": [
+      "καλύτερος",
+      "μισός",
+      "βήμα",
+      "σηκώνω",
+      "Δεκέμβριος",
+      "τραγουδάω",
+      "ώπα",
+      "μπουζούκι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-09:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P5",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-09:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-09"
     },
     {
      "id": "el-L1-09:sentences",
@@ -705,6 +1007,12 @@
       "Χρόνια πολλά!",
       "η γιορτή"
      ]
+    },
+    {
+     "id": "el-L1-09:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-09"
     }
    ]
   },
@@ -718,6 +1026,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-10:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-09"
+     ],
+     "story": "el-L1-09",
+     "count": 8
+    },
+    {
      "id": "el-L1-10:words",
      "type": "words",
      "title": "Λέξεις",
@@ -726,18 +1044,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-10:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-10"
+    },
+    {
+     "id": "el-L1-10:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-10",
+     "items": "cards",
+     "cards": [
+      "κομμάτι",
+      "μισός",
+      "γυρίζω",
+      "έτοιμος",
+      "σπάω",
+      "ελέγχω",
+      "μυστικό",
+      "ανάβω"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-10:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P5",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-10:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-10"
     },
     {
      "id": "el-L1-10:sentences",
@@ -773,6 +1110,12 @@
       "το Πάσχα",
       "το αρνί"
      ]
+    },
+    {
+     "id": "el-L1-10:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-10"
     }
    ]
   },
@@ -797,7 +1140,13 @@
       "u-el-L1-09",
       "u-el-L1-10"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -811,6 +1160,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-11:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-10"
+     ],
+     "story": "el-L1-10",
+     "count": 8
+    },
+    {
      "id": "el-L1-11:words",
      "type": "words",
      "title": "Λέξεις",
@@ -819,18 +1178,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-11:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-11"
+    },
+    {
+     "id": "el-L1-11:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-11",
+     "items": "cards",
+     "cards": [
+      "ιστορία",
+      "γύρω",
+      "ακολουθώ",
+      "χάνομαι",
+      "διάδρομος",
+      "σκάλα",
+      "φέτα",
+      "κολόνα"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-11:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P6",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-11:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-11"
     },
     {
      "id": "el-L1-11:sentences",
@@ -866,6 +1244,12 @@
       "παλιός",
       "βλέπω"
      ]
+    },
+    {
+     "id": "el-L1-11:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-11"
     }
    ]
   },
@@ -879,6 +1263,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-12:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-11"
+     ],
+     "story": "el-L1-11",
+     "count": 8
+    },
+    {
      "id": "el-L1-12:words",
      "type": "words",
      "title": "Λέξεις",
@@ -887,18 +1281,36 @@
      "count": 8
     },
     {
+     "id": "el-L1-12:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-12"
+    },
+    {
+     "id": "el-L1-12:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-12",
+     "items": "cards",
+     "cards": [
+      "σοβαρός",
+      "πακέτο",
+      "φόβος",
+      "σηκώνομαι",
+      "τσάι",
+      "χαμογελάω",
+      "λυπημένος"
+     ],
+     "count": 7,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-12:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "present:P6",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-12:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-12"
     },
     {
      "id": "el-L1-12:sentences",
@@ -934,6 +1346,12 @@
       "πονάει",
       "έχω"
      ]
+    },
+    {
+     "id": "el-L1-12:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-12"
     }
    ]
   },
@@ -947,6 +1365,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-13:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-12"
+     ],
+     "story": "el-L1-12",
+     "count": 8
+    },
+    {
      "id": "el-L1-13:words",
      "type": "words",
      "title": "Λέξεις",
@@ -955,18 +1383,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-13:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-13"
+    },
+    {
+     "id": "el-L1-13:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-13",
+     "items": "cards",
+     "cards": [
+      "ώρα",
+      "νύχτα",
+      "καθόλου",
+      "άσχημος",
+      "ησυχία",
+      "ηρεμώ",
+      "καπετάνιος",
+      "κουνιέμαι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-13:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "nouns:N1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-13:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-13"
     },
     {
      "id": "el-L1-13:sentences",
@@ -1002,6 +1449,12 @@
       "ο καιρός",
       "φυσάει"
      ]
+    },
+    {
+     "id": "el-L1-13:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-13"
     }
    ]
   },
@@ -1015,6 +1468,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-14:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-13"
+     ],
+     "story": "el-L1-13",
+     "count": 8
+    },
+    {
      "id": "el-L1-14:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1023,18 +1486,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-14:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-14"
+    },
+    {
+     "id": "el-L1-14:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-14",
+     "items": "cards",
+     "cards": [
+      "χτυπάω",
+      "φως",
+      "σαλόνι",
+      "καναπές",
+      "τρίγωνο",
+      "ζάχαρη άχνη",
+      "χριστουγεννιάτικος",
+      "ευχαρίστηση"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-14:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "nouns:N1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-14:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-14"
     },
     {
      "id": "el-L1-14:sentences",
@@ -1070,6 +1552,12 @@
       "τα Χριστούγεννα",
       "Χρόνια πολλά!"
      ]
+    },
+    {
+     "id": "el-L1-14:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-14"
     }
    ]
   },
@@ -1083,6 +1571,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-15:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-14"
+     ],
+     "story": "el-L1-14",
+     "count": 8
+    },
+    {
      "id": "el-L1-15:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1091,18 +1589,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-15:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-15"
+    },
+    {
+     "id": "el-L1-15:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-15",
+     "items": "cards",
+     "cards": [
+      "καλό ταξίδι",
+      "ψάχνω",
+      "κόβω",
+      "σύντομα",
+      "απόγευμα",
+      "όποιος",
+      "καθένας",
+      "στομάχι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-15:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "nouns:N2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-15:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-15"
     },
     {
      "id": "el-L1-15:sentences",
@@ -1138,6 +1655,12 @@
       "ευχαριστώ",
       "σύντομα"
      ]
+    },
+    {
+     "id": "el-L1-15:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-15"
     }
    ]
   },
@@ -1162,7 +1685,13 @@
       "u-el-L1-14",
       "u-el-L1-15"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1176,6 +1705,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-16:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-15"
+     ],
+     "story": "el-L1-15",
+     "count": 8
+    },
+    {
      "id": "el-L1-16:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1184,18 +1723,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-16:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-16"
+    },
+    {
+     "id": "el-L1-16:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-16",
+     "items": "cards",
+     "cards": [
+      "καλός",
+      "χώρα",
+      "πόλη",
+      "νομίζω",
+      "θεός",
+      "εξηγώ",
+      "ψηλός",
+      "στόμα"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-16:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "nouns:N2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-16:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-16"
     },
     {
      "id": "el-L1-16:sentences",
@@ -1231,6 +1789,12 @@
       "η πόλη",
       "αρέσει"
      ]
+    },
+    {
+     "id": "el-L1-16:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-16"
     }
    ]
   },
@@ -1244,6 +1808,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-17:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-16"
+     ],
+     "story": "el-L1-16",
+     "count": 8
+    },
+    {
      "id": "el-L1-17:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1252,18 +1826,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-17:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-17"
+    },
+    {
+     "id": "el-L1-17:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-17",
+     "items": "cards",
+     "cards": [
+      "γεμίζω",
+      "είκοσι",
+      "εκατό",
+      "μαγειρεύω",
+      "κουβαλάω",
+      "ρύζι",
+      "μπισκότο",
+      "λιώνω"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-17:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "nouns:N3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-17:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-17"
     },
     {
      "id": "el-L1-17:sentences",
@@ -1299,6 +1892,12 @@
       "η λίστα",
       "αγοράζω"
      ]
+    },
+    {
+     "id": "el-L1-17:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-17"
     }
    ]
   },
@@ -1312,6 +1911,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-18:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-17"
+     ],
+     "story": "el-L1-17",
+     "count": 8
+    },
+    {
      "id": "el-L1-18:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1320,18 +1929,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-18:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-18"
+    },
+    {
+     "id": "el-L1-18:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-18",
+     "items": "cards",
+     "cards": [
+      "πάντα",
+      "μένω",
+      "λεπτό",
+      "αργότερα",
+      "μήνας",
+      "εφημερίδα",
+      "καινούργιος",
+      "μπαταρία"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-18:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "nouns:N3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-18:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-18"
     },
     {
      "id": "el-L1-18:sentences",
@@ -1367,6 +1995,12 @@
       "πουλάω",
       "κάθε μέρα"
      ]
+    },
+    {
+     "id": "el-L1-18:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-18"
     }
    ]
   },
@@ -1380,6 +2014,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-19:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-18"
+     ],
+     "story": "el-L1-18",
+     "count": 8
+    },
+    {
      "id": "el-L1-19:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1388,18 +2032,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-19:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-19"
+    },
+    {
+     "id": "el-L1-19:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-19",
+     "items": "cards",
+     "cards": [
+      "κόσμος",
+      "αξίζει",
+      "κοντά",
+      "προσφέρω",
+      "τρέχω",
+      "μακριά",
+      "μαγικός",
+      "δάσος"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-19:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "nouns:N4",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L1-19:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-19"
     },
     {
      "id": "el-L1-19:sentences",
@@ -1435,6 +2098,12 @@
       "η θέα",
       "βλέπω"
      ]
+    },
+    {
+     "id": "el-L1-19:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-19"
     }
    ]
   },
@@ -1448,6 +2117,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-20:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-19"
+     ],
+     "story": "el-L1-19",
+     "count": 8
+    },
+    {
      "id": "el-L1-20:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1456,18 +2135,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-20:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-20"
+    },
+    {
+     "id": "el-L1-20:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-20",
+     "items": "cards",
+     "cards": [
+      "άνθρωπος",
+      "σημαντικός",
+      "στέλνω",
+      "κλείνω",
+      "μπροστά",
+      "εαυτός",
+      "φωνή",
+      "στέκομαι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-20:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "nouns:N4",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-20:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-20"
     },
     {
      "id": "el-L1-20:sentences",
@@ -1503,6 +2201,12 @@
       "θα",
       "η ερώτηση"
      ]
+    },
+    {
+     "id": "el-L1-20:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-20"
     }
    ]
   },
@@ -1527,7 +2231,13 @@
       "u-el-L1-19",
       "u-el-L1-20"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1541,6 +2251,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-21:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-20"
+     ],
+     "story": "el-L1-20",
+     "count": 8
+    },
+    {
      "id": "el-L1-21:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1549,18 +2269,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-21:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-21"
+    },
+    {
+     "id": "el-L1-21:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-21",
+     "items": "cards",
+     "cards": [
+      "θέση",
+      "χάνω",
+      "ρίχνω",
+      "τραγουδάω",
+      "γύρος",
+      "παίκτης",
+      "μπάσκετ",
+      "οπαδός"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-21:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-21:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-21"
     },
     {
      "id": "el-L1-21:sentences",
@@ -1596,6 +2335,12 @@
       "η ομάδα",
       "παίζω"
      ]
+    },
+    {
+     "id": "el-L1-21:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-21"
     }
    ]
   },
@@ -1609,6 +2354,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-22:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-21"
+     ],
+     "story": "el-L1-21",
+     "count": 8
+    },
+    {
      "id": "el-L1-22:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1617,18 +2372,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-22:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-22"
+    },
+    {
+     "id": "el-L1-22:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-22",
+     "items": "cards",
+     "cards": [
+      "μαθαίνω",
+      "δουλειά",
+      "υπέροχος",
+      "μυρίζω",
+      "βούτυρο",
+      "ελαιόλαδο",
+      "αλεύρι",
+      "ταβάνι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-22:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-22:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-22"
     },
     {
      "id": "el-L1-22:sentences",
@@ -1664,6 +2438,12 @@
       "πρώτα",
       "μετά"
      ]
+    },
+    {
+     "id": "el-L1-22:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-22"
     }
    ]
   },
@@ -1677,6 +2457,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-23:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-22"
+     ],
+     "story": "el-L1-22",
+     "count": 8
+    },
+    {
      "id": "el-L1-23:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1685,18 +2475,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-23:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-23"
+    },
+    {
+     "id": "el-L1-23:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-23",
+     "items": "cards",
+     "cards": [
+      "ζωή",
+      "κρατάω",
+      "φτιάχνω",
+      "τελειώνω",
+      "πλατεία",
+      "χιλιόμετρο",
+      "παράξενος",
+      "στροφή"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-23:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-23:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-23"
     },
     {
      "id": "el-L1-23:sentences",
@@ -1732,6 +2541,12 @@
       "το αυτοκίνητο",
       "το πρόβλημα"
      ]
+    },
+    {
+     "id": "el-L1-23:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-23"
     }
    ]
   },
@@ -1745,6 +2560,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-24:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-23"
+     ],
+     "story": "el-L1-23",
+     "count": 8
+    },
+    {
      "id": "el-L1-24:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1753,18 +2578,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-24:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-24"
+    },
+    {
+     "id": "el-L1-24:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-24",
+     "items": "cards",
+     "cards": [
+      "πλευρά",
+      "σιγά",
+      "μπλε",
+      "άσπρος",
+      "ροζ",
+      "ανάσα",
+      "πορτοκαλί",
+      "ώμος"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-24:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-24:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-24"
     },
     {
      "id": "el-L1-24:sentences",
@@ -1800,6 +2644,12 @@
       "ο ήλιος",
       "ο ουρανός"
      ]
+    },
+    {
+     "id": "el-L1-24:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-24"
     }
    ]
   },
@@ -1813,6 +2663,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-25:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-24"
+     ],
+     "story": "el-L1-24",
+     "count": 8
+    },
+    {
      "id": "el-L1-25:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1821,18 +2681,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-25:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-25"
+    },
+    {
+     "id": "el-L1-25:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-25",
+     "items": "cards",
+     "cards": [
+      "δείχνω",
+      "ολόκληρος",
+      "άδειος",
+      "βαθμός",
+      "αέρας",
+      "Ιούλιος",
+      "διαμέρισμα",
+      "φεγγάρι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-25:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-25:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-25"
     },
     {
      "id": "el-L1-25:sentences",
@@ -1868,6 +2747,12 @@
       "η ζέστη",
       "ο καιρός"
      ]
+    },
+    {
+     "id": "el-L1-25:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-25"
     }
    ]
   },
@@ -1892,7 +2777,13 @@
       "u-el-L1-24",
       "u-el-L1-25"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1906,6 +2797,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-26:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-25"
+     ],
+     "story": "el-L1-25",
+     "count": 8
+    },
+    {
      "id": "el-L1-26:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1914,18 +2815,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-26:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-26"
+    },
+    {
+     "id": "el-L1-26:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-26",
+     "items": "cards",
+     "cards": [
+      "βοηθάω",
+      "μουσικός",
+      "πιάνω",
+      "χαρά",
+      "Αύγουστος",
+      "γρήγορα",
+      "σπάω",
+      "πελάτης"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-26:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-26:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-26"
     },
     {
      "id": "el-L1-26:sentences",
@@ -1961,6 +2881,12 @@
       "η γιορτή",
       "χορεύω"
      ]
+    },
+    {
+     "id": "el-L1-26:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-26"
     }
    ]
   },
@@ -1974,6 +2900,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-27:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-26"
+     ],
+     "story": "el-L1-26",
+     "count": 8
+    },
+    {
      "id": "el-L1-27:words",
      "type": "words",
      "title": "Λέξεις",
@@ -1982,18 +2918,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-27:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-27"
+    },
+    {
+     "id": "el-L1-27:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-27",
+     "items": "cards",
+     "cards": [
+      "πέφτω",
+      "πιάνω",
+      "κίνηση",
+      "ξυπνάω",
+      "τραβάω",
+      "τοίχος",
+      "λάδι",
+      "ήρεμος"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-27:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-27:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-27"
     },
     {
      "id": "el-L1-27:sentences",
@@ -2029,6 +2984,12 @@
       "η θάλασσα",
       "το πρωί"
      ]
+    },
+    {
+     "id": "el-L1-27:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-27"
     }
    ]
   },
@@ -2042,6 +3003,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-28:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-27"
+     ],
+     "story": "el-L1-27",
+     "count": 8
+    },
+    {
      "id": "el-L1-28:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2050,18 +3021,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-28:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-28"
+    },
+    {
+     "id": "el-L1-28:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-28",
+     "items": "cards",
+     "cards": [
+      "προσπαθώ",
+      "μέση",
+      "τετράγωνο",
+      "ντομάτα",
+      "ομπρέλα",
+      "αποκοιμιέμαι",
+      "σάντουιτς",
+      "εκτός"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-28:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-28:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-28"
     },
     {
      "id": "el-L1-28:sentences",
@@ -2097,6 +3087,12 @@
       "το φαρμακείο",
       "χρειάζομαι"
      ]
+    },
+    {
+     "id": "el-L1-28:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-28"
     }
    ]
   },
@@ -2110,6 +3106,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-29:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-28"
+     ],
+     "story": "el-L1-28",
+     "count": 8
+    },
+    {
      "id": "el-L1-29:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2118,18 +3124,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-29:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-29"
+    },
+    {
+     "id": "el-L1-29:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-29",
+     "items": "cards",
+     "cards": [
+      "σειρά",
+      "τέλειος",
+      "κεφάλι",
+      "καθαρός",
+      "αρχαίος",
+      "αστέρι",
+      "χιλιάδα",
+      "ηθοποιός"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-29:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-29:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-29"
     },
     {
      "id": "el-L1-29:sentences",
@@ -2165,6 +3190,12 @@
       "το θέατρο",
       "βλέπω"
      ]
+    },
+    {
+     "id": "el-L1-29:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-29"
     }
    ]
   },
@@ -2178,6 +3209,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L1-30:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L1-29"
+     ],
+     "story": "el-L1-29",
+     "count": 8
+    },
+    {
      "id": "el-L1-30:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2186,18 +3227,37 @@
      "count": 8
     },
     {
+     "id": "el-L1-30:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L1-30"
+    },
+    {
+     "id": "el-L1-30:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L1-30",
+     "items": "cards",
+     "cards": [
+      "πρέπει",
+      "ιστορία",
+      "πια",
+      "αργά",
+      "κρασί",
+      "γελάω",
+      "συμπληρώνω",
+      "σκουπίζω"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L1-30:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L1-30:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L1-30"
     },
     {
      "id": "el-L1-30:sentences",
@@ -2233,6 +3293,12 @@
       "ευχαριστώ",
       "η φιλία"
      ]
+    },
+    {
+     "id": "el-L1-30:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L1-30"
     }
    ]
   },
@@ -2257,7 +3323,13 @@
       "u-el-L1-29",
       "u-el-L1-30"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -2279,18 +3351,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-01:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-01"
+    },
+    {
+     "id": "el-L2-01:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-01",
+     "items": "cards",
+     "cards": [
+      "γίνομαι",
+      "σαν",
+      "χρειάζομαι",
+      "ζω",
+      "κάτω",
+      "κλειδί",
+      "ήσυχος",
+      "εγγύηση"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-01:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L2-01:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-01"
     },
     {
      "id": "el-L2-01:sentences",
@@ -2326,6 +3417,12 @@
       "το διαμέρισμα",
       "το δωμάτιο"
      ]
+    },
+    {
+     "id": "el-L2-01:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-01"
     }
    ]
   },
@@ -2339,6 +3436,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-02:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-01"
+     ],
+     "story": "el-L2-01",
+     "count": 8
+    },
+    {
      "id": "el-L2-02:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2347,18 +3454,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-02:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-02"
+    },
+    {
+     "id": "el-L2-02:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-02",
+     "items": "cards",
+     "cards": [
+      "κάνω",
+      "μιλάω",
+      "περιμένω",
+      "ήδη",
+      "κοιμάμαι",
+      "φωνάζω",
+      "αργά",
+      "γράφομαι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-02:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L2-02:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-02"
     },
     {
      "id": "el-L2-02:sentences",
@@ -2394,6 +3520,12 @@
       "χθες",
       "μετά"
      ]
+    },
+    {
+     "id": "el-L2-02:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-02"
     }
    ]
   },
@@ -2407,6 +3539,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-03:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-02"
+     ],
+     "story": "el-L2-02",
+     "count": 8
+    },
+    {
      "id": "el-L2-03:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2415,18 +3557,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-03:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-03"
+    },
+    {
+     "id": "el-L2-03:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-03",
+     "items": "cards",
+     "cards": [
+      "βρίσκω",
+      "δύσκολος",
+      "κόβω",
+      "εξηγώ",
+      "προσθέτω",
+      "καθαρίζω",
+      "σερβίρω",
+      "σάλτσα"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-03:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L2-03:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-03"
     },
     {
      "id": "el-L2-03:sentences",
@@ -2462,6 +3623,12 @@
       "μαγείρεψα",
       "η συνταγή"
      ]
+    },
+    {
+     "id": "el-L2-03:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-03"
     }
    ]
   },
@@ -2475,6 +3642,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-04:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-03"
+     ],
+     "story": "el-L2-03",
+     "count": 8
+    },
+    {
      "id": "el-L2-04:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2483,18 +3660,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-04:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-04"
+    },
+    {
+     "id": "el-L2-04:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-04",
+     "items": "cards",
+     "cards": [
+      "κατεβαίνω",
+      "φρέσκος",
+      "ψώνια",
+      "φτηνός",
+      "παζάρι",
+      "ενάμισι",
+      "στήνω",
+      "ροδάκινο"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-04:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L2-04:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-04"
     },
     {
      "id": "el-L2-04:sentences",
@@ -2530,6 +3726,12 @@
       "πόσο",
       "το κιλό"
      ]
+    },
+    {
+     "id": "el-L2-04:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-04"
     }
    ]
   },
@@ -2543,6 +3745,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-05:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-04"
+     ],
+     "story": "el-L2-04",
+     "count": 8
+    },
+    {
      "id": "el-L2-05:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2551,18 +3763,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-05:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-05"
+    },
+    {
+     "id": "el-L2-05:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-05",
+     "items": "cards",
+     "cards": [
+      "μόνος",
+      "δηλαδή",
+      "αριθμός",
+      "χαρτί",
+      "διεύθυνση",
+      "νόμιμος",
+      "τσέπη",
+      "γραφειοκρατία"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-05:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L2-05:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-05"
     },
     {
      "id": "el-L2-05:sentences",
@@ -2598,6 +3829,12 @@
       "η ουρά",
       "περίμενα"
      ]
+    },
+    {
+     "id": "el-L2-05:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-05"
     }
    ]
   },
@@ -2622,7 +3859,13 @@
       "u-el-L2-04",
       "u-el-L2-05"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -2636,6 +3879,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-06:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-05"
+     ],
+     "story": "el-L2-05",
+     "count": 8
+    },
+    {
      "id": "el-L2-06:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2644,18 +3897,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-06:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-06"
+    },
+    {
+     "id": "el-L2-06:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-06",
+     "items": "cards",
+     "cards": [
+      "τρέχω",
+      "ξυπνάω",
+      "υγρό",
+      "γραμματέας",
+      "ξεκούραση",
+      "πνεύμονας",
+      "ασφάλιση",
+      "θερμόμετρο"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-06:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L2-06:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-06"
     },
     {
      "id": "el-L2-06:sentences",
@@ -2691,6 +3963,12 @@
       "ο πυρετός",
       "ο γιατρός"
      ]
+    },
+    {
+     "id": "el-L2-06:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-06"
     }
    ]
   },
@@ -2704,6 +3982,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-07:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-06"
+     ],
+     "story": "el-L2-06",
+     "count": 8
+    },
+    {
      "id": "el-L2-07:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2712,18 +4000,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-07:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-07"
+    },
+    {
+     "id": "el-L2-07:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-07",
+     "items": "cards",
+     "cards": [
+      "προσπαθώ",
+      "τουλάχιστον",
+      "σταθμός",
+      "κυκλοφορώ",
+      "γεμάτος",
+      "εμφανίζομαι",
+      "κλειστός",
+      "κουρασμένος"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-07:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A4",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L2-07:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-07"
     },
     {
      "id": "el-L2-07:sentences",
@@ -2759,6 +4066,12 @@
       "η απεργία",
       "έφτασα"
      ]
+    },
+    {
+     "id": "el-L2-07:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-07"
     }
    ]
   },
@@ -2772,6 +4085,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-08:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-07"
+     ],
+     "story": "el-L2-07",
+     "count": 8
+    },
+    {
      "id": "el-L2-08:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2780,18 +4103,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-08:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-08"
+    },
+    {
+     "id": "el-L2-08:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-08",
+     "items": "cards",
+     "cards": [
+      "σταματάω",
+      "αργότερα",
+      "κοιμάμαι",
+      "μέρος",
+      "γιορτάζω",
+      "εγκέφαλος",
+      "επαναλαμβάνω",
+      "μέλι"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-08:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A4",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L2-08:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-08"
     },
     {
      "id": "el-L2-08:sentences",
@@ -2827,6 +4169,12 @@
       "οι εξετάσεις",
       "πέρασα"
      ]
+    },
+    {
+     "id": "el-L2-08:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-08"
     }
    ]
   },
@@ -2840,6 +4188,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-09:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-08"
+     ],
+     "story": "el-L2-08",
+     "count": 8
+    },
+    {
      "id": "el-L2-09:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2848,18 +4206,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-09:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-09"
+    },
+    {
+     "id": "el-L2-09:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-09",
+     "items": "cards",
+     "cards": [
+      "μένω",
+      "κρατάω",
+      "δοκιμάζω",
+      "διεύθυνση",
+      "καθαρίζω",
+      "υπάλληλος",
+      "ευτυχισμένος",
+      "πλένω"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-09:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A5",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L2-09:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-09"
     },
     {
      "id": "el-L2-09:sentences",
@@ -2895,6 +4272,12 @@
       "ο μισθός",
       "αγόρασα"
      ]
+    },
+    {
+     "id": "el-L2-09:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-09"
     }
    ]
   },
@@ -2908,6 +4291,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-10:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-09"
+     ],
+     "story": "el-L2-09",
+     "count": 8
+    },
+    {
      "id": "el-L2-10:words",
      "type": "words",
      "title": "Λέξεις",
@@ -2916,18 +4309,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-10:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-10"
+    },
+    {
+     "id": "el-L2-10:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-10",
+     "items": "cards",
+     "cards": [
+      "κρατάω",
+      "υπέροχος",
+      "ανεβαίνω",
+      "επιστροφή",
+      "οδηγός",
+      "τέταρτο",
+      "λόφος",
+      "πάγκος"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-10:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "past:A5",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L2-10:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-10"
     },
     {
      "id": "el-L2-10:sentences",
@@ -2963,6 +4375,12 @@
       "το πλοίο",
       "κολύμπησα"
      ]
+    },
+    {
+     "id": "el-L2-10:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-10"
     }
    ]
   },
@@ -2987,7 +4405,13 @@
       "u-el-L2-09",
       "u-el-L2-10"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -3001,6 +4425,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-11:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-10"
+     ],
+     "story": "el-L2-10",
+     "count": 8
+    },
+    {
      "id": "el-L2-11:words",
      "type": "words",
      "title": "Λέξεις",
@@ -3009,18 +4443,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-11:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-11"
+    },
+    {
+     "id": "el-L2-11:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-11",
+     "items": "cards",
+     "cards": [
+      "αρχίζω",
+      "φτάνω",
+      "λοιπόν",
+      "προτείνω",
+      "μέση",
+      "στενός",
+      "μαγικός",
+      "βράχος"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-11:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "future:F1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L2-11:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-11"
     },
     {
      "id": "el-L2-11:sentences",
@@ -3056,6 +4509,12 @@
       "η εκδρομή",
       "πάω"
      ]
+    },
+    {
+     "id": "el-L2-11:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-11"
     }
    ]
   },
@@ -3069,6 +4528,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-12:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-11"
+     ],
+     "story": "el-L2-11",
+     "count": 8
+    },
+    {
      "id": "el-L2-12:words",
      "type": "words",
      "title": "Λέξεις",
@@ -3077,18 +4546,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-12:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-12"
+    },
+    {
+     "id": "el-L2-12:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-12",
+     "items": "cards",
+     "cards": [
+      "εδώ",
+      "μαθαίνω",
+      "βγάζω",
+      "λεπτός",
+      "καλώ",
+      "ανακοινώνω",
+      "αντί",
+      "κοιτάζω"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-12:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "future:F1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L2-12:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-12"
     },
     {
      "id": "el-L2-12:sentences",
@@ -3124,6 +4612,12 @@
       "φτιάχνω",
       "βράζω"
      ]
+    },
+    {
+     "id": "el-L2-12:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-12"
     }
    ]
   },
@@ -3137,6 +4631,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-13:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-12"
+     ],
+     "story": "el-L2-12",
+     "count": 8
+    },
+    {
      "id": "el-L2-13:words",
      "type": "words",
      "title": "Λέξεις",
@@ -3145,18 +4649,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-13:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-13"
+    },
+    {
+     "id": "el-L2-13:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-13",
+     "items": "cards",
+     "cards": [
+      "ζητάω",
+      "βοήθεια",
+      "λειτουργώ",
+      "σηκώνω",
+      "τεράστιος",
+      "προστατεύω",
+      "τρόφιμα",
+      "ανεβάζω"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-13:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "future:F2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L2-13:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-13"
     },
     {
      "id": "el-L2-13:sentences",
@@ -3192,6 +4715,12 @@
       "η βοήθεια",
       "έρχομαι"
      ]
+    },
+    {
+     "id": "el-L2-13:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-13"
     }
    ]
   },
@@ -3205,6 +4734,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-14:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-13"
+     ],
+     "story": "el-L2-13",
+     "count": 8
+    },
+    {
      "id": "el-L2-14:words",
      "type": "words",
      "title": "Λέξεις",
@@ -3213,18 +4752,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-14:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-14"
+    },
+    {
+     "id": "el-L2-14:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-14",
+     "items": "cards",
+     "cards": [
+      "τρώω",
+      "πέφτω",
+      "φέρνω",
+      "ρίχνω",
+      "χτυπάω",
+      "κόβω",
+      "ολόκληρος",
+      "σκληρά"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-14:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "future:F2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "el-L2-14:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-14"
     },
     {
      "id": "el-L2-14:sentences",
@@ -3260,6 +4818,12 @@
       "δουλεύω",
       "μαζεύω"
      ]
+    },
+    {
+     "id": "el-L2-14:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-14"
     }
    ]
   },
@@ -3273,6 +4837,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "el-L2-15:warmup",
+     "type": "warmup",
+     "title": "Ζέσταμα",
+     "from_units": [
+      "u-el-L2-14"
+     ],
+     "story": "el-L2-14",
+     "count": 8
+    },
+    {
      "id": "el-L2-15:words",
      "type": "words",
      "title": "Λέξεις",
@@ -3281,18 +4855,37 @@
      "count": 8
     },
     {
+     "id": "el-L2-15:story",
+     "type": "story",
+     "title": "Ιστορία",
+     "story": "el-L2-15"
+    },
+    {
+     "id": "el-L2-15:storywords",
+     "type": "words",
+     "title": "Λέξεις της ιστορίας",
+     "story": "el-L2-15",
+     "items": "cards",
+     "cards": [
+      "τελικός",
+      "μένω",
+      "γράφω",
+      "ξεκινάω",
+      "λίστα",
+      "ανεβαίνω",
+      "προσθέτω",
+      "γιορτή"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "el-L2-15:grammar",
      "type": "grammar",
      "title": "Γραμματική",
      "ref": "future:F3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "el-L2-15:story",
-     "type": "story",
-     "title": "Ιστορία",
-     "story": "el-L2-15"
     },
     {
      "id": "el-L2-15:sentences",
@@ -3328,6 +4921,12 @@
       "μαθαίνω",
       "πάω"
      ]
+    },
+    {
+     "id": "el-L2-15:reread",
+     "type": "reread",
+     "title": "Ξαναδιάβασε",
+     "story": "el-L2-15"
     }
    ]
   },
@@ -3352,7 +4951,13 @@
       "u-el-L2-14",
       "u-el-L2-15"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   }

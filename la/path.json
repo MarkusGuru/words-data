@@ -83,18 +83,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-01:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-01"
+    },
+    {
+     "id": "la-L1-01:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-01",
+     "items": "cards",
+     "cards": [
+      "iter",
+      "oculus",
+      "templum",
+      "gerō",
+      "venter",
+      "mūtō",
+      "significō",
+      "toga"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-01:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-01:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-01"
     },
     {
      "id": "la-L1-01:sentences",
@@ -130,6 +149,12 @@
       "sum, esse, fuī, futūrus",
       "nōmen, nōminis"
      ]
+    },
+    {
+     "id": "la-L1-01:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-01"
     }
    ]
   },
@@ -143,6 +168,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-02:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-01"
+     ],
+     "story": "la-L1-01",
+     "count": 8
+    },
+    {
      "id": "la-L1-02:words",
      "type": "words",
      "title": "Verba",
@@ -151,18 +186,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-02:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-02"
+    },
+    {
+     "id": "la-L1-02:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-02",
+     "items": "cards",
+     "cards": [
+      "plēnus",
+      "fundō",
+      "ōvum",
+      "nummus",
+      "pōculum",
+      "as",
+      "faba",
+      "caseus"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-02:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-02:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-02"
     },
     {
      "id": "la-L1-02:sentences",
@@ -198,6 +252,12 @@
       "volō, velle, voluī",
       "quaesō"
      ]
+    },
+    {
+     "id": "la-L1-02:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-02"
     }
    ]
   },
@@ -211,6 +271,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-03:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-02"
+     ],
+     "story": "la-L1-02",
+     "count": 8
+    },
+    {
      "id": "la-L1-03:words",
      "type": "words",
      "title": "Verba",
@@ -219,18 +289,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-03:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-03"
+    },
+    {
+     "id": "la-L1-03:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-03",
+     "items": "cards",
+     "cards": [
+      "prīmus",
+      "dūcō",
+      "tandem",
+      "timeō",
+      "fābula",
+      "senātor",
+      "ubīque",
+      "īrātus"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-03:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-03:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-03"
     },
     {
      "id": "la-L1-03:sentences",
@@ -266,6 +355,12 @@
       "aqua, aquae",
       "calidus, calida, calidum"
      ]
+    },
+    {
+     "id": "la-L1-03:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-03"
     }
    ]
   },
@@ -279,6 +374,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-04:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-03"
+     ],
+     "story": "la-L1-03",
+     "count": 8
+    },
+    {
      "id": "la-L1-04:words",
      "type": "words",
      "title": "Verba",
@@ -287,18 +392,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-04:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-04"
+    },
+    {
+     "id": "la-L1-04:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-04",
+     "items": "cards",
+     "cards": [
+      "nōlō",
+      "mīlle",
+      "spatium",
+      "ultimus",
+      "lūdus",
+      "celeriter",
+      "viridis",
+      "pulvis"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-04:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-04:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-04"
     },
     {
      "id": "la-L1-04:sentences",
@@ -334,6 +458,12 @@
       "vincō, vincere, vīcī, victum",
       "laetus, laeta, laetum"
      ]
+    },
+    {
+     "id": "la-L1-04:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-04"
     }
    ]
   },
@@ -347,6 +477,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-05:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-04"
+     ],
+     "story": "la-L1-04",
+     "count": 8
+    },
+    {
      "id": "la-L1-05:words",
      "type": "words",
      "title": "Verba",
@@ -355,18 +495,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-05:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-05"
+    },
+    {
+     "id": "la-L1-05:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-05",
+     "items": "cards",
+     "cards": [
+      "mālum",
+      "statim",
+      "piscis",
+      "laudō",
+      "intrō",
+      "mūs",
+      "claudō",
+      "salūtō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-05:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-05:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-05"
     },
     {
      "id": "la-L1-05:sentences",
@@ -402,6 +561,12 @@
       "cēna, cēnae",
       "bonus, bona, bonum"
      ]
+    },
+    {
+     "id": "la-L1-05:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-05"
     }
    ]
   },
@@ -426,7 +591,13 @@
       "u-la-L1-04",
       "u-la-L1-05"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -440,6 +611,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-06:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-05"
+     ],
+     "story": "la-L1-05",
+     "count": 8
+    },
+    {
      "id": "la-L1-06:words",
      "type": "words",
      "title": "Verba",
@@ -448,18 +629,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-06:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-06"
+    },
+    {
+     "id": "la-L1-06:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-06",
+     "items": "cards",
+     "cards": [
+      "eō",
+      "sequor",
+      "mox",
+      "fugiō",
+      "dulcis",
+      "recēns",
+      "solvō",
+      "vīvus"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-06:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-06:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-06"
     },
     {
      "id": "la-L1-06:sentences",
@@ -495,6 +695,12 @@
       "emō, emere, ēmī, ēmptum",
       "pānis, pānis"
      ]
+    },
+    {
+     "id": "la-L1-06:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-06"
     }
    ]
   },
@@ -508,6 +714,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-07:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-06"
+     ],
+     "story": "la-L1-06",
+     "count": 8
+    },
+    {
      "id": "la-L1-07:words",
      "type": "words",
      "title": "Verba",
@@ -516,18 +732,36 @@
      "count": 8
     },
     {
+     "id": "la-L1-07:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-07"
+    },
+    {
+     "id": "la-L1-07:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-07",
+     "items": "cards",
+     "cards": [
+      "longus",
+      "vōx",
+      "facilis",
+      "numerus",
+      "tabula",
+      "barba",
+      "sella"
+     ],
+     "count": 7,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-07:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P4",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-07:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-07"
     },
     {
      "id": "la-L1-07:sentences",
@@ -563,6 +797,12 @@
       "magister, magistrī",
       "scrībō, scrībere, scrīpsī, scrīptum"
      ]
+    },
+    {
+     "id": "la-L1-07:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-07"
     }
    ]
   },
@@ -576,6 +816,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-08:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-07"
+     ],
+     "story": "la-L1-07",
+     "count": 8
+    },
+    {
      "id": "la-L1-08:words",
      "type": "words",
      "title": "Verba",
@@ -584,18 +834,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-08:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-08"
+    },
+    {
+     "id": "la-L1-08:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-08",
+     "items": "cards",
+     "cards": [
+      "sine",
+      "nūllus",
+      "unde",
+      "gravis",
+      "oleum",
+      "portus",
+      "tollō",
+      "trahō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-08:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P4",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-08:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-08"
     },
     {
      "id": "la-L1-08:sentences",
@@ -631,6 +900,12 @@
       "nāvis, nāvis",
       "portō, portāre, portāvī, portātum"
      ]
+    },
+    {
+     "id": "la-L1-08:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-08"
     }
    ]
   },
@@ -644,6 +919,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-09:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-08"
+     ],
+     "story": "la-L1-08",
+     "count": 8
+    },
+    {
      "id": "la-L1-09:words",
      "type": "words",
      "title": "Verba",
@@ -652,18 +937,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-09:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-09"
+    },
+    {
+     "id": "la-L1-09:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-09",
+     "items": "cards",
+     "cards": [
+      "diēs",
+      "imperium",
+      "accipiō",
+      "corōna",
+      "mēnsis",
+      "imperō",
+      "lūdō",
+      "iaciō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-09:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P5",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-09:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-09"
     },
     {
      "id": "la-L1-09:sentences",
@@ -699,6 +1003,12 @@
       "imperō, imperāre, imperāvī, imperātum",
       "omnēs"
      ]
+    },
+    {
+     "id": "la-L1-09:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-09"
     }
    ]
   },
@@ -712,6 +1022,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-10:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-09"
+     ],
+     "story": "la-L1-09",
+     "count": 8
+    },
+    {
      "id": "la-L1-10:words",
      "type": "words",
      "title": "Verba",
@@ -720,18 +1040,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-10:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-10"
+    },
+    {
+     "id": "la-L1-10:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-10",
+     "items": "cards",
+     "cards": [
+      "iūs",
+      "nox",
+      "hiems",
+      "dōnō",
+      "pila",
+      "patina",
+      "lūceō",
+      "thēsaurus"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-10:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P5",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-10:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-10"
     },
     {
      "id": "la-L1-10:sentences",
@@ -767,6 +1106,12 @@
       "dōnum, dōnī",
       "dō, dare, dedī, datum"
      ]
+    },
+    {
+     "id": "la-L1-10:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-10"
     }
    ]
   },
@@ -791,7 +1136,13 @@
       "u-la-L1-09",
       "u-la-L1-10"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -805,6 +1156,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-11:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-10"
+     ],
+     "story": "la-L1-10",
+     "count": 8
+    },
+    {
      "id": "la-L1-11:words",
      "type": "words",
      "title": "Verba",
@@ -813,18 +1174,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-11:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-11"
+    },
+    {
+     "id": "la-L1-11:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-11",
+     "items": "cards",
+     "cards": [
+      "ager",
+      "cornū",
+      "habitō",
+      "rūs",
+      "vīnea",
+      "pellō",
+      "vīlicus",
+      "lentē"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-11:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P6",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-11:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-11"
     },
     {
      "id": "la-L1-11:sentences",
@@ -860,6 +1240,12 @@
       "animal, animālis",
       "habitō, habitāre, habitāvī, habitātum"
      ]
+    },
+    {
+     "id": "la-L1-11:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-11"
     }
    ]
   },
@@ -873,6 +1259,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-12:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-11"
+     ],
+     "story": "la-L1-11",
+     "count": 8
+    },
+    {
      "id": "la-L1-12:words",
      "type": "words",
      "title": "Verba",
@@ -881,18 +1277,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-12:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-12"
+    },
+    {
+     "id": "la-L1-12:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-12",
+     "items": "cards",
+     "cards": [
+      "magis",
+      "aurum",
+      "ingēns",
+      "cōgitō",
+      "theātrum",
+      "adiuvō",
+      "aula",
+      "scaena"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-12:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "present:P6",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-12:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-12"
     },
     {
      "id": "la-L1-12:sentences",
@@ -928,6 +1343,12 @@
       "fābula, fābulae",
       "rīdeō, rīdēre, rīsī, rīsum"
      ]
+    },
+    {
+     "id": "la-L1-12:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-12"
     }
    ]
   },
@@ -941,6 +1362,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-13:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-12"
+     ],
+     "story": "la-L1-12",
+     "count": 8
+    },
+    {
      "id": "la-L1-13:words",
      "type": "words",
      "title": "Verba",
@@ -949,18 +1380,36 @@
      "count": 8
     },
     {
+     "id": "la-L1-13:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-13"
+    },
+    {
+     "id": "la-L1-13:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-13",
+     "items": "cards",
+     "cards": [
+      "ante",
+      "nox",
+      "nocturnus",
+      "fenestra",
+      "fūmō",
+      "hāma",
+      "olfaciō"
+     ],
+     "count": 7,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-13:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "nouns:N1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-13:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-13"
     },
     {
      "id": "la-L1-13:sentences",
@@ -996,6 +1445,12 @@
       "nox, noctis",
       "subitō"
      ]
+    },
+    {
+     "id": "la-L1-13:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-13"
     }
    ]
   },
@@ -1009,6 +1464,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-14:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-13"
+     ],
+     "story": "la-L1-13",
+     "count": 8
+    },
+    {
      "id": "la-L1-14:words",
      "type": "words",
      "title": "Verba",
@@ -1017,18 +1482,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-14:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-14"
+    },
+    {
+     "id": "la-L1-14:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-14",
+     "items": "cards",
+     "cards": [
+      "deus",
+      "ita",
+      "alter",
+      "opus",
+      "tōtus",
+      "faciēs",
+      "legō",
+      "retrō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-14:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "nouns:N1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-14:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-14"
     },
     {
      "id": "la-L1-14:sentences",
@@ -1064,6 +1548,12 @@
       "annus, annī",
       "fēlīx, fēlīcis"
      ]
+    },
+    {
+     "id": "la-L1-14:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-14"
     }
    ]
   },
@@ -1077,6 +1567,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-15:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-14"
+     ],
+     "story": "la-L1-14",
+     "count": 8
+    },
+    {
      "id": "la-L1-15:words",
      "type": "words",
      "title": "Verba",
@@ -1085,18 +1585,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-15:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-15"
+    },
+    {
+     "id": "la-L1-15:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-15",
+     "items": "cards",
+     "cards": [
+      "nōs",
+      "manus",
+      "vōs",
+      "sōl",
+      "currus",
+      "claudō",
+      "argenteus",
+      "sacculus"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-15:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "nouns:N2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-15:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-15"
     },
     {
      "id": "la-L1-15:sentences",
@@ -1132,6 +1651,12 @@
       "valē",
       "amīcus, amīcī"
      ]
+    },
+    {
+     "id": "la-L1-15:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-15"
     }
    ]
   },
@@ -1156,7 +1681,13 @@
       "u-la-L1-14",
       "u-la-L1-15"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1170,6 +1701,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-16:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-15"
+     ],
+     "story": "la-L1-15",
+     "count": 8
+    },
+    {
      "id": "la-L1-16:words",
      "type": "words",
      "title": "Verba",
@@ -1178,18 +1719,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-16:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-16"
+    },
+    {
+     "id": "la-L1-16:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-16",
+     "items": "cards",
+     "cards": [
+      "iam",
+      "magnus",
+      "aliquis",
+      "domus",
+      "longus",
+      "teneō",
+      "altus",
+      "redeō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-16:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "nouns:N2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-16:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-16"
     },
     {
      "id": "la-L1-16:sentences",
@@ -1225,6 +1785,12 @@
       "salvē",
       "iterum"
      ]
+    },
+    {
+     "id": "la-L1-16:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-16"
     }
    ]
   },
@@ -1238,6 +1804,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-17:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-16"
+     ],
+     "story": "la-L1-16",
+     "count": 8
+    },
+    {
      "id": "la-L1-17:words",
      "type": "words",
      "title": "Verba",
@@ -1246,18 +1822,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-17:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-17"
+    },
+    {
+     "id": "la-L1-17:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-17",
+     "items": "cards",
+     "cards": [
+      "vērus",
+      "vester",
+      "conveniō",
+      "ambō",
+      "angustus",
+      "palla",
+      "corium",
+      "scindō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-17:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "nouns:N3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-17:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-17"
     },
     {
      "id": "la-L1-17:sentences",
@@ -1293,6 +1888,12 @@
       "vestis, vestis",
       "gerō, gerere, gessī, gestum"
      ]
+    },
+    {
+     "id": "la-L1-17:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-17"
     }
    ]
   },
@@ -1306,6 +1907,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-18:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-17"
+     ],
+     "story": "la-L1-17",
+     "count": 8
+    },
+    {
      "id": "la-L1-18:words",
      "type": "words",
      "title": "Verba",
@@ -1314,18 +1925,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-18:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-18"
+    },
+    {
+     "id": "la-L1-18:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-18",
+     "items": "cards",
+     "cards": [
+      "caput",
+      "malus",
+      "Graecus",
+      "vocō",
+      "sōlum",
+      "lingua",
+      "gula",
+      "gemō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-18:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "nouns:N3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-18:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-18"
     },
     {
      "id": "la-L1-18:sentences",
@@ -1361,6 +1991,12 @@
       "doleō, dolēre, doluī",
       "medicus, medicī"
      ]
+    },
+    {
+     "id": "la-L1-18:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-18"
     }
    ]
   },
@@ -1374,6 +2010,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-19:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-18"
+     ],
+     "story": "la-L1-18",
+     "count": 8
+    },
+    {
      "id": "la-L1-19:words",
      "type": "words",
      "title": "Verba",
@@ -1382,18 +2028,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-19:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-19"
+    },
+    {
+     "id": "la-L1-19:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-19",
+     "items": "cards",
+     "cards": [
+      "ut",
+      "alius",
+      "manus",
+      "dēbeō",
+      "servō",
+      "volvō",
+      "historia",
+      "charta"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-19:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "nouns:N4",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L1-19:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-19"
     },
     {
      "id": "la-L1-19:sentences",
@@ -1429,6 +2094,12 @@
       "liber, librī",
       "legō, legere, lēgī, lēctum"
      ]
+    },
+    {
+     "id": "la-L1-19:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-19"
     }
    ]
   },
@@ -1442,6 +2113,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-20:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-19"
+     ],
+     "story": "la-L1-19",
+     "count": 8
+    },
+    {
      "id": "la-L1-20:words",
      "type": "words",
      "title": "Verba",
@@ -1450,18 +2131,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-20:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-20"
+    },
+    {
+     "id": "la-L1-20:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-20",
+     "items": "cards",
+     "cards": [
+      "is",
+      "noster",
+      "itaque",
+      "capiō",
+      "mittō",
+      "nesciō",
+      "inveniō",
+      "valeō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-20:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "nouns:N4",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-20:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-20"
     },
     {
      "id": "la-L1-20:sentences",
@@ -1497,6 +2197,12 @@
       "salūs, salūtis",
       "valeō, valēre, valuī"
      ]
+    },
+    {
+     "id": "la-L1-20:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-20"
     }
    ]
   },
@@ -1521,7 +2227,13 @@
       "u-la-L1-19",
       "u-la-L1-20"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1535,6 +2247,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-21:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-20"
+     ],
+     "story": "la-L1-20",
+     "count": 8
+    },
+    {
      "id": "la-L1-21:words",
      "type": "words",
      "title": "Verba",
@@ -1543,18 +2265,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-21:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-21"
+    },
+    {
+     "id": "la-L1-21:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-21",
+     "items": "cards",
+     "cards": [
+      "numquam",
+      "longē",
+      "lītus",
+      "dīves",
+      "dubitō",
+      "sapiō",
+      "vendō",
+      "ārdeō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-21:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-21:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-21"
     },
     {
      "id": "la-L1-21:sentences",
@@ -1590,6 +2331,12 @@
       "mare, maris",
       "sōl, sōlis"
      ]
+    },
+    {
+     "id": "la-L1-21:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-21"
     }
    ]
   },
@@ -1603,6 +2350,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-22:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-21"
+     ],
+     "story": "la-L1-21",
+     "count": 8
+    },
+    {
      "id": "la-L1-22:words",
      "type": "words",
      "title": "Verba",
@@ -1611,18 +2368,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-22:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-22"
+    },
+    {
+     "id": "la-L1-22:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-22",
+     "items": "cards",
+     "cards": [
+      "sum",
+      "scrībō",
+      "versus",
+      "portō",
+      "surgō",
+      "iocus",
+      "rotundus",
+      "cēnō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-22:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-22:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-22"
     },
     {
      "id": "la-L1-22:sentences",
@@ -1658,6 +2434,12 @@
       "hīc",
       "sum, esse, fuī, futūrus"
      ]
+    },
+    {
+     "id": "la-L1-22:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-22"
     }
    ]
   },
@@ -1671,6 +2453,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-23:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-22"
+     ],
+     "story": "la-L1-22",
+     "count": 8
+    },
+    {
      "id": "la-L1-23:words",
      "type": "words",
      "title": "Verba",
@@ -1679,18 +2471,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-23:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-23"
+    },
+    {
+     "id": "la-L1-23:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-23",
+     "items": "cards",
+     "cards": [
+      "possum",
+      "caelum",
+      "dēscendō",
+      "haereō",
+      "custōdiō",
+      "viātor",
+      "fulget",
+      "tonat"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-23:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-23:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-23"
     },
     {
      "id": "la-L1-23:sentences",
@@ -1726,6 +2537,12 @@
       "pluvia, pluviae",
       "caelum, caelī"
      ]
+    },
+    {
+     "id": "la-L1-23:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-23"
     }
    ]
   },
@@ -1739,6 +2556,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-24:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-23"
+     ],
+     "story": "la-L1-23",
+     "count": 8
+    },
+    {
      "id": "la-L1-24:words",
      "type": "words",
      "title": "Verba",
@@ -1747,18 +2574,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-24:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-24"
+    },
+    {
+     "id": "la-L1-24:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-24",
+     "items": "cards",
+     "cards": [
+      "quandō",
+      "bracchium",
+      "vēlum",
+      "colligō",
+      "iānua",
+      "rubeō",
+      "frustum",
+      "nūptiālis"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-24:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-24:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-24"
     },
     {
      "id": "la-L1-24:sentences",
@@ -1794,6 +2640,12 @@
       "fēlīciter",
       "amor, amōris"
      ]
+    },
+    {
+     "id": "la-L1-24:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-24"
     }
    ]
   },
@@ -1807,6 +2659,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-25:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-24"
+     ],
+     "story": "la-L1-24",
+     "count": 8
+    },
+    {
      "id": "la-L1-25:words",
      "type": "words",
      "title": "Verba",
@@ -1815,18 +2677,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-25:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-25"
+    },
+    {
+     "id": "la-L1-25:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-25",
+     "items": "cards",
+     "cards": [
+      "fīlius",
+      "pēs",
+      "absum",
+      "nātus",
+      "flōs",
+      "odor",
+      "colō",
+      "tūs"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-25:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-25:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-25"
     },
     {
      "id": "la-L1-25:sentences",
@@ -1862,6 +2743,12 @@
       "diēs nātālis",
       "fēlīciter"
      ]
+    },
+    {
+     "id": "la-L1-25:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-25"
     }
    ]
   },
@@ -1886,7 +2773,13 @@
       "u-la-L1-24",
       "u-la-L1-25"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1900,6 +2793,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-26:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-25"
+     ],
+     "story": "la-L1-25",
+     "count": 8
+    },
+    {
      "id": "la-L1-26:words",
      "type": "words",
      "title": "Verba",
@@ -1908,18 +2811,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-26:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-26"
+    },
+    {
+     "id": "la-L1-26:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-26",
+     "items": "cards",
+     "cards": [
+      "interim",
+      "passus",
+      "hōra",
+      "fōns",
+      "umerus",
+      "firmus",
+      "columna",
+      "arcus"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-26:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-26:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-26"
     },
     {
      "id": "la-L1-26:sentences",
@@ -1955,6 +2877,12 @@
       "aqua, aquae",
       "urbs, urbis"
      ]
+    },
+    {
+     "id": "la-L1-26:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-26"
     }
    ]
   },
@@ -1968,6 +2896,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-27:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-26"
+     ],
+     "story": "la-L1-26",
+     "count": 8
+    },
+    {
      "id": "la-L1-27:words",
      "type": "words",
      "title": "Verba",
@@ -1976,18 +2914,36 @@
      "count": 8
     },
     {
+     "id": "la-L1-27:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-27"
+    },
+    {
+     "id": "la-L1-27:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-27",
+     "items": "cards",
+     "cards": [
+      "pater",
+      "sciō",
+      "posteā",
+      "minimē",
+      "taceō",
+      "augeō",
+      "disputō"
+     ],
+     "count": 7,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-27:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-27:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-27"
     },
     {
      "id": "la-L1-27:sentences",
@@ -2023,6 +2979,12 @@
       "populus, populī",
       "dēbeō, dēbēre, dēbuī, dēbitum"
      ]
+    },
+    {
+     "id": "la-L1-27:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-27"
     }
    ]
   },
@@ -2036,6 +2998,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-28:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-27"
+     ],
+     "story": "la-L1-27",
+     "count": 8
+    },
+    {
      "id": "la-L1-28:words",
      "type": "words",
      "title": "Verba",
@@ -2044,18 +3016,37 @@
      "count": 8
     },
     {
+     "id": "la-L1-28:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-28"
+    },
+    {
+     "id": "la-L1-28:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-28",
+     "items": "cards",
+     "cards": [
+      "possum",
+      "amor",
+      "sīcut",
+      "mōnstrō",
+      "rēgīna",
+      "ascendō",
+      "susurrō",
+      "obdormiō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-28:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-28:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-28"
     },
     {
      "id": "la-L1-28:sentences",
@@ -2091,6 +3082,12 @@
       "stella, stellae",
       "lūna, lūnae"
      ]
+    },
+    {
+     "id": "la-L1-28:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-28"
     }
    ]
   },
@@ -2104,6 +3101,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-29:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-28"
+     ],
+     "story": "la-L1-28",
+     "count": 8
+    },
+    {
      "id": "la-L1-29:words",
      "type": "words",
      "title": "Verba",
@@ -2112,18 +3119,36 @@
      "count": 8
     },
     {
+     "id": "la-L1-29:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-29"
+    },
+    {
+     "id": "la-L1-29:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-29",
+     "items": "cards",
+     "cards": [
+      "tam",
+      "maneō",
+      "tēctum",
+      "abeō",
+      "pila",
+      "nūbilus",
+      "nivālis"
+     ],
+     "count": 7,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-29:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-29:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-29"
     },
     {
      "id": "la-L1-29:sentences",
@@ -2159,6 +3184,12 @@
       "hiems, hiemis",
       "nix, nivis"
      ]
+    },
+    {
+     "id": "la-L1-29:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-29"
     }
    ]
   },
@@ -2172,6 +3203,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L1-30:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L1-29"
+     ],
+     "story": "la-L1-29",
+     "count": 8
+    },
+    {
      "id": "la-L1-30:words",
      "type": "words",
      "title": "Verba",
@@ -2180,18 +3221,35 @@
      "count": 8
     },
     {
+     "id": "la-L1-30:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L1-30"
+    },
+    {
+     "id": "la-L1-30:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L1-30",
+     "items": "cards",
+     "cards": [
+      "sum",
+      "suus",
+      "noster",
+      "prō",
+      "redeō",
+      "tollō"
+     ],
+     "count": 6,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L1-30:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L1-30:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L1-30"
     },
     {
      "id": "la-L1-30:sentences",
@@ -2227,6 +3285,12 @@
       "grātiās agō",
       "amīcitia, amīcitiae"
      ]
+    },
+    {
+     "id": "la-L1-30:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L1-30"
     }
    ]
   },
@@ -2251,7 +3315,13 @@
       "u-la-L1-29",
       "u-la-L1-30"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -2273,18 +3343,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-01:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-01"
+    },
+    {
+     "id": "la-L2-01:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-01",
+     "items": "cards",
+     "cards": [
+      "iam",
+      "annus",
+      "vetus",
+      "legiō",
+      "iuvenis",
+      "ventus",
+      "iaceō",
+      "aperiō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-01:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:I1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L2-01:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-01"
     },
     {
      "id": "la-L2-01:sentences",
@@ -2320,6 +3409,12 @@
       "veniō, venīre, vēnī, ventum",
       "videō, vidēre, vīdī, vīsum"
      ]
+    },
+    {
+     "id": "la-L2-01:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-01"
     }
    ]
   },
@@ -2333,6 +3428,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-02:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-01"
+     ],
+     "story": "la-L2-01",
+     "count": 8
+    },
+    {
      "id": "la-L2-02:words",
      "type": "words",
      "title": "Verba",
@@ -2341,18 +3446,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-02:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-02"
+    },
+    {
+     "id": "la-L2-02:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-02",
+     "items": "cards",
+     "cards": [
+      "arma",
+      "nēmō",
+      "dūcō",
+      "campus",
+      "vultus",
+      "addō",
+      "sāl",
+      "misceō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-02:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:I1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L2-02:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-02"
     },
     {
      "id": "la-L2-02:sentences",
@@ -2388,6 +3512,12 @@
       "coquō, coquere, coxī, coctum",
       "cibus, cibī"
      ]
+    },
+    {
+     "id": "la-L2-02:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-02"
     }
    ]
   },
@@ -2401,6 +3531,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-03:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-02"
+     ],
+     "story": "la-L2-02",
+     "count": 8
+    },
+    {
      "id": "la-L2-03:words",
      "type": "words",
      "title": "Verba",
@@ -2409,18 +3549,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-03:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-03"
+    },
+    {
+     "id": "la-L2-03:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-03",
+     "items": "cards",
+     "cards": [
+      "veniō",
+      "flūmen",
+      "interim",
+      "oleum",
+      "vincō",
+      "cārus",
+      "nimis",
+      "hiems"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-03:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:I2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L2-03:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-03"
     },
     {
      "id": "la-L2-03:sentences",
@@ -2456,6 +3615,12 @@
       "emō, emere, ēmī, ēmptum",
       "cārus, cāra, cārum"
      ]
+    },
+    {
+     "id": "la-L2-03:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-03"
     }
    ]
   },
@@ -2469,6 +3634,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-04:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-03"
+     ],
+     "story": "la-L2-03",
+     "count": 8
+    },
+    {
      "id": "la-L2-04:words",
      "type": "words",
      "title": "Verba",
@@ -2477,18 +3652,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-04:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-04"
+    },
+    {
+     "id": "la-L2-04:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-04",
+     "items": "cards",
+     "cards": [
+      "nox",
+      "vocō",
+      "senex",
+      "maneō",
+      "quōmodo",
+      "valeō",
+      "mēnsis",
+      "iaceō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-04:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:I2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L2-04:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-04"
     },
     {
      "id": "la-L2-04:sentences",
@@ -2524,6 +3718,12 @@
       "nix, nivis",
       "maneō, manēre, mānsī, mānsum"
      ]
+    },
+    {
+     "id": "la-L2-04:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-04"
     }
    ]
   },
@@ -2537,6 +3737,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-05:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-04"
+     ],
+     "story": "la-L2-04",
+     "count": 8
+    },
+    {
      "id": "la-L2-05:words",
      "type": "words",
      "title": "Verba",
@@ -2545,18 +3755,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-05:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-05"
+    },
+    {
+     "id": "la-L2-05:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-05",
+     "items": "cards",
+     "cards": [
+      "pars",
+      "aliquis",
+      "vōx",
+      "arbor",
+      "animal",
+      "silva",
+      "laudō",
+      "taceō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-05:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:F1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L2-05:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-05"
     },
     {
      "id": "la-L2-05:sentences",
@@ -2592,6 +3821,12 @@
       "inveniō, invenīre, invēnī, inventum",
       "videō, vidēre, vīdī, vīsum"
      ]
+    },
+    {
+     "id": "la-L2-05:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-05"
     }
    ]
   },
@@ -2616,7 +3851,13 @@
       "u-la-L2-04",
       "u-la-L2-05"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -2630,6 +3871,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-06:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-05"
+     ],
+     "story": "la-L2-05",
+     "count": 8
+    },
+    {
      "id": "la-L2-06:words",
      "type": "words",
      "title": "Verba",
@@ -2638,18 +3889,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-06:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-06"
+    },
+    {
+     "id": "la-L2-06:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-06",
+     "items": "cards",
+     "cards": [
+      "veniō",
+      "itaque",
+      "ferō",
+      "vōx",
+      "fortis",
+      "salūs",
+      "auris",
+      "quandō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-06:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:F1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L2-06:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-06"
     },
     {
      "id": "la-L2-06:sentences",
@@ -2685,6 +3955,12 @@
       "scrībō, scrībere, scrīpsī, scrīptum",
       "salūs, salūtis"
      ]
+    },
+    {
+     "id": "la-L2-06:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-06"
     }
    ]
   },
@@ -2698,6 +3974,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-07:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-06"
+     ],
+     "story": "la-L2-06",
+     "count": 8
+    },
+    {
      "id": "la-L2-07:words",
      "type": "words",
      "title": "Verba",
@@ -2706,18 +3992,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-07:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-07"
+    },
+    {
+     "id": "la-L2-07:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-07",
+     "items": "cards",
+     "cards": [
+      "prō",
+      "nūllus",
+      "satis",
+      "teneō",
+      "pugnō",
+      "ambō",
+      "hasta",
+      "centuriō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-07:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:F2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L2-07:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-07"
     },
     {
      "id": "la-L2-07:sentences",
@@ -2753,6 +4058,12 @@
       "videō, vidēre, vīdī, vīsum",
       "fugiō, fugere, fūgī, fugitum"
      ]
+    },
+    {
+     "id": "la-L2-07:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-07"
     }
    ]
   },
@@ -2766,6 +4077,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-08:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-07"
+     ],
+     "story": "la-L2-07",
+     "count": 8
+    },
+    {
      "id": "la-L2-08:words",
      "type": "words",
      "title": "Verba",
@@ -2774,18 +4095,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-08:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-08"
+    },
+    {
+     "id": "la-L2-08:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-08",
+     "items": "cards",
+     "cards": [
+      "dēbeō",
+      "iter",
+      "dūcō",
+      "perveniō",
+      "dūrus",
+      "dēscendō",
+      "elephantus",
+      "edō"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-08:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:F2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L2-08:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-08"
     },
     {
      "id": "la-L2-08:sentences",
@@ -2821,6 +4161,12 @@
       "iter, itineris",
       "via, viae"
      ]
+    },
+    {
+     "id": "la-L2-08:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-08"
     }
    ]
   },
@@ -2834,6 +4180,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-09:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-08"
+     ],
+     "story": "la-L2-08",
+     "count": 8
+    },
+    {
      "id": "la-L2-09:words",
      "type": "words",
      "title": "Verba",
@@ -2842,18 +4198,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-09:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-09"
+    },
+    {
+     "id": "la-L2-09:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-09",
+     "items": "cards",
+     "cards": [
+      "aut",
+      "vīta",
+      "caput",
+      "dux",
+      "plūs",
+      "fortasse",
+      "lateō",
+      "māne"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-09:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:F3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "la-L2-09:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-09"
     },
     {
      "id": "la-L2-09:sentences",
@@ -2889,6 +4264,12 @@
       "sum, esse, fuī, futūrus",
       "fugiō, fugere, fūgī, fugitum"
      ]
+    },
+    {
+     "id": "la-L2-09:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-09"
     }
    ]
   },
@@ -2902,6 +4283,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "la-L2-10:warmup",
+     "type": "warmup",
+     "title": "Prōlūsiō",
+     "from_units": [
+      "u-la-L2-09"
+     ],
+     "story": "la-L2-09",
+     "count": 8
+    },
+    {
      "id": "la-L2-10:words",
      "type": "words",
      "title": "Verba",
@@ -2910,18 +4301,37 @@
      "count": 8
     },
     {
+     "id": "la-L2-10:story",
+     "type": "story",
+     "title": "Fābula",
+     "story": "la-L2-10"
+    },
+    {
+     "id": "la-L2-10:storywords",
+     "type": "words",
+     "title": "Verba fābulae",
+     "story": "la-L2-10",
+     "items": "cards",
+     "cards": [
+      "sum",
+      "terra",
+      "pōnō",
+      "mel",
+      "redeō",
+      "fīniō",
+      "viridis",
+      "timidus"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "la-L2-10:grammar",
      "type": "grammar",
      "title": "Grammatica",
      "ref": "past:F3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "la-L2-10:story",
-     "type": "story",
-     "title": "Fābula",
-     "story": "la-L2-10"
     },
     {
      "id": "la-L2-10:sentences",
@@ -2957,6 +4367,12 @@
       "cēna, cēnae",
       "veniō, venīre, vēnī, ventum"
      ]
+    },
+    {
+     "id": "la-L2-10:reread",
+     "type": "reread",
+     "title": "Relege",
+     "story": "la-L2-10"
     }
    ]
   },
@@ -2981,7 +4397,13 @@
       "u-la-L2-09",
       "u-la-L2-10"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   }

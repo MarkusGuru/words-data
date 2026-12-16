@@ -83,18 +83,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-01:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-01"
+    },
+    {
+     "id": "pl-L1-01:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-01",
+     "items": "cards",
+     "cards": [
+      "dzień dobry",
+      "silny",
+      "palec",
+      "kawałek",
+      "przepraszać",
+      "zamówić",
+      "głodny",
+      "stolik"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-01:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P5",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-01:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-01"
     },
     {
      "id": "pl-L1-01:sentences",
@@ -131,6 +150,12 @@
       "kawa",
       "pączek"
      ]
+    },
+    {
+     "id": "pl-L1-01:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-01"
     }
    ]
   },
@@ -144,6 +169,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-02:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-01"
+     ],
+     "story": "pl-L1-01",
+     "count": 8
+    },
+    {
      "id": "pl-L1-02:words",
      "type": "words",
      "title": "Słowa",
@@ -152,18 +187,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-02:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-02"
+    },
+    {
+     "id": "pl-L1-02:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-02",
+     "items": "cards",
+     "cards": [
+      "złoty",
+      "sobota",
+      "sprzedawać",
+      "pusty",
+      "owoc",
+      "jajko",
+      "ser",
+      "masło"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-02:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P5",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-02:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-02"
     },
     {
      "id": "pl-L1-02:sentences",
@@ -200,6 +254,12 @@
       "kupić",
       "chleb"
      ]
+    },
+    {
+     "id": "pl-L1-02:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-02"
     }
    ]
   },
@@ -213,6 +273,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-03:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-02"
+     ],
+     "story": "pl-L1-02",
+     "count": 8
+    },
+    {
      "id": "pl-L1-03:words",
      "type": "words",
      "title": "Słowa",
@@ -221,18 +291,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-03:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-03"
+    },
+    {
+     "id": "pl-L1-03:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-03",
+     "items": "cards",
+     "cards": [
+      "godzina",
+      "patrzeć",
+      "siedzieć",
+      "trwać",
+      "wracać",
+      "nagle",
+      "podnosić",
+      "kanapka"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-03:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-03:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-03"
     },
     {
      "id": "pl-L1-03:sentences",
@@ -269,6 +358,12 @@
       "jechać",
       "pociąg"
      ]
+    },
+    {
+     "id": "pl-L1-03:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-03"
     }
    ]
   },
@@ -282,6 +377,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-04:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-03"
+     ],
+     "story": "pl-L1-03",
+     "count": 8
+    },
+    {
      "id": "pl-L1-04:words",
      "type": "words",
      "title": "Słowa",
@@ -290,18 +395,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-04:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-04"
+    },
+    {
+     "id": "pl-L1-04:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-04",
+     "items": "cards",
+     "cards": [
+      "jeść",
+      "ciężki",
+      "niedziela",
+      "kuchnia",
+      "śmiać się",
+      "stół",
+      "kochanie",
+      "ziemniak"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-04:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-04:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-04"
     },
     {
      "id": "pl-L1-04:sentences",
@@ -338,6 +462,12 @@
       "babcia",
       "jeść"
      ]
+    },
+    {
+     "id": "pl-L1-04:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-04"
     }
    ]
   },
@@ -351,6 +481,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-05:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-04"
+     ],
+     "story": "pl-L1-04",
+     "count": 8
+    },
+    {
      "id": "pl-L1-05:words",
      "type": "words",
      "title": "Słowa",
@@ -359,18 +499,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-05:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-05"
+    },
+    {
+     "id": "pl-L1-05:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-05",
+     "items": "cards",
+     "cards": [
+      "sto lat",
+      "kościół",
+      "grać",
+      "światło",
+      "północ",
+      "miasteczko",
+      "krzesło",
+      "gorzko"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-05:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-05:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-05"
     },
     {
      "id": "pl-L1-05:sentences",
@@ -407,6 +566,12 @@
       "wesele",
       "tańczyć"
      ]
+    },
+    {
+     "id": "pl-L1-05:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-05"
     }
    ]
   },
@@ -431,7 +596,13 @@
       "u-pl-L1-04",
       "u-pl-L1-05"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -445,6 +616,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-06:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-05"
+     ],
+     "story": "pl-L1-05",
+     "count": 8
+    },
+    {
      "id": "pl-L1-06:words",
      "type": "words",
      "title": "Słowa",
@@ -453,18 +634,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-06:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-06"
+    },
+    {
+     "id": "pl-L1-06:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-06",
+     "items": "cards",
+     "cards": [
+      "działać",
+      "góra",
+      "szukać",
+      "niestety",
+      "widać",
+      "nazwisko",
+      "drzwi",
+      "rezerwacja"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-06:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-06:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-06"
     },
     {
      "id": "pl-L1-06:sentences",
@@ -501,6 +701,12 @@
       "hotel",
       "łóżko"
      ]
+    },
+    {
+     "id": "pl-L1-06:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-06"
     }
    ]
   },
@@ -514,6 +720,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-07:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-06"
+     ],
+     "story": "pl-L1-06",
+     "count": 8
+    },
+    {
      "id": "pl-L1-07:words",
      "type": "words",
      "title": "Słowa",
@@ -522,18 +738,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-07:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-07"
+    },
+    {
+     "id": "pl-L1-07:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-07",
+     "items": "cards",
+     "cards": [
+      "daleko",
+      "przyjaciel",
+      "wciąż",
+      "bać się",
+      "umieć",
+      "martwić się",
+      "zimny",
+      "gorąco"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-07:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-07:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-07"
     },
     {
      "id": "pl-L1-07:sentences",
@@ -570,6 +805,12 @@
       "morze",
       "ryba"
      ]
+    },
+    {
+     "id": "pl-L1-07:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-07"
     }
    ]
   },
@@ -583,6 +824,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-08:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-07"
+     ],
+     "story": "pl-L1-07",
+     "count": 8
+    },
+    {
      "id": "pl-L1-08:words",
      "type": "words",
      "title": "Słowa",
@@ -591,18 +842,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-08:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-08"
+    },
+    {
+     "id": "pl-L1-08:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-08",
+     "items": "cards",
+     "cards": [
+      "pisać",
+      "szybko",
+      "rynek",
+      "polecać",
+      "powoli",
+      "portfel",
+      "bigos",
+      "żurek"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-08:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-08:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-08"
     },
     {
      "id": "pl-L1-08:sentences",
@@ -639,6 +909,12 @@
       "rachunek",
       "płacić"
      ]
+    },
+    {
+     "id": "pl-L1-08:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-08"
     }
    ]
   },
@@ -652,6 +928,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-09:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-08"
+     ],
+     "story": "pl-L1-08",
+     "count": 8
+    },
+    {
      "id": "pl-L1-09:words",
      "type": "words",
      "title": "Słowa",
@@ -660,18 +946,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-09:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-09"
+    },
+    {
+     "id": "pl-L1-09:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-09",
+     "items": "cards",
+     "cards": [
+      "nazywać się",
+      "szybki",
+      "wolno",
+      "wyjeżdżać",
+      "ławka",
+      "skakać",
+      "kanapa",
+      "grzecznie"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-09:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P4",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-09:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-09"
     },
     {
      "id": "pl-L1-09:sentences",
@@ -708,6 +1013,12 @@
       "pies",
       "kiełbasa"
      ]
+    },
+    {
+     "id": "pl-L1-09:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-09"
     }
    ]
   },
@@ -721,6 +1032,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-10:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-09"
+     ],
+     "story": "pl-L1-09",
+     "count": 8
+    },
+    {
      "id": "pl-L1-10:words",
      "type": "words",
      "title": "Słowa",
@@ -729,18 +1050,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-10:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-10"
+    },
+    {
+     "id": "pl-L1-10:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-10",
+     "items": "cards",
+     "cards": [
+      "wyglądać",
+      "próbować",
+      "mocno",
+      "ogród",
+      "smak",
+      "czekolada",
+      "mąka",
+      "dmuchać"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-10:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P4",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-10:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-10"
     },
     {
      "id": "pl-L1-10:sentences",
@@ -777,6 +1117,12 @@
       "urodziny",
       "tort"
      ]
+    },
+    {
+     "id": "pl-L1-10:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-10"
     }
    ]
   },
@@ -801,7 +1147,13 @@
       "u-pl-L1-09",
       "u-pl-L1-10"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -815,6 +1167,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-11:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-10"
+     ],
+     "story": "pl-L1-10",
+     "count": 8
+    },
+    {
      "id": "pl-L1-11:words",
      "type": "words",
      "title": "Słowa",
@@ -823,18 +1185,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-11:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-11"
+    },
+    {
+     "id": "pl-L1-11:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-11",
+     "items": "cards",
+     "cards": [
+      "dopiero",
+      "sklep",
+      "stacja",
+      "kasa",
+      "tablica",
+      "świetnie",
+      "budzić się",
+      "zdążyć"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-11:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P6",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-11:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-11"
     },
     {
      "id": "pl-L1-11:sentences",
@@ -871,6 +1252,12 @@
       "bilet",
       "pociąg"
      ]
+    },
+    {
+     "id": "pl-L1-11:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-11"
     }
    ]
   },
@@ -884,6 +1271,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-12:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-11"
+     ],
+     "story": "pl-L1-11",
+     "count": 8
+    },
+    {
      "id": "pl-L1-12:words",
      "type": "words",
      "title": "Słowa",
@@ -892,18 +1289,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-12:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-12"
+    },
+    {
+     "id": "pl-L1-12:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-12",
+     "items": "cards",
+     "cards": [
+      "oko",
+      "głowa",
+      "potrzebować",
+      "listopad",
+      "ciepły",
+      "ubranie",
+      "plecy",
+      "rękawiczka"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-12:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "present:P6",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-12:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-12"
     },
     {
      "id": "pl-L1-12:sentences",
@@ -940,6 +1356,12 @@
       "kurtka",
       "kupować"
      ]
+    },
+    {
+     "id": "pl-L1-12:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-12"
     }
    ]
   },
@@ -953,6 +1375,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-13:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-12"
+     ],
+     "story": "pl-L1-12",
+     "count": 8
+    },
+    {
      "id": "pl-L1-13:words",
      "type": "words",
      "title": "Słowa",
@@ -961,18 +1393,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-13:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-13"
+    },
+    {
+     "id": "pl-L1-13:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-13",
+     "items": "cards",
+     "cards": [
+      "poważny",
+      "słuchać",
+      "dzwonić",
+      "niemożliwy",
+      "głośno",
+      "badać",
+      "przychodnia",
+      "poczekalnia"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-13:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "accusative:A1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-13:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-13"
     },
     {
      "id": "pl-L1-13:sentences",
@@ -1009,6 +1460,12 @@
       "boleć",
       "herbata"
      ]
+    },
+    {
+     "id": "pl-L1-13:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-13"
     }
    ]
   },
@@ -1022,6 +1479,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-14:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-13"
+     ],
+     "story": "pl-L1-13",
+     "count": 8
+    },
+    {
      "id": "pl-L1-14:words",
      "type": "words",
      "title": "Słowa",
@@ -1030,18 +1497,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-14:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-14"
+    },
+    {
+     "id": "pl-L1-14:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-14",
+     "items": "cards",
+     "cards": [
+      "samochód",
+      "wysoki",
+      "połowa",
+      "woleć",
+      "południe",
+      "jeździć",
+      "radość",
+      "kula"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-14:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "accusative:A1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-14:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-14"
     },
     {
      "id": "pl-L1-14:sentences",
@@ -1078,6 +1564,12 @@
       "śnieg",
       "góra"
      ]
+    },
+    {
+     "id": "pl-L1-14:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-14"
     }
    ]
   },
@@ -1091,6 +1583,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-15:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-14"
+     ],
+     "story": "pl-L1-14",
+     "count": 8
+    },
+    {
      "id": "pl-L1-15:words",
      "type": "words",
      "title": "Słowa",
@@ -1099,18 +1601,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-15:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-15"
+    },
+    {
+     "id": "pl-L1-15:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-15",
+     "items": "cards",
+     "cards": [
+      "góra",
+      "piosenka",
+      "sześć",
+      "usta",
+      "lekki",
+      "plecy",
+      "przeprowadzać się",
+      "ciężarówka"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-15:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "accusative:A2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-15:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-15"
     },
     {
      "id": "pl-L1-15:sentences",
@@ -1147,6 +1668,12 @@
       "mieszkanie",
       "pomóc"
      ]
+    },
+    {
+     "id": "pl-L1-15:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-15"
     }
    ]
   },
@@ -1171,7 +1698,13 @@
       "u-pl-L1-14",
       "u-pl-L1-15"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1185,6 +1718,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-16:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-15"
+     ],
+     "story": "pl-L1-15",
+     "count": 8
+    },
+    {
      "id": "pl-L1-16:words",
      "type": "words",
      "title": "Słowa",
@@ -1193,18 +1736,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-16:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-16"
+    },
+    {
+     "id": "pl-L1-16:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-16",
+     "items": "cards",
+     "cards": [
+      "prosić",
+      "dopiero",
+      "kolej",
+      "ekran",
+      "wyrzucić",
+      "ważyć",
+      "ogórek",
+      "automat"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-16:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "accusative:A2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-16:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-16"
     },
     {
      "id": "pl-L1-16:sentences",
@@ -1241,6 +1803,12 @@
       "paczka",
       "poczta"
      ]
+    },
+    {
+     "id": "pl-L1-16:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-16"
     }
    ]
   },
@@ -1254,6 +1822,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-17:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-16"
+     ],
+     "story": "pl-L1-16",
+     "count": 8
+    },
+    {
      "id": "pl-L1-17:words",
      "type": "words",
      "title": "Słowa",
@@ -1262,18 +1840,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-17:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-17"
+    },
+    {
+     "id": "pl-L1-17:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-17",
+     "items": "cards",
+     "cards": [
+      "raz",
+      "brakować",
+      "wynik",
+      "siła",
+      "blok",
+      "bramka",
+      "osiedle",
+      "słychać"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-17:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "accusative:A3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-17:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-17"
     },
     {
      "id": "pl-L1-17:sentences",
@@ -1310,6 +1907,12 @@
       "grać",
       "piłka"
      ]
+    },
+    {
+     "id": "pl-L1-17:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-17"
     }
    ]
   },
@@ -1323,6 +1926,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-18:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-17"
+     ],
+     "story": "pl-L1-17",
+     "count": 8
+    },
+    {
      "id": "pl-L1-18:words",
      "type": "words",
      "title": "Słowa",
@@ -1331,18 +1944,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-18:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-18"
+    },
+    {
+     "id": "pl-L1-18:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-18",
+     "items": "cards",
+     "cards": [
+      "chwila",
+      "miejski",
+      "niebezpieczny",
+      "uciekać",
+      "ścieżka",
+      "kolano",
+      "wzdłuż",
+      "broda"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-18:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "accusative:A3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-18:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-18"
     },
     {
      "id": "pl-L1-18:sentences",
@@ -1379,6 +2011,12 @@
       "rower",
       "park"
      ]
+    },
+    {
+     "id": "pl-L1-18:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-18"
     }
    ]
   },
@@ -1392,6 +2030,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-19:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-18"
+     ],
+     "story": "pl-L1-18",
+     "count": 8
+    },
+    {
      "id": "pl-L1-19:words",
      "type": "words",
      "title": "Słowa",
@@ -1400,18 +2048,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-19:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-19"
+    },
+    {
+     "id": "pl-L1-19:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-19",
+     "items": "cards",
+     "cards": [
+      "uwaga",
+      "zaczynać",
+      "sprawdzić",
+      "płacić",
+      "piec",
+      "smak",
+      "sprzedawca",
+      "pilnować"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-19:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "accusative:A4",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-19:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-19"
     },
     {
      "id": "pl-L1-19:sentences",
@@ -1448,6 +2115,12 @@
       "praca",
       "zaczynać"
      ]
+    },
+    {
+     "id": "pl-L1-19:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-19"
     }
    ]
   },
@@ -1461,6 +2134,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-20:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-19"
+     ],
+     "story": "pl-L1-19",
+     "count": 8
+    },
+    {
      "id": "pl-L1-20:words",
      "type": "words",
      "title": "Słowa",
@@ -1469,18 +2152,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-20:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-20"
+    },
+    {
+     "id": "pl-L1-20:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-20",
+     "items": "cards",
+     "cards": [
+      "stanowisko",
+      "lecieć",
+      "kręcić",
+      "koszulka",
+      "butelka",
+      "płyn",
+      "krem",
+      "plecak"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-20:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "accusative:A4",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-20:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-20"
     },
     {
      "id": "pl-L1-20:sentences",
@@ -1517,6 +2219,12 @@
       "walizka",
       "lotnisko"
      ]
+    },
+    {
+     "id": "pl-L1-20:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-20"
     }
    ]
   },
@@ -1541,7 +2249,13 @@
       "u-pl-L1-19",
       "u-pl-L1-20"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1555,6 +2269,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-21:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-20"
+     ],
+     "story": "pl-L1-20",
+     "count": 8
+    },
+    {
      "id": "pl-L1-21:words",
      "type": "words",
      "title": "Słowa",
@@ -1563,18 +2287,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-21:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-21"
+    },
+    {
+     "id": "pl-L1-21:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-21",
+     "items": "cards",
+     "cards": [
+      "wyglądać",
+      "młody",
+      "coraz",
+      "krótki",
+      "przepis",
+      "sen",
+      "bok",
+      "podłoga"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-21:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "past:T1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-21:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-21"
     },
     {
      "id": "pl-L1-21:sentences",
@@ -1611,6 +2354,12 @@
       "włosy",
       "fryzjer"
      ]
+    },
+    {
+     "id": "pl-L1-21:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-21"
     }
    ]
   },
@@ -1624,6 +2373,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-22:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-21"
+     ],
+     "story": "pl-L1-21",
+     "count": 8
+    },
+    {
      "id": "pl-L1-22:words",
      "type": "words",
      "title": "Słowa",
@@ -1632,18 +2391,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-22:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-22"
+    },
+    {
+     "id": "pl-L1-22:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-22",
+     "items": "cards",
+     "cards": [
+      "miejsce",
+      "rząd",
+      "grać",
+      "szczególnie",
+      "połowa",
+      "tłumaczyć",
+      "sala",
+      "pusty"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-22:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "past:T1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-22:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-22"
     },
     {
      "id": "pl-L1-22:sentences",
@@ -1680,6 +2458,12 @@
       "film",
       "podobać się"
      ]
+    },
+    {
+     "id": "pl-L1-22:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-22"
     }
    ]
   },
@@ -1693,6 +2477,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-23:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-22"
+     ],
+     "story": "pl-L1-22",
+     "count": 8
+    },
+    {
      "id": "pl-L1-23:words",
      "type": "words",
      "title": "Słowa",
@@ -1701,18 +2495,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-23:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-23"
+    },
+    {
+     "id": "pl-L1-23:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-23",
+     "items": "cards",
+     "cards": [
+      "wrzesień",
+      "boleć",
+      "liść",
+      "nóż",
+      "wstawać",
+      "nisko",
+      "nieść",
+      "kropka"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-23:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "past:T2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-23:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-23"
     },
     {
      "id": "pl-L1-23:sentences",
@@ -1749,6 +2562,12 @@
       "las",
       "grzyb"
      ]
+    },
+    {
+     "id": "pl-L1-23:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-23"
     }
    ]
   },
@@ -1762,6 +2581,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-24:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-23"
+     ],
+     "story": "pl-L1-23",
+     "count": 8
+    },
+    {
      "id": "pl-L1-24:words",
      "type": "words",
      "title": "Słowa",
@@ -1770,18 +2599,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-24:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-24"
+    },
+    {
+     "id": "pl-L1-24:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-24",
+     "items": "cards",
+     "cards": [
+      "kościół",
+      "dziwny",
+      "szczęście",
+      "znak",
+      "zapraszać",
+      "poświęcić",
+      "dzielić się",
+      "malować"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-24:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "past:T2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-24:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-24"
     },
     {
      "id": "pl-L1-24:sentences",
@@ -1818,6 +2666,12 @@
       "święta",
       "rodzina"
      ]
+    },
+    {
+     "id": "pl-L1-24:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-24"
     }
    ]
   },
@@ -1831,6 +2685,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-25:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-24"
+     ],
+     "story": "pl-L1-24",
+     "count": 8
+    },
+    {
      "id": "pl-L1-25:words",
      "type": "words",
      "title": "Słowa",
@@ -1839,18 +2703,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-25:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-25"
+    },
+    {
+     "id": "pl-L1-25:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-25",
+     "items": "cards",
+     "cards": [
+      "początek",
+      "maj",
+      "idealny",
+      "dumny",
+      "przeszkadzać",
+      "przestawać",
+      "drewno",
+      "gitara"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-25:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "past:T3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L1-25:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-25"
     },
     {
      "id": "pl-L1-25:sentences",
@@ -1887,6 +2770,12 @@
       "grill",
       "deszcz"
      ]
+    },
+    {
+     "id": "pl-L1-25:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-25"
     }
    ]
   },
@@ -1911,7 +2800,13 @@
       "u-pl-L1-24",
       "u-pl-L1-25"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -1925,6 +2820,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-26:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-25"
+     ],
+     "story": "pl-L1-25",
+     "count": 8
+    },
+    {
      "id": "pl-L1-26:words",
      "type": "words",
      "title": "Słowa",
@@ -1933,18 +2838,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-26:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-26"
+    },
+    {
+     "id": "pl-L1-26:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-26",
+     "items": "cards",
+     "cards": [
+      "pokazywać",
+      "rozmawiać",
+      "karta",
+      "mocny",
+      "model",
+      "smutny",
+      "gruby",
+      "wymyślić"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-26:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "past:T3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-26:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-26"
     },
     {
      "id": "pl-L1-26:sentences",
@@ -1981,6 +2905,12 @@
       "telefon",
       "kupić"
      ]
+    },
+    {
+     "id": "pl-L1-26:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-26"
     }
    ]
   },
@@ -1994,6 +2924,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-27:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-26"
+     ],
+     "story": "pl-L1-26",
+     "count": 8
+    },
+    {
      "id": "pl-L1-27:words",
      "type": "words",
      "title": "Słowa",
@@ -2002,18 +2942,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-27:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-27"
+    },
+    {
+     "id": "pl-L1-27:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-27",
+     "items": "cards",
+     "cards": [
+      "rodzaj",
+      "ogromny",
+      "składać",
+      "jasny",
+      "ściana",
+      "narzędzie",
+      "dodawać",
+      "martwić się"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-27:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-27:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-27"
     },
     {
      "id": "pl-L1-27:sentences",
@@ -2050,6 +3009,12 @@
       "zapraszać",
       "mieszkanie"
      ]
+    },
+    {
+     "id": "pl-L1-27:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-27"
     }
    ]
   },
@@ -2063,6 +3028,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-28:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-27"
+     ],
+     "story": "pl-L1-27",
+     "count": 8
+    },
+    {
      "id": "pl-L1-28:words",
      "type": "words",
      "title": "Słowa",
@@ -2071,18 +3046,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-28:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-28"
+    },
+    {
+     "id": "pl-L1-28:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-28",
+     "items": "cards",
+     "cards": [
+      "tysiąc",
+      "lipiec",
+      "przód",
+      "ręcznik",
+      "wiać",
+      "wynajmować",
+      "apetyt",
+      "zawracać"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-28:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-28:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-28"
     },
     {
      "id": "pl-L1-28:sentences",
@@ -2119,6 +3113,12 @@
       "jezioro",
       "łódka"
      ]
+    },
+    {
+     "id": "pl-L1-28:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-28"
     }
    ]
   },
@@ -2132,6 +3132,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-29:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-28"
+     ],
+     "story": "pl-L1-28",
+     "count": 8
+    },
+    {
      "id": "pl-L1-29:words",
      "type": "words",
      "title": "Słowa",
@@ -2140,18 +3150,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-29:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-29"
+    },
+    {
+     "id": "pl-L1-29:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-29",
+     "items": "cards",
+     "cards": [
+      "gra",
+      "letni",
+      "ciągle",
+      "bohater",
+      "brzuch",
+      "lać",
+      "zepsuć się",
+      "szynka"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-29:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-29:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-29"
     },
     {
      "id": "pl-L1-29:sentences",
@@ -2188,6 +3217,12 @@
       "burza",
       "prąd"
      ]
+    },
+    {
+     "id": "pl-L1-29:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-29"
     }
    ]
   },
@@ -2201,6 +3236,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L1-30:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L1-29"
+     ],
+     "story": "pl-L1-29",
+     "count": 8
+    },
+    {
      "id": "pl-L1-30:words",
      "type": "words",
      "title": "Słowa",
@@ -2209,18 +3254,37 @@
      "count": 8
     },
     {
+     "id": "pl-L1-30:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L1-30"
+    },
+    {
+     "id": "pl-L1-30:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L1-30",
+     "items": "cards",
+     "cards": [
+      "historia",
+      "lato",
+      "kończyć",
+      "opowiadać",
+      "łza",
+      "świeży",
+      "podnosić",
+      "kosz"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L1-30:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "review",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L1-30:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L1-30"
     },
     {
      "id": "pl-L1-30:sentences",
@@ -2257,6 +3321,12 @@
       "dziękować",
       "przyjaźń"
      ]
+    },
+    {
+     "id": "pl-L1-30:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L1-30"
     }
    ]
   },
@@ -2281,7 +3351,13 @@
       "u-pl-L1-29",
       "u-pl-L1-30"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -2303,18 +3379,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-01:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-01"
+    },
+    {
+     "id": "pl-L2-01:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-01",
+     "items": "cards",
+     "cards": [
+      "dostać",
+      "przyjaciel",
+      "wynosić",
+      "postanowić",
+      "kamienica",
+      "troska",
+      "zamieszkać",
+      "kaucja"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-01:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I1",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L2-01:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-01"
     },
     {
      "id": "pl-L2-01:sentences",
@@ -2350,6 +3445,12 @@
       "mieszkanie",
       "pokój"
      ]
+    },
+    {
+     "id": "pl-L2-01:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-01"
     }
    ]
   },
@@ -2363,6 +3464,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-02:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-01"
+     ],
+     "story": "pl-L2-01",
+     "count": 8
+    },
+    {
      "id": "pl-L2-02:words",
      "type": "words",
      "title": "Słowa",
@@ -2371,18 +3482,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-02:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-02"
+    },
+    {
+     "id": "pl-L2-02:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-02",
+     "items": "cards",
+     "cards": [
+      "jako",
+      "firma",
+      "zespół",
+      "zwłaszcza",
+      "przedstawić",
+      "specjalista",
+      "turystyczny",
+      "tramwaj"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-02:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I1",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L2-02:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-02"
     },
     {
      "id": "pl-L2-02:sentences",
@@ -2418,6 +3548,12 @@
       "pracowałem",
       "biuro"
      ]
+    },
+    {
+     "id": "pl-L2-02:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-02"
     }
    ]
   },
@@ -2431,6 +3567,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-03:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-02"
+     ],
+     "story": "pl-L2-02",
+     "count": 8
+    },
+    {
      "id": "pl-L2-03:words",
      "type": "words",
      "title": "Słowa",
@@ -2439,18 +3585,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-03:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-03"
+    },
+    {
+     "id": "pl-L2-03:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-03",
+     "items": "cards",
+     "cards": [
+      "szukać",
+      "środek",
+      "ulica",
+      "następny",
+      "kontrola",
+      "klient",
+      "świeży",
+      "ciasto"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-03:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I2",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L2-03:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-03"
     },
     {
      "id": "pl-L2-03:sentences",
@@ -2486,6 +3651,12 @@
       "piekarnia",
       "świeży"
      ]
+    },
+    {
+     "id": "pl-L2-03:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-03"
     }
    ]
   },
@@ -2499,6 +3670,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-04:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-03"
+     ],
+     "story": "pl-L2-03",
+     "count": 8
+    },
+    {
      "id": "pl-L2-04:words",
      "type": "words",
      "title": "Słowa",
@@ -2507,18 +3688,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-04:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-04"
+    },
+    {
+     "id": "pl-L2-04:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-04",
+     "items": "cards",
+     "cards": [
+      "zasada",
+      "głównie",
+      "klub",
+      "tłumaczyć",
+      "flaga",
+      "radość",
+      "przerwa",
+      "kolejka"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-04:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I2",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L2-04:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-04"
     },
     {
      "id": "pl-L2-04:sentences",
@@ -2554,6 +3754,12 @@
       "mecz",
       "kibice"
      ]
+    },
+    {
+     "id": "pl-L2-04:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-04"
     }
    ]
   },
@@ -2567,6 +3773,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-05:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-04"
+     ],
+     "story": "pl-L2-04",
+     "count": 8
+    },
+    {
      "id": "pl-L2-05:words",
      "type": "words",
      "title": "Słowa",
@@ -2575,18 +3791,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-05:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-05"
+    },
+    {
+     "id": "pl-L2-05:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-05",
+     "items": "cards",
+     "cards": [
+      "siebie",
+      "trochę",
+      "ważny",
+      "żona",
+      "sąsiad",
+      "ogród",
+      "zdążyć",
+      "doceniać"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-05:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I3",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L2-05:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-05"
     },
     {
      "id": "pl-L2-05:sentences",
@@ -2622,6 +3857,12 @@
       "urodziny",
       "tort"
      ]
+    },
+    {
+     "id": "pl-L2-05:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-05"
     }
    ]
   },
@@ -2646,7 +3887,13 @@
       "u-pl-L2-04",
       "u-pl-L2-05"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   },
@@ -2660,6 +3907,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-06:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-05"
+     ],
+     "story": "pl-L2-05",
+     "count": 8
+    },
+    {
      "id": "pl-L2-06:words",
      "type": "words",
      "title": "Słowa",
@@ -2668,18 +3925,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-06:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-06"
+    },
+    {
+     "id": "pl-L2-06:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-06",
+     "items": "cards",
+     "cards": [
+      "nadzieja",
+      "cena",
+      "woleć",
+      "boleć",
+      "zapisać",
+      "róg",
+      "laska",
+      "gorączka"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-06:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I3",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L2-06:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-06"
     },
     {
      "id": "pl-L2-06:sentences",
@@ -2715,6 +3991,12 @@
       "boleć",
       "lekarz"
      ]
+    },
+    {
+     "id": "pl-L2-06:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-06"
     }
    ]
   },
@@ -2728,6 +4010,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-07:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-06"
+     ],
+     "story": "pl-L2-06",
+     "count": 8
+    },
+    {
      "id": "pl-L2-07:words",
      "type": "words",
      "title": "Słowa",
@@ -2736,18 +4028,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-07:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-07"
+    },
+    {
+     "id": "pl-L2-07:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-07",
+     "items": "cards",
+     "cards": [
+      "rynek",
+      "trwać",
+      "dzielnica",
+      "zatrzymać się",
+      "żydowski",
+      "drewniany",
+      "pudełko",
+      "ostrzegać"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-07:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I4",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L2-07:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-07"
     },
     {
      "id": "pl-L2-07:sentences",
@@ -2783,6 +4094,12 @@
       "być",
       "widzieć"
      ]
+    },
+    {
+     "id": "pl-L2-07:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-07"
     }
    ]
   },
@@ -2796,6 +4113,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-08:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-07"
+     ],
+     "story": "pl-L2-07",
+     "count": 8
+    },
+    {
      "id": "pl-L2-08:words",
      "type": "words",
      "title": "Słowa",
@@ -2804,18 +4131,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-08:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-08"
+    },
+    {
+     "id": "pl-L2-08:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-08",
+     "items": "cards",
+     "cards": [
+      "wcześniej",
+      "natomiast",
+      "noga",
+      "zaproponować",
+      "banda",
+      "kółko",
+      "zdziwiony",
+      "kask"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-08:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I4",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L2-08:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-08"
     },
     {
      "id": "pl-L2-08:sentences",
@@ -2851,6 +4197,12 @@
       "śnieg",
       "być"
      ]
+    },
+    {
+     "id": "pl-L2-08:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-08"
     }
    ]
   },
@@ -2864,6 +4216,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-09:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-08"
+     ],
+     "story": "pl-L2-08",
+     "count": 8
+    },
+    {
      "id": "pl-L2-09:words",
      "type": "words",
      "title": "Słowa",
@@ -2872,18 +4234,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-09:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-09"
+    },
+    {
+     "id": "pl-L2-09:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-09",
+     "items": "cards",
+     "cards": [
+      "połowa",
+      "mózg",
+      "ucho",
+      "wystąpić",
+      "organizator",
+      "publiczność",
+      "notatka",
+      "zeszyt"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-09:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I5",
      "mode": "learn",
      "count": 6
-    },
-    {
-     "id": "pl-L2-09:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-09"
     },
     {
      "id": "pl-L2-09:sentences",
@@ -2919,6 +4300,12 @@
       "być",
       "o"
      ]
+    },
+    {
+     "id": "pl-L2-09:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-09"
     }
    ]
   },
@@ -2932,6 +4319,16 @@
    "part": null,
    "nodes": [
     {
+     "id": "pl-L2-10:warmup",
+     "type": "warmup",
+     "title": "Rozgrzewka",
+     "from_units": [
+      "u-pl-L2-09"
+     ],
+     "story": "pl-L2-09",
+     "count": 8
+    },
+    {
      "id": "pl-L2-10:words",
      "type": "words",
      "title": "Słowa",
@@ -2940,18 +4337,37 @@
      "count": 8
     },
     {
+     "id": "pl-L2-10:story",
+     "type": "story",
+     "title": "Opowiadanie",
+     "story": "pl-L2-10"
+    },
+    {
+     "id": "pl-L2-10:storywords",
+     "type": "words",
+     "title": "Słowa z historii",
+     "story": "pl-L2-10",
+     "items": "cards",
+     "cards": [
+      "próbować",
+      "ogromny",
+      "plac",
+      "minąć",
+      "tymczasem",
+      "zamek",
+      "kapelusz",
+      "owca"
+     ],
+     "count": 8,
+     "phase": "after_story"
+    },
+    {
      "id": "pl-L2-10:grammar",
      "type": "grammar",
      "title": "Gramatyka",
      "ref": "instrumental:I5",
      "mode": "practice",
      "count": 6
-    },
-    {
-     "id": "pl-L2-10:story",
-     "type": "story",
-     "title": "Opowiadanie",
-     "story": "pl-L2-10"
     },
     {
      "id": "pl-L2-10:sentences",
@@ -2987,6 +4403,12 @@
       "kupić",
       "prezent"
      ]
+    },
+    {
+     "id": "pl-L2-10:reread",
+     "type": "reread",
+     "title": "Przeczytaj jeszcze raz",
+     "story": "pl-L2-10"
     }
    ]
   },
@@ -3011,7 +4433,13 @@
       "u-pl-L2-09",
       "u-pl-L2-10"
      ],
-     "count": 15
+     "count": 15,
+     "mix": {
+      "words": 10,
+      "sentences": 3,
+      "grammar": 2
+     },
+     "prefer": "weak"
     }
    ]
   }
