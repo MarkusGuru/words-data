@@ -1,0 +1,2410 @@
+{
+ "schema": 1,
+ "pair": "it-en",
+ "language": "it",
+ "base": "en",
+ "matching": "Score each rule: +3 if an exercise target starts with one of its codes; +2 per trigger word in the sentence (lowercase); +2 per keyword in the learner's question; weak_triggers count +1 only if the rule has no other match. Keywords and triggers match whole words only. Use the top 2 rules with score >= 2.",
+ "count": 47,
+ "rules": [
+  {
+   "id": "noun-gender",
+   "title": "Gender of nouns",
+   "level": "A1",
+   "rule": "Every noun is masculine or feminine. Nouns in -o are usually masculine, nouns in -a usually feminine. Nouns in -e can be either – learn them with the article (il pane, la notte).",
+   "examples": [
+    {
+     "it": "il libro, la casa",
+     "en": "the book, the house"
+    },
+    {
+     "it": "il fiore, la chiave",
+     "en": "the flower, the key"
+    }
+   ],
+   "exceptions": [
+    "Masculine in -a (often from Greek): il problema, il programma, il sistema, il tema, il clima, il papà.",
+    "Feminine in -o: la mano (pl. le mani), la radio, la foto, la moto, l'auto (short forms of feminine words).",
+    "Nouns in -ista can be both: il/la turista, il/la giornalista."
+   ],
+   "mistakes": [
+    "*la problema → il problema",
+    "*il mano → la mano"
+   ],
+   "codes": [
+    "art.gender",
+    "indef.gender"
+   ],
+   "see": [
+    "noun-plural",
+    "article-definite"
+   ],
+   "triggers": [
+    "auto",
+    "clima",
+    "foto",
+    "mano",
+    "moto",
+    "problema",
+    "programma",
+    "radio",
+    "sistema",
+    "tema"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "feminine",
+    "gender",
+    "masculine",
+    "nouns"
+   ]
+  },
+  {
+   "id": "noun-plural",
+   "title": "Plural of nouns",
+   "level": "A1",
+   "rule": "-o → -i (libro → libri), -a → -e (casa → case), -e → -i (fiore → fiori). Masculine nouns in -a take -i (problema → problemi).",
+   "examples": [
+    {
+     "it": "due libri e tre case",
+     "en": "two books and three houses"
+    },
+    {
+     "it": "i problemi",
+     "en": "the problems"
+    }
+   ],
+   "exceptions": [
+    "Invariable: nouns with a stressed final vowel (la città → le città, il caffè → i caffè), one-syllable nouns (il re → i re), foreign words (il film → i film, il bar → i bar), short forms (la foto → le foto).",
+    "-ca/-ga → -che/-ghe (amica → amiche); -co/-go → usually -chi/-ghi (tedesco → tedeschi, luogo → luoghi), but often -ci after a stressed vowel two syllables back (amico → amici, medico → medici).",
+    "Irregular: l'uomo → gli uomini, l'uovo → le uova, il braccio → le braccia, il dito → le dita, il paio → le paia (feminine in the plural)."
+   ],
+   "mistakes": [
+    "*le cittè / *le citte → le città",
+    "*gli uomi → gli uomini"
+   ],
+   "codes": [
+    "art.number"
+   ],
+   "see": [
+    "noun-gender"
+   ],
+   "triggers": [
+    "amici",
+    "amico",
+    "bar",
+    "braccia",
+    "braccio",
+    "caffè",
+    "città",
+    "dita",
+    "dito",
+    "film",
+    "medici",
+    "medico",
+    "uomini",
+    "uomo",
+    "uova",
+    "uovo"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "nouns",
+    "plural"
+   ]
+  },
+  {
+   "id": "article-definite",
+   "title": "Definite article: il, lo, l', la, i, gli, le",
+   "level": "A1",
+   "rule": "Masculine: il before most consonants (il libro, i libri); lo before s + consonant, z, gn, ps, x, y (lo studente, lo zaino, gli studenti); l' before a vowel (l'amico, plural gli amici). Feminine: la (la casa), l' before a vowel (l'amica), plural always le (le amiche).",
+   "examples": [
+    {
+     "it": "lo zaino e gli occhiali",
+     "en": "the backpack and the glasses"
+    },
+    {
+     "it": "l'albero, gli alberi",
+     "en": "the tree, the trees"
+    }
+   ],
+   "exceptions": [
+    "The article is chosen by the word directly after it: lo studente, but il bravo studente; l'amico, but il vecchio amico.",
+    "Feminine plural is never elided in modern Italian: le amiche (not l'amiche)."
+   ],
+   "mistakes": [
+    "*il studente → lo studente",
+    "*i amici → gli amici",
+    "*il zaino → lo zaino"
+   ],
+   "codes": [
+    "art.lo",
+    "art.elision",
+    "art.number",
+    "art.gender"
+   ],
+   "see": [
+    "article-indefinite",
+    "prep-articulated"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "gli",
+    "l'",
+    "lo"
+   ],
+   "keywords": [
+    "article",
+    "definite",
+    "gli",
+    "il",
+    "lo"
+   ]
+  },
+  {
+   "id": "article-indefinite",
+   "title": "Indefinite article: un, uno, una, un'",
+   "level": "A1",
+   "rule": "Masculine: un (un libro, un amico – no apostrophe!), uno before s + consonant, z, gn, ps (uno studente, uno zaino). Feminine: una (una casa), un' before a vowel (un'amica).",
+   "examples": [
+    {
+     "it": "un amico e un'amica",
+     "en": "a (male) friend and a (female) friend"
+    },
+    {
+     "it": "uno zaino",
+     "en": "a backpack"
+    }
+   ],
+   "exceptions": [
+    "There is no plural indefinite article; use dei/degli/delle (some) or nothing: Ho comprato (delle) mele."
+   ],
+   "mistakes": [
+    "*un'amico → un amico (masculine never takes an apostrophe)",
+    "*un studente → uno studente"
+   ],
+   "codes": [
+    "indef."
+   ],
+   "see": [
+    "article-definite"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "un",
+    "un'",
+    "una",
+    "uno"
+   ],
+   "keywords": [
+    "article",
+    "indefinite",
+    "una",
+    "uno"
+   ]
+  },
+  {
+   "id": "prep-articulated",
+   "title": "Prepositions + article (del, al, nel, …)",
+   "level": "A1",
+   "rule": "di, a, da, in, su merge with the definite article: di + il = del, a + il = al, da + il = dal, in + il = nel, su + il = sul. Same pattern with lo (dello, allo, …), l' (dell', all', …), la (della, alla, …), i (dei, ai, …), gli (degli, agli, …), le (delle, alle, …). in changes to ne- (nel, nello, nella, nei, negli, nelle).",
+   "examples": [
+    {
+     "it": "Il libro è sul tavolo.",
+     "en": "The book is on the table."
+    },
+    {
+     "it": "Vado al mercato.",
+     "en": "I'm going to the market."
+    },
+    {
+     "it": "la casa dei miei genitori",
+     "en": "my parents' house"
+    }
+   ],
+   "exceptions": [
+    "con usually stays separate (con il/col); per, tra, fra never merge."
+   ],
+   "mistakes": [
+    "*in il → nel",
+    "*a il → al",
+    "*di le → delle"
+   ],
+   "codes": [
+    "prep.contract"
+   ],
+   "see": [
+    "prep-place",
+    "article-definite"
+   ],
+   "triggers": [
+    "agli",
+    "all'",
+    "allo",
+    "dagli",
+    "dai",
+    "dall'",
+    "dalle",
+    "dallo",
+    "degli",
+    "dell'",
+    "dello",
+    "negli",
+    "nell'",
+    "nelle",
+    "nello",
+    "sugli",
+    "sui",
+    "sull'",
+    "sulle",
+    "sullo"
+   ],
+   "weak_triggers": [
+    "ai",
+    "al",
+    "alla",
+    "alle",
+    "dal",
+    "dalla",
+    "dei",
+    "del",
+    "della",
+    "delle",
+    "nei",
+    "nel",
+    "nella",
+    "sul",
+    "sulla"
+   ],
+   "keywords": [
+    "article",
+    "del",
+    "nel",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "article-possessive",
+   "title": "Article with possessives (il mio, mia madre)",
+   "level": "A1",
+   "rule": "Possessives normally take the article: il mio libro, la tua casa, i nostri amici. Exception: singular family members without any addition drop it: mia madre, tuo padre, suo fratello.",
+   "examples": [
+    {
+     "it": "Mia sorella vive a Roma.",
+     "en": "My sister lives in Rome."
+    },
+    {
+     "it": "Le mie sorelle vivono a Roma.",
+     "en": "My sisters live in Rome."
+    }
+   ],
+   "exceptions": [
+    "The article comes back with plurals (le mie sorelle), with loro (la loro madre), with diminutives or adjectives (la mia sorellina, la mia cara madre) and usually with mamma/papà (la mia mamma).",
+    "suo/sua agrees with the thing owned, not the owner: Marco e la sua macchina, Anna e il suo libro."
+   ],
+   "mistakes": [
+    "*la mia madre → mia madre",
+    "*mie sorelle → le mie sorelle",
+    "Anna e *sua libro → il suo libro"
+   ],
+   "codes": [],
+   "see": [
+    "article-definite"
+   ],
+   "triggers": [
+    "mia",
+    "mie",
+    "miei",
+    "mio",
+    "nostra",
+    "nostre",
+    "nostri",
+    "nostro",
+    "sua",
+    "sue",
+    "suo",
+    "suoi",
+    "tua",
+    "tue",
+    "tuo",
+    "tuoi",
+    "vostra",
+    "vostre",
+    "vostri",
+    "vostro"
+   ],
+   "weak_triggers": [
+    "loro"
+   ],
+   "keywords": [
+    "article",
+    "madre",
+    "mia",
+    "mio",
+    "possessives"
+   ]
+  },
+  {
+   "id": "article-general",
+   "title": "Article for general meaning, countries, languages",
+   "level": "A2",
+   "rule": "Italian uses the definite article for things in general where English has none: Mi piace il caffè (I like coffee), Il tempo è denaro. Countries, regions and big islands take the article (l'Italia è bella), but not after in: Vivo in Italia.",
+   "examples": [
+    {
+     "it": "Gli italiani amano il calcio.",
+     "en": "Italians love football."
+    },
+    {
+     "it": "Studio l'italiano.",
+     "en": "I study Italian."
+    },
+    {
+     "it": "Parlo italiano.",
+     "en": "I speak Italian."
+    }
+   ],
+   "exceptions": [
+    "With parlare the article for a language is usually dropped: parlo italiano.",
+    "Plural countries keep it after in: negli Stati Uniti."
+   ],
+   "mistakes": [
+    "*Mi piace caffè → Mi piace il caffè",
+    "*Vivo nell'Italia → Vivo in Italia"
+   ],
+   "codes": [
+    "art."
+   ],
+   "see": [
+    "piacere",
+    "prep-place"
+   ],
+   "triggers": [
+    "italia",
+    "italiana",
+    "italiano",
+    "piacciono",
+    "piace"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "article",
+    "countries",
+    "general",
+    "languages"
+   ]
+  },
+  {
+   "id": "prep-place",
+   "title": "Places: a, in, da",
+   "level": "A1",
+   "rule": "a + city or small island: a Roma, a Capri. in + country, region, big island: in Italia, in Toscana, in Sicilia. in + many places and shops: in ufficio, in banca, in farmacia, in pizzeria, in centro, in montagna. a + some fixed places: a casa, a scuola, a teatro, al mare, al cinema. da + a person or their place: dal medico, da Marco, da me.",
+   "examples": [
+    {
+     "it": "Abito a Firenze, in Toscana.",
+     "en": "I live in Florence, in Tuscany."
+    },
+    {
+     "it": "Vado in farmacia e poi dal dottore.",
+     "en": "I go to the pharmacy and then to the doctor's."
+    }
+   ],
+   "exceptions": [
+    "The same preposition is used for 'in' (location) and 'to' (direction): sono a Roma / vado a Roma.",
+    "Shops in -ia take in; others often a or al: al supermercato, al bar, al mercato."
+   ],
+   "mistakes": [
+    "*in Roma → a Roma",
+    "*a Italia → in Italia",
+    "*vado al dottore → vado dal dottore"
+   ],
+   "codes": [],
+   "see": [
+    "prep-da",
+    "prep-articulated"
+   ],
+   "triggers": [
+    "banca",
+    "casa",
+    "centro",
+    "dottore",
+    "farmacia",
+    "mare",
+    "medico",
+    "montagna",
+    "pizzeria",
+    "scuola",
+    "ufficio"
+   ],
+   "weak_triggers": [
+    "a",
+    "da",
+    "in"
+   ],
+   "keywords": [
+    "a or in",
+    "city",
+    "country",
+    "in or a",
+    "place",
+    "places",
+    "preposition"
+   ]
+  },
+  {
+   "id": "prep-da",
+   "title": "The many uses of da",
+   "level": "A2",
+   "rule": "da means: from (vengo da Milano, il treno da Roma); at/to someone's place (da Luca, dal medico); since/for with the present tense (Studio italiano da due anni = I have been studying Italian for two years); purpose (la macchina da scrivere, il costume da bagno); how something should be done (È da fare).",
+   "examples": [
+    {
+     "it": "Vivo qui da cinque anni.",
+     "en": "I have lived here for five years."
+    },
+    {
+     "it": "Ceniamo da Brzuchi.",
+     "en": "We're having dinner at Brzuchi's."
+    }
+   ],
+   "exceptions": [
+    "Origin with essere uses di: Sono di Milano (I'm from Milan); with venire: Vengo da Milano.",
+    "For an action that still continues, Italian uses the present + da, not a past tense."
+   ],
+   "mistakes": [
+    "*Studio italiano per due anni → da due anni",
+    "*Sono da Milano → Sono di Milano"
+   ],
+   "codes": [],
+   "see": [
+    "prep-place"
+   ],
+   "triggers": [
+    "dagli",
+    "dai",
+    "dall'",
+    "dalle",
+    "dallo"
+   ],
+   "weak_triggers": [
+    "da",
+    "dal",
+    "dalla"
+   ],
+   "keywords": []
+  },
+  {
+   "id": "prep-compound",
+   "title": "Compound prepositions: davanti a, vicino a, …",
+   "level": "A1",
+   "rule": "Many place words need a or di before a noun: davanti a (in front of), vicino a (near), accanto a (next to), intorno a (around), di fronte a (opposite), fino a (until/as far as), prima di (before), dopo (after, without di before nouns), sopra/sotto (on/under, di only before pronouns: sotto di me), dentro/fuori (inside/outside, fuori di/da casa).",
+   "examples": [
+    {
+     "it": "Il bar è davanti alla stazione.",
+     "en": "The bar is in front of the station."
+    },
+    {
+     "it": "Abito vicino al mare.",
+     "en": "I live near the sea."
+    },
+    {
+     "it": "Prima di cena",
+     "en": "Before dinner"
+    }
+   ],
+   "exceptions": [
+    "Without a noun they are adverbs and stand alone: Abito qui vicino. Ti aspetto davanti."
+   ],
+   "mistakes": [
+    "*davanti la stazione → davanti alla stazione",
+    "*vicino il mare → vicino al mare"
+   ],
+   "codes": [],
+   "see": [
+    "prep-articulated"
+   ],
+   "triggers": [
+    "accanto",
+    "davanti",
+    "dentro",
+    "dopo",
+    "fino",
+    "fronte",
+    "fuori",
+    "intorno",
+    "lontano",
+    "prima",
+    "sopra",
+    "sotto",
+    "vicino"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "compound",
+    "davanti",
+    "prepositions",
+    "vicino"
+   ]
+  },
+  {
+   "id": "adj-agreement",
+   "title": "Adjective agreement",
+   "level": "A1",
+   "rule": "Adjectives agree with the noun in gender and number. Type 1: -o/-a/-i/-e (rosso, rossa, rossi, rosse). Type 2: -e/-i for both genders (grande, grandi). A mixed group (masculine + feminine) takes the masculine plural.",
+   "examples": [
+    {
+     "it": "una casa piccola, due case piccole",
+     "en": "a small house, two small houses"
+    },
+    {
+     "it": "Marco e Anna sono stanchi.",
+     "en": "Marco and Anna are tired."
+    }
+   ],
+   "exceptions": [
+    "Some colour words never change: rosa, viola, blu, beige (le scarpe blu).",
+    "-co/-go adjectives follow the noun pattern: bianco → bianchi, simpatico → simpatici."
+   ],
+   "mistakes": [
+    "*le case piccoli → le case piccole",
+    "*una ragazza intelligenta → intelligente"
+   ],
+   "codes": [],
+   "see": [
+    "adj-position",
+    "adj-bello-buono"
+   ],
+   "triggers": [
+    "blu",
+    "rosa",
+    "viola"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "adjective",
+    "agreement"
+   ]
+  },
+  {
+   "id": "adj-position",
+   "title": "Position of adjectives (before or after the noun)",
+   "level": "A2",
+   "rule": "Most adjectives come after the noun: una casa grande, un vino rosso, la cucina italiana. Colours, nationality, shape, religion and long or specific adjectives always come after. A small group of very common adjectives often comes before the noun: bello, buono, brutto, grande, piccolo, nuovo, vecchio, giovane, lungo, vero, bravo. Before the noun they sound more subjective, evaluative or emphatic; after the noun they are more literal or contrastive. Both orders are usually grammatical.",
+   "examples": [
+    {
+     "it": "È vera arte! / È arte vera.",
+     "en": "It's real art! (emphatic, evaluative) / It's genuine art (stressing authenticity)."
+    },
+    {
+     "it": "una bella giornata",
+     "en": "a lovely day"
+    },
+    {
+     "it": "un libro nuovo",
+     "en": "a (brand-)new book"
+    }
+   ],
+   "exceptions": [
+    "Some adjectives change meaning with position: un vero amico (a true friend) / una storia vera (a true story); un grande uomo (a great man) / un uomo grande (a big man); un povero ragazzo (a poor = unfortunate boy) / un ragazzo povero (a poor = not rich boy); un vecchio amico (an old = long-time friend) / un amico vecchio (an elderly friend); diversi libri (several books) / libri diversi (different books); un nuovo lavoro (another, a new job) / un lavoro nuovo (a brand-new job).",
+    "With molto or an added phrase the adjective goes after: una casa molto bella."
+   ],
+   "mistakes": [
+    "Swapping a common adjective (vero, bello, nuovo…) to the other side is usually not a mistake, only a nuance.",
+    "*un italiano vino → un vino italiano (nationality always after)",
+    "*una rossa macchina → una macchina rossa"
+   ],
+   "codes": [
+    "adj.position"
+   ],
+   "see": [
+    "adj-agreement",
+    "adj-bello-buono"
+   ],
+   "triggers": [
+    "begli",
+    "bei",
+    "bel",
+    "bella",
+    "belle",
+    "belli",
+    "bello",
+    "brava",
+    "brave",
+    "bravi",
+    "bravo",
+    "brutta",
+    "brutto",
+    "buon",
+    "buona",
+    "buone",
+    "buoni",
+    "buono",
+    "certa",
+    "certo",
+    "diverse",
+    "diversi",
+    "giovane",
+    "giovani",
+    "gran",
+    "grande",
+    "grandi",
+    "lunga",
+    "lunghe",
+    "lunghi",
+    "lungo",
+    "nuova",
+    "nuove",
+    "nuovi",
+    "nuovo",
+    "piccola",
+    "piccole",
+    "piccoli",
+    "piccolo",
+    "povera",
+    "povero",
+    "vecchi",
+    "vecchia",
+    "vecchie",
+    "vecchio",
+    "vera",
+    "vere",
+    "veri",
+    "vero"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "adjective",
+    "adjectives",
+    "after",
+    "after the noun",
+    "before",
+    "before the noun",
+    "noun",
+    "order",
+    "position",
+    "word order"
+   ]
+  },
+  {
+   "id": "adj-bello-buono",
+   "title": "bello, buono, quello before a noun",
+   "level": "A2",
+   "rule": "Before a noun, bello and quello change like the definite article: bel/quel (il), bello/quello (lo), bell'/quell' (l'), bella/quella (la), bei/quei (i), begli/quegli (gli), belle/quelle (le). buono before a singular noun changes like un/uno/una/un': buon libro, buono stipendio, buona sera, buon'idea. grande can shorten to gran (un gran caffè).",
+   "examples": [
+    {
+     "it": "un bel ragazzo, dei begli occhi",
+     "en": "a handsome boy, beautiful eyes"
+    },
+    {
+     "it": "Buon appetito! Buona giornata!",
+     "en": "Enjoy your meal! Have a nice day!"
+    },
+    {
+     "it": "quel libro",
+     "en": "that book"
+    }
+   ],
+   "exceptions": [
+    "After the noun or alone they keep the full form: il ragazzo è bello, quello è mio."
+   ],
+   "mistakes": [
+    "*un bello ragazzo → un bel ragazzo",
+    "*quei amici → quegli amici",
+    "*buono giorno → buongiorno/buon giorno"
+   ],
+   "codes": [],
+   "see": [
+    "adj-position",
+    "article-definite"
+   ],
+   "triggers": [
+    "begli",
+    "bei",
+    "bel",
+    "bell'",
+    "buon",
+    "buon'",
+    "gran",
+    "quegli",
+    "quei",
+    "quel",
+    "quell'",
+    "quella",
+    "quelle",
+    "quello"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "before",
+    "bello",
+    "buono",
+    "noun",
+    "quello"
+   ]
+  },
+  {
+   "id": "buono-bravo-bene",
+   "title": "buono, bravo, bene, bello",
+   "level": "A1",
+   "rule": "buono = good in quality or taste, or kind (un buon vino, una persona buona). bravo = good at something, skilled, well-behaved (un bravo cuoco, Bravo! = well done). bene = well, an adverb that goes with verbs (cucina bene, sto bene). bello = beautiful, nice to look at or experience (una bella giornata).",
+   "examples": [
+    {
+     "it": "Maria è una brava cuoca e la pasta è buona.",
+     "en": "Maria is a good cook and the pasta is good."
+    },
+    {
+     "it": "Cucina bene.",
+     "en": "She cooks well."
+    },
+    {
+     "it": "Che bella giornata!",
+     "en": "What a nice day!"
+    }
+   ],
+   "exceptions": [
+    "meglio is the comparative of bene, migliore of buono: cucina meglio, un vino migliore."
+   ],
+   "mistakes": [
+    "*Parla italiano buono → Parla bene l'italiano",
+    "*È un buono studente (meaning skilled) → un bravo studente"
+   ],
+   "codes": [],
+   "see": [
+    "adj-bello-buono",
+    "comparison"
+   ],
+   "triggers": [
+    "bella",
+    "bello",
+    "bene",
+    "brava",
+    "brave",
+    "bravi",
+    "bravo",
+    "buon",
+    "buona",
+    "buone",
+    "buoni",
+    "buono",
+    "meglio",
+    "migliore"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "bello",
+    "bene",
+    "bravo",
+    "buono",
+    "good",
+    "well"
+   ]
+  },
+  {
+   "id": "molto-tanto",
+   "title": "molto, tanto, troppo, poco: agree or not?",
+   "level": "A2",
+   "rule": "Before a noun they are adjectives and agree: molta gente, molti amici, troppe cose, poca acqua. Before an adjective, adverb or after a verb they are adverbs and never change: molto bella, mangia troppo, poco chiaro.",
+   "examples": [
+    {
+     "it": "Ho molti amici molto simpatici.",
+     "en": "I have many very nice friends."
+    },
+    {
+     "it": "Lavora tanto.",
+     "en": "He works a lot."
+    }
+   ],
+   "exceptions": [],
+   "mistakes": [
+    "*una molta bella casa → una casa molto bella",
+    "*molto amici → molti amici"
+   ],
+   "codes": [],
+   "see": [
+    "adj-agreement"
+   ],
+   "triggers": [
+    "molta",
+    "molte",
+    "molti",
+    "molto",
+    "poca",
+    "poche",
+    "pochi",
+    "poco",
+    "tanta",
+    "tante",
+    "tanti",
+    "tanto",
+    "troppa",
+    "troppe",
+    "troppi",
+    "troppo"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "agree",
+    "molto",
+    "poco",
+    "tanto",
+    "troppo"
+   ]
+  },
+  {
+   "id": "comparison",
+   "title": "Comparison: più … di / che, migliore, meglio",
+   "level": "A2",
+   "rule": "più/meno + adjective + di before nouns and pronouns (Marco è più alto di Luca). Use che when comparing two adjectives, verbs, or words after a preposition (più bello che utile; più a Roma che a Milano). Equality: (così) … come / (tanto) … quanto. Superlative: il più / la più … di (la città più bella d'Italia); absolute: -issimo (bellissimo).",
+   "examples": [
+    {
+     "it": "Il treno è più veloce dell'autobus.",
+     "en": "The train is faster than the bus."
+    },
+    {
+     "it": "È più facile leggere che scrivere.",
+     "en": "Reading is easier than writing."
+    }
+   ],
+   "exceptions": [
+    "Irregular: buono → migliore (better), il migliore (the best); cattivo → peggiore; bene → meglio, male → peggio. Not *più buono in formal language (but common for food)."
+   ],
+   "mistakes": [
+    "*più alto che Luca → più alto di Luca",
+    "*più bene → meglio"
+   ],
+   "codes": [],
+   "see": [
+    "buono-bravo-bene"
+   ],
+   "triggers": [
+    "meglio",
+    "meno",
+    "migliore",
+    "migliori",
+    "peggio",
+    "peggiore",
+    "quanto"
+   ],
+   "weak_triggers": [
+    "come",
+    "più"
+   ],
+   "keywords": [
+    "che",
+    "comparison",
+    "meglio",
+    "migliore",
+    "più"
+   ]
+  },
+  {
+   "id": "present-regular",
+   "title": "Present tense: regular verbs",
+   "level": "A1",
+   "rule": "Remove -are/-ere/-ire and add: -are: -o, -i, -a, -iamo, -ate, -ano (parlo, parli, parla, parliamo, parlate, parlano). -ere: -o, -i, -e, -iamo, -ete, -ono. -ire: -o, -i, -e, -iamo, -ite, -ono. Many -ire verbs insert -isc- in all forms except noi/voi: capisco, capisci, capisce, capiamo, capite, capiscono (also finire, preferire, pulire, spedire).",
+   "examples": [
+    {
+     "it": "Parlo italiano e capisco tutto.",
+     "en": "I speak Italian and understand everything."
+    },
+    {
+     "it": "Dormono fino alle dieci.",
+     "en": "They sleep until ten."
+    }
+   ],
+   "exceptions": [
+    "Stress: loro forms are stressed on the stem: PAR-la-no, not par-LA-no."
+   ],
+   "mistakes": [
+    "*capiamo → correct; *capisciamo → capiamo",
+    "*dormisco → dormo (dormire has no -isc-)"
+   ],
+   "codes": [
+    "conj.infinitive",
+    "conj.person",
+    "conj.class",
+    "conj.isc"
+   ],
+   "see": [
+    "present-spelling",
+    "present-irregular"
+   ],
+   "triggers": [],
+   "weak_triggers": [],
+   "keywords": [
+    "present",
+    "regular",
+    "tense",
+    "verbs"
+   ]
+  },
+  {
+   "id": "present-spelling",
+   "title": "Spelling: -care/-gare and -ciare/-giare/-iare",
+   "level": "A1",
+   "rule": "Verbs in -care/-gare add h before i and e to keep the hard sound: cerco, cerchi, cerchiamo; pago, paghi, paghiamo. Verbs in -ciare/-giare/-iare don't double the i: mangio, mangi (not *mangii), mangiamo; studio, studi.",
+   "examples": [
+    {
+     "it": "Paghi tu?",
+     "en": "Are you paying?"
+    },
+    {
+     "it": "Mangiamo insieme.",
+     "en": "Let's eat together."
+    }
+   ],
+   "exceptions": [
+    "Same in the future: cercherò, pagherò, mangerò."
+   ],
+   "mistakes": [
+    "*cerci → cerchi",
+    "*mangii → mangi"
+   ],
+   "codes": [
+    "conj.spelling",
+    "fut.spelling"
+   ],
+   "see": [
+    "present-regular"
+   ],
+   "triggers": [
+    "cerchi",
+    "cominci",
+    "giochi",
+    "mangi",
+    "paghi",
+    "studi"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "-care/-gare",
+    "-ciare/-giare/-iare",
+    "spelling"
+   ]
+  },
+  {
+   "id": "present-irregular",
+   "title": "Present tense: important irregular verbs",
+   "level": "A1",
+   "rule": "The most frequent verbs are irregular and must be learned by heart: essere (sono, sei, è, siamo, siete, sono), avere (ho, hai, ha, abbiamo, avete, hanno), fare (faccio, fai, fa, facciamo, fate, fanno), andare (vado, vai, va, andiamo, andate, vanno), stare, dare, venire (vengo, vieni, viene, veniamo, venite, vengono), dire (dico, dici, dice, diciamo, dite, dicono), uscire (esco, esci, esce, usciamo, uscite, escono), bere (bevo…), and the modals potere (posso), volere (voglio), dovere (devo), sapere (so).",
+   "examples": [
+    {
+     "it": "Vado al mare, vieni anche tu?",
+     "en": "I'm going to the sea, are you coming too?"
+    },
+    {
+     "it": "Non so cosa fare.",
+     "en": "I don't know what to do."
+    }
+   ],
+   "exceptions": [
+    "noi and voi are often regular-looking (andiamo, andate) even when the other forms are not."
+   ],
+   "mistakes": [
+    "*io ando → io vado",
+    "*io veno → io vengo",
+    "*fanno → correct; *faceno → fanno"
+   ],
+   "codes": [
+    "irr."
+   ],
+   "see": [
+    "present-regular",
+    "modals"
+   ],
+   "triggers": [
+    "deve",
+    "devi",
+    "devo",
+    "devono",
+    "dice",
+    "dici",
+    "dicono",
+    "esce",
+    "esco",
+    "escono",
+    "faccio",
+    "fanno",
+    "posso",
+    "possono",
+    "puoi",
+    "può",
+    "sanno",
+    "vado",
+    "vai",
+    "vanno",
+    "vengo",
+    "vengono",
+    "viene",
+    "vieni",
+    "voglio",
+    "vogliono",
+    "vuoi",
+    "vuole"
+   ],
+   "weak_triggers": [
+    "dico",
+    "sa",
+    "sai",
+    "so",
+    "va"
+   ],
+   "keywords": [
+    "irregular",
+    "present",
+    "tense",
+    "verbs"
+   ]
+  },
+  {
+   "id": "subject-pronouns",
+   "title": "Subject pronouns and Lei (formal you)",
+   "level": "A1",
+   "rule": "Subject pronouns (io, tu, lui/lei, noi, voi, loro) are usually left out because the verb ending shows the person: Parlo italiano. Use them for emphasis or contrast: Io pago, tu no. Formal 'you' is Lei (often capitalised) with the 3rd person singular: Lei come sta?",
+   "examples": [
+    {
+     "it": "Come si chiama Lei?",
+     "en": "What is your name? (formal)"
+    },
+    {
+     "it": "Io lavoro, lui dorme.",
+     "en": "I work, he sleeps."
+    }
+   ],
+   "exceptions": [
+    "Formal plural is usually voi in modern Italian."
+   ],
+   "mistakes": [
+    "Overusing io in every sentence sounds unnatural."
+   ],
+   "codes": [],
+   "see": [
+    "present-regular"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "io",
+    "lei",
+    "tu"
+   ],
+   "keywords": [
+    "formal",
+    "lei",
+    "pronouns",
+    "subject",
+    "you"
+   ]
+  },
+  {
+   "id": "essere-stare",
+   "title": "essere vs stare",
+   "level": "A1",
+   "rule": "essere = to be (identity, origin, characteristics, time, location of events): Sono Max, è alto, è tardi. stare = to be in a condition or stay somewhere: Come stai? Sto bene. Sto a casa. stare + gerund = to be doing (Sto mangiando); stare per + infinitive = to be about to.",
+   "examples": [
+    {
+     "it": "Sono stanco ma sto bene.",
+     "en": "I'm tired but I'm fine."
+    },
+    {
+     "it": "Sto per uscire.",
+     "en": "I'm about to go out."
+    }
+   ],
+   "exceptions": [
+    "Location of things/people uses essere in most of Italy: Dov'è la stazione? stare for location is regional."
+   ],
+   "mistakes": [
+    "*Come sei? (for 'how are you') → Come stai?"
+   ],
+   "codes": [],
+   "see": [
+    "stare-gerund"
+   ],
+   "triggers": [
+    "sta",
+    "stai",
+    "stanno",
+    "stare",
+    "state",
+    "stiamo",
+    "sto"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "essere",
+    "stare"
+   ]
+  },
+  {
+   "id": "stare-gerund",
+   "title": "stare + gerund (sto mangiando)",
+   "level": "A2",
+   "rule": "To stress that something is happening right now: stare + gerund. Gerund: -are → -ando (parlando), -ere/-ire → -endo (leggendo, dormendo). Irregular: facendo, dicendo, bevendo. The simple present is also fine for 'now': Che fai? – Leggo.",
+   "examples": [
+    {
+     "it": "Che cosa stai facendo? – Sto cucinando.",
+     "en": "What are you doing? – I'm cooking."
+    }
+   ],
+   "exceptions": [
+    "Not used with essere/avere/stare itself or for the future. Pronouns attach or go before: lo sto facendo / sto facendolo."
+   ],
+   "mistakes": [
+    "*Sto andando domani → Vado domani"
+   ],
+   "codes": [],
+   "see": [
+    "essere-stare"
+   ],
+   "triggers": [
+    "bevendo",
+    "dicendo",
+    "dormendo",
+    "facendo",
+    "leggendo",
+    "mangiando",
+    "parlando",
+    "stando"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "gerund",
+    "mangiando",
+    "stare",
+    "sto"
+   ]
+  },
+  {
+   "id": "avere-expressions",
+   "title": "Expressions with avere",
+   "level": "A1",
+   "rule": "Where English uses 'to be', Italian often uses avere: avere fame/sete (be hungry/thirsty), avere caldo/freddo (be hot/cold), avere sonno, avere fretta, avere paura, avere ragione/torto (be right/wrong), avere bisogno di (need), avere voglia di (feel like), avere … anni (be … years old).",
+   "examples": [
+    {
+     "it": "Ho fame e ho anche sete.",
+     "en": "I'm hungry and thirsty too."
+    },
+    {
+     "it": "Quanti anni hai? – Ho trent'anni.",
+     "en": "How old are you? – I'm thirty."
+    }
+   ],
+   "exceptions": [
+    "For weather use fare: fa caldo/freddo (it's hot/cold)."
+   ],
+   "mistakes": [
+    "*Sono fame → Ho fame",
+    "*Sono trenta anni → Ho trent'anni"
+   ],
+   "codes": [],
+   "see": [
+    "present-irregular"
+   ],
+   "triggers": [
+    "bisogno",
+    "caldo",
+    "fame",
+    "freddo",
+    "fretta",
+    "paura",
+    "ragione",
+    "sete",
+    "sonno",
+    "torto",
+    "voglia"
+   ],
+   "weak_triggers": [
+    "anni"
+   ],
+   "keywords": [
+    "avere",
+    "expressions"
+   ]
+  },
+  {
+   "id": "piacere",
+   "title": "piacere (mi piace, mi piacciono)",
+   "level": "A1",
+   "rule": "piacere works like 'to please': the thing liked is the subject. Singular thing or a verb → piace, plural things → piacciono. The person goes in the indirect object: mi, ti, gli, le, ci, vi, gli (or a me, a te, a Marco for emphasis). Past: essere + piaciuto/a/i/e, agreeing with the thing.",
+   "examples": [
+    {
+     "it": "Mi piace la pizza. Mi piacciono i gatti.",
+     "en": "I like pizza. I like cats."
+    },
+    {
+     "it": "A Max piace leggere.",
+     "en": "Max likes reading."
+    },
+    {
+     "it": "Ti è piaciuta la festa?",
+     "en": "Did you like the party?"
+    }
+   ],
+   "exceptions": [
+    "Same construction: mancare (mi manchi = I miss you), servire (mi serve = I need), sembrare."
+   ],
+   "mistakes": [
+    "*Io piaccio la pizza → Mi piace la pizza",
+    "*Mi piace i gatti → Mi piacciono i gatti",
+    "*Ho piaciuto → Mi è piaciuto"
+   ],
+   "codes": [],
+   "see": [
+    "pron-indirect",
+    "past-aux"
+   ],
+   "triggers": [
+    "manca",
+    "mancano",
+    "manchi",
+    "piacciono",
+    "piace",
+    "piacere",
+    "piaceva",
+    "piacevano",
+    "piaciuta",
+    "piaciute",
+    "piaciuti",
+    "piaciuto",
+    "serve",
+    "servono"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "piacciono",
+    "piace",
+    "piacere"
+   ]
+  },
+  {
+   "id": "modals",
+   "title": "Modal verbs: potere, volere, dovere (+ infinitive)",
+   "level": "A1",
+   "rule": "potere (can), volere (want), dovere (must) and sapere (know how to) are followed directly by an infinitive: Posso entrare? Voglio dormire. Devo lavorare. So nuotare. Pronouns go before the modal or are attached to the infinitive: Lo voglio vedere = Voglio vederlo.",
+   "examples": [
+    {
+     "it": "Puoi aiutarmi? / Mi puoi aiutare?",
+     "en": "Can you help me?"
+    },
+    {
+     "it": "Vorrei un caffè.",
+     "en": "I would like a coffee."
+    }
+   ],
+   "exceptions": [
+    "In the passato prossimo the modal usually takes the auxiliary of the following verb: Sono dovuto partire (partire → essere), Ho dovuto lavorare.",
+    "Polite requests use the conditional: vorrei, potrebbe."
+   ],
+   "mistakes": [
+    "*Posso di entrare → Posso entrare",
+    "*Voglio che vengo → Voglio venire"
+   ],
+   "codes": [
+    "irr.potere",
+    "irr.volere",
+    "irr.dovere",
+    "irr.sapere"
+   ],
+   "see": [
+    "pron-position",
+    "conditional"
+   ],
+   "triggers": [
+    "deve",
+    "devi",
+    "devo",
+    "devono",
+    "dobbiamo",
+    "dovete",
+    "dovrei",
+    "possiamo",
+    "posso",
+    "possono",
+    "potete",
+    "potrei",
+    "puoi",
+    "può",
+    "vogliamo",
+    "voglio",
+    "vogliono",
+    "volete",
+    "vorrei",
+    "vuoi",
+    "vuole"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "dovere",
+    "infinitive",
+    "modal",
+    "potere",
+    "verbs",
+    "volere"
+   ]
+  },
+  {
+   "id": "reflexive",
+   "title": "Reflexive verbs (mi chiamo, mi alzo)",
+   "level": "A1",
+   "rule": "Reflexive verbs use mi, ti, si, ci, vi, si before the conjugated verb: mi lavo, ti alzi, si chiama. In the infinitive the pronoun attaches: alzarsi → devo alzarmi. In the passato prossimo they always take essere: mi sono alzato/a.",
+   "examples": [
+    {
+     "it": "Come ti chiami? – Mi chiamo Max.",
+     "en": "What's your name? – My name is Max."
+    },
+    {
+     "it": "Ci siamo divertiti.",
+     "en": "We had fun."
+    }
+   ],
+   "exceptions": [
+    "Many verbs are reflexive in Italian but not in English: divertirsi (have fun), sbagliarsi (be mistaken), ricordarsi (remember), sedersi (sit down).",
+    "With body parts Italian uses reflexive + article, not a possessive: mi lavo le mani."
+   ],
+   "mistakes": [
+    "*Ho alzato alle sette → Mi sono alzato alle sette",
+    "*Lavo le mie mani → Mi lavo le mani",
+    "Using a reflexive pronoun where the verb isn't reflexive (*mi mangio)."
+   ],
+   "codes": [
+    "reflexive.",
+    "person12.reflexive",
+    "identify.reflexive",
+    "reg.reflexive"
+   ],
+   "see": [
+    "past-aux",
+    "pron-position"
+   ],
+   "triggers": [
+    "alzarsi",
+    "alzo",
+    "chiama",
+    "chiami",
+    "chiamo"
+   ],
+   "weak_triggers": [
+    "ci",
+    "mi",
+    "si",
+    "ti",
+    "vi"
+   ],
+   "keywords": [
+    "alzo",
+    "chiamo",
+    "reflexive",
+    "verbs"
+   ]
+  },
+  {
+   "id": "past-aux",
+   "title": "Passato prossimo: avere or essere?",
+   "level": "A1",
+   "rule": "Passato prossimo = present of avere or essere + past participle. Most verbs take avere (Ho mangiato, Abbiamo visto). essere is used with: most verbs of movement towards a goal (andare, venire, arrivare, partire, entrare, uscire, tornare, cadere), change of state (nascere, morire, diventare, crescere), essere, stare, rimanere, restare, piacere, sembrare, succedere, costare, and all reflexive verbs.",
+   "examples": [
+    {
+     "it": "Ieri ho lavorato e poi sono andato al cinema.",
+     "en": "Yesterday I worked and then went to the cinema."
+    },
+    {
+     "it": "Brzuchi è caduto dalla sedia.",
+     "en": "Brzuchi fell off the chair."
+    }
+   ],
+   "exceptions": [
+    "Movement verbs that describe the activity, not the goal, take avere: ho camminato, ho viaggiato, ho nuotato, ho ballato, ho guidato.",
+    "Some verbs take both: with a direct object avere, without essere: Ho finito il lavoro / Il film è finito; Ho cominciato / La lezione è cominciata; correre: ho corso / sono corso a casa."
+   ],
+   "mistakes": [
+    "*Ho andato → Sono andato",
+    "*Sono mangiato → Ho mangiato",
+    "*Io andato (auxiliary missing) → Sono andato"
+   ],
+   "codes": [
+    "past.aux",
+    "past.missing_aux",
+    "past.present"
+   ],
+   "see": [
+    "past-participle",
+    "past-agreement",
+    "past-vs-imperfect"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "abbiamo",
+    "avete",
+    "ha",
+    "hai",
+    "hanno",
+    "ho",
+    "sei",
+    "siamo",
+    "siete",
+    "sono",
+    "è"
+   ],
+   "keywords": [
+    "auxiliary",
+    "avere",
+    "essere",
+    "essere or avere",
+    "ho",
+    "passato",
+    "passato prossimo",
+    "prossimo",
+    "sono"
+   ]
+  },
+  {
+   "id": "past-participle",
+   "title": "Past participle: regular and irregular",
+   "level": "A1",
+   "rule": "Regular: -are → -ato (parlato), -ere → -uto (venduto), -ire → -ito (dormito). Many common verbs are irregular: fare → fatto, dire → detto, essere/stare → stato, prendere → preso, mettere → messo, vedere → visto, scrivere → scritto, leggere → letto, aprire → aperto, chiudere → chiuso, chiedere → chiesto, rispondere → risposto, venire → venuto, rimanere → rimasto, nascere → nato, morire → morto, bere → bevuto, vivere → vissuto, scegliere → scelto, perdere → perso, correre → corso, offrire → offerto, spendere → speso, decidere → deciso.",
+   "examples": [
+    {
+     "it": "Ho letto il libro che mi hai dato.",
+     "en": "I read the book you gave me."
+    },
+    {
+     "it": "Che cosa hai fatto?",
+     "en": "What did you do?"
+    }
+   ],
+   "exceptions": [
+    "Compound verbs follow their base: ridire → ridetto, promettere → promesso, riaprire → riaperto."
+   ],
+   "mistakes": [
+    "*ho prenduto → ho preso",
+    "*ho vedito → ho visto",
+    "*ho apruto → ho aperto"
+   ],
+   "codes": [
+    "past.participle"
+   ],
+   "see": [
+    "past-aux"
+   ],
+   "triggers": [
+    "aperto",
+    "bevuto",
+    "chiesto",
+    "chiuso",
+    "corso",
+    "deciso",
+    "detto",
+    "fatto",
+    "letto",
+    "messo",
+    "morto",
+    "nato",
+    "offerto",
+    "perso",
+    "preso",
+    "rimasto",
+    "risposto",
+    "scelto",
+    "scritto",
+    "speso",
+    "stato",
+    "venuto",
+    "vissuto",
+    "visto"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "irregular",
+    "participle",
+    "past",
+    "regular"
+   ]
+  },
+  {
+   "id": "past-agreement",
+   "title": "Agreement of the past participle",
+   "level": "A2",
+   "rule": "With essere the participle agrees with the subject like an adjective: Max è andato, Anna è andata, i ragazzi sono andati, le ragazze sono andate. With avere it normally doesn't change: Anna ha mangiato. But it must agree with a direct object pronoun lo, la, li, le (and ne) placed before it: La pizza? L'ho mangiata. I libri? Li ho letti.",
+   "examples": [
+    {
+     "it": "Le ragazze sono arrivate tardi.",
+     "en": "The girls arrived late."
+    },
+    {
+     "it": "Le chiavi? Le ho perse.",
+     "en": "The keys? I lost them."
+    }
+   ],
+   "exceptions": [
+    "With mi/ti/ci/vi as direct objects agreement is optional: Ci hanno visto/visti.",
+    "lo and la elide before ho/hai/ha/hanno (l'ho), li and le do not (li ho, le ho)."
+   ],
+   "mistakes": [
+    "*Anna è andato → Anna è andata",
+    "*La pizza? L'ho mangiato → L'ho mangiata"
+   ],
+   "codes": [
+    "past.agreement"
+   ],
+   "see": [
+    "past-aux",
+    "pron-direct"
+   ],
+   "triggers": [],
+   "weak_triggers": [],
+   "keywords": [
+    "agreement",
+    "participle",
+    "past"
+   ]
+  },
+  {
+   "id": "imperfect",
+   "title": "Imperfetto: forms",
+   "level": "A2",
+   "rule": "Stem of the infinitive + -vo, -vi, -va, -vamo, -vate, -vano with the theme vowel: parlavo, leggevo, dormivo. Very regular. Irregular: essere (ero, eri, era, eravamo, eravate, erano), fare (facevo), dire (dicevo), bere (bevevo), tradurre (traducevo).",
+   "examples": [
+    {
+     "it": "Da bambino giocavo sempre in giardino.",
+     "en": "As a child I always played in the garden."
+    },
+    {
+     "it": "Era tardi e pioveva.",
+     "en": "It was late and it was raining."
+    }
+   ],
+   "exceptions": [],
+   "mistakes": [
+    "*parlevo → parlavo (keep the theme vowel a/e/i)",
+    "*essevo → ero"
+   ],
+   "codes": [
+    "imp."
+   ],
+   "see": [
+    "past-vs-imperfect"
+   ],
+   "triggers": [
+    "aveva",
+    "avevo",
+    "c'era",
+    "era",
+    "erano",
+    "eravamo",
+    "eri",
+    "ero",
+    "faceva",
+    "facevo"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "forms",
+    "imperfetto"
+   ]
+  },
+  {
+   "id": "past-vs-imperfect",
+   "title": "Passato prossimo or imperfetto?",
+   "level": "A2",
+   "rule": "Passato prossimo: completed events, a single action or a sequence of actions, with a clear start/end or a number of times (Ieri sono andato al mare; Ho visto quel film tre volte). Imperfetto: background and description (Era una bella giornata), states and feelings (Ero stanco), habits and repeated actions in the past (Ogni estate andavamo al mare), actions in progress (Mentre cucinavo, …). Typical story pattern: background in imperfetto, new event in passato prossimo: Leggevo quando è suonato il telefono.",
+   "examples": [
+    {
+     "it": "Quando sono arrivato, Brzuchi mangiava già.",
+     "en": "When I arrived, Brzuchi was already eating."
+    },
+    {
+     "it": "Da piccolo andavo spesso dalla nonna.",
+     "en": "As a child I often went to my grandma's."
+    }
+   ],
+   "exceptions": [
+    "Duration that is closed off takes passato prossimo even if long: Ho vissuto a Roma per dieci anni.",
+    "Signal words for imperfetto: mentre, sempre, di solito, ogni giorno/estate, da bambino. For passato prossimo: ieri, una volta, improvvisamente, all'improvviso, alla fine – but the meaning decides, not the word."
+   ],
+   "mistakes": [
+    "*Mentre ho cucinato, è suonato il telefono → Mentre cucinavo",
+    "*Ieri ero al cinema e vedevo un film (single event) → ho visto"
+   ],
+   "codes": [
+    "tense.choice"
+   ],
+   "see": [
+    "imperfect",
+    "past-aux"
+   ],
+   "triggers": [
+    "ieri",
+    "improvvisamente",
+    "improvviso",
+    "mentre",
+    "sempre",
+    "solito"
+   ],
+   "weak_triggers": [
+    "ogni",
+    "volta",
+    "volte"
+   ],
+   "keywords": [
+    "imperfect",
+    "imperfetto",
+    "passato",
+    "passato prossimo",
+    "past tense",
+    "prossimo",
+    "which past"
+   ]
+  },
+  {
+   "id": "future",
+   "title": "Future tense",
+   "level": "A2",
+   "rule": "Infinitive without the final -e + -ò, -ai, -à, -emo, -ete, -anno; -are verbs change a to e: parlerò, leggerò, dormirò. Irregular stems: essere → sarò, avere → avrò, andare → andrò, fare → farò, dare → darò, stare → starò, venire → verrò, volere → vorrò, potere → potrò, dovere → dovrò, sapere → saprò, vedere → vedrò, vivere → vivrò, bere → berrò, rimanere → rimarrò.",
+   "examples": [
+    {
+     "it": "Domani andrò a Roma.",
+     "en": "Tomorrow I'll go to Rome."
+    },
+    {
+     "it": "Saranno le otto.",
+     "en": "It must be about eight o'clock."
+    }
+   ],
+   "exceptions": [
+    "For plans in the near future the present is very common: Domani vado a Roma.",
+    "The future also expresses a guess about the present: Dov'è Max? – Sarà a casa (he's probably at home).",
+    "After quando/se with a future meaning Italian uses the future: Quando arriverò, ti chiamerò."
+   ],
+   "mistakes": [
+    "*parlarò → parlerò",
+    "*andarò → andrò",
+    "*venirò → verrò"
+   ],
+   "codes": [
+    "fut."
+   ],
+   "see": [
+    "conditional"
+   ],
+   "triggers": [
+    "andrò",
+    "avrà",
+    "avrò",
+    "domani",
+    "dovrò",
+    "farò",
+    "potrò",
+    "prossima",
+    "prossimo",
+    "saprò",
+    "saranno",
+    "sarà",
+    "sarò",
+    "vedrò",
+    "verrò",
+    "vorrò"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "future",
+    "tense"
+   ]
+  },
+  {
+   "id": "conditional",
+   "title": "Conditional (vorrei, potresti)",
+   "level": "A2",
+   "rule": "Same stem as the future + -ei, -esti, -ebbe, -emmo, -este, -ebbero: parlerei, sarei, vorrei. Uses: polite requests (Vorrei un caffè. Potrebbe aiutarmi?), wishes (Mi piacerebbe viaggiare), advice (Dovresti dormire di più), and hypotheses (Al tuo posto, andrei).",
+   "examples": [
+    {
+     "it": "Vorrei prenotare un tavolo.",
+     "en": "I'd like to book a table."
+    },
+    {
+     "it": "Dovresti provare la pesca.",
+     "en": "You should try the peach."
+    }
+   ],
+   "exceptions": [
+    "In 'if' sentences about unreal situations: se + imperfect subjunctive + conditional: Se avessi tempo, verrei."
+   ],
+   "mistakes": [
+    "*vorrò un caffè (as a request) → vorrei",
+    "*parlarei → parlerei"
+   ],
+   "codes": [
+    "cond."
+   ],
+   "see": [
+    "future",
+    "modals"
+   ],
+   "triggers": [
+    "andrei",
+    "avrei",
+    "dovrebbe",
+    "dovrei",
+    "dovresti",
+    "farei",
+    "piacerebbe",
+    "potrebbe",
+    "potrei",
+    "potresti",
+    "sarebbe",
+    "sarei",
+    "vorrebbe",
+    "vorrei",
+    "vorresti"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "conditional",
+    "potresti",
+    "vorrei"
+   ]
+  },
+  {
+   "id": "subjunctive",
+   "title": "Congiuntivo presente (che io sia, che tu abbia)",
+   "level": "B1",
+   "rule": "The subjunctive is used after che when the main clause expresses opinion, belief, doubt, wish, emotion or necessity: Penso che sia vero. Voglio che tu venga. È importante che lui capisca. Also after benché/sebbene, prima che, affinché, a meno che. Forms: -are → -i (che io parli, che tu parli, che lui parli, che parliamo, che parliate, che parlino); -ere/-ire → -a (che io legga, dorma). Irregular: essere (sia), avere (abbia), fare (faccia), andare (vada), venire (venga), potere (possa), volere (voglia), dovere (debba), sapere (sappia), dare (dia), stare (stia).",
+   "examples": [
+    {
+     "it": "Credo che Max abbia fame.",
+     "en": "I think Max is hungry."
+    },
+    {
+     "it": "Spero che tu stia bene.",
+     "en": "I hope you're well."
+    }
+   ],
+   "exceptions": [
+    "Same subject in both clauses → di + infinitive: Penso di avere ragione (not *che io abbia).",
+    "After facts and certainty use the indicative: So che è vero. È chiaro che ha ragione.",
+    "The first three persons are identical, so io/tu are often added: che io sia, che tu sia."
+   ],
+   "mistakes": [
+    "*Penso che è vero → Penso che sia vero (common in speech, but not standard)",
+    "*Voglio che vieni → Voglio che tu venga"
+   ],
+   "codes": [
+    "subj."
+   ],
+   "see": [
+    "conditional"
+   ],
+   "triggers": [
+    "abbia",
+    "abbiano",
+    "affinché",
+    "benché",
+    "credo",
+    "debba",
+    "faccia",
+    "penso",
+    "possa",
+    "sappia",
+    "sebbene",
+    "sia",
+    "siano",
+    "spero",
+    "stia",
+    "vada",
+    "venga",
+    "voglia",
+    "voglio"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "abbia",
+    "che",
+    "congiuntivo",
+    "presente",
+    "sia",
+    "subjunctive"
+   ]
+  },
+  {
+   "id": "imperative",
+   "title": "Imperative (fa', mangia!, non mangiare!)",
+   "level": "A2",
+   "rule": "tu: -are verbs end in -a (parla!, mangia!), -ere/-ire in -i (prendi!, dormi!, finisci!). noi and voi = present tense (andiamo!, venite!). Negative tu = non + infinitive (non parlare!). Formal Lei uses the subjunctive (parli!, prenda!, venga!). Pronouns attach to tu/noi/voi forms (dimmi, mangiala, andiamoci) but go before Lei forms (mi dica).",
+   "examples": [
+    {
+     "it": "Prendi un caffè! Non preoccuparti!",
+     "en": "Have a coffee! Don't worry!"
+    },
+    {
+     "it": "Mi scusi, mi dica.",
+     "en": "Excuse me, go ahead (formal)."
+    }
+   ],
+   "exceptions": [
+    "Short tu forms: va'/vai, fa'/fai, da'/dai, sta'/stai, di'. With pronouns the consonant doubles: dimmi, fallo, dammi, vacci (but gli: dagli)."
+   ],
+   "mistakes": [
+    "*Non parla! (to tu) → Non parlare!",
+    "*Mi dice! (formal) → Mi dica!"
+   ],
+   "codes": [],
+   "see": [
+    "pron-position",
+    "subjunctive"
+   ],
+   "triggers": [
+    "aspetta",
+    "aspetti",
+    "dammi",
+    "dica",
+    "dimmi",
+    "fammi",
+    "guarda",
+    "guardi",
+    "prenda",
+    "scusa",
+    "scusi",
+    "senta",
+    "senti",
+    "venga"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "imperative",
+    "mangia",
+    "mangiare",
+    "non"
+   ]
+  },
+  {
+   "id": "pron-direct",
+   "title": "Direct object pronouns (lo, la, li, le)",
+   "level": "A1",
+   "rule": "Replace the direct object (answers 'what/whom?'): mi, ti, lo (him/it m.), la (her/it f.), ci, vi, li (them m. or mixed), le (them f.). They go before the conjugated verb: Lo vedo. La compro. Lo and la elide before a vowel or h: L'ho visto.",
+   "examples": [
+    {
+     "it": "Il libro? Lo leggo stasera.",
+     "en": "The book? I'll read it tonight."
+    },
+    {
+     "it": "Le mele? Le compro io.",
+     "en": "The apples? I'll buy them."
+    }
+   ],
+   "exceptions": [
+    "Formal 'you' as a direct object is La: La ringrazio.",
+    "lo can also mean 'it' for a whole idea: Lo so."
+   ],
+   "mistakes": [
+    "*Il pane? La compro → Lo compro (agree with the noun)",
+    "*Vedo lo → Lo vedo",
+    "Confusing direct (lo/la) and indirect (gli/le) objects: *Gli vedo → Lo vedo"
+   ],
+   "codes": [
+    "direct3.",
+    "direct.",
+    "person12.",
+    "identify.direct"
+   ],
+   "see": [
+    "pron-indirect",
+    "pron-position",
+    "past-agreement"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "l'",
+    "la",
+    "le",
+    "li",
+    "lo"
+   ],
+   "keywords": [
+    "direct",
+    "direct object",
+    "object",
+    "pronoun",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "pron-indirect",
+   "title": "Indirect object pronouns (gli, le)",
+   "level": "A1",
+   "rule": "Replace a + person (answers 'to whom?'): mi, ti, gli (to him), le (to her; formal Le = to you), ci, vi, gli (to them; formal/written loro after the verb). Verbs like dare, dire, scrivere, telefonare, rispondere, chiedere, piacere take indirect objects: Gli telefono. Le scrivo.",
+   "examples": [
+    {
+     "it": "Scrivo a Maria → Le scrivo.",
+     "en": "I write to Maria → I write to her."
+    },
+    {
+     "it": "Ai ragazzi do un gelato → Gli do un gelato.",
+     "en": "I give the boys an ice cream → I give them an ice cream."
+    }
+   ],
+   "exceptions": [
+    "telefonare a, rispondere a, chiedere a take indirect objects, unlike English 'call him' (Gli telefono, not *Lo telefono). Conversely, aspettare, ascoltare, guardare, cercare take direct objects (Lo aspetto = I wait for him)."
+   ],
+   "mistakes": [
+    "*Lo telefono → Gli telefono",
+    "*Gli aspetto → Lo aspetto",
+    "*Le dico (to him) → Gli dico"
+   ],
+   "codes": [
+    "indirect3.",
+    "indirect.",
+    "identify.indirect"
+   ],
+   "see": [
+    "pron-direct",
+    "piacere",
+    "pron-combined"
+   ],
+   "triggers": [
+    "chiedo",
+    "rispondo",
+    "scrivo",
+    "telefono"
+   ],
+   "weak_triggers": [
+    "dico",
+    "do",
+    "gli",
+    "le"
+   ],
+   "keywords": [
+    "gli",
+    "indirect",
+    "le",
+    "object",
+    "pronoun",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "pron-tonic",
+   "title": "Stressed pronouns (me, te, lui, lei…)",
+   "level": "A1",
+   "rule": "After prepositions and for emphasis or contrast use the stressed forms: me, te, lui, lei, Lei, noi, voi, loro, sé. Con me, per te, da lui. Emphasis: Chiamo te, non lui. A me piace, a te no.",
+   "examples": [
+    {
+     "it": "Vieni con me?",
+     "en": "Are you coming with me?"
+    },
+    {
+     "it": "Questo regalo è per te.",
+     "en": "This present is for you."
+    }
+   ],
+   "exceptions": [
+    "Unstressed (mi, ti, lo…) and stressed (me, te, lui…) forms are never used together for the same object."
+   ],
+   "mistakes": [
+    "*con mi → con me",
+    "*per ti → per te",
+    "*Mi chiama me → Chiama me / Mi chiama"
+   ],
+   "codes": [
+    "tonic.",
+    "prep.needs_stressed",
+    "prep.person"
+   ],
+   "see": [
+    "pron-direct",
+    "pron-indirect"
+   ],
+   "triggers": [
+    "sé"
+   ],
+   "weak_triggers": [
+    "loro",
+    "lui",
+    "me",
+    "noi",
+    "te",
+    "voi"
+   ],
+   "keywords": [
+    "lei…",
+    "lui",
+    "pronouns",
+    "stressed"
+   ]
+  },
+  {
+   "id": "pron-combined",
+   "title": "Combined pronouns (me lo, glielo)",
+   "level": "B1",
+   "rule": "When an indirect and a direct pronoun meet, the indirect comes first and mi/ti/ci/vi/si become me/te/ce/ve/se: me lo, te la, ce li, ve le. gli and le (to him/her/them) both become glie- and join the next pronoun: glielo, gliela, glieli, gliele, gliene.",
+   "examples": [
+    {
+     "it": "Il libro? Te lo presto.",
+     "en": "The book? I'll lend it to you."
+    },
+    {
+     "it": "La lettera? Gliel'ho data.",
+     "en": "The letter? I gave it to him/her."
+    }
+   ],
+   "exceptions": [
+    "The participle still agrees with the direct pronoun: Gliel'ho data (la lettera)."
+   ],
+   "mistakes": [
+    "*Mi lo dai? → Me lo dai?",
+    "*Le lo do → Glielo do"
+   ],
+   "codes": [],
+   "see": [
+    "pron-indirect",
+    "pron-direct"
+   ],
+   "triggers": [
+    "gliel'",
+    "gliela",
+    "gliele",
+    "glieli",
+    "glielo",
+    "gliene"
+   ],
+   "weak_triggers": [
+    "ce",
+    "me",
+    "se",
+    "te",
+    "ve"
+   ],
+   "keywords": [
+    "combined",
+    "glielo",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "pron-position",
+   "title": "Where pronouns go",
+   "level": "A2",
+   "rule": "Unstressed pronouns (mi, lo, gli, ci, ne…) go before the conjugated verb (Lo vedo, Non gli parlo). They attach to the end of an infinitive (without final -e), a gerund, a tu/noi/voi imperative and ecco: vederlo, vedendolo, guardalo!, eccomi. With modal verbs both are possible: Lo posso fare / Posso farlo.",
+   "examples": [
+    {
+     "it": "Voglio comprarlo. / Lo voglio comprare.",
+     "en": "I want to buy it."
+    },
+    {
+     "it": "Eccola!",
+     "en": "Here she is!"
+    }
+   ],
+   "exceptions": [
+    "With the negative tu imperative both: Non farlo! / Non lo fare!"
+   ],
+   "mistakes": [
+    "*Voglio lo comprare → Voglio comprarlo / Lo voglio comprare",
+    "*Vedo lo → Lo vedo"
+   ],
+   "codes": [],
+   "see": [
+    "modals",
+    "imperative",
+    "pron-direct"
+   ],
+   "triggers": [
+    "ecco",
+    "eccola",
+    "eccole",
+    "eccoli",
+    "eccolo",
+    "eccomi"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "pronouns"
+   ]
+  },
+  {
+   "id": "ci-ne",
+   "title": "ci and ne",
+   "level": "A2",
+   "rule": "ci = there / to that place (Vai a Roma? – Sì, ci vado), and with some verbs about a thing: pensarci (think about it), crederci, riuscirci. c'è / ci sono = there is / there are. ci vuole/ci vogliono = it takes (time, things). ne = of it/of them, some, about it: replaces di + something and quantities: Quante mele vuoi? – Ne voglio tre. Che ne pensi?",
+   "examples": [
+    {
+     "it": "C'è un bar qui vicino?",
+     "en": "Is there a bar near here?"
+    },
+    {
+     "it": "Ci vogliono due ore.",
+     "en": "It takes two hours."
+    },
+    {
+     "it": "Hai del pane? – Sì, ne ho.",
+     "en": "Do you have bread? – Yes, I have some."
+    }
+   ],
+   "exceptions": [
+    "With a number or quantity word the ne is required: Ne ho due (not *Ho due).",
+    "Before lo/la/li/le/ne, ci becomes ce: Ce l'ho (I have it), Ce ne sono tre."
+   ],
+   "mistakes": [
+    "*Ho tre (answer to 'quante?') → Ne ho tre",
+    "*Ci è un bar → C'è un bar",
+    "*Ci vuole due ore → Ci vogliono due ore"
+   ],
+   "codes": [],
+   "see": [
+    "pron-position"
+   ],
+   "triggers": [
+    "c'era",
+    "c'è",
+    "ne",
+    "vogliono",
+    "vuole"
+   ],
+   "weak_triggers": [
+    "ce",
+    "ci"
+   ],
+   "keywords": []
+  },
+  {
+   "id": "si-impersonal",
+   "title": "si impersonale (si mangia bene)",
+   "level": "B1",
+   "rule": "si + 3rd person = 'one/people/you in general': In Italia si mangia bene. With a plural object the verb is plural: Si vendono case. Qui si parla italiano. Adjectives after si è take the plural: Quando si è stanchi…",
+   "examples": [
+    {
+     "it": "Come si dice 'thank you' in italiano?",
+     "en": "How do you say 'thank you' in Italian?"
+    },
+    {
+     "it": "Si vendono biciclette.",
+     "en": "Bicycles for sale."
+    }
+   ],
+   "exceptions": [
+    "Past with essere: Si è mangiato bene."
+   ],
+   "mistakes": [
+    "*Si vende case → Si vendono case"
+   ],
+   "codes": [],
+   "see": [
+    "reflexive"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "si"
+   ],
+   "keywords": [
+    "bene",
+    "impersonale",
+    "mangia"
+   ]
+  },
+  {
+   "id": "negation",
+   "title": "Negation (non, non … mai, niente, nessuno)",
+   "level": "A1",
+   "rule": "non goes directly before the verb (and before object pronouns): Non parlo tedesco. Non lo so. Italian uses double negation: non … mai (never), non … niente/nulla (nothing), non … nessuno (nobody), non … più (no longer), non … ancora (not yet), non … neanche (not even).",
+   "examples": [
+    {
+     "it": "Non ho visto nessuno.",
+     "en": "I didn't see anybody."
+    },
+    {
+     "it": "Non mangio mai carne.",
+     "en": "I never eat meat."
+    }
+   ],
+   "exceptions": [
+    "If niente, nessuno or mai comes before the verb, drop non: Nessuno è venuto. Niente è perfetto."
+   ],
+   "mistakes": [
+    "*Ho visto nessuno → Non ho visto nessuno",
+    "*Lo non so → Non lo so"
+   ],
+   "codes": [],
+   "see": [
+    "pron-position"
+   ],
+   "triggers": [
+    "neanche",
+    "nemmeno",
+    "nessuna",
+    "nessuno",
+    "niente",
+    "nulla"
+   ],
+   "weak_triggers": [
+    "ancora",
+    "mai",
+    "non",
+    "più"
+   ],
+   "keywords": [
+    "mai",
+    "negation",
+    "nessuno",
+    "niente",
+    "non"
+   ]
+  },
+  {
+   "id": "questions",
+   "title": "Questions and question words",
+   "level": "A1",
+   "rule": "A yes/no question has the same word order as a statement; only the intonation rises: Parli italiano? Question words come first, and the subject usually goes after the verb: Dove abita Marco? Che cosa fa Anna? chi (who), che cosa/cosa/che (what), dove (where), quando (when), come (how), perché (why), quanto/a/i/e (how much/many), quale/quali (which).",
+   "examples": [
+    {
+     "it": "Quanto costa il gelato?",
+     "en": "How much does the ice cream cost?"
+    },
+    {
+     "it": "Di dove sei?",
+     "en": "Where are you from?"
+    }
+   ],
+   "exceptions": [
+    "Prepositions go before the question word: Con chi esci? Di che cosa parlate? A che ora parte?",
+    "quale loses its e before è: Qual è (no apostrophe)."
+   ],
+   "mistakes": [
+    "*Chi con esci? → Con chi esci?",
+    "*Qual'è → Qual è"
+   ],
+   "codes": [],
+   "see": [],
+   "triggers": [
+    "perché",
+    "qual",
+    "quale",
+    "quali",
+    "quanta",
+    "quante",
+    "quanti",
+    "quanto"
+   ],
+   "weak_triggers": [
+    "che",
+    "chi",
+    "come",
+    "cosa",
+    "dove",
+    "quando"
+   ],
+   "keywords": [
+    "question",
+    "questions"
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Telling the time",
+   "level": "A1",
+   "rule": "Che ora è? / Che ore sono? – Sono le tre (plural, feminine 'le ore'), but È l'una, È mezzogiorno, È mezzanotte. Minutes: le tre e dieci, le tre e un quarto, le tre e mezza, le quattro meno un quarto. 'At' = alle (alle otto), all'una, a mezzogiorno.",
+   "examples": [
+    {
+     "it": "A che ora parte il treno? – Alle nove e mezza.",
+     "en": "What time does the train leave? – At half past nine."
+    }
+   ],
+   "exceptions": [
+    "24-hour clock is common in timetables: alle 18.30 (diciotto e trenta)."
+   ],
+   "mistakes": [
+    "*È le tre → Sono le tre",
+    "*Sono l'una → È l'una"
+   ],
+   "codes": [],
+   "see": [],
+   "triggers": [
+    "all'una",
+    "mezza",
+    "mezzanotte",
+    "mezzo",
+    "mezzogiorno",
+    "quarto"
+   ],
+   "weak_triggers": [
+    "alle",
+    "ora",
+    "ore"
+   ],
+   "keywords": [
+    "time"
+   ]
+  },
+  {
+   "id": "sapere-conoscere",
+   "title": "sapere vs conoscere",
+   "level": "A1",
+   "rule": "sapere = to know a fact or know how to do something: So che è tardi. So nuotare. Sai dov'è? conoscere = to know/be acquainted with a person, place or thing, or to meet for the first time (in the past): Conosco Roma. Conosci Marco? Ho conosciuto Anna ieri.",
+   "examples": [
+    {
+     "it": "Non so dove abita, ma lo conosco.",
+     "en": "I don't know where he lives, but I know him."
+    }
+   ],
+   "exceptions": [
+    "In the passato prossimo conoscere = to meet someone; sapere = to find out: Ho saputo la notizia."
+   ],
+   "mistakes": [
+    "*Conosco nuotare → So nuotare",
+    "*So Roma → Conosco Roma"
+   ],
+   "codes": [],
+   "see": [
+    "present-irregular"
+   ],
+   "triggers": [
+    "conosce",
+    "conoscere",
+    "conosci",
+    "conosciuto",
+    "conosco",
+    "sanno",
+    "sapere",
+    "sappiamo",
+    "saputo"
+   ],
+   "weak_triggers": [
+    "sa",
+    "sai",
+    "so"
+   ],
+   "keywords": [
+    "conoscere",
+    "sapere"
+   ]
+  },
+  {
+   "id": "same-meaning",
+   "title": "Words with (almost) the same meaning",
+   "level": "A1",
+   "rule": "Some everyday pairs are interchangeable in most contexts: ora / adesso (now), già (already), subito / immediatamente (immediately), allora / quindi (so). A learner's answer with the other word of such a pair is correct.",
+   "examples": [
+    {
+     "it": "Ora / Adesso vado.",
+     "en": "I'm leaving now."
+    }
+   ],
+   "exceptions": [
+    "ora also means 'hour' (un'ora); adesso never does."
+   ],
+   "mistakes": [],
+   "codes": [],
+   "see": [],
+   "triggers": [
+    "adesso",
+    "allora",
+    "quindi",
+    "subito"
+   ],
+   "weak_triggers": [
+    "ora"
+   ],
+   "keywords": [
+    "adesso",
+    "interchangeable",
+    "ora",
+    "same meaning",
+    "synonym"
+   ]
+  }
+ ]
+}
