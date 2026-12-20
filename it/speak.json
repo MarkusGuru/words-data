@@ -120,7 +120,55 @@
    "closing": "È stato un piacere, {name}! Buona giornata e a presto!",
    "register": "informal",
    "not_understood": "Scusa, non ho capito bene.",
-   "register_en": "Informal situation: use the familiar form (tu)."
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "questions": [
+    {
+     "intent": "job",
+     "en": "the partner's job",
+     "examples": [
+      "Che lavoro fai?",
+      "E tu, cosa fai?"
+     ],
+     "answer": "Io faccio l'insegnante di musica."
+    },
+    {
+     "intent": "free_time",
+     "en": "the partner's hobbies",
+     "examples": [
+      "Cosa ti piace fare?",
+      "Hai degli hobby?"
+     ],
+     "answer": "A me piace suonare la chitarra."
+    },
+    {
+     "intent": "origin",
+     "en": "where the partner is from",
+     "examples": [
+      "Di dove sei?",
+      "E tu, di dove sei?"
+     ],
+     "answer": "Io sono di Bologna."
+    },
+    {
+     "intent": "languages",
+     "en": "languages the partner speaks",
+     "examples": [
+      "Parli inglese?",
+      "Parli tedesco?"
+     ],
+     "answer": "Un po' di inglese, e sto imparando il tedesco!"
+    },
+    {
+     "intent": "recommend",
+     "en": "a tip for the city",
+     "examples": [
+      "Cosa mi consigli di vedere?",
+      "Dove si mangia bene?"
+     ],
+     "answer": "Devi provare le tagliatelle al ragù in centro!"
+    }
+   ],
+   "unknown_question": "Boh, questo non lo so!"
   },
   {
    "id": "bar",
@@ -205,7 +253,56 @@
    "closing": "Grazie a lei, buona giornata!",
    "register": "formal",
    "not_understood": "Scusi, non ho capito bene.",
-   "register_en": "Formal situation: use the polite form (Lei)."
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "Sono due euro e cinquanta."
+    },
+    {
+     "intent": "card",
+     "en": "pay by card",
+     "examples": [
+      "Posso pagare con la carta?",
+      "Accettate carte?"
+     ],
+     "answer": "Sì, certo, anche con la carta."
+    },
+    {
+     "intent": "toilet",
+     "en": "where the toilet is",
+     "examples": [
+      "Dov'è il bagno?",
+      "C'è un bagno?"
+     ],
+     "answer": "Il bagno è in fondo a destra."
+    },
+    {
+     "intent": "recommend",
+     "en": "a recommendation",
+     "examples": [
+      "Cosa mi consiglia?",
+      "Che cosa è buono?"
+     ],
+     "answer": "Le consiglio il cornetto alla crema, è appena uscito dal forno."
+    },
+    {
+     "intent": "wifi",
+     "en": "wifi",
+     "examples": [
+      "Avete il wifi?",
+      "Qual è la password del wifi?"
+     ],
+     "answer": "Sì, la password è sul cartello alla cassa."
+    }
+   ],
+   "unknown_question": "Mi dispiace, questo non lo so."
   },
   {
    "id": "market",
@@ -289,7 +386,56 @@
    "closing": "Grazie e buona giornata! Alla prossima!",
    "register": "formal",
    "not_understood": "Scusi, non ho capito bene.",
-   "register_en": "Formal situation: use the polite form (Lei)."
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quanto costano?",
+      "Quanto vengono al chilo?",
+      "Quant'è?"
+     ],
+     "answer": "Le pesche sono tre euro al chilo."
+    },
+    {
+     "intent": "origin",
+     "en": "where the produce comes from",
+     "examples": [
+      "Da dove vengono?",
+      "Sono italiane?"
+     ],
+     "answer": "Vengono dalla Toscana, sono di stagione."
+    },
+    {
+     "intent": "taste",
+     "en": "tasting",
+     "examples": [
+      "Posso assaggiare?",
+      "Posso provare?"
+     ],
+     "answer": "Certo, assaggi pure!"
+    },
+    {
+     "intent": "card",
+     "en": "pay by card",
+     "examples": [
+      "Posso pagare con la carta?"
+     ],
+     "answer": "Mi dispiace, qui solo contanti."
+    },
+    {
+     "intent": "recommend",
+     "en": "what is good today",
+     "examples": [
+      "Cosa mi consiglia?",
+      "Cosa è buono oggi?"
+     ],
+     "answer": "Oggi sono buonissime le fragole."
+    }
+   ],
+   "unknown_question": "Mi dispiace, questo non lo so."
   },
   {
    "id": "restaurant",
@@ -388,7 +534,64 @@
    "closing": "Grazie mille, buona serata e tornate a trovarci!",
    "register": "formal",
    "not_understood": "Scusi, non ho capito bene.",
-   "register_en": "Formal situation: use the polite form (Lei)."
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "questions": [
+    {
+     "intent": "recommend",
+     "en": "a recommendation",
+     "examples": [
+      "Cosa ci consiglia?",
+      "Qual è la specialità?"
+     ],
+     "answer": "Vi consiglio la carbonara, è la specialità della casa."
+    },
+    {
+     "intent": "vegetarian",
+     "en": "vegetarian dishes",
+     "examples": [
+      "Avete piatti vegetariani?",
+      "C'è qualcosa senza carne?"
+     ],
+     "answer": "Sì, abbiamo il risotto ai funghi e le melanzane alla parmigiana."
+    },
+    {
+     "intent": "wine",
+     "en": "the house wine",
+     "examples": [
+      "Com'è il vino della casa?",
+      "Che vino avete?"
+     ],
+     "answer": "Il vino della casa è un rosso dei Castelli, molto buono."
+    },
+    {
+     "intent": "price",
+     "en": "the price / the bill",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Il conto, per favore."
+     ],
+     "answer": "Ve lo porto subito."
+    },
+    {
+     "intent": "toilet",
+     "en": "where the toilet is",
+     "examples": [
+      "Dov'è il bagno?"
+     ],
+     "answer": "In fondo a sinistra."
+    },
+    {
+     "intent": "card",
+     "en": "pay by card",
+     "examples": [
+      "Posso pagare con la carta?",
+      "Accettate carte?"
+     ],
+     "answer": "Sì, certo, anche con la carta."
+    }
+   ],
+   "unknown_question": "Mi dispiace, questo non lo so."
   },
   {
    "id": "station",
@@ -487,7 +690,75 @@
    "closing": "Ecco il biglietto. Buon viaggio!",
    "register": "formal",
    "not_understood": "Scusi, non ho capito bene.",
-   "register_en": "Formal situation: use the polite form (Lei)."
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene il biglietto?"
+     ],
+     "answer": "Sono trentadue euro, andata e ritorno in seconda classe."
+    },
+    {
+     "intent": "platform",
+     "en": "the platform",
+     "examples": [
+      "Da che binario parte?",
+      "Qual è il binario?"
+     ],
+     "answer": "Il treno parte dal binario otto."
+    },
+    {
+     "intent": "time",
+     "en": "departure and arrival time",
+     "examples": [
+      "A che ora parte?",
+      "Quando arriva?",
+      "A che ora arriva a Firenze?"
+     ],
+     "answer": "Parte alle dieci e un quarto e arriva alle undici e cinquanta."
+    },
+    {
+     "intent": "validate",
+     "en": "validating the ticket",
+     "examples": [
+      "Devo convalidare il biglietto?",
+      "Devo timbrare il biglietto?"
+     ],
+     "answer": "No, con questo biglietto non serve."
+    },
+    {
+     "intent": "duration",
+     "en": "how long the trip takes",
+     "examples": [
+      "Quanto dura il viaggio?",
+      "Quanto ci vuole?"
+     ],
+     "answer": "Circa un'ora e mezza."
+    },
+    {
+     "intent": "change",
+     "en": "changing trains",
+     "examples": [
+      "Devo cambiare?",
+      "È diretto?"
+     ],
+     "answer": "No, è un treno diretto."
+    },
+    {
+     "intent": "card",
+     "en": "pay by card",
+     "examples": [
+      "Posso pagare con la carta?",
+      "Accettate carte?"
+     ],
+     "answer": "Sì, certo, anche con la carta."
+    }
+   ],
+   "unknown_question": "Mi dispiace, questo non lo so."
   },
   {
    "id": "hotel",
@@ -570,7 +841,63 @@
    "closing": "Ecco la chiave, camera 12, al secondo piano. Buona permanenza!",
    "register": "formal",
    "not_understood": "Scusi, non ho capito bene.",
-   "register_en": "Formal situation: use the polite form (Lei)."
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "questions": [
+    {
+     "intent": "breakfast",
+     "en": "breakfast times",
+     "examples": [
+      "A che ora è la colazione?",
+      "La colazione è inclusa?"
+     ],
+     "answer": "La colazione è inclusa, dalle sette alle dieci."
+    },
+    {
+     "intent": "wifi",
+     "en": "wifi",
+     "examples": [
+      "C'è il wifi?",
+      "Qual è la password?"
+     ],
+     "answer": "Il wifi è gratis, la password è sulla chiave."
+    },
+    {
+     "intent": "checkout",
+     "en": "check-out time",
+     "examples": [
+      "A che ora è il check-out?",
+      "Entro che ora devo lasciare la camera?"
+     ],
+     "answer": "Il check-out è entro le undici."
+    },
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa a notte?",
+      "Quanto costa?"
+     ],
+     "answer": "Sono centoventi euro a notte, colazione inclusa."
+    },
+    {
+     "intent": "luggage",
+     "en": "leaving luggage",
+     "examples": [
+      "Posso lasciare le valigie qui?"
+     ],
+     "answer": "Sì, certo, le teniamo noi."
+    },
+    {
+     "intent": "recommend",
+     "en": "a tip for the city",
+     "examples": [
+      "Cosa mi consiglia di vedere?",
+      "Dove si mangia bene?"
+     ],
+     "answer": "Vada a vedere il Ponte di Rialto, e per cena le consiglio una trattoria a Cannaregio."
+    }
+   ],
+   "unknown_question": "Mi dispiace, questo non lo so."
   },
   {
    "id": "directions",
@@ -638,7 +965,44 @@
    "closing": "Prego! E se passa, provi le arancine del bar all'angolo!",
    "register": "formal",
    "not_understood": "Scusi, non ho capito bene.",
-   "register_en": "Formal situation: use the polite form (Lei)."
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "questions": [
+    {
+     "intent": "distance",
+     "en": "how far it is",
+     "examples": [
+      "È lontano?",
+      "Quanto ci vuole?"
+     ],
+     "answer": "No, a piedi sono dieci minuti."
+    },
+    {
+     "intent": "bus",
+     "en": "a bus",
+     "examples": [
+      "C'è un autobus?",
+      "Posso prendere l'autobus?"
+     ],
+     "answer": "Sì, il 101 si ferma qui davanti."
+    },
+    {
+     "intent": "walk",
+     "en": "walking",
+     "examples": [
+      "Posso andare a piedi?"
+     ],
+     "answer": "Sì, certo, è vicino."
+    },
+    {
+     "intent": "taxi",
+     "en": "a taxi",
+     "examples": [
+      "Dove trovo un taxi?"
+     ],
+     "answer": "I taxi ci sono davanti alla stazione."
+    }
+   ],
+   "unknown_question": "Mi dispiace, questo non lo so."
   },
   {
    "id": "pharmacy",
@@ -723,7 +1087,56 @@
    "closing": "Ecco a lei. Se non passa in tre giorni, vada dal medico. Guarisca presto!",
    "register": "formal",
    "not_understood": "Scusi, non ho capito bene.",
-   "register_en": "Formal situation: use the polite form (Lei)."
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?"
+     ],
+     "answer": "Sono otto euro e novanta."
+    },
+    {
+     "intent": "dosage",
+     "en": "how to take it",
+     "examples": [
+      "Come lo prendo?",
+      "Quante volte al giorno?"
+     ],
+     "answer": "Una compressa due volte al giorno, dopo i pasti."
+    },
+    {
+     "intent": "prescription",
+     "en": "prescription",
+     "examples": [
+      "Serve la ricetta?",
+      "Ci vuole la ricetta?"
+     ],
+     "answer": "No, per questo non serve la ricetta."
+    },
+    {
+     "intent": "hours",
+     "en": "opening hours",
+     "examples": [
+      "Fino a che ora siete aperti?",
+      "A che ora chiudete?"
+     ],
+     "answer": "Siamo aperti fino alle otto di sera."
+    },
+    {
+     "intent": "card",
+     "en": "pay by card",
+     "examples": [
+      "Posso pagare con la carta?",
+      "Accettate carte?"
+     ],
+     "answer": "Sì, certo, anche con la carta."
+    }
+   ],
+   "unknown_question": "Mi dispiace, questo non lo so."
   }
- ]
+ ],
+ "questions_note_en": "If the learner asks the partner a question, the analysis returns its intent from the scenario's 'questions' (or 'other'). The partner answers with that 'answer' (or 'unknown_question'), then continues with the open step's ask. A question is never 'not understood'. In a step whose ask invites questions (e.g. 'Ha altre domande?'), a question answers the step."
 }
