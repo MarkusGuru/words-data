@@ -3184,17 +3184,16 @@
      {
       "en": "He tastes it again and again – it gets small",
       "match": [
-       "prov",
+       "tante volte",
        "piccol"
       ],
       "main": true
      },
      {
-      "en": "Max laughs / wishes a second cake",
+      "en": "Max laughs / wishes a second cake for Brzuchi",
       "match": [
        "rid",
-       "desider",
-       "second"
+       "desider"
       ],
       "main": true
      }
@@ -3756,21 +3755,21 @@
     "preferito"
    ],
    "retell": {
-    "model_it": "Max e Brzuchi arrivano nel paese della nonna. Tutti salutano il piccolo Max, che è alto due metri. Nonna Rosa ama subito Brzuchi.",
-    "model_en": "Max and Brzuchi arrive in Grandma's village. Everybody greets little Max, who is two meters tall. Grandma Rosa loves Brzuchi right away.",
+    "model_it": "Max e Brzuchi arrivano nel paese della nonna. Tutti salutano il piccolo Max, che è alto due metri. Nonna Rosa è piccola ma ha una voce forte. Brzuchi diventa subito il suo preferito.",
+    "model_en": "Max and Brzuchi arrive in Grandma's village. Everybody greets little Max, who is two meters tall. Grandma Rosa is small but has a strong voice. Brzuchi becomes her favourite right away.",
     "points": [
      {
       "en": "They arrive in Grandma's village",
       "match": [
        "paese",
-       "arriv"
+       "nonn"
       ],
       "main": true
      },
      {
       "en": "Everybody greets 'little Max'",
       "match": [
-       "piccol",
+       "piccolo max",
        "salut"
       ],
       "main": true
@@ -3781,7 +3780,7 @@
        "bass",
        "voce"
       ],
-      "main": false
+      "main": true
      },
      {
       "en": "Brzuchi becomes her favourite",
@@ -3790,7 +3789,7 @@
        "capisce",
        "vita"
       ],
-      "main": false
+      "main": true
      }
     ]
    }

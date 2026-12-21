@@ -298,7 +298,47 @@
     "przepraszać",
     "zamówić",
     "stolik"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi idą do kawiarni. Max bierze filiżankę i filiżanka pęka, bo Max jest za silny. Brzuchi je trzy pączki, a Max nie ma pączka.",
+    "model_en": "Max and Brzuchi go to a café. Max picks up the cup and it breaks, because Max is too strong. Brzuchi eats three doughnuts, and Max has no doughnut.",
+    "points": [
+     {
+      "en": "They go to a café",
+      "match": [
+       "kawiar"
+      ],
+      "main": true
+     },
+     {
+      "en": "The cup breaks – Max is too strong",
+      "match": [
+       "filiżan",
+       "pęk",
+       "silny",
+       "kawał"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats three doughnuts",
+      "match": [
+       "pącz"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max's doughnut never arrives",
+      "match": [
+       "nie ma",
+       "nigdy",
+       "dla ciebie",
+       "dla maxa"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-02",
@@ -608,7 +648,50 @@
     "jabłko",
     "złoty",
     "pusty"
-   ]
+   ],
+   "retell": {
+    "model_pl": "W sobotę Max i Brzuchi robią zakupy na targu. Kupują chleb, ser, jajka i masło. Max bierze całą skrzynkę jabłek jedną ręką. W drodze do domu Brzuchi je prawie wszystkie jabłka.",
+    "model_en": "On Saturday Max and Brzuchi shop at the market. They buy bread, cheese, eggs and butter. Max takes a whole crate of apples with one hand. On the way home Brzuchi eats almost all the apples.",
+    "points": [
+     {
+      "en": "Shopping at the market",
+      "match": [
+       "targ",
+       "zakup"
+      ],
+      "main": true
+     },
+     {
+      "en": "Bread, cheese, eggs, butter",
+      "match": [
+       "chleb",
+       "jajk",
+       "masł"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries a crate of apples with one hand",
+      "match": [
+       "skrzyn",
+       "jedną ręką",
+       "ręk"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats the apples – the crate is empty",
+      "match": [
+       "pust",
+       "wszystkie",
+       "zjad",
+       "je jabł",
+       "je jedno"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-03",
@@ -906,7 +989,45 @@
     "drzewo",
     "podnosić",
     "wracać"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi jadą pociągiem do Krakowa. Po pół godzinie torba z jedzeniem jest pusta. Pociąg staje, bo na torach leży drzewo, i Max podnosi drzewo jedną ręką. Potem Brzuchi zjada drożdżówkę Maxa.",
+    "model_en": "Max and Brzuchi take the train to Kraków. After half an hour the food bag is empty. The train stops because a tree is lying on the tracks, and Max lifts it with one hand. Then Brzuchi eats Max's bun.",
+    "points": [
+     {
+      "en": "By train to Kraków",
+      "match": [
+       "pociąg",
+       "krak"
+      ],
+      "main": true
+     },
+     {
+      "en": "The food bag is empty after half an hour",
+      "match": [
+       "torb",
+       "pust",
+       "kanap"
+      ],
+      "main": true
+     },
+     {
+      "en": "A tree on the tracks – Max lifts it",
+      "match": [
+       "drzew",
+       "tor"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats Max's bun",
+      "match": [
+       "drożdż"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-04",
@@ -1208,7 +1329,56 @@
     "śmiać się",
     "wnuczek",
     "tramwaj"
-   ]
+   ],
+   "retell": {
+    "model_pl": "W niedzielę Max i Brzuchi idą na obiad do babci Zosi. Brzuchi je trzy talerze pierogów. Max podnosi stół jedną ręką, ale Brzuchi nie puszcza talerza z ciastem i wisi w powietrzu.",
+    "model_en": "On Sunday Max and Brzuchi go to Grandma Zosia's for lunch. Brzuchi eats three plates of pierogi. Max lifts the table with one hand, but Brzuchi doesn't let go of the cake plate and hangs in the air.",
+    "points": [
+     {
+      "en": "Sunday lunch at Grandma Zosia's",
+      "match": [
+       "babc",
+       "obiad"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats three plates of pierogi",
+      "match": [
+       "pierog",
+       "talerz"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max lifts the table",
+      "match": [
+       "stół",
+       "stoł",
+       "podnos"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi holds on to the cake and hangs in the air",
+      "match": [
+       "wisi",
+       "powietrz",
+       "ciast",
+       "puszcz"
+      ],
+      "main": true
+     },
+     {
+      "en": "The bag of pierogi is empty in the tram",
+      "match": [
+       "tramwaj",
+       "torb"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-05",
@@ -1497,7 +1667,48 @@
     "światło",
     "krzesło",
     "sto lat"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi są na weselu. Max tańczy z panną młodą, z jej mamą i z babcią. O północy jest wielki tort, ale gaśnie światło i tort znika. Brzuchi ma krem na nosie.",
+    "model_en": "Max and Brzuchi are at a wedding. Max dances with the bride, her mother and her grandmother. At midnight there is a huge cake, but the lights go out and the cake disappears. Brzuchi has cream on his nose.",
+    "points": [
+     {
+      "en": "A wedding",
+      "match": [
+       "wesel",
+       "ślub"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max dances with everyone",
+      "match": [
+       "tańcz",
+       "tańc"
+      ],
+      "main": true
+     },
+     {
+      "en": "A huge cake at midnight",
+      "match": [
+       "tort",
+       "północ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Lights out – the cake is gone, cream on Brzuchi's nose",
+      "match": [
+       "światł",
+       "krem",
+       "nos",
+       "znika",
+       "pust"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-06",
@@ -1800,7 +2011,50 @@
     "szukać",
     "śniadanie",
     "drzwi"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi przyjeżdżają do hotelu w Zakopanem. Winda nie działa, więc Max niesie walizki i Brzuchiego na drugie piętro. Łóżko jest za małe i się łamie. O szóstej rano Brzuchi już czeka na śniadanie.",
+    "model_en": "Max and Brzuchi arrive at a hotel in Zakopane. The lift doesn't work, so Max carries the suitcases and Brzuchi to the second floor. The bed is too small and breaks. At six in the morning Brzuchi is already waiting for breakfast.",
+    "points": [
+     {
+      "en": "A hotel in Zakopane",
+      "match": [
+       "hotel",
+       "zakopan",
+       "gór"
+      ],
+      "main": true
+     },
+     {
+      "en": "No lift – Max carries suitcases and Brzuchi",
+      "match": [
+       "wind",
+       "walizk",
+       "niesie",
+       "nosi",
+       "bierze"
+      ],
+      "main": true
+     },
+     {
+      "en": "The bed breaks",
+      "match": [
+       "łóżk",
+       "łam"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi waits for breakfast at six",
+      "match": [
+       "śniadan",
+       "szóst",
+       "czeka"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-07",
@@ -2112,7 +2366,57 @@
     "ratownik",
     "ryba",
     "umieć"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Latem Max i Brzuchi jadą nad morze. Max płynie daleko, aż do Szwecji, i wraca z dużą rybą. Brzuchi zostaje na plaży i je kanapki, lody i gofry. Wieczorem wszyscy jedzą rybę z grilla.",
+    "model_en": "In summer Max and Brzuchi go to the seaside. Max swims far, all the way to Sweden, and comes back with a big fish. Brzuchi stays on the beach and eats sandwiches, ice cream and waffles. In the evening everyone eats grilled fish.",
+    "points": [
+     {
+      "en": "At the Baltic sea",
+      "match": [
+       "morz",
+       "plaż",
+       "bałtyk"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max swims to Sweden",
+      "match": [
+       "płyn",
+       "pływ",
+       "szwec",
+       "daleko"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats snacks on the beach",
+      "match": [
+       "kanap",
+       "lod",
+       "gofr"
+      ],
+      "main": true
+     },
+     {
+      "en": "Grilled fish for everyone",
+      "match": [
+       "ryb",
+       "grill"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi asks the lifeguard",
+      "match": [
+       "ratown",
+       "martw"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-08",
@@ -2410,7 +2714,46 @@
     "rachunek",
     "portfel",
     "płacić"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi jedzą kolację w restauracji. Brzuchi zamawia wszystko, co poleca kelner. Rachunek jest bardzo długi, a Brzuchi nie ma portfela. Max płaci kartą.",
+    "model_en": "Max and Brzuchi have dinner in a restaurant. Brzuchi orders everything the waiter recommends. The bill is very long, and Brzuchi has no wallet. Max pays by card.",
+    "points": [
+     {
+      "en": "Dinner in a restaurant",
+      "match": [
+       "restaur",
+       "kolac"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi orders everything",
+      "match": [
+       "wszystk",
+       "zamaw",
+       "polec"
+      ],
+      "main": true
+     },
+     {
+      "en": "A very long bill",
+      "match": [
+       "rachun"
+      ],
+      "main": true
+     },
+     {
+      "en": "No wallet – Max pays",
+      "match": [
+       "portfel",
+       "płac",
+       "kart"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-09",
@@ -2695,7 +3038,50 @@
     "grzecznie",
     "spać",
     "kanapa"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max opiekuje się psem sąsiadki, Burkiem. W parku pies zabiera Brzuchiemu kiełbasę. Brzuchi biegnie za psem, ale jest za wolny. Max łapie psa, a wieczorem Brzuchi i Burek śpią razem na kanapie.",
+    "model_en": "Max looks after the neighbour's dog, Burek. In the park the dog takes Brzuchi's sausage. Brzuchi runs after the dog, but he is too slow. Max catches the dog, and in the evening Brzuchi and Burek sleep together on the sofa.",
+    "points": [
+     {
+      "en": "Max looks after the neighbour's dog Burek",
+      "match": [
+       "psa",
+       "psem",
+       "pies",
+       "burk",
+       "sąsiad"
+      ],
+      "main": true
+     },
+     {
+      "en": "The dog steals the sausage",
+      "match": [
+       "kiełbas"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi is too slow",
+      "match": [
+       "woln",
+       "biegn",
+       "ławk"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max catches the dog – they sleep on the sofa",
+      "match": [
+       "kanap",
+       "śpią",
+       "łapie",
+       "złap"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-10",
@@ -2971,7 +3357,54 @@
     "dmuchać",
     "mocno",
     "ogród"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Na urodziny Maxa Brzuchi robi tort. Próbuje tort wiele razy i tort jest bardzo mały. Max dmucha na świeczkę tak mocno, że tort wylatuje przez okno.",
+    "model_en": "For Max's birthday Brzuchi makes a cake. He tastes it many times and the cake becomes very small. Max blows on the candle so hard that the cake flies out of the window.",
+    "points": [
+     {
+      "en": "Max's birthday",
+      "match": [
+       "urodzin"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi makes a cake",
+      "match": [
+       "tort",
+       "piecz",
+       "kuchn"
+      ],
+      "main": true
+     },
+     {
+      "en": "He tastes it – the cake is tiny",
+      "match": [
+       "mały",
+       "próbuj",
+       "kawał"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max blows the cake out of the window",
+      "match": [
+       "okn",
+       "dmuch",
+       "świecz"
+      ],
+      "main": true
+     },
+     {
+      "en": "They order pizza",
+      "match": [
+       "pizz"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-11",
@@ -3266,7 +3699,50 @@
     "wsiadać",
     "budzić się",
     "dopiero"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi są na dworcu i jadą do Gdańska. Max kupuje bilety, a Brzuchi jedzenie. Pociąg ma godzinę opóźnienia i Brzuchi je wszystko. Max niesie śpiącego Brzuchiego do pociągu.",
+    "model_en": "Max and Brzuchi are at the station and are going to Gdańsk. Max buys the tickets and Brzuchi buys food. The train is an hour late and Brzuchi eats everything. Max carries the sleeping Brzuchi onto the train.",
+    "points": [
+     {
+      "en": "At the station – a trip to Gdańsk",
+      "match": [
+       "dworc",
+       "dworzec",
+       "gdańsk"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max buys tickets",
+      "match": [
+       "bilet",
+       "kas"
+      ],
+      "main": true
+     },
+     {
+      "en": "The train is an hour late",
+      "match": [
+       "opóźn",
+       "godzin"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats and falls asleep – Max carries him",
+      "match": [
+       "śpi",
+       "niesie",
+       "na ręce",
+       "je wszystko",
+       "zjada",
+       "pust"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-12",
@@ -3569,7 +4045,43 @@
     "rękawiczka",
     "koc",
     "głowa"
-   ]
+   ],
+   "retell": {
+    "model_pl": "W listopadzie Max potrzebuje kurtki. W sklepie największa kurtka pęka na plecach. Brzuchi przymierza czapkę dla dziecka. Max kupuje koc i sprzedawczyni robi z niego kurtkę.",
+    "model_en": "In November Max needs a jacket. In the shop the biggest jacket splits at the back. Brzuchi tries on a child's hat. Max buys a blanket and the saleswoman makes a jacket out of it.",
+    "points": [
+     {
+      "en": "Max needs a winter jacket",
+      "match": [
+       "kurtk"
+      ],
+      "main": true
+     },
+     {
+      "en": "The biggest jacket splits",
+      "match": [
+       "pęk",
+       "rozmiar",
+       "najwięk"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi tries a child's hat",
+      "match": [
+       "czapk"
+      ],
+      "main": true
+     },
+     {
+      "en": "A blanket becomes the jacket",
+      "match": [
+       "koc"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-13",
@@ -3864,7 +4376,47 @@
     "poważny",
     "niemożliwy",
     "lodówka"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Brzuchi źle się czuje, bo boli go brzuch. Max umawia wizytę u lekarza. Lekarka mówi: przez dwa dni tylko herbata i suchary. Brzuchi jest bardzo smutny.",
+    "model_en": "Brzuchi feels unwell because his stomach hurts. Max makes an appointment with the doctor. The doctor says: for two days only tea and rusks. Brzuchi is very sad.",
+    "points": [
+     {
+      "en": "Brzuchi has a stomach ache",
+      "match": [
+       "boli",
+       "ból",
+       "źle"
+      ],
+      "main": true
+     },
+     {
+      "en": "Yesterday: two pizzas, bigos and cake",
+      "match": [
+       "pizz",
+       "bigos"
+      ],
+      "main": false
+     },
+     {
+      "en": "At the doctor's",
+      "match": [
+       "lekar",
+       "przychodn",
+       "wizyt"
+      ],
+      "main": true
+     },
+     {
+      "en": "Only tea and rusks for two days",
+      "match": [
+       "herbat",
+       "suchar"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-14",
@@ -4169,7 +4721,44 @@
     "zdjęcie",
     "ciepło",
     "pachnieć"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Zimą Max i Brzuchi jadą na narty do Zakopanego. Max pomaga dzieciom zrobić bałwana wysokiego jak dom. Brzuchi przynosi marchewkę na nos, ale zjadł już połowę.",
+    "model_en": "In winter Max and Brzuchi go skiing in Zakopane. Max helps the children make a snowman as tall as a house. Brzuchi brings a carrot for the nose, but he has already eaten half of it.",
+    "points": [
+     {
+      "en": "Skiing in Zakopane",
+      "match": [
+       "nart",
+       "zakopan",
+       "śnieg"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi drinks hot chocolate in the hut",
+      "match": [
+       "schronisk",
+       "czekolad"
+      ],
+      "main": false
+     },
+     {
+      "en": "A snowman as tall as a house",
+      "match": [
+       "bałwan"
+      ],
+      "main": true
+     },
+     {
+      "en": "The half-eaten carrot",
+      "match": [
+       "marchew"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-15",
@@ -4474,7 +5063,44 @@
     "lekki",
     "usta",
     "piosenka"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Babcia Zosia przeprowadza się do mieszkania na czwartym piętrze bez windy. Max niesie pianino i szafę. Brzuchi niesie małe pudełko z dżemem i zjada dżem po drodze.",
+    "model_en": "Grandma Zosia moves to a fourth-floor flat with no lift. Max carries the piano and the wardrobe. Brzuchi carries a small box of jam and eats the jam on the way.",
+    "points": [
+     {
+      "en": "Grandma moves house",
+      "match": [
+       "przeprowadz",
+       "mieszkan"
+      ],
+      "main": true
+     },
+     {
+      "en": "Fourth floor, no lift",
+      "match": [
+       "wind",
+       "piętr"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries the piano and the wardrobe",
+      "match": [
+       "pianin",
+       "szaf"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats the jam",
+      "match": [
+       "dżem"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-16",
@@ -4795,7 +5421,49 @@
     "znaczek",
     "koperta",
     "wyrzucić"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Babcia chce wysłać paczkę do Niemiec. Na poczcie jest długa kolejka. Paczka jest za ciężka, więc Max wyjmuje kiełbasę i ciasto. Babcia mówi, że mogą to zjeść.",
+    "model_en": "Grandma wants to send a parcel to Germany. There is a long queue at the post office. The parcel is too heavy, so Max takes out the sausage and the cake. Grandma says they can eat it.",
+    "points": [
+     {
+      "en": "A parcel to Germany",
+      "match": [
+       "paczk",
+       "niemiec",
+       "niemc"
+      ],
+      "main": true
+     },
+     {
+      "en": "A long queue at the post office",
+      "match": [
+       "poczt",
+       "kolejk",
+       "numer"
+      ],
+      "main": true
+     },
+     {
+      "en": "The parcel is too heavy",
+      "match": [
+       "ciężk",
+       "kilo"
+      ],
+      "main": true
+     },
+     {
+      "en": "Sausage and cake out – they may eat them",
+      "match": [
+       "kiełbas",
+       "ciast",
+       "jedzcie",
+       "zjeść"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-17",
@@ -5102,7 +5770,48 @@
     "raz",
     "wynik",
     "zadowolony"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Dzieci grają w piłkę w parku i Max jest bramkarzem. Nikt nie strzela gola. Brzuchi jest sędzią, ale ma kanapkę w ręce. Max kopie piłkę tak mocno, że leci na dziesiąte piętro.",
+    "model_en": "The children play football in the park and Max is the goalkeeper. Nobody scores. Brzuchi is the referee, but he has a sandwich in his hand. Max kicks the ball so hard that it flies to the tenth floor.",
+    "points": [
+     {
+      "en": "Football with the kids",
+      "match": [
+       "piłk",
+       "mecz",
+       "dziec"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max is the goalkeeper – no goals",
+      "match": [
+       "bramk",
+       "gol"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi referees with a sandwich",
+      "match": [
+       "sędz",
+       "gwizd",
+       "kanap"
+      ],
+      "main": true
+     },
+     {
+      "en": "The ball lands on the tenth floor",
+      "match": [
+       "piętr",
+       "dziesiąt",
+       "blok"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-18",
@@ -5425,7 +6134,44 @@
     "ogon",
     "uciekać",
     "niebezpieczny"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi zwiedzają Warszawę na rowerach. Rower jest za mały dla Maxa. W Łazienkach paw zabiera Brzuchiemu gofra i Brzuchi biegnie za pawiem.",
+    "model_en": "Max and Brzuchi explore Warsaw by bike. The bike is too small for Max. In Łazienki Park a peacock takes Brzuchi's waffle and Brzuchi runs after the peacock.",
+    "points": [
+     {
+      "en": "Warsaw by bike",
+      "match": [
+       "rower"
+      ],
+      "main": true
+     },
+     {
+      "en": "The bike is too small for Max",
+      "match": [
+       "mały",
+       "kolan"
+      ],
+      "main": true
+     },
+     {
+      "en": "Łazienki Park",
+      "match": [
+       "łazienk",
+       "park"
+      ],
+      "main": true
+     },
+     {
+      "en": "A peacock steals the waffle",
+      "match": [
+       "paw",
+       "gofr"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-19",
@@ -5757,7 +6503,46 @@
     "sprzedawać",
     "sprzedawca",
     "płacić"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Brzuchi pracuje w piekarni. Zaczyna o czwartej rano. Sprawdza bułki i dużo ich zjada. Do południa sprzedaje wszystko, ale od jutra musi płacić za bułki.",
+    "model_en": "Brzuchi works in a bakery. He starts at four in the morning. He checks the rolls and eats a lot of them. By noon he sells everything, but from tomorrow he has to pay for the rolls.",
+    "points": [
+     {
+      "en": "A job in a bakery",
+      "match": [
+       "piekarn",
+       "prac"
+      ],
+      "main": true
+     },
+     {
+      "en": "He starts at four a.m.",
+      "match": [
+       "czwart",
+       "rano"
+      ],
+      "main": true
+     },
+     {
+      "en": "He 'checks' the rolls",
+      "match": [
+       "bułk",
+       "bułek",
+       "sprawdz"
+      ],
+      "main": true
+     },
+     {
+      "en": "He sells everything – but must pay for rolls",
+      "match": [
+       "sprzeda",
+       "płac"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-20",
@@ -6060,7 +6845,49 @@
     "zdziwienie",
     "samolot",
     "kręcić"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi lecą do Hiszpanii. Walizka Brzuchiego waży trzydzieści kilogramów. Na kontroli nie można mieć płynów, więc Brzuchi szybko zjada miód i jogurt i pije sok. W samolocie chce wszystko.",
+    "model_en": "Max and Brzuchi fly to Spain. Brzuchi's suitcase weighs thirty kilos. At the security check you can't have liquids, so Brzuchi quickly eats the honey and yogurt and drinks the juice. On the plane he wants everything.",
+    "points": [
+     {
+      "en": "A flight to Spain",
+      "match": [
+       "hiszpan",
+       "lotnisk",
+       "samolot",
+       "lec"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's suitcase weighs 30 kg",
+      "match": [
+       "walizk",
+       "kilo"
+      ],
+      "main": true
+     },
+     {
+      "en": "No liquids at the security check",
+      "match": [
+       "kontrol",
+       "płyn"
+      ],
+      "main": true
+     },
+     {
+      "en": "He eats the honey and yogurt, drinks the juice",
+      "match": [
+       "miód",
+       "miod",
+       "sok",
+       "jogurt"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-21",
@@ -6391,7 +7218,47 @@
     "fotel",
     "złoty",
     "sen"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max ma długie włosy i idzie do fryzjera. Pani Basia strzyże go i Max wygląda młodziej. Brzuchi prawie nie ma włosów, więc dostaje masaż głowy i zasypia.",
+    "model_en": "Max has long hair and goes to the hairdresser. Mrs Basia cuts his hair and Max looks younger. Brzuchi has hardly any hair, so he gets a head massage and falls asleep.",
+    "points": [
+     {
+      "en": "Max's long hair – like a lion",
+      "match": [
+       "włos",
+       "lew"
+      ],
+      "main": true
+     },
+     {
+      "en": "At the hairdresser's",
+      "match": [
+       "fryzjer",
+       "basi",
+       "strzy"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max looks younger",
+      "match": [
+       "młod",
+       "krótk"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi gets a massage and falls asleep",
+      "match": [
+       "masaż",
+       "zasyp",
+       "śpi"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-22",
@@ -6700,7 +7567,50 @@
     "chrapać",
     "podobać się",
     "szczególnie"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi idą do kina. Brzuchi kupuje popcorn, nachos i colę. Je tak głośno, że ludzie się odwracają. Potem zasypia i chrapie.",
+    "model_en": "Max and Brzuchi go to the cinema. Brzuchi buys popcorn, nachos and cola. He eats so loudly that people turn around. Then he falls asleep and snores.",
+    "points": [
+     {
+      "en": "At the cinema",
+      "match": [
+       "kin",
+       "film"
+      ],
+      "main": true
+     },
+     {
+      "en": "Lots of snacks",
+      "match": [
+       "popcorn",
+       "nachos",
+       "żelk",
+       "col"
+      ],
+      "main": true
+     },
+     {
+      "en": "He crunches loudly – people turn round",
+      "match": [
+       "głośn",
+       "ciszej",
+       "chrup",
+       "odwrac"
+      ],
+      "main": true
+     },
+     {
+      "en": "He falls asleep and snores",
+      "match": [
+       "chrap",
+       "śpi",
+       "zasyp"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-23",
@@ -7023,7 +7933,45 @@
     "nieść",
     "boleć",
     "grzybowy"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Babcia Zosia zabiera Maxa i Brzuchiego do lasu na grzyby. Max nic nie znajduje, bo jest za wysoki. Brzuchi znajduje muchomora, który jest trujący. Wieczorem babcia robi zupę grzybową.",
+    "model_en": "Grandma Zosia takes Max and Brzuchi mushroom picking in the forest. Max finds nothing because he is too tall. Brzuchi finds a fly agaric, which is poisonous. In the evening Grandma makes mushroom soup.",
+    "points": [
+     {
+      "en": "Mushroom picking in the forest",
+      "match": [
+       "grzyb",
+       "las"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max is too tall to find any",
+      "match": [
+       "wysok",
+       "nic nie"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi finds a poisonous fly agaric",
+      "match": [
+       "muchomor",
+       "trując",
+       "czerwon"
+      ],
+      "main": true
+     },
+     {
+      "en": "Mushroom soup in the evening",
+      "match": [
+       "zup"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-24",
@@ -7360,7 +8308,47 @@
     "mokry",
     "szczęście",
     "znak"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Na Wielkanoc Max i Brzuchi malują pisanki. W koszyczku jest baranek z cukru, ale znika w drodze. W poniedziałek jest śmigus-dyngus i babcia jest cała mokra.",
+    "model_en": "At Easter Max and Brzuchi paint eggs. In the basket there is a sugar lamb, but it disappears on the way. On Monday it's Wet Monday and Grandma gets soaked.",
+    "points": [
+     {
+      "en": "Easter – painting eggs",
+      "match": [
+       "wielkan",
+       "pisank",
+       "jajk",
+       "malu"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max breaks three eggs",
+      "match": [
+       "pęk"
+      ],
+      "main": false
+     },
+     {
+      "en": "The sugar lamb disappears",
+      "match": [
+       "baran"
+      ],
+      "main": true
+     },
+     {
+      "en": "Wet Monday – Grandma gets wet",
+      "match": [
+       "śmigus",
+       "dyngus",
+       "wod",
+       "mokr"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-25",
@@ -7703,7 +8691,49 @@
     "gitara",
     "struna",
     "przeszkadzać"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Na majówkę przyjaciele jadą nad jezioro. Brzuchi jest szefem grilla. Kiedy pada deszcz, Brzuchi trzyma parasol nad kiełbaskami. Wieczorem wszyscy śpiewają przy ognisku.",
+    "model_en": "On the May long weekend the friends go to a lake. Brzuchi is in charge of the grill. When it rains, Brzuchi holds an umbrella over the sausages. In the evening everyone sings by the campfire.",
+    "points": [
+     {
+      "en": "Camping at a lake in May",
+      "match": [
+       "majówk",
+       "jezior",
+       "namiot"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi is the grill boss",
+      "match": [
+       "grill",
+       "kiełbas"
+      ],
+      "main": true
+     },
+     {
+      "en": "Rain – the umbrella over the sausages",
+      "match": [
+       "deszcz",
+       "parasol",
+       "pada",
+       "mokr"
+      ],
+      "main": true
+     },
+     {
+      "en": "Singing by the campfire",
+      "match": [
+       "ognisk",
+       "gitar",
+       "śpiew"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-26",
@@ -8016,7 +9046,49 @@
     "wpisać",
     "zgadnąć",
     "delikatnie"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max trzyma telefon za mocno i telefon się psuje. W sklepie kupuje nowy telefon w grubym etui. Brzuchi mówi, że hasło to «pierogi».",
+    "model_en": "Max holds his phone too tightly and it breaks. In the shop he buys a new phone in a thick case. Brzuchi says the password should be 'pierogi'.",
+    "points": [
+     {
+      "en": "Max breaks his phone",
+      "match": [
+       "pęk",
+       "psu",
+       "zepsu",
+       "gaśnie",
+       "krach"
+      ],
+      "main": true
+     },
+     {
+      "en": "A phone shop",
+      "match": [
+       "sklep",
+       "sprzedaw"
+      ],
+      "main": true
+     },
+     {
+      "en": "The strongest phone – a thick case",
+      "match": [
+       "etui",
+       "najmocn",
+       "grub"
+      ],
+      "main": true
+     },
+     {
+      "en": "Password 'pierogi'",
+      "match": [
+       "hasł",
+       "pierog"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-27",
@@ -8333,7 +9405,46 @@
     "dodawać",
     "rodzaj",
     "gość"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Ola ma nowe mieszkanie i robi parapetówkę. Max przynosi chleb i sól. Max składa szafę gołymi rękami. Brzuchi przynosi lodówkę pełną jedzenia.",
+    "model_en": "Ola has a new flat and throws a housewarming party. Max brings bread and salt. Max assembles a wardrobe with his bare hands. Brzuchi brings a fridge full of food.",
+    "points": [
+     {
+      "en": "Ola's housewarming party",
+      "match": [
+       "parapet",
+       "mieszkan"
+      ],
+      "main": true
+     },
+     {
+      "en": "Bread and salt as a gift",
+      "match": [
+       "chleb",
+       "sól",
+       "sol"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max builds the wardrobe by hand",
+      "match": [
+       "szaf",
+       "narzędz",
+       "ręk"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's gift: a full fridge",
+      "match": [
+       "lodówk"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-28",
@@ -8666,7 +9777,50 @@
     "sandacz",
     "złowić",
     "apetyt"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi wynajmują żaglówkę na Mazurach. Kiedy nie ma wiatru, Max wiosłuje bardzo szybko. Płyną obok smażalni ryb i muszą wrócić. Wieczorem jedzą sandacza z frytkami.",
+    "model_en": "Max and Brzuchi rent a sailing boat in Masuria. When there's no wind, Max rows very fast. They pass the fish restaurant and have to go back. In the evening they eat zander with chips.",
+    "points": [
+     {
+      "en": "Sailing in Masuria",
+      "match": [
+       "mazur",
+       "żagl",
+       "łód",
+       "jezior"
+      ],
+      "main": true
+     },
+     {
+      "en": "No wind – Max rows",
+      "match": [
+       "wiatr",
+       "wiosł"
+      ],
+      "main": true
+     },
+     {
+      "en": "They pass the fish restaurant",
+      "match": [
+       "smażaln",
+       "wróc",
+       "wrac",
+       "zawrac"
+      ],
+      "main": true
+     },
+     {
+      "en": "Zander and chips in the evening",
+      "match": [
+       "sandacz",
+       "ryb",
+       "frytk"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-29",
@@ -8979,7 +10133,48 @@
     "zapalać",
     "brzuch",
     "bohater"
-   ]
+   ],
+   "retell": {
+    "model_pl": "W czasie burzy nie ma prądu. Max i Brzuchi grają w karty przy świeczkach. Lodówka nie działa, więc Brzuchi zjada jedzenie, żeby je uratować.",
+    "model_en": "During a storm the power goes out. Max and Brzuchi play cards by candlelight. The fridge doesn't work, so Brzuchi eats the food to save it.",
+    "points": [
+     {
+      "en": "A summer storm",
+      "match": [
+       "burz",
+       "grzm",
+       "deszcz"
+      ],
+      "main": true
+     },
+     {
+      "en": "The power goes out",
+      "match": [
+       "prąd",
+       "światł"
+      ],
+      "main": true
+     },
+     {
+      "en": "Cards and games by candlelight",
+      "match": [
+       "świecz",
+       "kart",
+       "gry",
+       "gra"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi 'saves' the fridge food",
+      "match": [
+       "lodówk",
+       "urat"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L1-30",
@@ -9296,7 +10491,50 @@
     "kieliszek",
     "łza",
     "wracać"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Pod koniec lata Max i Brzuchi robią przyjęcie w ogrodzie babci. Przychodzą wszyscy przyjaciele. Brzuchi mówi krótką mowę i dziękuje za jedzenie i przyjaźń. Babcia mówi: «Wracajcie szybko».",
+    "model_en": "At the end of summer Max and Brzuchi throw a party in Grandma's garden. All their friends come. Brzuchi gives a short speech and thanks everyone for the food and the friendship. Grandma says: 'Come back soon'.",
+    "points": [
+     {
+      "en": "An end-of-summer party in Grandma's garden",
+      "match": [
+       "przyjęc",
+       "ogrod",
+       "lat"
+      ],
+      "main": true
+     },
+     {
+      "en": "All their friends come",
+      "match": [
+       "wszyscy",
+       "przyjaciel",
+       "kuba",
+       "basi",
+       "marek"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's short speech – thanks",
+      "match": [
+       "mow",
+       "dzięk",
+       "przemów"
+      ],
+      "main": true
+     },
+     {
+      "en": "'Come back soon' – Poland is a second home",
+      "match": [
+       "wrac",
+       "drugi dom"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-01",
@@ -9618,7 +10856,48 @@
     "garnek",
     "zachwyt",
     "przyjaciel"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max dostał pracę w Warszawie. Razem z Brzuchim wynajęli mieszkanie na Pradze. W kuchni działał tylko jeden palnik. Wieczorem pan Tadeusz przyniósł im garnek żurku.",
+    "model_en": "Max got a job in Warsaw. Together with Brzuchi he rented a flat in Praga. In the kitchen only one burner worked. In the evening Mr Tadeusz brought them a pot of żurek.",
+    "points": [
+     {
+      "en": "Max gets a job in Warsaw",
+      "match": [
+       "prac",
+       "warszaw"
+      ],
+      "main": true
+     },
+     {
+      "en": "A flat in Praga",
+      "match": [
+       "mieszkan",
+       "prag",
+       "kamienic"
+      ],
+      "main": true
+     },
+     {
+      "en": "Only one burner works",
+      "match": [
+       "paln",
+       "kuchen"
+      ],
+      "main": true
+     },
+     {
+      "en": "Mr Tadeusz brings soup",
+      "match": [
+       "tadeusz",
+       "zup",
+       "żur",
+       "garn"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-02",
@@ -9949,7 +11228,47 @@
     "tramwaj",
     "zwłaszcza",
     "sernik"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max zaczął pracę jako tłumacz w biurze. Pani Ewa przedstawiła go zespołowi. Brzuchi przyszedł z pudełkiem pączków. Max zostanie w tej pracy.",
+    "model_en": "Max started work as a translator in an office. Mrs Ewa introduced him to the team. Brzuchi came with a box of doughnuts. Max will stay in this job.",
+    "points": [
+     {
+      "en": "Max's first day as a translator",
+      "match": [
+       "tłumacz",
+       "biur"
+      ],
+      "main": true
+     },
+     {
+      "en": "The boss and colleagues",
+      "match": [
+       "ewa",
+       "ewy",
+       "piotr",
+       "zespo",
+       "szef"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi brings doughnuts",
+      "match": [
+       "pącz"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max will stay (Friday cheesecake)",
+      "match": [
+       "zostan",
+       "sernik"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-03",
@@ -10301,7 +11620,47 @@
     "zmarszczyć",
     "brakować",
     "kontrola"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Brzuchi znalazł pracę w piekarni pani Haliny. Praca zaczynała się o czwartej rano. Nauczył się piec bułki i chleb. O szóstej brakowało dwunastu bułek, bo Brzuchi je sprawdzał.",
+    "model_en": "Brzuchi found a job at Mrs Halina's bakery. Work started at four in the morning. He learned to bake rolls and bread. At six twelve rolls were missing, because Brzuchi had been checking them.",
+    "points": [
+     {
+      "en": "A job at Mrs Halina's bakery",
+      "match": [
+       "piekarn",
+       "halin"
+      ],
+      "main": true
+     },
+     {
+      "en": "Work starts at four a.m.",
+      "match": [
+       "czwart"
+      ],
+      "main": true
+     },
+     {
+      "en": "He learns to bake",
+      "match": [
+       "piec",
+       "nauczy",
+       "chleb"
+      ],
+      "main": true
+     },
+     {
+      "en": "Twelve rolls missing – 'quality control'",
+      "match": [
+       "brak",
+       "dwunast",
+       "kontrol",
+       "sprawdz"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-04",
@@ -10631,7 +11990,48 @@
     "strzelić",
     "radość",
     "powtórka"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Kuba zaprosił Maxa i Brzuchiego na mecz Legii. Na stadionie było czterdzieści tysięcy kibiców. Brzuchi stał w kolejce po kiełbasę i nie widział gola. Wieczorem obejrzeli powtórkę.",
+    "model_en": "Kuba invited Max and Brzuchi to a Legia match. There were forty thousand fans in the stadium. Brzuchi was queuing for sausage and didn't see the goal. In the evening they watched the replay.",
+    "points": [
+     {
+      "en": "A Legia football match",
+      "match": [
+       "mecz",
+       "legi",
+       "stadion"
+      ],
+      "main": true
+     },
+     {
+      "en": "Forty thousand fans singing",
+      "match": [
+       "kibic",
+       "śpiew",
+       "flag",
+       "tysięc"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi queues for sausage",
+      "match": [
+       "kiełbas",
+       "kolejk"
+      ],
+      "main": true
+     },
+     {
+      "en": "He misses the goal – they watch the replay",
+      "match": [
+       "gol",
+       "powtórk"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-05",
@@ -10993,7 +12393,49 @@
     "doceniać",
     "świeczka",
     "zdążyć"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Babcia Zosia obchodziła imieniny. Max kupił róże, a Brzuchi upiekł tort. Na stole było dużo jedzenia i Brzuchi jadł dwa razy. W torcie brakowało jednego kawałka.",
+    "model_en": "Grandma Zosia celebrated her name day. Max bought roses and Brzuchi baked a cake. There was a lot of food on the table and Brzuchi ate twice. One piece of the cake was missing.",
+    "points": [
+     {
+      "en": "Grandma's name day",
+      "match": [
+       "imienin"
+      ],
+      "main": true
+     },
+     {
+      "en": "Roses and a cake",
+      "match": [
+       "róż",
+       "tort",
+       "upiek"
+      ],
+      "main": true
+     },
+     {
+      "en": "Lots of food – Brzuchi has seconds",
+      "match": [
+       "pierog",
+       "jeszcze raz",
+       "dwa razy",
+       "nałoż",
+       "jadł"
+      ],
+      "main": true
+     },
+     {
+      "en": "A piece of cake is missing",
+      "match": [
+       "brak",
+       "kawał",
+       "kontrol"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-06",
@@ -11338,7 +12780,50 @@
     "syrop",
     "zdrowy",
     "zmierzyć"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Brzuchi się przeziębił i miał gorączkę. Max zapisał go do lekarza. Lekarka powiedziała: herbata z miodem i rosół. Po trzech dniach Brzuchi był zdrowy.",
+    "model_en": "Brzuchi caught a cold and had a fever. Max made him an appointment with the doctor. The doctor said: tea with honey and chicken soup. After three days Brzuchi was healthy.",
+    "points": [
+     {
+      "en": "Brzuchi has a cold",
+      "match": [
+       "przezięb",
+       "gorącz",
+       "gardł",
+       "katar"
+      ],
+      "main": true
+     },
+     {
+      "en": "At the clinic",
+      "match": [
+       "lekar",
+       "przychodn",
+       "poczekaln"
+      ],
+      "main": true
+     },
+     {
+      "en": "Tea with honey and chicken soup",
+      "match": [
+       "herbat",
+       "miod",
+       "miód",
+       "rosoł",
+       "rosół"
+      ],
+      "main": true
+     },
+     {
+      "en": "Healthy after three days",
+      "match": [
+       "zdrow"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-07",
@@ -11692,7 +13177,52 @@
     "ziać",
     "plecak",
     "obwarzanek"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max i Brzuchi pojechali na weekend do Krakowa. Na Rynku trębacz grał hejnał i melodia się urwała. Na Wawelu zobaczyli smoka. Brzuchi kupił dziesięć obwarzanków na drogę.",
+    "model_en": "Max and Brzuchi went to Kraków for the weekend. On the Market Square the trumpeter played the hejnał and the tune broke off. At Wawel they saw the dragon. Brzuchi bought ten bagels for the road.",
+    "points": [
+     {
+      "en": "A weekend in Kraków",
+      "match": [
+       "krak"
+      ],
+      "main": true
+     },
+     {
+      "en": "The trumpet call that breaks off",
+      "match": [
+       "hejnał",
+       "trębacz",
+       "melod"
+      ],
+      "main": true
+     },
+     {
+      "en": "The dragon at Wawel",
+      "match": [
+       "smok",
+       "wawel"
+      ],
+      "main": true
+     },
+     {
+      "en": "Ten bagels for the road",
+      "match": [
+       "obwarzan"
+      ],
+      "main": true
+     },
+     {
+      "en": "Souvenirs in the Cloth Hall",
+      "match": [
+       "sukienn",
+       "pamiąt"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-08",
@@ -12014,7 +13544,46 @@
     "banda",
     "kółko",
     "kolano"
-   ]
+   ],
+   "retell": {
+    "model_pl": "W grudniu otworzyli lodowisko na Starym Mieście. Max nie umiał jeździć na łyżwach i ciągle się przewracał. Brzuchi tańczył na lodzie jak gwiazda baletu. Potem pili gorącą czekoladę.",
+    "model_en": "In December an ice rink opened in the Old Town. Max couldn't skate and kept falling over. Brzuchi danced on the ice like a ballet star. Afterwards they drank hot chocolate.",
+    "points": [
+     {
+      "en": "An ice rink in the Old Town",
+      "match": [
+       "lodowisk",
+       "łyżw"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max can't skate – he keeps falling",
+      "match": [
+       "przewrac",
+       "upad",
+       "leżał",
+       "band"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi dances like a ballet star",
+      "match": [
+       "tańcz",
+       "balet"
+      ],
+      "main": true
+     },
+     {
+      "en": "Hot chocolate afterwards",
+      "match": [
+       "czekolad"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-09",
@@ -12360,7 +13929,54 @@
     "wystąpić",
     "publiczność",
     "lepić"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Max tłumaczył na konferencji o zdrowym jedzeniu. Brzuchi słuchał wykładu o cukrze. W przerwie zjadł trzy pączki i sernik. Powiedział, że mózg potrzebuje energii.",
+    "model_en": "Max interpreted at a conference on healthy eating. Brzuchi listened to a lecture about sugar. In the break he ate three doughnuts and some cheesecake. He said the brain needs energy.",
+    "points": [
+     {
+      "en": "A conference on healthy eating",
+      "match": [
+       "konferenc",
+       "tłumacz"
+      ],
+      "main": true
+     },
+     {
+      "en": "A lecture about sugar",
+      "match": [
+       "wykład",
+       "cukr",
+       "cukier"
+      ],
+      "main": true
+     },
+     {
+      "en": "Doughnuts in the break",
+      "match": [
+       "pącz",
+       "sernik",
+       "przerw"
+      ],
+      "main": true
+     },
+     {
+      "en": "'The brain needs energy'",
+      "match": [
+       "mózg",
+       "energi"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi can make pierogi",
+      "match": [
+       "pierog"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "pl-L2-10",
@@ -12712,7 +14328,52 @@
     "minąć",
     "kiwnąć",
     "buzia"
-   ]
+   ],
+   "retell": {
+    "model_pl": "Przyjaciele poszli na jarmark świąteczny przed Zamkiem Królewskim. Brzuchi wszystkiego próbował. Rozmawiał z góralem z Zakopanego. Max kupił prezenty dla wszystkich.",
+    "model_en": "The friends went to the Christmas market in front of the Royal Castle. Brzuchi tasted everything. He talked to a highlander from Zakopane. Max bought presents for everyone.",
+    "points": [
+     {
+      "en": "The Christmas market by the Royal Castle",
+      "match": [
+       "jarmark",
+       "zamk"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi tastes everything",
+      "match": [
+       "próbow",
+       "piernik",
+       "oscyp"
+      ],
+      "main": true
+     },
+     {
+      "en": "A highlander from Zakopane",
+      "match": [
+       "góral",
+       "zakopan"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max buys presents",
+      "match": [
+       "prezent"
+      ],
+      "main": true
+     },
+     {
+      "en": "Snow in the evening",
+      "match": [
+       "śnieg"
+      ],
+      "main": false
+     }
+    ]
+   }
   }
  ]
 }

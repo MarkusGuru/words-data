@@ -1,0 +1,645 @@
+{
+ "schema": 1,
+ "pair": "pl-en",
+ "language": "pl",
+ "base": "en",
+ "matching": "Same as it/grammar_ref.json: +3 code prefix, +2 per trigger in the sentence, +2 per keyword in the question, whole words only; top 2 rules with score >= 2.",
+ "count": 15,
+ "rules": [
+  {
+   "id": "pl-cases-overview",
+   "title": "The seven cases – what each one is for",
+   "level": "A1",
+   "rule": "Polish nouns change their ending to show their role. Nominative: subject (Kawa jest gorąca). Accusative: direct object (Piję kawę). Genitive: 'of', after negation, do/bez/dla/z 'from' (nie mam kawy, do domu). Locative: place after w/na/o (w domu). Instrumental: 'with' and after być (z mlekiem, jestem Niemcem). Dative: to/for someone (Daję mamie). Vocative: calling someone (Maksiu! Babciu!).",
+   "examples": [
+    {
+     "pl": "Kawa jest gorąca. Piję kawę. Nie piję kawy.",
+     "en": "The coffee is hot. I drink coffee. I don't drink coffee."
+    },
+    {
+     "pl": "Kawa z mlekiem, w kawiarni.",
+     "en": "Coffee with milk, in the café."
+    }
+   ],
+   "exceptions": [
+    "Many masculine 'things' look the same in nominative and accusative: chleb – Mam chleb."
+   ],
+   "mistakes": [],
+   "codes": [
+    "case.nominative",
+    "loc.nominative",
+    "instr.nominative"
+   ],
+   "triggers": [],
+   "weak_triggers": [],
+   "keywords": [
+    "case",
+    "cases",
+    "declension",
+    "ending",
+    "endings",
+    "nominative"
+   ],
+   "see": [
+    "pl-accusative-feminine",
+    "pl-locative"
+   ]
+  },
+  {
+   "id": "pl-accusative-feminine",
+   "title": "Accusative: feminine -a → -ę",
+   "level": "A1",
+   "rule": "The direct object of most verbs (mieć, lubić, chcieć, jeść, pić, kupować, poprosić …) is in the accusative. Feminine nouns in -a change to -ę, adjectives -a → -ą: dobra kawa → dobrą kawę.",
+   "examples": [
+    {
+     "pl": "Poproszę kawę i zupę.",
+     "en": "A coffee and a soup, please."
+    },
+    {
+     "pl": "Mam siostrę.",
+     "en": "I have a sister."
+    }
+   ],
+   "exceptions": [
+    "Feminine nouns ending in a consonant don't change: Mam wiadomość.",
+    "After nie the object goes into the genitive: Nie mam siostry."
+   ],
+   "mistakes": [
+    "*Poproszę kawa → Poproszę kawę",
+    "*Mam siostra → Mam siostrę"
+   ],
+   "codes": [
+    "case.fem"
+   ],
+   "triggers": [
+    "herbatę",
+    "kawę",
+    "poproszę",
+    "siostrę",
+    "wodę",
+    "zupę"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "accusative",
+    "feminine",
+    "object"
+   ],
+   "see": [
+    "pl-accusative-masculine",
+    "pl-genitive-negation"
+   ]
+  },
+  {
+   "id": "pl-accusative-masculine",
+   "title": "Accusative: masculine – people and animals -a, things unchanged",
+   "level": "A1",
+   "rule": "Masculine nouns for people and animals add -a in the accusative (brat → brata, pies → psa, Max → Maxa). Masculine things and all neuter nouns stay as they are (Mam telefon, Jem jabłko).",
+   "examples": [
+    {
+     "pl": "Mam brata i psa.",
+     "en": "I have a brother and a dog."
+    },
+    {
+     "pl": "Kupuję chleb.",
+     "en": "I'm buying bread."
+    }
+   ],
+   "exceptions": [
+    "Some things take -a in colloquial Polish: Jem banana, Piszę maila."
+   ],
+   "mistakes": [
+    "*Mam telefona → Mam telefon",
+    "*Znam Max → Znam Maxa"
+   ],
+   "codes": [
+    "case.anim",
+    "case.inan",
+    "case.neuter"
+   ],
+   "triggers": [
+    "brata",
+    "kota",
+    "maxa",
+    "psa"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "accusative",
+    "animate",
+    "inanimate",
+    "masculine"
+   ],
+   "see": [
+    "pl-accusative-feminine"
+   ]
+  },
+  {
+   "id": "pl-genitive-negation",
+   "title": "Genitive after negation",
+   "level": "A1",
+   "rule": "When a verb that normally takes the accusative is negated, the object goes into the genitive: Mam czas → Nie mam czasu. Lubię kawę → Nie lubię kawy. Also: Nie ma problemu (there's no problem).",
+   "examples": [
+    {
+     "pl": "Nie mam czasu.",
+     "en": "I don't have time."
+    },
+    {
+     "pl": "Nie ma problemu!",
+     "en": "No problem!"
+    },
+    {
+     "pl": "Nie piję mleka.",
+     "en": "I don't drink milk."
+    }
+   ],
+   "exceptions": [
+    "być keeps its case: Nie jestem lekarzem (instrumental).",
+    "If the object is already genitive-looking (brata, psa) nothing changes."
+   ],
+   "mistakes": [
+    "*Nie mam czas → Nie mam czasu",
+    "*Nie lubię kawę → Nie lubię kawy"
+   ],
+   "codes": [],
+   "triggers": [
+    "czasu",
+    "kawy",
+    "problemu"
+   ],
+   "weak_triggers": [
+    "nie"
+   ],
+   "keywords": [
+    "genitive",
+    "negation",
+    "nie",
+    "not"
+   ],
+   "see": [
+    "pl-genitive-forms",
+    "pl-accusative-feminine"
+   ]
+  },
+  {
+   "id": "pl-genitive-forms",
+   "title": "Genitive endings",
+   "level": "A2",
+   "rule": "Feminine -a → -y (after k, g, soft consonants -i): kawa → kawy, bułka → bułki, babcia → babci. Masculine -a (people, animals, many things) or -u (many things, abstract): brata, chleba, sera – czasu, domu, problemu, cukru. Neuter -o/-e → -a: mleko → mleka, piwo → piwa. Plural mostly -ów (masc.) or no ending (fem./neut.): biletów, kanapek, jabłek.",
+   "examples": [
+    {
+     "pl": "szklanka wody, kawałek chleba",
+     "en": "a glass of water, a piece of bread"
+    },
+    {
+     "pl": "dużo czasu, pięć biletów",
+     "en": "a lot of time, five tickets"
+    }
+   ],
+   "exceptions": [
+    "-a or -u for masculine things has to be learned: chleba, sera, ale: cukru, domu, czasu.",
+    "Quantities (dużo, mało, kilo, pięć …) take the genitive: kilo jabłek, dużo ludzi."
+   ],
+   "mistakes": [],
+   "codes": [],
+   "triggers": [
+    "dużo",
+    "kawałek",
+    "kilo",
+    "mało",
+    "szklanka"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "dużo",
+    "ending",
+    "genitive",
+    "of",
+    "quantity"
+   ],
+   "see": [
+    "pl-genitive-negation",
+    "pl-genitive-prepositions"
+   ]
+  },
+  {
+   "id": "pl-genitive-prepositions",
+   "title": "Prepositions with the genitive: do, z (from), bez, dla, od, u",
+   "level": "A1",
+   "rule": "do (to), z (from), bez (without), dla (for), od (from, since), u (at someone's) take the genitive: do domu, do Krakowa, z Polski, kawa bez cukru, prezent dla mamy, u babci.",
+   "examples": [
+    {
+     "pl": "Jadę do Krakowa.",
+     "en": "I'm going to Kraków."
+    },
+    {
+     "pl": "Jestem z Niemiec.",
+     "en": "I'm from Germany."
+    },
+    {
+     "pl": "Obiad u babci.",
+     "en": "Lunch at Grandma's."
+    }
+   ],
+   "exceptions": [
+    "z meaning 'with' takes the instrumental: kawa z mlekiem.",
+    "Countries ending in -y are plural: do Niemiec, do Włoch."
+   ],
+   "mistakes": [
+    "*do sklep → do sklepu",
+    "*z Niemcy → z Niemiec",
+    "*bez cukier → bez cukru"
+   ],
+   "codes": [],
+   "triggers": [
+    "bez"
+   ],
+   "weak_triggers": [
+    "dla",
+    "do",
+    "od",
+    "u"
+   ],
+   "keywords": [
+    "bez",
+    "direction",
+    "dla",
+    "do",
+    "from",
+    "preposition",
+    "to"
+   ],
+   "see": [
+    "pl-genitive-forms",
+    "pl-locative",
+    "pl-instrumental-z"
+   ]
+  },
+  {
+   "id": "pl-genitive-verbs",
+   "title": "Verbs with the genitive: szukać, potrzebować, bać się, słuchać",
+   "level": "A2",
+   "rule": "Some verbs always take the genitive: szukać (look for), potrzebować (need), bać się (be afraid of), słuchać (listen to), uczyć się (learn), życzyć (wish).",
+   "examples": [
+    {
+     "pl": "Szukam pokoju.",
+     "en": "I'm looking for a room."
+    },
+    {
+     "pl": "Potrzebuję biletu.",
+     "en": "I need a ticket."
+    },
+    {
+     "pl": "Słucham muzyki.",
+     "en": "I listen to music."
+    }
+   ],
+   "exceptions": [],
+   "mistakes": [
+    "*Szukam pokój → Szukam pokoju"
+   ],
+   "codes": [],
+   "triggers": [
+    "boję",
+    "potrzebuję",
+    "szuka",
+    "szukam",
+    "słucham"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "genitive",
+    "look for",
+    "need",
+    "potrzebować",
+    "szukać"
+   ],
+   "see": [
+    "pl-genitive-forms"
+   ]
+  },
+  {
+   "id": "pl-locative",
+   "title": "Where? w / na / o + locative",
+   "level": "A1",
+   "rule": "For a place (Gdzie?) w and na take the locative: w domu, w sklepie, w Krakowie, w Polsce, na plaży, na poczcie. o (about) also: rozmawiamy o Maxie. Typical endings: -e with a consonant change (Kraków → w Krakowie, Polska → w Polsce, szkoła → w szkole), -u after k, g, ch and soft consonants (w parku, w domu, w hotelu), -i/-y for soft feminine (w kawiarni).",
+   "examples": [
+    {
+     "pl": "Mieszkam w Warszawie.",
+     "en": "I live in Warsaw."
+    },
+    {
+     "pl": "Jestem w pracy.",
+     "en": "I'm at work."
+    },
+    {
+     "pl": "Na plaży jest dużo ludzi.",
+     "en": "There are a lot of people on the beach."
+    }
+   ],
+   "exceptions": [
+    "Direction (Dokąd?) uses do + genitive or na + accusative: Idę do sklepu, na plażę.",
+    "w → we before w/f + consonant: we Wrocławiu, we Włoszech, we wtorek."
+   ],
+   "mistakes": [
+    "*w Warszawa → w Warszawie",
+    "*w dom → w domu"
+   ],
+   "codes": [
+    "loc."
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "na",
+    "o",
+    "w",
+    "we"
+   ],
+   "keywords": [
+    "at",
+    "in",
+    "locative",
+    "na",
+    "place",
+    "w",
+    "where"
+   ],
+   "see": [
+    "pl-genitive-prepositions"
+   ]
+  },
+  {
+   "id": "pl-instrumental-z",
+   "title": "z (with) + instrumental",
+   "level": "A1",
+   "rule": "z meaning 'with' (together with, containing) takes the instrumental: masculine/neuter -em (z Maxem, z mlekiem, z serem), feminine -ą (z mamą, z szynką), plural -ami (z frytkami, z przyjaciółmi).",
+   "examples": [
+    {
+     "pl": "Kawa z mlekiem, proszę.",
+     "en": "Coffee with milk, please."
+    },
+    {
+     "pl": "Idę do kina z Olą.",
+     "en": "I'm going to the cinema with Ola."
+    }
+   ],
+   "exceptions": [
+    "z meaning 'from' takes the genitive: z Polski.",
+    "ze before some clusters: ze mną, ze szkoły."
+   ],
+   "mistakes": [
+    "*z mleko → z mlekiem",
+    "*z Max → z Maxem"
+   ],
+   "codes": [
+    "instr."
+   ],
+   "triggers": [
+    "mlekiem",
+    "serem"
+   ],
+   "weak_triggers": [
+    "z",
+    "ze"
+   ],
+   "keywords": [
+    "instrumental",
+    "with",
+    "z"
+   ],
+   "see": [
+    "pl-instrumental-byc",
+    "pl-genitive-prepositions"
+   ]
+  },
+  {
+   "id": "pl-instrumental-byc",
+   "title": "Kim jesteś? być + instrumental",
+   "level": "A1",
+   "rule": "A noun after być (job, nationality, role) is in the instrumental: Jestem Niemcem. Max jest tłumaczem. Ola jest lekarką. After to jest the noun stays in the nominative: To jest Max. To jest lekarz.",
+   "examples": [
+    {
+     "pl": "Jestem fizykiem.",
+     "en": "I'm a physicist."
+    },
+    {
+     "pl": "Ona jest Polką.",
+     "en": "She is Polish."
+    }
+   ],
+   "exceptions": [
+    "Adjectives after być stay nominative: Jestem głodny.",
+    "to jest + nominative: To jest mój brat."
+   ],
+   "mistakes": [
+    "*Jestem Niemiec → Jestem Niemcem",
+    "*Max jest tłumacz → Max jest tłumaczem"
+   ],
+   "codes": [
+    "instr.gender",
+    "instr.number"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "jest",
+    "jestem",
+    "jesteś"
+   ],
+   "keywords": [
+    "być",
+    "instrumental",
+    "jestem",
+    "nationality",
+    "profession"
+   ],
+   "see": [
+    "pl-instrumental-z"
+   ]
+  },
+  {
+   "id": "pl-age",
+   "title": "Age: Mam … lat",
+   "level": "A1",
+   "rule": "Age is expressed with mieć: Mam trzydzieści lat. Ile masz lat? 1 rok, 2–4 lata (22, 23, 24 …), 5 and more lat.",
+   "examples": [
+    {
+     "pl": "Mam czterdzieści dwa lata.",
+     "en": "I'm forty-two."
+    },
+    {
+     "pl": "Ile pan ma lat?",
+     "en": "How old are you? (formal)"
+    }
+   ],
+   "exceptions": [
+    "Numbers ending in 2, 3, 4 (except 12–14) take lata: 22 lata, 34 lata, but 13 lat."
+   ],
+   "mistakes": [
+    "*Jestem 30 lat → Mam 30 lat"
+   ],
+   "codes": [],
+   "triggers": [
+    "lat",
+    "lata",
+    "rok"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "age",
+    "lat",
+    "old",
+    "years"
+   ],
+   "see": []
+  },
+  {
+   "id": "pl-ile-kosztuje",
+   "title": "Ile kosztuje? Ile kosztują?",
+   "level": "A1",
+   "rule": "The verb agrees with the thing: one thing → kosztuje (Ile kosztuje ta kawa?), several → kosztują (Ile kosztują te jabłka?). Ile (how much / how many) also takes the genitive: Ile jabłek? Ile kawy?",
+   "examples": [
+    {
+     "pl": "Ile kosztuje bilet?",
+     "en": "How much is the ticket?"
+    },
+    {
+     "pl": "Ile kosztują pomidory?",
+     "en": "How much are the tomatoes?"
+    }
+   ],
+   "exceptions": [],
+   "mistakes": [
+    "*Ile kosztuje te jabłka → Ile kosztują te jabłka"
+   ],
+   "codes": [
+    "ile"
+   ],
+   "triggers": [
+    "ile",
+    "kosztuje",
+    "kosztują"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "cost",
+    "how much",
+    "ile",
+    "price"
+   ],
+   "see": []
+  },
+  {
+   "id": "pl-pan-pani",
+   "title": "Formal 'you': pan, pani, państwo",
+   "level": "A1",
+   "rule": "To a stranger, waiter, doctor … say pan (man), pani (woman), państwo (group, mixed) with the 3rd person: Czy ma pan pokój? Co pani poleca? Czy państwo mają rezerwację? Requests: Proszę + infinitive (Proszę mi dać …).",
+   "examples": [
+    {
+     "pl": "Co pan poleca?",
+     "en": "What do you recommend?"
+    },
+    {
+     "pl": "Czy może pani powtórzyć?",
+     "en": "Could you repeat that?"
+    }
+   ],
+   "exceptions": [
+    "Cases apply: dla pana, z panią, panu (dative).",
+    "Among friends and family: ty and the 2nd person (Co polecasz?)."
+   ],
+   "mistakes": [
+    "*Czy pan masz → Czy pan ma",
+    "*Cześć (to a waiter) → Dzień dobry"
+   ],
+   "codes": [],
+   "triggers": [
+    "pana",
+    "panu",
+    "państwo"
+   ],
+   "weak_triggers": [
+    "pan",
+    "pani"
+   ],
+   "keywords": [
+    "formal",
+    "pan",
+    "pani",
+    "polite",
+    "you"
+   ],
+   "see": []
+  },
+  {
+   "id": "pl-past-gender",
+   "title": "Past tense: -łem / -łam",
+   "level": "A1",
+   "rule": "The past tense shows the speaker's gender: a man says byłem, jadłem, poszedłem; a woman byłam, jadłam, poszłam. 3rd person: był / była / było; plural: byli (group with a man) / były.",
+   "examples": [
+    {
+     "pl": "Wczoraj byłem w kinie.",
+     "en": "Yesterday I was at the cinema (man)."
+    },
+    {
+     "pl": "Byłam w pracy.",
+     "en": "I was at work (woman)."
+    }
+   ],
+   "exceptions": [
+    "Irregular: iść → szedłem/szłam, jeść → jadłem/jadłam, móc → mogłem/mogłam."
+   ],
+   "mistakes": [],
+   "codes": [
+    "past."
+   ],
+   "triggers": [
+    "byli",
+    "był",
+    "była",
+    "byłam",
+    "byłem"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "gender",
+    "past",
+    "past tense",
+    "łam",
+    "łem"
+   ],
+   "see": []
+  },
+  {
+   "id": "pl-word-order",
+   "title": "Word order is flexible",
+   "level": "A1",
+   "rule": "Because the endings show who does what, Polish word order is freer than in English. Blocks like a prepositional phrase (do babci Zosi, na obiad, w niedzielę) can move: Idą na obiad do babci = Idą do babci na obiad. Neutral order is subject – verb – object; new or important information tends to come last.",
+   "examples": [
+    {
+     "pl": "W niedzielę idziemy do babci na obiad.",
+     "en": "On Sunday we go to Grandma's for lunch."
+    },
+    {
+     "pl": "Na obiad idziemy w niedzielę do babci.",
+     "en": "(same meaning, stress on 'for lunch')"
+    }
+   ],
+   "exceptions": [
+    "Short pronouns (się, mi, go) prefer the second position: Nie podoba mi się."
+   ],
+   "mistakes": [],
+   "codes": [],
+   "triggers": [],
+   "weak_triggers": [
+    "się"
+   ],
+   "keywords": [
+    "flexible",
+    "order",
+    "position",
+    "word order"
+   ],
+   "see": []
+  }
+ ]
+}

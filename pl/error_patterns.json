@@ -1,0 +1,798 @@
+{
+ "schema": 1,
+ "lang": "pl",
+ "how_to_apply": "Case-insensitive regex search on the learner's text (also try once with Polish letters added back via orthography fixes). fix: template with $1 …, or map: replace the matched key (longest first). Patterns with 'when' apply only in that situation. One correction per match; real → grammar correction (amber), small → spelling-like. rule → pl/grammar_ref.json.",
+ "count": 17,
+ "patterns": [
+  {
+   "id": "neg_genitive",
+   "regex": "\\bnie (?:mam|masz|ma|mamy|macie|mają|lubię|lubisz|lubi|lubimy|jem|jesz|piję|pijesz|pije|widzę|widzi|znam|zna|chcę|chce|chcemy|kupuję|kupuje|potrzebuję|zamawiam|biorę|bierze|czytam|rozumiem) (?:mieszkanie|rezerwacja|rezerwację|czekolada|czekoladę|pieniądze|kiełbasa|kiełbasę|samochód|herbata|herbatę|kanapka|kanapkę|siostra|siostrę|problem|telefon|miejsce|portfel|bilety|cukier|pizza|pizzę|bułka|bułkę|praca|pracę|bilet|chleb|mleko|mięso|pokój|kawa|kawę|woda|wodę|zupa|zupę|mama|mamę|czas|piwo|wino|ser|dom)\\b",
+   "fix": {
+    "map": {
+     "kawa": "kawy",
+     "kawę": "kawy",
+     "herbata": "herbaty",
+     "herbatę": "herbaty",
+     "woda": "wody",
+     "wodę": "wody",
+     "zupa": "zupy",
+     "zupę": "zupy",
+     "pizza": "pizzy",
+     "pizzę": "pizzy",
+     "kanapka": "kanapki",
+     "kanapkę": "kanapki",
+     "bułka": "bułki",
+     "bułkę": "bułki",
+     "kiełbasa": "kiełbasy",
+     "kiełbasę": "kiełbasy",
+     "praca": "pracy",
+     "pracę": "pracy",
+     "siostra": "siostry",
+     "siostrę": "siostry",
+     "mama": "mamy",
+     "mamę": "mamy",
+     "czekolada": "czekolady",
+     "czekoladę": "czekolady",
+     "czas": "czasu",
+     "problem": "problemu",
+     "pieniądze": "pieniędzy",
+     "samochód": "samochodu",
+     "telefon": "telefonu",
+     "bilet": "biletu",
+     "bilety": "biletów",
+     "chleb": "chleba",
+     "ser": "sera",
+     "mleko": "mleka",
+     "piwo": "piwa",
+     "wino": "wina",
+     "mięso": "mięsa",
+     "cukier": "cukru",
+     "dom": "domu",
+     "pokój": "pokoju",
+     "miejsce": "miejsca",
+     "mieszkanie": "mieszkania",
+     "rezerwacja": "rezerwacji",
+     "rezerwację": "rezerwacji",
+     "portfel": "portfela"
+    }
+   },
+   "explain_en": "After a negated verb the object goes into the genitive: Mam kawę → Nie mam kawy. Nie ma problemu.",
+   "rule": "pl-genitive-negation",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Nie mam czas",
+     "output": "nie mam czasu"
+    },
+    {
+     "input": "nie ma problem",
+     "output": "nie ma problemu"
+    },
+    {
+     "input": "Nie lubię kawę",
+     "output": "nie lubię kawy"
+    },
+    {
+     "input": "nie piję mleko",
+     "output": "nie piję mleka"
+    }
+   ],
+   "negatives": [
+    "Nie mam czasu",
+    "Nie, mam czas",
+    "Mam czas",
+    "Nie mam brata",
+    "Nie lubię kawy"
+   ]
+  },
+  {
+   "id": "gen_after_verb",
+   "regex": "\\b(?:szukam|szukasz|szuka|szukamy|potrzebuję|potrzebujesz|potrzebuje|potrzebujemy|boję się) (?:mieszkanie|rezerwacja|rezerwację|czekolada|czekoladę|pieniądze|kiełbasa|kiełbasę|samochód|herbata|herbatę|kanapka|kanapkę|siostra|siostrę|problem|telefon|miejsce|portfel|bilety|cukier|pizza|pizzę|bułka|bułkę|praca|pracę|bilet|chleb|mleko|mięso|pokój|kawa|kawę|woda|wodę|zupa|zupę|mama|mamę|czas|piwo|wino|ser|dom)\\b",
+   "fix": {
+    "map": {
+     "kawa": "kawy",
+     "kawę": "kawy",
+     "herbata": "herbaty",
+     "herbatę": "herbaty",
+     "woda": "wody",
+     "wodę": "wody",
+     "zupa": "zupy",
+     "zupę": "zupy",
+     "pizza": "pizzy",
+     "pizzę": "pizzy",
+     "kanapka": "kanapki",
+     "kanapkę": "kanapki",
+     "bułka": "bułki",
+     "bułkę": "bułki",
+     "kiełbasa": "kiełbasy",
+     "kiełbasę": "kiełbasy",
+     "praca": "pracy",
+     "pracę": "pracy",
+     "siostra": "siostry",
+     "siostrę": "siostry",
+     "mama": "mamy",
+     "mamę": "mamy",
+     "czekolada": "czekolady",
+     "czekoladę": "czekolady",
+     "czas": "czasu",
+     "problem": "problemu",
+     "pieniądze": "pieniędzy",
+     "samochód": "samochodu",
+     "telefon": "telefonu",
+     "bilet": "biletu",
+     "bilety": "biletów",
+     "chleb": "chleba",
+     "ser": "sera",
+     "mleko": "mleka",
+     "piwo": "piwa",
+     "wino": "wina",
+     "mięso": "mięsa",
+     "cukier": "cukru",
+     "dom": "domu",
+     "pokój": "pokoju",
+     "miejsce": "miejsca",
+     "mieszkanie": "mieszkania",
+     "rezerwacja": "rezerwacji",
+     "rezerwację": "rezerwacji",
+     "portfel": "portfela"
+    }
+   },
+   "explain_en": "szukać, potrzebować and bać się take the genitive: Szukam pokoju. Potrzebuję biletu.",
+   "rule": "pl-genitive-verbs",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Szukam pokój",
+     "output": "szukam pokoju"
+    },
+    {
+     "input": "potrzebuję bilet",
+     "output": "potrzebuję biletu"
+    }
+   ],
+   "negatives": [
+    "Szukam pokoju",
+    "Mam bilet"
+   ]
+  },
+  {
+   "id": "gen_after_prep",
+   "regex": "\\b(?:bez|dla) (?:mieszkanie|rezerwacja|rezerwację|czekolada|czekoladę|pieniądze|kiełbasa|kiełbasę|samochód|herbata|herbatę|kanapka|kanapkę|siostra|siostrę|problem|telefon|miejsce|portfel|bilety|cukier|pizza|pizzę|bułka|bułkę|praca|pracę|bilet|chleb|mleko|mięso|pokój|kawa|kawę|woda|wodę|zupa|zupę|mama|mamę|czas|piwo|wino|ser|dom)\\b",
+   "fix": {
+    "map": {
+     "kawa": "kawy",
+     "kawę": "kawy",
+     "herbata": "herbaty",
+     "herbatę": "herbaty",
+     "woda": "wody",
+     "wodę": "wody",
+     "zupa": "zupy",
+     "zupę": "zupy",
+     "pizza": "pizzy",
+     "pizzę": "pizzy",
+     "kanapka": "kanapki",
+     "kanapkę": "kanapki",
+     "bułka": "bułki",
+     "bułkę": "bułki",
+     "kiełbasa": "kiełbasy",
+     "kiełbasę": "kiełbasy",
+     "praca": "pracy",
+     "pracę": "pracy",
+     "siostra": "siostry",
+     "siostrę": "siostry",
+     "mama": "mamy",
+     "mamę": "mamy",
+     "czekolada": "czekolady",
+     "czekoladę": "czekolady",
+     "czas": "czasu",
+     "problem": "problemu",
+     "pieniądze": "pieniędzy",
+     "samochód": "samochodu",
+     "telefon": "telefonu",
+     "bilet": "biletu",
+     "bilety": "biletów",
+     "chleb": "chleba",
+     "ser": "sera",
+     "mleko": "mleka",
+     "piwo": "piwa",
+     "wino": "wina",
+     "mięso": "mięsa",
+     "cukier": "cukru",
+     "dom": "domu",
+     "pokój": "pokoju",
+     "miejsce": "miejsca",
+     "mieszkanie": "mieszkania",
+     "rezerwacja": "rezerwacji",
+     "rezerwację": "rezerwacji",
+     "portfel": "portfela"
+    }
+   },
+   "explain_en": "bez and dla take the genitive: kawa bez cukru, prezent dla mamy.",
+   "rule": "pl-genitive-prepositions",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "kawa bez cukier",
+     "output": "kawa bez cukru"
+    },
+    {
+     "input": "prezent dla mama",
+     "output": "prezent dla mamy"
+    }
+   ],
+   "negatives": [
+    "kawa bez cukru",
+    "dla mamy"
+   ]
+  },
+  {
+   "id": "dla_pana",
+   "regex": "\\bdla pan\\b",
+   "fix": "dla pana",
+   "explain_en": "dla + genitive: dla pana (dla pani stays).",
+   "rule": "pl-genitive-prepositions",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Co dla pan?",
+     "output": "co dla pana?"
+    }
+   ],
+   "negatives": [
+    "Co dla pana?",
+    "dla pani",
+    "dla panów"
+   ]
+  },
+  {
+   "id": "do_genitive",
+   "regex": "\\b(?:do\\ restauracja|do\\ kawiarnia|do\\ hiszpania|do\\ warszawa|do\\ zakopane|do\\ wrocław|do\\ szkoła|do\\ babcia|do\\ lekarz|do\\ apteka|do\\ polska|do\\ kraków|do\\ gdańsk|do\\ niemcy|do\\ włochy|do\\ grecja|do\\ sklep|do\\ praca|do\\ hotel|do\\ park|do\\ kino|do\\ dom|do\\ max)\\b",
+   "fix": {
+    "map": {
+     "do dom": "do domu",
+     "do sklep": "do sklepu",
+     "do szkoła": "do szkoły",
+     "do kawiarnia": "do kawiarni",
+     "do praca": "do pracy",
+     "do park": "do parku",
+     "do kino": "do kina",
+     "do hotel": "do hotelu",
+     "do restauracja": "do restauracji",
+     "do babcia": "do babci",
+     "do lekarz": "do lekarza",
+     "do apteka": "do apteki",
+     "do polska": "do polski",
+     "do warszawa": "do warszawy",
+     "do kraków": "do krakowa",
+     "do gdańsk": "do gdańska",
+     "do wrocław": "do wrocławia",
+     "do niemcy": "do niemiec",
+     "do włochy": "do włoch",
+     "do grecja": "do grecji",
+     "do hiszpania": "do hiszpanii",
+     "do zakopane": "do zakopanego",
+     "do max": "do maxa"
+    }
+   },
+   "explain_en": "do (to, into) takes the genitive: do domu, do sklepu, do Krakowa, do Polski.",
+   "rule": "pl-genitive-prepositions",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Idę do sklep",
+     "output": "idę do sklepu"
+    },
+    {
+     "input": "Jadę do Kraków",
+     "output": "jadę do krakowa"
+    },
+    {
+     "input": "Wracam do dom",
+     "output": "wracam do domu"
+    }
+   ],
+   "negatives": [
+    "Idę do sklepu",
+    "do domu",
+    "do szkoły",
+    "do Polski"
+   ]
+  },
+  {
+   "id": "w_locative",
+   "regex": "(?<!gość )(?<!bóg )\\b(?:w\\ restauracja|w\\ kawiarnia|w\\ hiszpania|w\\ warszawa|w\\ zakopane|w\\ kuchnia|w\\ wrocław|w\\ ameryka|w\\ szkoła|w\\ pociąg|w\\ polska|w\\ kraków|w\\ gdańsk|w\\ poznań|w\\ niemcy|w\\ włochy|w\\ grecja|w\\ sklep|w\\ praca|w\\ hotel|w\\ biuro|w\\ pokój|w\\ park|w\\ kino|w\\ dom)\\b",
+   "fix": {
+    "map": {
+     "w dom": "w domu",
+     "w sklep": "w sklepie",
+     "w szkoła": "w szkole",
+     "w kawiarnia": "w kawiarni",
+     "w praca": "w pracy",
+     "w park": "w parku",
+     "w kino": "w kinie",
+     "w hotel": "w hotelu",
+     "w restauracja": "w restauracji",
+     "w pociąg": "w pociągu",
+     "w biuro": "w biurze",
+     "w kuchnia": "w kuchni",
+     "w pokój": "w pokoju",
+     "w polska": "w polsce",
+     "w warszawa": "w warszawie",
+     "w kraków": "w krakowie",
+     "w gdańsk": "w gdańsku",
+     "w wrocław": "we wrocławiu",
+     "w poznań": "w poznaniu",
+     "w niemcy": "w niemczech",
+     "w włochy": "we włoszech",
+     "w grecja": "w grecji",
+     "w hiszpania": "w hiszpanii",
+     "w zakopane": "w zakopanem",
+     "w ameryka": "w ameryce"
+    }
+   },
+   "explain_en": "w (in, at) for a place takes the locative: w domu, w sklepie, w Krakowie, w Polsce.",
+   "rule": "pl-locative",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Mieszkam w Warszawa",
+     "output": "mieszkam w warszawie"
+    },
+    {
+     "input": "Jestem w dom",
+     "output": "jestem w domu"
+    },
+    {
+     "input": "pracuję w biuro",
+     "output": "pracuję w biurze"
+    }
+   ],
+   "negatives": [
+    "Mieszkam w Warszawie",
+    "w domu",
+    "w Polsce",
+    "we Włoszech",
+    "Gość w dom, Bóg w dom."
+   ]
+  },
+  {
+   "id": "we_before_w",
+   "regex": "\\bw (Włoszech|Wrocławiu|wtorek|wtorki|wrześniu|wszystkim|wodzie)\\b",
+   "fix": "we $1",
+   "explain_en": "Before a word starting with w + consonant (and some others), w becomes we: we Włoszech, we wtorek.",
+   "rule": "pl-locative",
+   "severity": "small",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "w Włoszech",
+     "output": "we włoszech"
+    },
+    {
+     "input": "w wtorek",
+     "output": "we wtorek"
+    }
+   ],
+   "negatives": [
+    "we Włoszech",
+    "w Warszawie"
+   ]
+  },
+  {
+   "id": "z_from_genitive",
+   "regex": "\\b(?:z\\ hiszpania|z\\ warszawa|z\\ zakopane|z\\ ameryka|z\\ polska|z\\ niemcy|z\\ kraków|z\\ gdańsk|z\\ włochy|z\\ grecja)\\b",
+   "fix": {
+    "map": {
+     "z polska": "z polski",
+     "z niemcy": "z niemiec",
+     "z warszawa": "z warszawy",
+     "z kraków": "z krakowa",
+     "z gdańsk": "z gdańska",
+     "z włochy": "z włoch",
+     "z grecja": "z grecji",
+     "z hiszpania": "z hiszpanii",
+     "z ameryka": "z ameryki",
+     "z zakopane": "z zakopanego"
+    }
+   },
+   "explain_en": "z meaning “from” takes the genitive: Jestem z Polski, z Niemiec.",
+   "rule": "pl-genitive-prepositions",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Jestem z Niemcy",
+     "output": "jestem z niemiec"
+    }
+   ],
+   "negatives": [
+    "Jestem z Niemiec",
+    "z Polski"
+   ]
+  },
+  {
+   "id": "z_with_instrumental",
+   "regex": "\\b(?:z\\ przyjaciel|z\\ ziemniaki|z\\ brzuchi|z\\ siostra|z\\ cytryna|z\\ babcia|z\\ cukier|z\\ szynka|z\\ frytki|z\\ mleko|z\\ mama|z\\ brat|z\\ dżem|z\\ miód|z\\ żona|z\\ max|z\\ ser|z\\ mąż)\\b",
+   "fix": {
+    "map": {
+     "z max": "z maxem",
+     "z brzuchi": "z brzuchim",
+     "z mama": "z mamą",
+     "z babcia": "z babcią",
+     "z siostra": "z siostrą",
+     "z brat": "z bratem",
+     "z przyjaciel": "z przyjacielem",
+     "z mleko": "z mlekiem",
+     "z cukier": "z cukrem",
+     "z ser": "z serem",
+     "z szynka": "z szynką",
+     "z dżem": "z dżemem",
+     "z cytryna": "z cytryną",
+     "z miód": "z miodem",
+     "z ziemniaki": "z ziemniakami",
+     "z frytki": "z frytkami",
+     "z żona": "z żoną",
+     "z mąż": "z mężem"
+    }
+   },
+   "explain_en": "z meaning “with” takes the instrumental: kawa z mlekiem, z Maxem, z mamą.",
+   "rule": "pl-instrumental-z",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Kawa z mleko, proszę",
+     "output": "kawa z mlekiem, proszę"
+    },
+    {
+     "input": "Idę z Max",
+     "output": "idę z maxem"
+    }
+   ],
+   "negatives": [
+    "Kawa z mlekiem",
+    "z Maxem",
+    "z mamą"
+   ]
+  },
+  {
+   "id": "byc_instrumental",
+   "regex": "(?<!\\bto )\\b(?:jestem|jesteś|jest|byłem|byłam|był|była) (?:nauczycielka|nauczyciel|amerykanin|amerykanka|przyjaciel|studentka|tłumaczka|greczynka|inżynier|kelnerka|turystka|student|lekarka|tłumacz|kucharz|niemiec|włoszka|turysta|lekarz|kelner|niemka|sąsiad|fizyk|polak|polka|włoch|grek)\\b",
+   "fix": {
+    "map": {
+     "student": "studentem",
+     "studentka": "studentką",
+     "nauczyciel": "nauczycielem",
+     "nauczycielka": "nauczycielką",
+     "lekarz": "lekarzem",
+     "lekarka": "lekarką",
+     "tłumacz": "tłumaczem",
+     "tłumaczka": "tłumaczką",
+     "fizyk": "fizykiem",
+     "inżynier": "inżynierem",
+     "kelner": "kelnerem",
+     "kelnerka": "kelnerką",
+     "kucharz": "kucharzem",
+     "niemiec": "niemcem",
+     "niemka": "niemką",
+     "polak": "polakiem",
+     "polka": "polką",
+     "amerykanin": "amerykaninem",
+     "amerykanka": "amerykanką",
+     "włoch": "włochem",
+     "włoszka": "włoszką",
+     "grek": "grekiem",
+     "greczynka": "greczynką",
+     "turysta": "turystą",
+     "turystka": "turystką",
+     "sąsiad": "sąsiadem",
+     "przyjaciel": "przyjacielem"
+    }
+   },
+   "explain_en": "być + a noun (job, nationality) takes the instrumental: Jestem Niemcem. Max jest tłumaczem. (But: To jest Polak.)",
+   "rule": "pl-instrumental-byc",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Jestem Niemiec",
+     "output": "jestem niemcem"
+    },
+    {
+     "input": "Max jest tłumacz",
+     "output": "max jest tłumaczem"
+    },
+    {
+     "input": "Jestem studentka",
+     "output": "jestem studentką"
+    }
+   ],
+   "negatives": [
+    "Jestem Niemcem",
+    "To jest Polak",
+    "To jest student",
+    "Jestem głodny"
+   ]
+  },
+  {
+   "id": "acc_feminine",
+   "regex": "(?<!\\bnie )\\b(poproszę|chcę|chcesz|chce|chcemy|chciałbym|chciałabym|mam|masz|mamy|lubię|lubisz|lubi|kupuję|kupujesz|kupuje|jem|jesz|piję|pijesz|pije|zamawiam|zamawia|biorę|bierzesz|bierze|czytam|czyta|widzę|widzi|robię|robi|znam) (?:jedną |tę |moją |twoją )?(kaw|herbat|wod|zup|pizz|kanapk|bułk|kiełbas|szarlotk|książk|gazet|sałatk|czekolad|torb|walizk|kurtk|czapk|map|col|siostr|mam|córk|kolacj|lekcj|rezerwacj)a\\b",
+   "fix": "$1 $2ę",
+   "explain_en": "The direct object is in the accusative: feminine -a → -ę. Poproszę kawę. Mam siostrę.",
+   "rule": "pl-accusative-feminine",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Poproszę kawa",
+     "output": "poproszę kawę"
+    },
+    {
+     "input": "Mam siostra",
+     "output": "mam siostrę"
+    },
+    {
+     "input": "Chcę zupa pomidorowa",
+     "output": "chcę zupę pomidorowa"
+    }
+   ],
+   "negatives": [
+    "Poproszę kawę",
+    "Nie mam kawy",
+    "Nie lubię kawa",
+    "Mam brata",
+    "Mam mapę"
+   ]
+  },
+  {
+   "id": "age_mam",
+   "regex": "\\b(?:ja )?jestem (\\d+|(?:dwadzieścia|trzydzieści|czterdzieści|pięćdziesiąt|sześćdziesiąt|siedemdziesiąt|osiemdziesiąt|dziewięćdziesiąt|pięć|sześć|siedem|osiem|dziewięć|dziesięć|jedenaście|dwanaście|trzynaście|czternaście|piętnaście|szesnaście|siedemnaście|osiemnaście|dziewiętnaście)(?: \\w+)?) (lat|lata)\\b",
+   "fix": "mam $1 $2",
+   "explain_en": "Age uses mieć: Mam trzydzieści lat (I have 30 years).",
+   "rule": "pl-age",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Jestem 30 lat",
+     "output": "mam 30 lat"
+    },
+    {
+     "input": "Jestem trzydzieści pięć lat",
+     "output": "mam trzydzieści pięć lat"
+    }
+   ],
+   "negatives": [
+    "Mam 30 lat",
+    "Jestem tu od lat"
+   ]
+  },
+  {
+   "id": "ile_kosztuja",
+   "regex": "\\bile kosztuje (te|tych|jabłka|pomidory|bilety|truskawki|ziemniaki|lody|pierogi|bułki|jajka|ogórki|gruszki|śliwki)\\b",
+   "fix": "ile kosztują $1",
+   "explain_en": "Plural things: Ile kosztują te jabłka? (one thing: Ile kosztuje ta kawa?)",
+   "rule": "pl-ile-kosztuje",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Ile kosztuje te jabłka?",
+     "output": "ile kosztują te jabłka?"
+    },
+    {
+     "input": "ile kosztuje bilety",
+     "output": "ile kosztują bilety"
+    }
+   ],
+   "negatives": [
+    "Ile kosztują te jabłka?",
+    "Ile kosztuje kawa?"
+   ]
+  },
+  {
+   "id": "ile_kosztuje",
+   "regex": "\\bile kosztują (ta|ten|to|kawa|herbata|bilet|pizza|piwo|chleb|ser|pokój|kurtka)\\b",
+   "fix": "ile kosztuje $1",
+   "explain_en": "One thing: Ile kosztuje ta kawa? (plural: Ile kosztują te jabłka?)",
+   "rule": "pl-ile-kosztuje",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Ile kosztują kawa?",
+     "output": "ile kosztuje kawa?"
+    }
+   ],
+   "negatives": [
+    "Ile kosztuje kawa?",
+    "Ile kosztują bilety?"
+   ]
+  },
+  {
+   "id": "pan_3rd_person",
+   "regex": "\\b(pan|pani) (masz|chcesz|możesz|wiesz|jesteś|polecasz|szukasz|płacisz)\\b",
+   "fix": {
+    "map": {
+     "masz": "ma",
+     "chcesz": "chce",
+     "możesz": "może",
+     "wiesz": "wie",
+     "jesteś": "jest",
+     "polecasz": "poleca",
+     "szukasz": "szuka",
+     "płacisz": "płaci"
+    }
+   },
+   "explain_en": "pan / pani take the 3rd person: Czy pan ma …? Co pani poleca?",
+   "rule": "pl-pan-pani",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Czy pan masz pokój?",
+     "output": "czy pan ma pokój?"
+    },
+    {
+     "input": "Co pani polecasz?",
+     "output": "co pani poleca?"
+    }
+   ],
+   "negatives": [
+    "Czy pan ma pokój?",
+    "Co pani poleca?"
+   ]
+  },
+  {
+   "id": "panstwo_3rd_pl",
+   "regex": "\\bpaństwo (macie|chcecie|możecie|wiecie|jesteście)\\b",
+   "fix": {
+    "map": {
+     "macie": "mają",
+     "chcecie": "chcą",
+     "możecie": "mogą",
+     "wiecie": "wiedzą",
+     "jesteście": "są"
+    }
+   },
+   "explain_en": "państwo takes the 3rd person plural: Czy państwo mają rezerwację?",
+   "rule": "pl-pan-pani",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Czy państwo macie rezerwację?",
+     "output": "czy państwo mają rezerwację?"
+    }
+   ],
+   "negatives": [
+    "Czy państwo mają rezerwację?"
+   ]
+  },
+  {
+   "id": "register_ty",
+   "regex": "\\b(masz|możesz|chcesz|polecasz|daj mi|dasz mi|cześć|dzięki)\\b",
+   "fix": {
+    "map": {
+     "masz": "ma pan/pani",
+     "możesz": "może pan/pani",
+     "chcesz": "chce pan/pani",
+     "polecasz": "poleca pan/pani",
+     "daj mi": "proszę mi dać",
+     "dasz mi": "proszę mi dać",
+     "cześć": "dzień dobry",
+     "dzięki": "dziękuję"
+    }
+   },
+   "explain_en": "With a waiter, seller, receptionist … use pan / pani + 3rd person: Czy ma pan …? Proszę mi dać …",
+   "rule": "pl-pan-pani",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write"
+   ],
+   "when": {
+    "register": "formal"
+   },
+   "examples": [
+    {
+     "input": "Czy masz pokój?",
+     "output": "czy ma pan/pani pokój?"
+    },
+    {
+     "input": "Cześć!",
+     "output": "dzień dobry!"
+    }
+   ],
+   "negatives": [
+    "Czy ma pan pokój?"
+   ]
+  }
+ ]
+}
