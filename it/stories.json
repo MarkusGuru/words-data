@@ -275,7 +275,49 @@
     "intanto",
     "tavolo",
     "portare#3"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi vanno in un bar. Max rompe la tazza perché è troppo forte. Brzuchi mangia tutti i cornetti.",
+    "model_en": "Max and Brzuchi go to a café. Max breaks the cup because he is too strong. Brzuchi eats all the croissants.",
+    "points": [
+     {
+      "en": "They go to a café",
+      "match": [
+       "bar",
+       "caff"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max breaks the (small) cup",
+      "match": [
+       "tazz",
+       "romp",
+       "rott",
+       "pezz"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi orders/eats croissants",
+      "match": [
+       "cornett",
+       "mangi"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max gets no croissant",
+      "match": [
+       "non ha",
+       "nessun",
+       "niente",
+       "non arriva"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-02",
@@ -572,7 +614,45 @@
     "foglia",
     "vendere",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi vanno al mercato. Brzuchi prova tutto il cibo e Max porta le borse. Alla fine il signore offre un lavoro a Brzuchi.",
+    "model_en": "Max and Brzuchi go to the market. Brzuchi tastes all the food and Max carries the bags. In the end the man offers Brzuchi a job.",
+    "points": [
+     {
+      "en": "They go to the market",
+      "match": [
+       "mercat"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi tastes the food",
+      "match": [
+       "prov",
+       "assagg",
+       "pesc",
+       "frutt"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries the bags",
+      "match": [
+       "bors",
+       "port"
+      ],
+      "main": true
+     },
+     {
+      "en": "The seller offers Brzuchi a job",
+      "match": [
+       "lavor"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-03",
@@ -847,7 +927,48 @@
     "passare",
     "pezzo",
     "colazione"
-   ]
+   ],
+   "retell": {
+    "model_it": "A Napoli Brzuchi vuole una pizza di tre metri. La pizza non passa dalla porta, allora Max la passa dalla finestra. Brzuchi mangia due metri di pizza.",
+    "model_en": "In Naples Brzuchi wants a three-meter pizza. The pizza doesn't fit through the door, so Max passes it through the window. Brzuchi eats two meters of pizza.",
+    "points": [
+     {
+      "en": "They are in Naples / a pizzeria",
+      "match": [
+       "napol",
+       "pizzeri"
+      ],
+      "main": true
+     },
+     {
+      "en": "A pizza three meters long",
+      "match": [
+       "tre metri",
+       "metr",
+       "grand",
+       "lung"
+      ],
+      "main": true
+     },
+     {
+      "en": "It doesn't fit through the door – Max uses the window",
+      "match": [
+       "finestr",
+       "port"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats most of it / the rest is for breakfast",
+      "match": [
+       "colazion",
+       "rest",
+       "mangi"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-04",
@@ -1126,7 +1247,49 @@
     "vestito#3",
     "bambino",
     "vuoto"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi vanno a Firenze in treno. Nella valigia di Brzuchi c'è solo cibo. Brzuchi dà un panino a tutti e la valigia arriva vuota.",
+    "model_en": "Max and Brzuchi go to Florence by train. In Brzuchi's suitcase there is only food. Brzuchi gives everyone a sandwich and the suitcase arrives empty.",
+    "points": [
+     {
+      "en": "They take the train to Florence",
+      "match": [
+       "tren",
+       "firenz"
+      ],
+      "main": true
+     },
+     {
+      "en": "The suitcase is full of food, no clothes",
+      "match": [
+       "valig",
+       "cibo",
+       "panin",
+       "vestit"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi shares the food with everyone",
+      "match": [
+       "tutti",
+       "dà",
+       "da a",
+       "insieme",
+       "gente"
+      ],
+      "main": true
+     },
+     {
+      "en": "The suitcase is empty at the end",
+      "match": [
+       "vuot"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-05",
@@ -1401,7 +1564,47 @@
     "davanti",
     "aspettare",
     "expr:per-favore"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi arrivano in un piccolo albergo. Max rompe il letto e dorme a terra. Brzuchi aspetta davanti al ristorante.",
+    "model_en": "Max and Brzuchi arrive at a small hotel. Max breaks the bed and sleeps on the floor. Brzuchi waits in front of the restaurant.",
+    "points": [
+     {
+      "en": "They arrive at a hotel",
+      "match": [
+       "albergo",
+       "hotel",
+       "camer"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi asks about the restaurant",
+      "match": [
+       "ristorant"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max breaks the bed",
+      "match": [
+       "lett",
+       "romp",
+       "terra"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi waits for the restaurant to open",
+      "match": [
+       "aspett",
+       "porta",
+       "ora"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-06",
@@ -1706,7 +1909,46 @@
     "piano",
     "pranzo",
     "occhio"
-   ]
+   ],
+   "retell": {
+    "model_it": "Al mare Max sposta un sasso enorme e nuota fino a un'isola. Brzuchi dorme sotto l'ombrellone. Si sveglia solo quando Max dice: «Pranzo».",
+    "model_en": "At the beach Max moves a huge rock and swims to an island. Brzuchi sleeps under the umbrella. He only wakes up when Max says: 'Lunch'.",
+    "points": [
+     {
+      "en": "A day at the beach",
+      "match": [
+       "mare",
+       "spiagg"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max moves a huge rock (for the children)",
+      "match": [
+       "sass",
+       "bambin"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi sleeps",
+      "match": [
+       "dorm",
+       "ombrellon"
+      ],
+      "main": true
+     },
+     {
+      "en": "The word 'lunch' wakes him up",
+      "match": [
+       "pranz",
+       "svegli",
+       "occhi"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-07",
@@ -2012,7 +2254,47 @@
     "tenere",
     "expr:per-favore",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Alla gelateria ci sono trenta gusti e Max non sa scegliere. Brzuchi prende tutti i gusti e Max tiene il cono. Alla fine Max prende solo il limone.",
+    "model_en": "At the ice-cream shop there are thirty flavours and Max can't choose. Brzuchi takes all the flavours and Max holds the cone. In the end Max takes only lemon.",
+    "points": [
+     {
+      "en": "At the gelateria, thirty flavours",
+      "match": [
+       "gelat",
+       "gust",
+       "trenta"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max can't choose",
+      "match": [
+       "sceglier",
+       "scelt",
+       "difficil"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi takes all the flavours",
+      "match": [
+       "tutti"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max holds the cone / takes lemon",
+      "match": [
+       "con",
+       "limon",
+       "tien"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-08",
@@ -2284,7 +2566,49 @@
     "fermarsi",
     "vino",
     "terribile"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi visitano un museo a Roma. Max legge tutto, Brzuchi pensa al bar. Poi Brzuchi ama un quadro con il cibo: «Questa è vera arte».",
+    "model_en": "Max and Brzuchi visit a museum in Rome. Max reads everything, Brzuchi thinks about the café. Then Brzuchi loves a painting with food: 'This is true art'.",
+    "points": [
+     {
+      "en": "A museum in Rome",
+      "match": [
+       "muse",
+       "roma"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max loves art and reads everything",
+      "match": [
+       "arte",
+       "legg",
+       "storia"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi only thinks of the café / the time",
+      "match": [
+       "bar",
+       "ora"
+      ],
+      "main": true
+     },
+     {
+      "en": "A painting with food is Brzuchi's favourite",
+      "match": [
+       "quadr",
+       "tavol",
+       "cibo",
+       "pane",
+       "vera arte"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-09",
@@ -2541,7 +2865,47 @@
     "cassa",
     "piede",
     "servire#2"
-   ]
+   ],
+   "retell": {
+    "model_it": "Per una festa Max e Brzuchi fanno la spesa. La lista di Max è breve, quella di Brzuchi è lunga due pagine. Max porta tutte le borse a casa a piedi.",
+    "model_en": "For a party Max and Brzuchi go shopping. Max's list is short, Brzuchi's is two pages long. Max carries all the bags home on foot.",
+    "points": [
+     {
+      "en": "Shopping for a party",
+      "match": [
+       "fest",
+       "spes",
+       "supermercat"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max's list is short, Brzuchi's is long",
+      "match": [
+       "list",
+       "pagin"
+      ],
+      "main": true
+     },
+     {
+      "en": "Many carts / food for a hundred people",
+      "match": [
+       "carrell",
+       "cento"
+      ],
+      "main": false
+     },
+     {
+      "en": "Max carries everything home on foot",
+      "match": [
+       "pied",
+       "porta",
+       "macchin"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-10",
@@ -2798,7 +3162,44 @@
     "tremare",
     "candela",
     "desiderio"
-   ]
+   ],
+   "retell": {
+    "model_it": "Per il compleanno di Max, Brzuchi fa una torta. Ma la prova tante volte e la torta diventa piccola. Max ride e vuole una seconda torta per Brzuchi.",
+    "model_en": "For Max's birthday Brzuchi makes a cake. But he tastes it many times and the cake gets small. Max laughs and wishes for a second cake for Brzuchi.",
+    "points": [
+     {
+      "en": "Max's birthday",
+      "match": [
+       "compleann"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi makes a cake",
+      "match": [
+       "tort"
+      ],
+      "main": true
+     },
+     {
+      "en": "He tastes it again and again – it gets small",
+      "match": [
+       "prov",
+       "piccol"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max laughs / wishes a second cake",
+      "match": [
+       "rid",
+       "desider",
+       "second"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-11",
@@ -3055,7 +3456,47 @@
     "maglietta",
     "forchetta",
     "migliore"
-   ]
+   ],
+   "retell": {
+    "model_it": "Nonna Rosa telefona: tutta la famiglia va da lei per una settimana. Max porta Brzuchi. Brzuchi chiede solo se la nonna sa fare le lasagne.",
+    "model_en": "Grandma Rosa calls: the whole family is going to her house for a week. Max brings Brzuchi. Brzuchi only asks whether Grandma can make lasagna.",
+    "points": [
+     {
+      "en": "Grandma Rosa calls",
+      "match": [
+       "nonn",
+       "telefon"
+      ],
+      "main": true
+     },
+     {
+      "en": "The family meets at her house in the south",
+      "match": [
+       "famigli",
+       "settiman",
+       "sud"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max brings a friend who eats a lot",
+      "match": [
+       "amic",
+       "port"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi asks about lasagna / packs forks",
+      "match": [
+       "lasagn",
+       "valig",
+       "forchett"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-12",
@@ -3313,7 +3754,46 @@
     "voce",
     "abbracciare",
     "preferito"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi arrivano nel paese della nonna. Tutti salutano il piccolo Max, che è alto due metri. Nonna Rosa ama subito Brzuchi.",
+    "model_en": "Max and Brzuchi arrive in Grandma's village. Everybody greets little Max, who is two meters tall. Grandma Rosa loves Brzuchi right away.",
+    "points": [
+     {
+      "en": "They arrive in Grandma's village",
+      "match": [
+       "paese",
+       "arriv"
+      ],
+      "main": true
+     },
+     {
+      "en": "Everybody greets 'little Max'",
+      "match": [
+       "piccol",
+       "salut"
+      ],
+      "main": true
+     },
+     {
+      "en": "Grandma Rosa is small with a strong voice",
+      "match": [
+       "bass",
+       "voce"
+      ],
+      "main": false
+     },
+     {
+      "en": "Brzuchi becomes her favourite",
+      "match": [
+       "preferit",
+       "capisce",
+       "vita"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-13",
@@ -3559,7 +4039,47 @@
     "cuore",
     "amare",
     "lacrima"
-   ]
+   ],
+   "retell": {
+    "model_it": "Nonna Rosa fa le lasagne e Brzuchi le ama. Lui chiede il segreto. La nonna dice: sei ore, esperienza e cucinare con il cuore.",
+    "model_en": "Grandma Rosa makes lasagna and Brzuchi loves it. He asks for the secret. Grandma says: six hours, experience and cooking with your heart.",
+    "points": [
+     {
+      "en": "Grandma makes lasagna for the family",
+      "match": [
+       "lasagn",
+       "famigl"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi loves it",
+      "match": [
+       "miglior",
+       "occhi",
+       "buon"
+      ],
+      "main": false
+     },
+     {
+      "en": "He asks for the secret",
+      "match": [
+       "segret"
+      ],
+      "main": true
+     },
+     {
+      "en": "Six hours / cooking with the heart",
+      "match": [
+       "sei ore",
+       "ore",
+       "cuore",
+       "anni"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-14",
@@ -3848,7 +4368,46 @@
     "topo",
     "gridare",
     "se"
-   ]
+   ],
+   "retell": {
+    "model_it": "Di notte Brzuchi sente un rumore in cucina. Max va a vedere: è un topo, e Max ha paura! Brzuchi dà il formaggio al topo e diventano amici.",
+    "model_en": "At night Brzuchi hears a noise in the kitchen. Max goes to look: it's a mouse, and Max is afraid! Brzuchi gives the mouse cheese and they become friends.",
+    "points": [
+     {
+      "en": "A noise in the kitchen at night",
+      "match": [
+       "nott",
+       "rumor",
+       "cucin"
+      ],
+      "main": true
+     },
+     {
+      "en": "It's a mouse",
+      "match": [
+       "topo"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max is afraid of it",
+      "match": [
+       "paura",
+       "salt",
+       "grid"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi shares cheese – they become friends",
+      "match": [
+       "formagg",
+       "amic"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-15",
@@ -4121,7 +4680,49 @@
     "aiutare",
     "numero",
     "eroe"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max va nella scuola del paese. I bambini fanno tante domande. Brzuchi diventa l'eroe: sa i numeri di tutte le pizzerie.",
+    "model_en": "Max visits the village school. The children ask lots of questions. Brzuchi becomes the hero: he knows the numbers of all the pizzerias.",
+    "points": [
+     {
+      "en": "Max visits the school",
+      "match": [
+       "scuol",
+       "maestr",
+       "class"
+      ],
+      "main": true
+     },
+     {
+      "en": "The children ask questions (age, weight…)",
+      "match": [
+       "domand",
+       "bambin",
+       "anni",
+       "pes"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max wants to learn to use a phone",
+      "match": [
+       "telefon",
+       "aiut"
+      ],
+      "main": false
+     },
+     {
+      "en": "Brzuchi knows all the pizzerias – he's the hero",
+      "match": [
+       "pizzeri",
+       "eroe",
+       "numer"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-16",
@@ -4417,7 +5018,47 @@
     "premio",
     "coppa",
     "oro"
-   ]
+   ],
+   "retell": {
+    "model_it": "Alla festa del paese c'è musica e tutti ballano. C'è una gara degli arancini. Brzuchi mangia trenta arancini e vince la coppa.",
+    "model_en": "At the village festival there is music and everyone dances. There is an arancini contest. Brzuchi eats thirty arancini and wins the cup.",
+    "points": [
+     {
+      "en": "The village festival with music and dancing",
+      "match": [
+       "fest",
+       "music",
+       "ball"
+      ],
+      "main": true
+     },
+     {
+      "en": "An arancini-eating contest",
+      "match": [
+       "gara",
+       "aranc"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats thirty",
+      "match": [
+       "trenta",
+       "mangi"
+      ],
+      "main": true
+     },
+     {
+      "en": "He wins the cup",
+      "match": [
+       "vinc",
+       "coppa",
+       "premi"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-17",
@@ -4679,7 +5320,47 @@
     "idea",
     "ricordare",
     "promettere"
-   ]
+   ],
+   "retell": {
+    "model_it": "Per il compleanno della nonna, Max e Brzuchi cercano un regalo. La borsa è troppo cara, comprano i fiori. Brzuchi fa una torta e non la prova: ne ha fatta una seconda per sé.",
+    "model_en": "For Grandma's birthday Max and Brzuchi look for a present. The bag is too expensive, they buy flowers. Brzuchi makes a cake and doesn't taste it: he made a second one for himself.",
+    "points": [
+     {
+      "en": "A present for Grandma's birthday",
+      "match": [
+       "regal",
+       "compleann"
+      ],
+      "main": true
+     },
+     {
+      "en": "The bag is too expensive – they buy flowers",
+      "match": [
+       "bors",
+       "fior",
+       "car",
+       "prezz"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi makes a cake",
+      "match": [
+       "tort"
+      ],
+      "main": true
+     },
+     {
+      "en": "A second cake in the kitchen for Brzuchi",
+      "match": [
+       "second",
+       "altra",
+       "cucin"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-18",
@@ -4953,7 +5634,50 @@
     "collina",
     "stanco",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Il fratello di Max propone un giro in bicicletta. Max rompe le bici e corre a piedi. Brzuchi si ferma al bar e aspetta lì.",
+    "model_en": "Max's brother suggests a bike ride. Max breaks the bikes and runs on foot. Brzuchi stops at the café and waits there.",
+    "points": [
+     {
+      "en": "A bike ride along the sea",
+      "match": [
+       "bici",
+       "giro"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max breaks the bikes and runs",
+      "match": [
+       "romp",
+       "cors",
+       "corr",
+       "pied"
+      ],
+      "main": true
+     },
+     {
+      "en": "There's a café halfway",
+      "match": [
+       "bar",
+       "metà"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi stays at the café",
+      "match": [
+       "aspett",
+       "rest",
+       "resta",
+       "fermat",
+       "ferma"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-19",
@@ -5202,7 +5926,47 @@
     "rosso",
     "mostrare",
     "metà"
-   ]
+   ],
+   "retell": {
+    "model_it": "Una sera piove e la nonna mostra le vecchie foto. In una foto il piccolo Max alza una macchina vera. Brzuchi mostra una sua foto con una torta.",
+    "model_en": "One evening it rains and Grandma shows the old photos. In one photo little Max lifts a real car. Brzuchi shows a photo of himself with a cake.",
+    "points": [
+     {
+      "en": "It rains, Grandma shows old photos",
+      "match": [
+       "foto",
+       "piov"
+      ],
+      "main": true
+     },
+     {
+      "en": "Baby Max lifts a real car",
+      "match": [
+       "macchin",
+       "alz",
+       "bambin",
+       "piccol"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max turns red / everyone laughs",
+      "match": [
+       "ross",
+       "rid"
+      ],
+      "main": false
+     },
+     {
+      "en": "Brzuchi's baby photo with a cake",
+      "match": [
+       "tort",
+       "telefon"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-20",
@@ -5445,7 +6209,49 @@
     "lettera",
     "viaggio",
     "segreto"
-   ]
+   ],
+   "retell": {
+    "model_it": "La settimana è finita e Max e Brzuchi partono. La nonna dà a Brzuchi una borsa con cibo e una lettera con il segreto. In macchina le lasagne sono già finite.",
+    "model_en": "The week is over and Max and Brzuchi leave. Grandma gives Brzuchi a bag with food and a letter with the secret. In the car the lasagna is already gone.",
+    "points": [
+     {
+      "en": "Saying goodbye after a week",
+      "match": [
+       "settiman",
+       "part",
+       "saluti",
+       "arrivederci",
+       "abbracc"
+      ],
+      "main": true
+     },
+     {
+      "en": "Grandma gives a bag of food",
+      "match": [
+       "bors",
+       "cibo"
+      ],
+      "main": true
+     },
+     {
+      "en": "A letter with the secret: cook with heart",
+      "match": [
+       "letter",
+       "segret",
+       "cuore"
+      ],
+      "main": true
+     },
+     {
+      "en": "The lasagna is gone already",
+      "match": [
+       "finit",
+       "lasagn"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-21",
@@ -5747,7 +6553,48 @@
     "riparare",
     "mancare#2",
     "expr:avere-ragione"
-   ]
+   ],
+   "retell": {
+    "model_it": "Brzuchi vuole aprire un ristorante. Max pensa che è un rischio, ma lo aiuta. Trovano un posto vecchio vicino al porto e Max lo ripara in tre giorni.",
+    "model_en": "Brzuchi wants to open a restaurant. Max thinks it's a risk, but he helps him. They find an old place near the harbour and Max repairs it in three days.",
+    "points": [
+     {
+      "en": "Brzuchi wants to open a restaurant",
+      "match": [
+       "ristorant",
+       "apri"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max helps him",
+      "match": [
+       "aiut",
+       "rischi"
+      ],
+      "main": true
+     },
+     {
+      "en": "A place near the harbour with sea view",
+      "match": [
+       "porto",
+       "post",
+       "mare"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max cleans and repairs it",
+      "match": [
+       "ripar",
+       "pulis",
+       "sposta",
+       "giorni"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-22",
@@ -6029,7 +6876,46 @@
     "accordo",
     "coraggioso",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi cercano un nome per il ristorante. Brzuchi sceglie «Da Brzuchi – Qui si mangia». Il menu di Brzuchi è lungo dieci pagine, alla fine ne fanno due.",
+    "model_en": "Max and Brzuchi look for a name for the restaurant. Brzuchi chooses 'Da Brzuchi – Here we eat'. Brzuchi's menu is ten pages long; in the end they make two.",
+    "points": [
+     {
+      "en": "They need a name",
+      "match": [
+       "nome"
+      ],
+      "main": true
+     },
+     {
+      "en": "'Da Brzuchi – Qui si mangia'",
+      "match": [
+       "qui si mangia",
+       "da brzuchi"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's menu is very long (desserts!)",
+      "match": [
+       "menu",
+       "dolc",
+       "pagin"
+      ],
+      "main": true
+     },
+     {
+      "en": "A second page for brave people",
+      "match": [
+       "coraggi",
+       "second",
+       "due pagine"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-23",
@@ -6311,7 +7197,49 @@
     "attenzione",
     "appena",
     "raccontare"
-   ]
+   ],
+   "retell": {
+    "model_it": "Il ristorante apre, ma nessuno entra. Max va in piazza con l'insegna e un piatto di lasagne. Arrivano una mamma e la sua bambina: è un inizio.",
+    "model_en": "The restaurant opens, but nobody comes in. Max goes to the square with the sign and a plate of lasagna. A mother and her little girl come: it's a start.",
+    "points": [
+     {
+      "en": "Opening day – nobody comes",
+      "match": [
+       "vuot",
+       "nessun",
+       "apre"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max goes to the square with the sign",
+      "match": [
+       "insegn",
+       "piazz"
+      ],
+      "main": true
+     },
+     {
+      "en": "A mother and daughter are the first customers",
+      "match": [
+       "mamma",
+       "bambin",
+       "figli",
+       "client"
+      ],
+      "main": true
+     },
+     {
+      "en": "The girl loves it and tells her friends",
+      "match": [
+       "amic",
+       "buon",
+       "racconta"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-24",
@@ -6583,7 +7511,50 @@
     "calma",
     "chiudere",
     "differenza"
-   ]
+   ],
+   "retell": {
+    "model_it": "Un giorno le lasagne non sono buone. Brzuchi chiama Nonna Rosa. Lei dice: le lasagne vogliono sei ore. Brzuchi cucina con calma e il cliente è contento.",
+    "model_en": "One day the lasagna isn't good. Brzuchi calls Grandma Rosa. She says: lasagna wants six hours. Brzuchi cooks calmly and the customer is happy.",
+    "points": [
+     {
+      "en": "A customer says the lasagna isn't good",
+      "match": [
+       "non sono buon",
+       "client",
+       "signor"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi calls Grandma",
+      "match": [
+       "nonn",
+       "chiam",
+       "telefon"
+      ],
+      "main": true
+     },
+     {
+      "en": "Lasagna needs six hours",
+      "match": [
+       "sei ore",
+       "ore",
+       "calma",
+       "veloc"
+      ],
+      "main": true
+     },
+     {
+      "en": "The customer comes back and loves it",
+      "match": [
+       "torn",
+       "differenz",
+       "contento"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-25",
@@ -6875,7 +7846,48 @@
     "soprattutto",
     "volta",
     "evviva"
-   ]
+   ],
+   "retell": {
+    "model_it": "Una squadra di calcio arriva tardi con tanta fame. Max fa un tavolo lungo e porta dieci piatti alla volta. I giocatori cantano il nome di Brzuchi.",
+    "model_en": "A football team arrives late and very hungry. Max makes one long table and carries ten plates at a time. The players chant Brzuchi's name.",
+    "points": [
+     {
+      "en": "A hungry football team arrives",
+      "match": [
+       "squadr",
+       "calc",
+       "giocator"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max makes a long table / carries plates",
+      "match": [
+       "tavol",
+       "piatt"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi cooks a lot",
+      "match": [
+       "cucin",
+       "pasta"
+      ],
+      "main": false
+     },
+     {
+      "en": "They chant his name and come back after every match",
+      "match": [
+       "cant",
+       "nome",
+       "partit",
+       "ogni"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-26",
@@ -7148,7 +8160,47 @@
     "sistema",
     "dimenticare",
     "expr:avere-ragione"
-   ]
+   ],
+   "retell": {
+    "model_it": "Una ragazza fa un video di Max e lo mette online. Arrivano tantissime persone. Brzuchi decide: prima le lasagne, poi la foto con Max.",
+    "model_en": "A girl films Max and puts the video online. Lots of people come. Brzuchi decides: first lasagna, then the photo with Max.",
+    "points": [
+     {
+      "en": "A girl films Max",
+      "match": [
+       "video",
+       "ragazz"
+      ],
+      "main": true
+     },
+     {
+      "en": "The video becomes famous – a long queue",
+      "match": [
+       "milion",
+       "fila",
+       "famos",
+       "gente"
+      ],
+      "main": false
+     },
+     {
+      "en": "Max doesn't want to be famous",
+      "match": [
+       "famos",
+       "contento"
+      ],
+      "main": false
+     },
+     {
+      "en": "First lasagna, then a photo",
+      "match": [
+       "foto",
+       "lasagn"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-27",
@@ -7451,7 +8503,50 @@
     "qualità",
     "critico#2",
     "muro"
-   ]
+   ],
+   "retell": {
+    "model_it": "Ogni martedì un signore misterioso mangia e scrive. Chiede a Brzuchi il segreto. È un critico famoso e scrive un articolo bellissimo.",
+    "model_en": "Every Tuesday a mysterious man eats and writes. He asks Brzuchi for the secret. He is a famous critic and writes a wonderful article.",
+    "points": [
+     {
+      "en": "A mysterious man in a grey coat",
+      "match": [
+       "signor",
+       "misterios",
+       "cappott",
+       "martedì",
+       "martedi"
+      ],
+      "main": true
+     },
+     {
+      "en": "He writes in a notebook",
+      "match": [
+       "scriv",
+       "libr"
+      ],
+      "main": true
+     },
+     {
+      "en": "He asks about local products / the secret",
+      "match": [
+       "prodott",
+       "segret",
+       "domand"
+      ],
+      "main": true
+     },
+     {
+      "en": "He is a famous critic – a great article",
+      "match": [
+       "critic",
+       "articol",
+       "giornal"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-28",
@@ -7711,7 +8806,48 @@
     "controllare",
     "ordine",
     "affamato"
-   ]
+   ],
+   "retell": {
+    "model_it": "La fila del ristorante blocca la strada e arriva la polizia. Max mette i tavoli vicino al porto. Alla fine i poliziotti vogliono mangiare.",
+    "model_en": "The restaurant's queue blocks the street and the police come. Max puts the tables by the harbour. In the end the police officers want to eat.",
+    "points": [
+     {
+      "en": "The queue blocks the traffic",
+      "match": [
+       "fila",
+       "traffic",
+       "strad"
+      ],
+      "main": true
+     },
+     {
+      "en": "Two police officers come",
+      "match": [
+       "polizi"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max puts the tables by the water",
+      "match": [
+       "tavol",
+       "porto",
+       "acqua",
+       "aperto"
+      ],
+      "main": true
+     },
+     {
+      "en": "The officers want a table",
+      "match": [
+       "fame",
+       "tavolo",
+       "mangiar"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-29",
@@ -7971,7 +9107,47 @@
     "teglia",
     "puntata",
     "stagione"
-   ]
+   ],
+   "retell": {
+    "model_it": "Brzuchi va in televisione. Hanno solo quindici minuti, ma le lasagne vogliono sei ore. Max ha le lasagne pronte nella borsa e la presentatrice le ama.",
+    "model_en": "Brzuchi goes on TV. They only have fifteen minutes, but lasagna wants six hours. Max has ready-made lasagna in his bag and the presenter loves it.",
+    "points": [
+     {
+      "en": "A TV cooking show invites Brzuchi",
+      "match": [
+       "televis",
+       "programm",
+       "studi"
+      ],
+      "main": true
+     },
+     {
+      "en": "Only fifteen minutes",
+      "match": [
+       "quindici",
+       "minut"
+      ],
+      "main": true
+     },
+     {
+      "en": "Lasagna needs six hours",
+      "match": [
+       "sei ore",
+       "ore"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max has lasagna ready in his bag",
+      "match": [
+       "bors",
+       "pront",
+       "teglia"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L1-30",
@@ -8222,7 +9398,49 @@
     "finire",
     "quasi",
     "premio"
-   ]
+   ],
+   "retell": {
+    "model_it": "Il ristorante compie un anno e fanno una festa. Vengono tutti i clienti e gli amici. Arriva Nonna Rosa: le lasagne sono quasi buone come le sue.",
+    "model_en": "The restaurant turns one and they have a party. All the customers and friends come. Grandma Rosa arrives: the lasagna is almost as good as hers.",
+    "points": [
+     {
+      "en": "A party: the restaurant is one year old",
+      "match": [
+       "anno",
+       "fest"
+      ],
+      "main": true
+     },
+     {
+      "en": "Everyone from before comes",
+      "match": [
+       "squadr",
+       "polizi",
+       "critic",
+       "mamma",
+       "client"
+      ],
+      "main": true
+     },
+     {
+      "en": "Grandma Rosa arrives",
+      "match": [
+       "nonn",
+       "rosa"
+      ],
+      "main": true
+     },
+     {
+      "en": "'Almost as good as mine'",
+      "match": [
+       "quasi",
+       "buon",
+       "premi"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-01",
@@ -8508,7 +9726,47 @@
     "giù",
     "cameriere",
     "piano"
-   ]
+   ],
+   "retell": {
+    "model_it": "A Venezia Max e Brzuchi si sono persi. Il ristorante era dall'altra parte del canale. Max ha portato la gondola con Brzuchi sopra la testa attraverso l'acqua.",
+    "model_en": "In Venice Max and Brzuchi got lost. The restaurant was on the other side of the canal. Max carried the gondola with Brzuchi over his head through the water.",
+    "points": [
+     {
+      "en": "In Venice, looking for a fish restaurant",
+      "match": [
+       "venez",
+       "ristorant",
+       "pesce"
+      ],
+      "main": true
+     },
+     {
+      "en": "They are lost",
+      "match": [
+       "pers"
+      ],
+      "main": true
+     },
+     {
+      "en": "The restaurant is across the canal",
+      "match": [
+       "canal",
+       "ponte",
+       "altra parte"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries the gondola with Brzuchi",
+      "match": [
+       "gondol",
+       "testa",
+       "acqua"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-02",
@@ -8802,7 +10060,47 @@
     "olio",
     "profumo#2",
     "fiero"
-   ]
+   ],
+   "retell": {
+    "model_it": "Brzuchi ha insegnato a Max a cucinare la pasta. Max ha messo cinquanta litri d'acqua e ha rovesciato il sale. Alla fine la pasta era perfetta, ma Brzuchi l'ha mangiata tutta.",
+    "model_en": "Brzuchi taught Max to cook pasta. Max used fifty litres of water and spilled the salt. In the end the pasta was perfect, but Brzuchi ate it all.",
+    "points": [
+     {
+      "en": "Brzuchi teaches Max to cook pasta",
+      "match": [
+       "pasta",
+       "insegn",
+       "cucin"
+      ],
+      "main": true
+     },
+     {
+      "en": "Too much water / salt everywhere",
+      "match": [
+       "acqua",
+       "litr",
+       "sale"
+      ],
+      "main": true
+     },
+     {
+      "en": "The pasta is perfect",
+      "match": [
+       "perfett"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats both plates",
+      "match": [
+       "vuot",
+       "mangiat",
+       "tutta"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-03",
@@ -9057,7 +10355,45 @@
     "sorridere",
     "dopodomani",
     "mancare"
-   ]
+   ],
+   "retell": {
+    "model_it": "Brzuchi ha mangiato in tre ristoranti e ha mal di pancia. Max lo ha portato in farmacia. La farmacista gli ha dato una medicina e niente dolci per due giorni.",
+    "model_en": "Brzuchi ate in three restaurants and has a stomach ache. Max took him to the pharmacy. The pharmacist gave him medicine and no sweets for two days.",
+    "points": [
+     {
+      "en": "Brzuchi ate in three restaurants",
+      "match": [
+       "tre ristorant",
+       "mangiat"
+      ],
+      "main": true
+     },
+     {
+      "en": "He has a stomach ache",
+      "match": [
+       "pancia",
+       "male"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries him to the pharmacy",
+      "match": [
+       "farmac",
+       "bracci"
+      ],
+      "main": true
+     },
+     {
+      "en": "Medicine and no sweets",
+      "match": [
+       "medicin",
+       "dolc"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-04",
@@ -9350,7 +10686,47 @@
     "saltare",
     "muro",
     "salvo"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi hanno fatto un picnic al parco. È arrivato un vento forte e la torta è volata via. Max l'ha presa, e Brzuchi ha mangiato tutto «per sicurezza».",
+    "model_en": "Max and Brzuchi had a picnic in the park. A strong wind came and the cake flew away. Max caught it, and Brzuchi ate everything 'to be safe'.",
+    "points": [
+     {
+      "en": "A picnic in the park",
+      "match": [
+       "picnic",
+       "parco"
+      ],
+      "main": true
+     },
+     {
+      "en": "A huge basket",
+      "match": [
+       "cestin"
+      ],
+      "main": false
+     },
+     {
+      "en": "A strong wind – the cake flies away",
+      "match": [
+       "vento",
+       "vol",
+       "tort"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max catches it / Brzuchi eats everything",
+      "match": [
+       "pres",
+       "salv",
+       "mangiat",
+       "tutto"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-05",
@@ -9630,7 +11006,47 @@
     "correre",
     "vincere",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi sono andati allo stadio. Brzuchi ha mangiato panini con la porchetta. Max ha preso la palla con un dito e l'allenatore lo voleva nella squadra.",
+    "model_en": "Max and Brzuchi went to the stadium. Brzuchi ate porchetta sandwiches. Max caught the ball with one finger and the coach wanted him on the team.",
+    "points": [
+     {
+      "en": "A football match at the stadium",
+      "match": [
+       "partit",
+       "stadi",
+       "calc"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats sandwiches",
+      "match": [
+       "panin",
+       "porchett"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max catches the ball with one finger",
+      "match": [
+       "palla",
+       "dito"
+      ],
+      "main": true
+     },
+     {
+      "en": "The coach wants him – he says no",
+      "match": [
+       "allenator",
+       "squadr",
+       "presidente"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-06",
@@ -9893,7 +11309,46 @@
     "cioccolata",
     "ordinare",
     "uscire"
-   ]
+   ],
+   "retell": {
+    "model_it": "A Milano pioveva e non avevano l'ombrello. Max ha usato un cartello come ombrello per tante persone. Poi sono entrati in un bar e hanno bevuto cioccolata calda.",
+    "model_en": "In Milan it was raining and they had no umbrella. Max used a sign as an umbrella for lots of people. Then they went into a café and drank hot chocolate.",
+    "points": [
+     {
+      "en": "Rain in Milan",
+      "match": [
+       "milan",
+       "piov",
+       "pioggia"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max uses a sign as an umbrella",
+      "match": [
+       "cartell",
+       "ombrell"
+      ],
+      "main": true
+     },
+     {
+      "en": "The cathedral",
+      "match": [
+       "duomo"
+      ],
+      "main": false
+     },
+     {
+      "en": "Hot chocolate in a café – then the sun comes out",
+      "match": [
+       "cioccolat",
+       "bar",
+       "sole"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-07",
@@ -10194,7 +11649,50 @@
     "poliziotto",
     "corsa",
     "expr:per-favore"
-   ]
+   ],
+   "retell": {
+    "model_it": "In Toscana la macchina si è rotta. Max ha spinto la macchina con Brzuchi dentro. Sono arrivati alla trattoria un minuto prima della chiusura.",
+    "model_en": "In Tuscany the car broke down. Max pushed the car with Brzuchi inside. They arrived at the trattoria one minute before closing.",
+    "points": [
+     {
+      "en": "A trip through Tuscany with a list of trattorias",
+      "match": [
+       "toscan",
+       "trattori"
+      ],
+      "main": true
+     },
+     {
+      "en": "The car breaks down / phone broken",
+      "match": [
+       "macchin",
+       "rott",
+       "ferm",
+       "telefon",
+       "cellular"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max pushes the car",
+      "match": [
+       "spint",
+       "spinge"
+      ],
+      "main": true
+     },
+     {
+      "en": "They arrive just in time",
+      "match": [
+       "arrivat",
+       "tempo",
+       "minut",
+       "due"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-08",
@@ -10486,7 +11984,48 @@
     "cantante",
     "bottone",
     "preferito"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max ha portato Brzuchi all'opera. Brzuchi aveva fame per quattro ore. Nell'ultimo atto si cantava di cibo e Brzuchi era felicissimo, ma la giacca si è rotta.",
+    "model_en": "Max took Brzuchi to the opera. Brzuchi was hungry for four hours. In the last act they sang about food and Brzuchi was overjoyed, but his jacket burst.",
+    "points": [
+     {
+      "en": "An evening at the opera",
+      "match": [
+       "opera",
+       "teatr"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi is hungry – only two cookies",
+      "match": [
+       "fame",
+       "biscott",
+       "pausa"
+      ],
+      "main": true
+     },
+     {
+      "en": "The last act is about food",
+      "match": [
+       "pranz",
+       "cibo",
+       "vino",
+       "atto"
+      ],
+      "main": true
+     },
+     {
+      "en": "His jacket bursts – a button flies",
+      "match": [
+       "giacca",
+       "bottone"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-09",
@@ -10753,7 +12292,47 @@
     "naso",
     "nuovo",
     "utile"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max non sa usare il cellulare e ne ha rotti tanti. Brzuchi gli ha insegnato a toccare lo schermo piano. Alla fine Max ha trovato un ristorante con il telefono.",
+    "model_en": "Max can't use a phone and has broken many. Brzuchi taught him to touch the screen gently. In the end Max found a restaurant with the phone.",
+    "points": [
+     {
+      "en": "Max can't use a phone – he breaks them",
+      "match": [
+       "cellular",
+       "telefon",
+       "romp",
+       "rott"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi teaches him gently",
+      "match": [
+       "piano",
+       "piuma",
+       "insegn"
+      ],
+      "main": true
+     },
+     {
+      "en": "Message and photo",
+      "match": [
+       "messagg",
+       "foto"
+      ],
+      "main": false
+     },
+     {
+      "en": "He finds a restaurant",
+      "match": [
+       "ristorant"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-10",
@@ -11039,7 +12618,46 @@
     "lungo",
     "contento",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "In un paese c'era una gara di cucina e il giudice era malato. Brzuchi ha fatto il giudice e ha provato tutti i piatti due volte. Alla fine hanno vinto tutti.",
+    "model_en": "In a village there was a cooking contest and the judge was ill. Brzuchi was the judge and tasted every dish twice. In the end everybody won.",
+    "points": [
+     {
+      "en": "A cooking contest",
+      "match": [
+       "gara",
+       "cucin"
+      ],
+      "main": true
+     },
+     {
+      "en": "The judge is ill – Brzuchi becomes judge",
+      "match": [
+       "giudic",
+       "malat"
+      ],
+      "main": true
+     },
+     {
+      "en": "He tastes everything (twice)",
+      "match": [
+       "prov",
+       "piatt",
+       "due volte"
+      ],
+      "main": true
+     },
+     {
+      "en": "Everybody wins",
+      "match": [
+       "vinto",
+       "tutti"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-11",
@@ -11314,7 +12932,48 @@
     "pacchetto",
     "tristezza",
     "passeggero"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi sono andati a Roma in aereo. La valigia di Brzuchi pesava troppo e lui ha mangiato venti chili di panini. Sull'aereo ha avuto tutti i biscotti.",
+    "model_en": "Max and Brzuchi flew to Rome. Brzuchi's suitcase was too heavy, so he ate twenty kilos of sandwiches. On the plane he got all the cookies.",
+    "points": [
+     {
+      "en": "A flight to Rome",
+      "match": [
+       "aere",
+       "volo",
+       "roma"
+      ],
+      "main": true
+     },
+     {
+      "en": "The suitcase is too heavy",
+      "match": [
+       "valig",
+       "chili",
+       "pes"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats twenty kilos of sandwiches",
+      "match": [
+       "panin",
+       "mangiat"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max's seat is too small / all the cookies",
+      "match": [
+       "biscott",
+       "posto",
+       "ginocch"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-12",
@@ -11601,7 +13260,45 @@
     "ricordare",
     "stesso",
     "però"
-   ]
+   ],
+   "retell": {
+    "model_it": "A Roma hanno perso la chiave della stanza. Il ragazzo della reception gli ha dato una chiave nuova. La mattina Brzuchi ha trovato la chiave nel cornetto di ieri sera.",
+    "model_en": "In Rome they lost the room key. The receptionist gave them a new key. In the morning Brzuchi found the key in last night's croissant.",
+    "points": [
+     {
+      "en": "They lose the room key",
+      "match": [
+       "chiave",
+       "pers"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max doesn't want to break the door",
+      "match": [
+       "porta",
+       "romp"
+      ],
+      "main": false
+     },
+     {
+      "en": "A new key from reception",
+      "match": [
+       "reception",
+       "nuova"
+      ],
+      "main": true
+     },
+     {
+      "en": "The key is in the croissant",
+      "match": [
+       "cornett",
+       "crema"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-13",
@@ -11896,7 +13593,45 @@
     "dividere",
     "lasciare",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Davanti al Colosseo un cane ha seguito Brzuchi tutto il giorno. Il motivo: un salame in tasca. Brzuchi ha diviso il salame e il cane si chiama Salame.",
+    "model_en": "In front of the Colosseum a dog followed Brzuchi all day. The reason: a salami in his pocket. Brzuchi shared the salami and the dog is called Salami.",
+    "points": [
+     {
+      "en": "A small dog at the Colosseum",
+      "match": [
+       "cane",
+       "colosse"
+      ],
+      "main": true
+     },
+     {
+      "en": "It follows Brzuchi everywhere",
+      "match": [
+       "segu"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi has a salami in his pocket",
+      "match": [
+       "salam",
+       "tasca"
+      ],
+      "main": true
+     },
+     {
+      "en": "He shares it – the dog is called Salami",
+      "match": [
+       "divis",
+       "metà",
+       "chiama"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-14",
@@ -12187,7 +13922,45 @@
     "voto",
     "passare",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max ha fatto un esame di italiano. Brzuchi aspettava fuori con fame e apriva la porta. Ha parlato dei ristoranti al professore e ha avuto il voto più alto.",
+    "model_en": "Max took an Italian exam. Brzuchi waited outside, hungry, and kept opening the door. He talked to the teacher about restaurants and got the highest grade.",
+    "points": [
+     {
+      "en": "Max takes an Italian exam",
+      "match": [
+       "esam",
+       "scuola"
+      ],
+      "main": true
+     },
+     {
+      "en": "The pen breaks",
+      "match": [
+       "penna"
+      ],
+      "main": false
+     },
+     {
+      "en": "Brzuchi keeps opening the door, hungry",
+      "match": [
+       "porta",
+       "fame",
+       "finito"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi talks about restaurants / best grade",
+      "match": [
+       "ristorant",
+       "voto"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-15",
@@ -12504,7 +14277,49 @@
     "pallido",
     "danno",
     "offrire"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max è andato in banca per prendere soldi. La porta di sicurezza non si apriva perché era troppo pesante. Max l'ha spinta e la porta è finita in mezzo alla banca.",
+    "model_en": "Max went to the bank to get money. The security door wouldn't open because he was too heavy. Max pushed it and the door ended up in the middle of the bank.",
+    "points": [
+     {
+      "en": "No cash left – Max goes to the bank",
+      "match": [
+       "banca",
+       "soldi",
+       "contant",
+       "denaro"
+      ],
+      "main": true
+     },
+     {
+      "en": "The security door: 'excessive weight'",
+      "match": [
+       "porta",
+       "peso",
+       "cabina"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max pushes – the door flies into the bank",
+      "match": [
+       "spint",
+       "spinge",
+       "mezzo"
+      ],
+      "main": true
+     },
+     {
+      "en": "The manager offers coffee",
+      "match": [
+       "direttor",
+       "caff"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-16",
@@ -12791,7 +14606,47 @@
     "applaudire",
     "premio",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "A un concerto la cantante ha perso la voce. Brzuchi è salito sul palco e ha cantato una canzone sulla pasta. Il pubblico ha cantato con lui.",
+    "model_en": "At a concert the singer lost her voice. Brzuchi went on stage and sang a song about pasta. The audience sang with him.",
+    "points": [
+     {
+      "en": "A free concert in a square",
+      "match": [
+       "concert",
+       "piazz"
+      ],
+      "main": true
+     },
+     {
+      "en": "The singer loses her voice",
+      "match": [
+       "voce",
+       "cantant"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi sings (a song about pasta)",
+      "match": [
+       "cant",
+       "pasta",
+       "palco"
+      ],
+      "main": true
+     },
+     {
+      "en": "Everyone sings / he wins a dinner",
+      "match": [
+       "pubblic",
+       "applaud",
+       "cena"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-17",
@@ -13073,7 +14928,46 @@
     "immediatamente",
     "vigile#2",
     "avvicinarsi"
-   ]
+   ],
+   "retell": {
+    "model_it": "Andavano a Trastevere in taxi, ma un autobus rotto bloccava la strada. Max ha spostato l'autobus. Il vigile non era contento, ma era un'emergenza: la carbonara.",
+    "model_en": "They were going to Trastevere by taxi, but a broken bus was blocking the street. Max moved the bus. The officer wasn't happy, but it was an emergency: carbonara.",
+    "points": [
+     {
+      "en": "Traffic in Rome, a reservation at eight",
+      "match": [
+       "traffic",
+       "taxi",
+       "prenotaz",
+       "trastevere"
+      ],
+      "main": true
+     },
+     {
+      "en": "A broken bus blocks the street",
+      "match": [
+       "autobus",
+       "rott"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max moves the bus",
+      "match": [
+       "spost"
+      ],
+      "main": true
+     },
+     {
+      "en": "The emergency: a carbonara",
+      "match": [
+       "carbonar",
+       "emergenz"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-18",
@@ -13362,7 +15256,47 @@
     "cuscino",
     "buco",
     "addormentato"
-   ]
+   ],
+   "retell": {
+    "model_it": "Brzuchi ha sognato una città fatta di cibo. Il sindaco era Nonna Rosa. Quando si è svegliato, stava mangiando il cuscino.",
+    "model_en": "Brzuchi dreamed of a city made of food. The mayor was Grandma Rosa. When he woke up, he was eating the pillow.",
+    "points": [
+     {
+      "en": "Brzuchi dreams of a city of food",
+      "match": [
+       "sogn",
+       "città",
+       "citta"
+      ],
+      "main": true
+     },
+     {
+      "en": "Streets of pizza, houses of bread",
+      "match": [
+       "pizza",
+       "pane",
+       "case"
+      ],
+      "main": false
+     },
+     {
+      "en": "Grandma Rosa is the mayor",
+      "match": [
+       "sindac",
+       "nonn"
+      ],
+      "main": true
+     },
+     {
+      "en": "He wakes up eating the pillow",
+      "match": [
+       "cuscin",
+       "svegli"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-19",
@@ -13651,7 +15585,45 @@
     "invitato",
     "correggere",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Max e Brzuchi sono andati al matrimonio della figlia del direttore. Brzuchi ha passato la serata al buffet. Max ha salvato la torta nuziale che cadeva.",
+    "model_en": "Max and Brzuchi went to the wedding of the bank manager's daughter. Brzuchi spent the evening at the buffet. Max saved the wedding cake as it was falling.",
+    "points": [
+     {
+      "en": "A wedding (the bank manager's daughter)",
+      "match": [
+       "matrimoni",
+       "spos"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi at the long buffet",
+      "match": [
+       "buffet"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max dances with the grandmother",
+      "match": [
+       "ball",
+       "nonna"
+      ],
+      "main": false
+     },
+     {
+      "en": "Max saves the falling cake",
+      "match": [
+       "tort",
+       "salv",
+       "cad"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-20",
@@ -13920,7 +15892,48 @@
     "spostare",
     "salvare",
     "imparare"
-   ]
+   ],
+   "retell": {
+    "model_it": "È l'ultimo giorno a Roma e tornano in treno. Brzuchi ha comprato un biglietto per il cane Salame. In treno il cane mangia il biscotto di Brzuchi.",
+    "model_en": "It's the last day in Rome and they go back by train. Brzuchi bought a ticket for Salami the dog. On the train the dog eats Brzuchi's cookie.",
+    "points": [
+     {
+      "en": "Last day – home by train",
+      "match": [
+       "ultim",
+       "treno",
+       "torn"
+      ],
+      "main": true
+     },
+     {
+      "en": "The dog Salami comes too – he has a ticket",
+      "match": [
+       "cane",
+       "salame",
+       "bigliett"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max thinks about the week",
+      "match": [
+       "settiman",
+       "chiave",
+       "autobus",
+       "matrimoni"
+      ],
+      "main": false
+     },
+     {
+      "en": "The dog eats Brzuchi's cookie",
+      "match": [
+       "biscott"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-21",
@@ -14183,7 +16196,49 @@
     "occasione",
     "abbaiare",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Anna, la sorella di Max, fa la guida alpina. Invita Max e Brzuchi a fare un percorso di cinque giorni in montagna. Brzuchi accetta quando vede i canederli.",
+    "model_en": "Anna, Max's sister, is a mountain guide. She invites Max and Brzuchi on a five-day route in the mountains. Brzuchi agrees when he sees the canederli.",
+    "points": [
+     {
+      "en": "Max's sister Anna, a mountain guide",
+      "match": [
+       "anna",
+       "sorell",
+       "guida"
+      ],
+      "main": true
+     },
+     {
+      "en": "Five days in the mountains",
+      "match": [
+       "cinque",
+       "montagn",
+       "percors"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi worries about food – mountain huts",
+      "match": [
+       "rifug",
+       "mangi",
+       "dubbi"
+      ],
+      "main": false
+     },
+     {
+      "en": "He sees the canederli and says yes",
+      "match": [
+       "canederl",
+       "internet",
+       "occasion"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-22",
@@ -14478,7 +16533,48 @@
     "specialmente",
     "notare",
     "expr:alla-fine"
-   ]
+   ],
+   "retell": {
+    "model_it": "Anna ha controllato gli zaini. Nello zaino di Brzuchi c'erano salami, formaggio e una torta. Alla fine poteva portare poco, ma di notte lo zaino era di nuovo pieno.",
+    "model_en": "Anna checked the backpacks. In Brzuchi's backpack there were salamis, cheese and a cake. In the end he could take only a little, but at night the backpack was full again.",
+    "points": [
+     {
+      "en": "Anna checks the backpacks",
+      "match": [
+       "zain",
+       "controll"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's is full of food",
+      "match": [
+       "salam",
+       "formagg",
+       "tort"
+      ],
+      "main": true
+     },
+     {
+      "en": "They agree: one salami and some cheese",
+      "match": [
+       "soluzion",
+       "un salame",
+       "pezzo"
+      ],
+      "main": false
+     },
+     {
+      "en": "At night it's full again",
+      "match": [
+       "nott",
+       "pieno",
+       "di nuovo"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-23",
@@ -14761,7 +16857,46 @@
     "scala",
     "cima",
     "expr:che-c-e"
-   ]
+   ],
+   "retell": {
+    "model_it": "Il primo giorno il sentiero girava intorno a una parete. Max l'ha salita con Brzuchi e Salame sulle spalle. Anna è arrivata due ore dopo.",
+    "model_en": "On the first day the trail went around a rock face. Max climbed it with Brzuchi and Salami on his shoulders. Anna arrived two hours later.",
+    "points": [
+     {
+      "en": "The first day on the trail",
+      "match": [
+       "sentier",
+       "primo giorno"
+      ],
+      "main": true
+     },
+     {
+      "en": "A big rock face",
+      "match": [
+       "parete",
+       "roccia"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max climbs it with Brzuchi and the dog",
+      "match": [
+       "sal",
+       "spall"
+      ],
+      "main": true
+     },
+     {
+      "en": "Anna arrives later / the salami is gone",
+      "match": [
+       "anna",
+       "dopo",
+       "salame"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-24",
@@ -15032,7 +17167,46 @@
     "memoria",
     "temporale",
     "pianoforte"
-   ]
+   ],
+   "retell": {
+    "model_it": "Al rifugio Ettore ha servito la polenta e ha suonato la fisarmonica. Ha raccontato di un uomo fortissimo che ha portato un pianoforte. Era Max!",
+    "model_en": "At the hut Ettore served polenta and played the accordion. He told of a very strong man who carried a piano up. It was Max!",
+    "points": [
+     {
+      "en": "An evening at the mountain hut",
+      "match": [
+       "rifug"
+      ],
+      "main": true
+     },
+     {
+      "en": "Polenta and music (accordion)",
+      "match": [
+       "polent",
+       "fisarmonic",
+       "cant"
+      ],
+      "main": true
+     },
+     {
+      "en": "Ettore tells old stories",
+      "match": [
+       "ettore",
+       "storie",
+       "raccont"
+      ],
+      "main": true
+     },
+     {
+      "en": "The strong man with the piano was Max",
+      "match": [
+       "pianofort",
+       "max"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-25",
@@ -15331,7 +17505,50 @@
     "bagnato",
     "avventura",
     "expr:avere-ragione"
-   ]
+   ],
+   "retell": {
+    "model_it": "Il terzo giorno è arrivato un temporale. Salame aveva paura. Max ha messo un albero davanti alla grotta e Brzuchi aveva ancora il cibo nello zaino.",
+    "model_en": "On the third day a storm came. Salami was scared. Max put a tree in front of the cave and Brzuchi still had food in his backpack.",
+    "points": [
+     {
+      "en": "A storm on the ridge",
+      "match": [
+       "temporal",
+       "pioggia",
+       "cresta"
+      ],
+      "main": true
+     },
+     {
+      "en": "Salami is scared",
+      "match": [
+       "paura",
+       "salame",
+       "cane"
+      ],
+      "main": true
+     },
+     {
+      "en": "A cave – Max blocks the wind with a tree",
+      "match": [
+       "grott",
+       "albero",
+       "vento"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's food is useful after all",
+      "match": [
+       "zain",
+       "cibo",
+       "ragione",
+       "inutil"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-26",
@@ -15614,7 +17831,47 @@
     "arrabbiarsi",
     "simile",
     "pomeriggio"
-   ]
+   ],
+   "retell": {
+    "model_it": "A pranzo un cavallo ha mangiato il panino di Brzuchi. Brzuchi voleva arrabbiarsi, ma il cavallo era come lui. Allora ha fatto un panino anche per il cavallo.",
+    "model_en": "At lunch a horse ate Brzuchi's sandwich. Brzuchi wanted to get angry, but the horse was like him. So he made a sandwich for the horse too.",
+    "points": [
+     {
+      "en": "Lunch on a meadow – a huge sandwich",
+      "match": [
+       "prato",
+       "panin",
+       "pranz"
+      ],
+      "main": true
+     },
+     {
+      "en": "The sandwich disappears",
+      "match": [
+       "spar",
+       "non c'era",
+       "ladro"
+      ],
+      "main": false
+     },
+     {
+      "en": "The thief is a horse",
+      "match": [
+       "cavall"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi makes one for the horse too",
+      "match": [
+       "anche",
+       "second",
+       "terzo"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-27",
@@ -15893,7 +18150,48 @@
     "speranza",
     "rimanere",
     "aggiungere"
-   ]
+   ],
+   "retell": {
+    "model_it": "La quarta sera hanno dormito sotto le stelle. Intorno al fuoco hanno parlato dei loro sogni. Il sogno di Brzuchi è cucinare per tutte le persone che ama.",
+    "model_en": "On the fourth evening they slept under the stars. Around the fire they talked about their dreams. Brzuchi's dream is to cook for everyone he loves.",
+    "points": [
+     {
+      "en": "They sleep outside under the stars",
+      "match": [
+       "stell",
+       "apert"
+      ],
+      "main": true
+     },
+     {
+      "en": "A fire, sausages and potatoes",
+      "match": [
+       "fuoco",
+       "salsicc"
+      ],
+      "main": true
+     },
+     {
+      "en": "They talk about dreams",
+      "match": [
+       "sogn",
+       "speranz"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max: be normal for a day / Brzuchi: cook for loved ones",
+      "match": [
+       "normal",
+       "tazza",
+       "cucinar",
+       "amo",
+       "ama"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-28",
@@ -16184,7 +18482,46 @@
     "fascia",
     "riposo",
     "expr:all-improvviso"
-   ]
+   ],
+   "retell": {
+    "model_it": "Scendendo Anna è scivolata e si è fatta male alla caviglia. Max l'ha portata in braccio fino a valle. Il medico ha detto: due settimane di riposo.",
+    "model_en": "On the way down Anna slipped and hurt her ankle. Max carried her down to the valley. The doctor said: two weeks of rest.",
+    "points": [
+     {
+      "en": "On the way down Anna slips",
+      "match": [
+       "scivol",
+       "cad"
+      ],
+      "main": true
+     },
+     {
+      "en": "She hurts her ankle",
+      "match": [
+       "caviglia"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries her down",
+      "match": [
+       "bracci",
+       "portat",
+       "valle"
+      ],
+      "main": true
+     },
+     {
+      "en": "Two weeks of rest",
+      "match": [
+       "riposo",
+       "medic",
+       "settiman"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-29",
@@ -16459,7 +18796,46 @@
     "candela",
     "sapere",
     "forte"
-   ]
+   ],
+   "retell": {
+    "model_it": "Anna non poteva salire in cima. Max l'ha portata su una sedia sulla schiena. In cima Brzuchi ha aperto una torta: era il compleanno di Anna.",
+    "model_en": "Anna couldn't climb to the summit. Max carried her up on a chair on his back. At the top Brzuchi opened a cake: it was Anna's birthday.",
+    "points": [
+     {
+      "en": "Anna can't reach the summit",
+      "match": [
+       "cima",
+       "caviglia"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries her on a chair",
+      "match": [
+       "sedia",
+       "schiena"
+      ],
+      "main": true
+     },
+     {
+      "en": "A wonderful view",
+      "match": [
+       "panoram",
+       "lacrim",
+       "bell"
+      ],
+      "main": false
+     },
+     {
+      "en": "A cake – it's Anna's birthday",
+      "match": [
+       "tort",
+       "compleann"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-L2-30",
@@ -16723,7 +19099,46 @@
     "giardino",
     "cenare",
     "resto"
-   ]
+   ],
+   "retell": {
+    "model_it": "Dopo la montagna Max e Brzuchi sono tornati a casa. Davanti alla casa c'era il cavallo, che li aveva seguiti. Hanno cenato tutti insieme in giardino.",
+    "model_en": "After the mountains Max and Brzuchi came home. In front of the house was the horse, which had followed them. They all had dinner together in the garden.",
+    "points": [
+     {
+      "en": "Back home – they miss the mountains",
+      "match": [
+       "casa",
+       "tornat",
+       "manca"
+      ],
+      "main": true
+     },
+     {
+      "en": "The horse is in front of the house",
+      "match": [
+       "cavall"
+      ],
+      "main": true
+     },
+     {
+      "en": "It followed them",
+      "match": [
+       "seguit"
+      ],
+      "main": true
+     },
+     {
+      "en": "Dinner together in the garden / next: Sicily",
+      "match": [
+       "giardin",
+       "cenat",
+       "sicili",
+       "cannol"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-XM-01",
@@ -17039,7 +19454,44 @@
     "mercatino",
     "rotondo",
     "accanto"
-   ]
+   ],
+   "retell": {
+    "model_it": "L'otto dicembre Max e Brzuchi fanno il presepe con Nonna Rosa. Max porta una pietra enorme come montagna. Brzuchi mette una statuina di sé stesso con gli spaghetti.",
+    "model_en": "On December 8th Max and Brzuchi make the nativity scene with Grandma Rosa. Max brings a huge stone as the mountain. Brzuchi adds a figurine of himself with spaghetti.",
+    "points": [
+     {
+      "en": "December 8th – the nativity scene",
+      "match": [
+       "presep",
+       "dicembr"
+      ],
+      "main": true
+     },
+     {
+      "en": "A mountain is missing",
+      "match": [
+       "montagn"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max brings a huge stone",
+      "match": [
+       "pietr",
+       "sass"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's figurine with spaghetti",
+      "match": [
+       "statuin",
+       "spaghett"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-XM-02",
@@ -17373,7 +19825,48 @@
     "mezzanotte",
     "messa",
     "pieno"
-   ]
+   ],
+   "retell": {
+    "model_it": "La sera della Vigilia la nonna prepara sette piatti di pesce. Il capitone scappa sotto il tavolo e Max lo prende. Brzuchi assaggia tutto due volte.",
+    "model_en": "On Christmas Eve Grandma prepares seven fish dishes. The eel escapes under the table and Max catches it. Brzuchi tastes everything twice.",
+    "points": [
+     {
+      "en": "Christmas Eve: only fish, seven dishes",
+      "match": [
+       "vigilia",
+       "pesce",
+       "sette"
+      ],
+      "main": true
+     },
+     {
+      "en": "The live eel escapes",
+      "match": [
+       "capiton",
+       "scapp"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max catches it",
+      "match": [
+       "prend",
+       "pres",
+       "secchi"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi tastes everything / Mass at midnight",
+      "match": [
+       "assagg",
+       "messa",
+       "uovo"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-XM-03",
@@ -17704,7 +20197,44 @@
     "panettone",
     "tagliare",
     "insieme"
-   ]
+   ],
+   "retell": {
+    "model_it": "Dopo la messa la famiglia gioca a tombola. Brzuchi ha dieci cartelle e mangia le noccioline per segnare i numeri. Vince lo zio Peppe e divide il panettone con tutti.",
+    "model_en": "After Mass the family plays tombola. Brzuchi has ten cards and eats the peanuts used to mark the numbers. Uncle Peppe wins and shares the panettone with everyone.",
+    "points": [
+     {
+      "en": "They play tombola",
+      "match": [
+       "tombol"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi has ten cards",
+      "match": [
+       "cartell"
+      ],
+      "main": true
+     },
+     {
+      "en": "He eats the peanuts",
+      "match": [
+       "noccioli",
+       "mangia"
+      ],
+      "main": true
+     },
+     {
+      "en": "Uncle Peppe wins and shares the panettone",
+      "match": [
+       "peppe",
+       "panetton",
+       "vinc"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-XM-04",
@@ -18034,7 +20564,45 @@
     "buco",
     "servire",
     "prossimo"
-   ]
+   ],
+   "retell": {
+    "model_it": "A Natale la nonna regala a Brzuchi una cintura lunga e a Max un maglione piccolissimo. Il pranzo dura cinque ore. Alla fine la cintura non ha più buchi.",
+    "model_en": "At Christmas Grandma gives Brzuchi a long belt and Max a tiny sweater. Lunch lasts five hours. In the end the belt has no holes left.",
+    "points": [
+     {
+      "en": "Christmas presents",
+      "match": [
+       "regal",
+       "natal"
+      ],
+      "main": true
+     },
+     {
+      "en": "A long belt for Brzuchi",
+      "match": [
+       "cintur"
+      ],
+      "main": true
+     },
+     {
+      "en": "A tiny sweater for Max",
+      "match": [
+       "maglion",
+       "piccol"
+      ],
+      "main": true
+     },
+     {
+      "en": "A five-hour lunch – no holes left",
+      "match": [
+       "cinque ore",
+       "buch",
+       "pranzo"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "it-XM-05",
@@ -18341,7 +20909,44 @@
     "nero",
     "zucchero",
     "volere"
-   ]
+   ],
+   "retell": {
+    "model_it": "Il sei gennaio arriva la Befana. Brzuchi ha mangiato il panettone di notte e nella sua calza c'è carbone. Ma il carbone è di zucchero!",
+    "model_en": "On January 6th the Befana comes. Brzuchi ate the panettone in the night and there is coal in his stocking. But the coal is made of sugar!",
+    "points": [
+     {
+      "en": "January 6th – the Befana",
+      "match": [
+       "befan",
+       "gennai"
+      ],
+      "main": true
+     },
+     {
+      "en": "Stockings by the fireplace",
+      "match": [
+       "calz"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats the panettone at night",
+      "match": [
+       "panetton",
+       "nott"
+      ],
+      "main": true
+     },
+     {
+      "en": "Coal – but it's sugar",
+      "match": [
+       "carbon",
+       "zucchero"
+      ],
+      "main": true
+     }
+    ]
+   }
   }
  ]
 }
