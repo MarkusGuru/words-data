@@ -41,7 +41,12 @@
      "ack": [
       "Piacere, {value}!",
       "Che bel nome, {value}!"
-     ]
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "name",
+      "clarify": "Scusa, non ho capito il tuo nome. Come ti chiami?"
+     }
     },
     {
      "key": "origin",
@@ -55,7 +60,12 @@
      "ack": [
       "Ah, sei di {value}! Bello!",
       "{value}? Non ci sono mai stato!"
-     ]
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "E tu, di dove sei? Di che città?"
+     }
     },
     {
      "key": "home",
@@ -69,7 +79,12 @@
      "ack": [
       "Ah, abiti a {value}. Ti piace?",
       "{value}! Interessante."
-     ]
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "E dove abiti adesso? In che città?"
+     }
     },
     {
      "key": "job",
@@ -84,7 +99,12 @@
      "ack": [
       "Ah, interessante! Che bel lavoro.",
       "Che bel lavoro!"
-     ]
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "E che lavoro fai?"
+     }
     },
     {
      "key": "free_time",
@@ -99,7 +119,12 @@
      "ack": [
       "Che bello!",
       "Anche a me piace molto!"
-     ]
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "E cosa ti piace fare?"
+     }
     },
     {
      "key": "why_italy",
@@ -114,7 +139,12 @@
      "ack": [
       "Bravo, parli già bene!",
       "Ottimo motivo!"
-     ]
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Perché impari l'italiano?"
+     }
     }
    ],
    "closing": "È stato un piacere, {name}! Buona giornata e a presto!",
@@ -198,7 +228,66 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Mi scusi, cosa prende? Un caffè, un cappuccino…?",
+      "values": [
+       {
+        "value": "un cappuccino",
+        "match": [
+         "cappuccin"
+        ],
+        "ack": "Un cappuccino, perfetto."
+       },
+       {
+        "value": "un caffè",
+        "match": [
+         "caff",
+         "espresso"
+        ],
+        "ack": "Un caffè, benissimo."
+       },
+       {
+        "value": "un tè",
+        "match": [
+         "tè",
+         "te caldo",
+         "the"
+        ],
+        "ack": "Un tè, va bene."
+       },
+       {
+        "value": "una spremuta",
+        "match": [
+         "spremut",
+         "succo"
+        ],
+        "ack": "Una spremuta d'arancia, va bene."
+       },
+       {
+        "value": "un'acqua",
+        "match": [
+         "acqua"
+        ],
+        "ack": "Un'acqua, certo."
+       },
+       {
+        "value": "una cioccolata",
+        "match": [
+         "cioccolat"
+        ],
+        "ack": "Una cioccolata calda, ottima scelta."
+       },
+       {
+        "value": "un latte macchiato",
+        "match": [
+         "latte"
+        ],
+        "ack": "Un latte macchiato, va bene."
+       }
+      ]
+     }
     },
     {
      "key": "order_food",
@@ -214,7 +303,49 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "none": {
+       "match": [
+        "no",
+        "niente",
+        "nient'altro",
+        "basta",
+        "a posto",
+        "nulla"
+       ],
+       "ack": "Va bene."
+      },
+      "clarify": "Vuole anche un cornetto o un panino?",
+      "values": [
+       {
+        "value": "un cornetto",
+        "match": [
+         "cornett",
+         "brioch",
+         "croissant"
+        ],
+        "ack": "Un cornetto, perfetto."
+       },
+       {
+        "value": "un panino",
+        "match": [
+         "panin",
+         "tramezzin"
+        ],
+        "ack": "Un panino, va bene."
+       },
+       {
+        "value": "una pasta",
+        "match": [
+         "pasta",
+         "dolce"
+        ],
+        "ack": "Una pasta, benissimo."
+       }
+      ]
+     }
     },
     {
      "key": "here_or_away",
@@ -230,7 +361,40 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Al banco o al tavolo?",
+      "values": [
+       {
+        "value": "al tavolo",
+        "match": [
+         "tavol",
+         "seduto",
+         "sedere"
+        ],
+        "ack": "Al tavolo, si accomodi."
+       },
+       {
+        "value": "al banco",
+        "match": [
+         "banco",
+         "bancone",
+         "qui in piedi"
+        ],
+        "ack": "Al banco, va bene."
+       },
+       {
+        "value": "da portare via",
+        "match": [
+         "portar via",
+         "portare via",
+         "asporto"
+        ],
+        "ack": "Da portare via, certo."
+       }
+      ]
+     }
     },
     {
      "key": "pay",
@@ -247,7 +411,31 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Paga con la carta o in contanti?",
+      "values": [
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat",
+         "pos"
+        ],
+        "ack": "Con la carta, certo."
+       },
+       {
+        "value": "contanti",
+        "match": [
+         "contant",
+         "ecco",
+         "tenga"
+        ],
+        "ack": "Grazie a lei."
+       }
+      ]
+     }
     }
    ],
    "closing": "Grazie a lei, buona giornata!",
@@ -331,7 +519,94 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Mi scusi, che cosa desidera? Pesche, pomodori…?",
+      "values": [
+       {
+        "value": "le pesche",
+        "match": [
+         "pesche",
+         "pesca",
+         "pesce"
+        ],
+        "ack": "Le pesche, ottima scelta!"
+       },
+       {
+        "value": "i pomodori",
+        "match": [
+         "pomodor"
+        ],
+        "ack": "I pomodori, benissimo."
+       },
+       {
+        "value": "le fragole",
+        "match": [
+         "fragol"
+        ],
+        "ack": "Le fragole, sono buonissime."
+       },
+       {
+        "value": "le mele",
+        "match": [
+         "mele",
+         "mela"
+        ],
+        "ack": "Le mele, va bene."
+       },
+       {
+        "value": "le pere",
+        "match": [
+         "pere",
+         "pera"
+        ],
+        "ack": "Le pere, certo."
+       },
+       {
+        "value": "le arance",
+        "match": [
+         "aranc"
+        ],
+        "ack": "Le arance, va bene."
+       },
+       {
+        "value": "l'uva",
+        "match": [
+         "uva"
+        ],
+        "ack": "L'uva, certo."
+       },
+       {
+        "value": "i limoni",
+        "match": [
+         "limon"
+        ],
+        "ack": "I limoni, va bene."
+       },
+       {
+        "value": "le patate",
+        "match": [
+         "patat"
+        ],
+        "ack": "Le patate, va bene."
+       },
+       {
+        "value": "le zucchine",
+        "match": [
+         "zucchin"
+        ],
+        "ack": "Le zucchine, va bene."
+       },
+       {
+        "value": "il basilico",
+        "match": [
+         "basilic"
+        ],
+        "ack": "Il basilico, certo."
+       }
+      ]
+     }
     },
     {
      "key": "quantity",
@@ -348,7 +623,65 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Quanto ne vuole? Un chilo, mezzo chilo…?",
+      "values": [
+       {
+        "value": "tutte",
+        "match": [
+         "tutte",
+         "tutti",
+         "tutto"
+        ],
+        "ack": "Tutte? Accidenti, che fame! Va bene."
+       },
+       {
+        "value": "mezzo chilo",
+        "match": [
+         "mezzo"
+        ],
+        "ack": "Mezzo chilo, va bene."
+       },
+       {
+        "value": "un chilo",
+        "match": [
+         "un chilo",
+         "1 chilo",
+         "chilo"
+        ],
+        "ack": "Un chilo, perfetto."
+       },
+       {
+        "value": "due chili",
+        "match": [
+         "due chili",
+         "2 chili"
+        ],
+        "ack": "Due chili, benissimo."
+       },
+       {
+        "value": "un etto",
+        "match": [
+         "etto",
+         "etti"
+        ],
+        "ack": "Va bene."
+       },
+       {
+        "value": "pezzi",
+        "match": [
+         "tre",
+         "quattro",
+         "cinque",
+         "sei",
+         "due"
+        ],
+        "ack": "Va bene, eccole."
+       }
+      ]
+     }
     },
     {
      "key": "more",
@@ -364,7 +697,33 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "none": {
+       "match": [
+        "no",
+        "basta",
+        "nient'altro",
+        "niente",
+        "a posto"
+       ],
+       "ack": "Va bene, basta così."
+      },
+      "clarify": "Desidera altro?",
+      "values": [
+       {
+        "value": "anche",
+        "match": [
+         "anche",
+         "sì",
+         "si",
+         "poi"
+        ],
+        "ack": "Certo, eccolo."
+       }
+      ]
+     }
     },
     {
      "key": "pay",
@@ -380,7 +739,30 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Paga in contanti?",
+      "values": [
+       {
+        "value": "contanti",
+        "match": [
+         "ecco",
+         "contant",
+         "tenga"
+        ],
+        "ack": "Grazie mille."
+       },
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat"
+        ],
+        "ack": "Mi dispiace, qui solo contanti."
+       }
+      ]
+     }
     }
    ],
    "closing": "Grazie e buona giornata! Alla prossima!",
@@ -464,7 +846,70 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Mi scusi, in quanti siete?",
+      "values": [
+       {
+        "value": "1",
+        "match": [
+         "uno",
+         "una",
+         "solo",
+         "sola",
+         "da solo",
+         "da sola"
+        ],
+        "ack": "Per una persona, prego, da questa parte."
+       },
+       {
+        "value": "2",
+        "match": [
+         "due",
+         "in due",
+         "2"
+        ],
+        "ack": "Per due, prego, da questa parte."
+       },
+       {
+        "value": "3",
+        "match": [
+         "tre",
+         "in tre",
+         "3"
+        ],
+        "ack": "Per tre, prego, da questa parte."
+       },
+       {
+        "value": "4",
+        "match": [
+         "quattro",
+         "in quattro",
+         "4"
+        ],
+        "ack": "Per quattro, prego, da questa parte."
+       },
+       {
+        "value": "5",
+        "match": [
+         "cinque",
+         "in cinque",
+         "5"
+        ],
+        "ack": "Per cinque, prego, da questa parte."
+       },
+       {
+        "value": "6",
+        "match": [
+         "sei persone",
+         "in sei",
+         "6"
+        ],
+        "ack": "Per sei, prego, da questa parte."
+       }
+      ]
+     }
     },
     {
      "key": "drinks",
@@ -480,7 +925,59 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Acqua, vino…? Cosa vi porto?",
+      "values": [
+       {
+        "value": "vino rosso",
+        "match": [
+         "vino rosso",
+         "rosso"
+        ],
+        "ack": "Un rosso della casa, perfetto."
+       },
+       {
+        "value": "vino bianco",
+        "match": [
+         "vino bianco",
+         "bianco"
+        ],
+        "ack": "Un bianco, benissimo."
+       },
+       {
+        "value": "vino",
+        "match": [
+         "vino"
+        ],
+        "ack": "Il vino della casa, ottimo."
+       },
+       {
+        "value": "acqua frizzante",
+        "match": [
+         "frizzant",
+         "gassat"
+        ],
+        "ack": "Acqua frizzante, va bene."
+       },
+       {
+        "value": "acqua naturale",
+        "match": [
+         "natural",
+         "acqua"
+        ],
+        "ack": "Acqua naturale, va bene."
+       },
+       {
+        "value": "birra",
+        "match": [
+         "birr"
+        ],
+        "ack": "Una birra, certo."
+       }
+      ]
+     }
     },
     {
      "key": "main",
@@ -496,7 +993,83 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Cosa prendete? Oggi c'è la carbonara…",
+      "values": [
+       {
+        "value": "la carbonara",
+        "match": [
+         "carbonar"
+        ],
+        "ack": "Una carbonara, ottima scelta!"
+       },
+       {
+        "value": "la pizza",
+        "match": [
+         "pizz"
+        ],
+        "ack": "Una pizza, benissimo."
+       },
+       {
+        "value": "le lasagne",
+        "match": [
+         "lasagn"
+        ],
+        "ack": "Le lasagne, perfetto."
+       },
+       {
+        "value": "il risotto",
+        "match": [
+         "risott"
+        ],
+        "ack": "Il risotto, buonissimo."
+       },
+       {
+        "value": "vegetariano",
+        "match": [
+         "vegetarian",
+         "senza carne",
+         "verdur"
+        ],
+        "ack": "Un piatto vegetariano: le consiglio le melanzane alla parmigiana."
+       },
+       {
+        "value": "il pesce",
+        "match": [
+         "pesce",
+         "pesci"
+        ],
+        "ack": "Il pesce del giorno, ottimo."
+       },
+       {
+        "value": "la bistecca",
+        "match": [
+         "bistecc",
+         "carne"
+        ],
+        "ack": "La bistecca, perfetto."
+       },
+       {
+        "value": "gli spaghetti",
+        "match": [
+         "spaghett",
+         "pasta",
+         "amatrician",
+         "cacio e pepe"
+        ],
+        "ack": "Gli spaghetti, benissimo."
+       },
+       {
+        "value": "l'insalata",
+        "match": [
+         "insalat"
+        ],
+        "ack": "Un'insalata, va bene."
+       }
+      ]
+     }
     },
     {
      "key": "dessert",
@@ -512,7 +1085,52 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "none": {
+       "match": [
+        "no",
+        "niente",
+        "basta",
+        "sono pieno",
+        "sono piena"
+       ],
+       "ack": "Va bene, niente dolce."
+      },
+      "clarify": "Un dolce o un caffè?",
+      "values": [
+       {
+        "value": "il tiramisù",
+        "match": [
+         "tiramis"
+        ],
+        "ack": "Un tiramisù, ottima scelta!"
+       },
+       {
+        "value": "un gelato",
+        "match": [
+         "gelat"
+        ],
+        "ack": "Un gelato, perfetto."
+       },
+       {
+        "value": "la panna cotta",
+        "match": [
+         "panna cotta",
+         "pannacotta"
+        ],
+        "ack": "Una panna cotta, va bene."
+       },
+       {
+        "value": "un caffè",
+        "match": [
+         "caff"
+        ],
+        "ack": "Un caffè, arriva subito."
+       }
+      ]
+     }
     },
     {
      "key": "bill",
@@ -528,7 +1146,39 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Volete il conto?",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "conto",
+         "volentieri",
+         "grazie"
+        ],
+        "ack": "Ecco il conto."
+       },
+       {
+        "value": "carta",
+        "match": [
+         "carta"
+        ],
+        "ack": "Certo, si può pagare con la carta."
+       }
+      ],
+      "none": {
+       "match": [
+        "no",
+        "non ancora",
+        "dopo"
+       ],
+       "ack": "Va bene, con calma."
+      }
+     }
     }
    ],
    "closing": "Grazie mille, buona serata e tornate a trovarci!",
@@ -620,7 +1270,97 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Mi scusi, per quale città?",
+      "values": [
+       {
+        "value": "Firenze",
+        "match": [
+         "firenze"
+        ],
+        "ack": "Per Firenze, benissimo."
+       },
+       {
+        "value": "Venezia",
+        "match": [
+         "venezia"
+        ],
+        "ack": "Per Venezia, benissimo."
+       },
+       {
+        "value": "Roma",
+        "match": [
+         "roma"
+        ],
+        "ack": "Per Roma, benissimo."
+       },
+       {
+        "value": "Milano",
+        "match": [
+         "milano"
+        ],
+        "ack": "Per Milano, benissimo."
+       },
+       {
+        "value": "Napoli",
+        "match": [
+         "napoli"
+        ],
+        "ack": "Per Napoli, benissimo."
+       },
+       {
+        "value": "Bologna",
+        "match": [
+         "bologna"
+        ],
+        "ack": "Per Bologna, benissimo."
+       },
+       {
+        "value": "Pisa",
+        "match": [
+         "pisa"
+        ],
+        "ack": "Per Pisa, benissimo."
+       },
+       {
+        "value": "Siena",
+        "match": [
+         "siena"
+        ],
+        "ack": "Per Siena, benissimo."
+       },
+       {
+        "value": "Torino",
+        "match": [
+         "torino"
+        ],
+        "ack": "Per Torino, benissimo."
+       },
+       {
+        "value": "Verona",
+        "match": [
+         "verona"
+        ],
+        "ack": "Per Verona, benissimo."
+       },
+       {
+        "value": "Genova",
+        "match": [
+         "genova"
+        ],
+        "ack": "Per Genova, benissimo."
+       },
+       {
+        "value": "Bari",
+        "match": [
+         "bari"
+        ],
+        "ack": "Per Bari, benissimo."
+       }
+      ]
+     }
     },
     {
      "key": "when",
@@ -636,7 +1376,40 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Per oggi o per domani?",
+      "values": [
+       {
+        "value": "dopodomani",
+        "match": [
+         "dopodomani"
+        ],
+        "ack": "Per dopodomani, va bene."
+       },
+       {
+        "value": "domani",
+        "match": [
+         "domani"
+        ],
+        "ack": "Per domani, va bene."
+       },
+       {
+        "value": "oggi",
+        "match": [
+         "oggi",
+         "adesso",
+         "subito",
+         "prima possibile",
+         "stamattina",
+         "stasera",
+         "ora"
+        ],
+        "ack": "Per oggi, perfetto."
+       }
+      ]
+     }
     },
     {
      "key": "return",
@@ -652,7 +1425,30 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Solo andata o andata e ritorno?",
+      "values": [
+       {
+        "value": "andata e ritorno",
+        "match": [
+         "ritorno",
+         "a/r"
+        ],
+        "ack": "Andata e ritorno, perfetto."
+       },
+       {
+        "value": "solo andata",
+        "match": [
+         "solo andata",
+         "andata",
+         "solo"
+        ],
+        "ack": "Solo andata, va bene."
+       }
+      ]
+     }
     },
     {
      "key": "class",
@@ -668,7 +1464,29 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Prima o seconda classe?",
+      "values": [
+       {
+        "value": "seconda classe",
+        "match": [
+         "second",
+         "2"
+        ],
+        "ack": "Seconda classe, perfetto."
+       },
+       {
+        "value": "prima classe",
+        "match": [
+         "prima",
+         "1"
+        ],
+        "ack": "Prima classe, benissimo."
+       }
+      ]
+     }
     },
     {
      "key": "platform",
@@ -684,7 +1502,20 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "question",
+      "none": {
+       "match": [
+        "no",
+        "niente",
+        "a posto",
+        "grazie"
+       ],
+       "ack": "Va bene."
+      },
+      "clarify": "Ha altre domande? Il binario, l'orario…?"
+     }
     }
    ],
    "closing": "Ecco il biglietto. Buon viaggio!",
@@ -787,7 +1618,33 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Ha una prenotazione? A che nome?",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "a nome",
+         "ho prenotato",
+         "prenotazione"
+        ],
+        "ack": "Sì, ecco la sua prenotazione."
+       },
+       {
+        "value": "no",
+        "match": [
+         "no",
+         "camera libera",
+         "non ho"
+        ],
+        "ack": "Abbiamo ancora una camera doppia, va bene?"
+       }
+      ]
+     }
     },
     {
      "key": "nights",
@@ -803,7 +1660,54 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Per quante notti?",
+      "values": [
+       {
+        "value": "una notte",
+        "match": [
+         "stanotte",
+         "una notte",
+         "1 notte",
+         "solo"
+        ],
+        "ack": "Una notte, perfetto."
+       },
+       {
+        "value": "due notti",
+        "match": [
+         "due",
+         "2"
+        ],
+        "ack": "Due notti, benissimo."
+       },
+       {
+        "value": "tre notti",
+        "match": [
+         "tre",
+         "3"
+        ],
+        "ack": "Tre notti, perfetto."
+       },
+       {
+        "value": "più notti",
+        "match": [
+         "quattro",
+         "cinque",
+         "sei",
+         "sette",
+         "settimana",
+         "4",
+         "5",
+         "6",
+         "7"
+        ],
+        "ack": "Benissimo."
+       }
+      ]
+     }
     },
     {
      "key": "document",
@@ -819,7 +1723,37 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Mi serve un documento: passaporto o carta d'identità.",
+      "values": [
+       {
+        "value": "passaporto",
+        "match": [
+         "passaport"
+        ],
+        "ack": "Grazie, il passaporto glielo restituisco subito."
+       },
+       {
+        "value": "carta d'identità",
+        "match": [
+         "carta",
+         "identit"
+        ],
+        "ack": "Grazie, gliela restituisco subito."
+       },
+       {
+        "value": "ecco",
+        "match": [
+         "ecco",
+         "tenga",
+         "patente"
+        ],
+        "ack": "Grazie."
+       }
+      ]
+     }
     },
     {
      "key": "breakfast",
@@ -835,7 +1769,20 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "question",
+      "none": {
+       "match": [
+        "no",
+        "grazie",
+        "a posto",
+        "tutto chiaro"
+       ],
+       "ack": "Va bene."
+      },
+      "clarify": "Ha domande? Il wifi, il check-out…?"
+     }
     }
    ],
    "closing": "Ecco la chiave, camera 12, al secondo piano. Buona permanenza!",
@@ -926,7 +1873,88 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Mi scusi, dove deve andare? La stazione, il museo…?",
+      "values": [
+       {
+        "value": "la stazione",
+        "match": [
+         "stazion"
+        ],
+        "ack": "La stazione? È vicina."
+       },
+       {
+        "value": "il museo",
+        "match": [
+         "muse"
+        ],
+        "ack": "Il museo? Non è lontano."
+       },
+       {
+        "value": "il duomo",
+        "match": [
+         "duomo",
+         "cattedral",
+         "chiesa"
+        ],
+        "ack": "Il duomo? È in centro."
+       },
+       {
+        "value": "il centro",
+        "match": [
+         "centro"
+        ],
+        "ack": "Il centro? È vicino."
+       },
+       {
+        "value": "la farmacia",
+        "match": [
+         "farmaci"
+        ],
+        "ack": "La farmacia? C'è n'è una qui vicino."
+       },
+       {
+        "value": "l'ospedale",
+        "match": [
+         "ospedal"
+        ],
+        "ack": "L'ospedale? È un po' lontano."
+       },
+       {
+        "value": "la spiaggia",
+        "match": [
+         "spiaggi",
+         "mare"
+        ],
+        "ack": "Il mare? È vicino."
+       },
+       {
+        "value": "l'albergo",
+        "match": [
+         "albergo",
+         "hotel"
+        ],
+        "ack": "L'albergo? Non è lontano."
+       },
+       {
+        "value": "la piazza",
+        "match": [
+         "piazza"
+        ],
+        "ack": "La piazza? È qui vicino."
+       },
+       {
+        "value": "la banca",
+        "match": [
+         "banca",
+         "bancomat"
+        ],
+        "ack": "La banca? È vicina."
+       }
+      ]
+     }
     },
     {
      "key": "how",
@@ -942,7 +1970,43 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "A piedi o con l'autobus?",
+      "values": [
+       {
+        "value": "a piedi",
+        "match": [
+         "piedi",
+         "camminare"
+        ],
+        "ack": "A piedi, benissimo."
+       },
+       {
+        "value": "in autobus",
+        "match": [
+         "autobus",
+         "bus"
+        ],
+        "ack": "Con l'autobus, va bene: il 101."
+       },
+       {
+        "value": "in taxi",
+        "match": [
+         "taxi"
+        ],
+        "ack": "In taxi, va bene."
+       },
+       {
+        "value": "in metro",
+        "match": [
+         "metro"
+        ],
+        "ack": "La metro? Qui non c'è, mi dispiace."
+       }
+      ]
+     }
     },
     {
      "key": "understood",
@@ -959,7 +2023,44 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Ha capito? Sempre dritto, poi la seconda a destra.",
+      "values": [
+       {
+        "value": "ripetere",
+        "match": [
+         "ripet",
+         "come",
+         "non ho capito",
+         "piano"
+        ],
+        "ack": "Certo: sempre dritto, poi la seconda strada a destra."
+       },
+       {
+        "value": "destra",
+        "match": [
+         "destra o sinistra",
+         "sinistra",
+         "destra"
+        ],
+        "ack": "A destra, la seconda a destra."
+       },
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "capito",
+         "grazie",
+         "perfetto",
+         "ok"
+        ],
+        "ack": "Prego!"
+       }
+      ]
+     }
     }
    ],
    "closing": "Prego! E se passa, provi le arancine del bar all'angolo!",
@@ -1032,7 +2133,71 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Mi scusi, che problema ha? Mal di testa, raffreddore…?",
+      "values": [
+       {
+        "value": "mal di testa",
+        "match": [
+         "testa"
+        ],
+        "ack": "Mal di testa, capisco."
+       },
+       {
+        "value": "mal di gola",
+        "match": [
+         "gola"
+        ],
+        "ack": "Mal di gola, capisco."
+       },
+       {
+        "value": "raffreddore",
+        "match": [
+         "raffreddor",
+         "naso"
+        ],
+        "ack": "Il raffreddore, capisco."
+       },
+       {
+        "value": "tosse",
+        "match": [
+         "tosse"
+        ],
+        "ack": "La tosse, capisco."
+       },
+       {
+        "value": "febbre",
+        "match": [
+         "febbr"
+        ],
+        "ack": "La febbre, capisco."
+       },
+       {
+        "value": "mal di pancia",
+        "match": [
+         "pancia",
+         "stomaco"
+        ],
+        "ack": "Mal di pancia, capisco."
+       },
+       {
+        "value": "mal di denti",
+        "match": [
+         "dent"
+        ],
+        "ack": "Mal di denti, capisco."
+       },
+       {
+        "value": "mal di schiena",
+        "match": [
+         "schiena"
+        ],
+        "ack": "Mal di schiena, capisco."
+       }
+      ]
+     }
     },
     {
      "key": "since",
@@ -1048,7 +2213,38 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "clarify": "Da quando? Da ieri, da due giorni…?",
+      "values": [
+       {
+        "value": "da oggi",
+        "match": [
+         "oggi",
+         "stamattina"
+        ],
+        "ack": "Da oggi, va bene."
+       },
+       {
+        "value": "da ieri",
+        "match": [
+         "ieri"
+        ],
+        "ack": "Da ieri, capisco."
+       },
+       {
+        "value": "da giorni",
+        "match": [
+         "giorn",
+         "due",
+         "tre",
+         "settiman"
+        ],
+        "ack": "Capisco."
+       }
+      ]
+     }
     },
     {
      "key": "other",
@@ -1064,7 +2260,39 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "none": {
+       "match": [
+        "no",
+        "niente",
+        "solo questo"
+       ],
+       "ack": "Bene, allora non è niente di grave."
+      },
+      "clarify": "Ha la febbre o altri sintomi?",
+      "values": [
+       {
+        "value": "febbre",
+        "match": [
+         "febbr"
+        ],
+        "ack": "Un po' di febbre? Allora si riposi."
+       },
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "anche",
+         "tosse",
+         "gola"
+        ],
+        "ack": "Capisco."
+       }
+      ]
+     }
     },
     {
      "key": "medicine",
@@ -1081,7 +2309,30 @@
       "Perfetto.",
       "Va bene.",
       "Benissimo."
-     ]
+     ],
+     "slot": {
+      "type": "choice",
+      "none": {
+       "match": [
+        "no",
+        "niente",
+        "nessun"
+       ],
+       "ack": "Perfetto."
+      },
+      "clarify": "Prende altri medicinali?",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "prendo"
+        ],
+        "ack": "Va bene, si possono prendere insieme."
+       }
+      ]
+     }
     }
    ],
    "closing": "Ecco a lei. Se non passa in tre giorni, vada dal medico. Guarisca presto!",
@@ -1138,5 +2389,6 @@
    "unknown_question": "Mi dispiace, questo non lo so."
   }
  ],
- "questions_note_en": "If the learner asks the partner a question, the analysis returns its intent from the scenario's 'questions' (or 'other'). The partner answers with that 'answer' (or 'unknown_question'), then continues with the open step's ask. A question is never 'not understood'. In a step whose ask invites questions (e.g. 'Ha altre domande?'), a question answers the step."
+ "questions_note_en": "If the learner asks the partner a question, the analysis returns its intent from the scenario's 'questions' (or 'other'). The partner answers with that 'answer' (or 'unknown_question'), then continues with the open step's ask. A question is never 'not understood'. In a step whose ask invites questions (e.g. 'Ha altre domande?'), a question answers the step.",
+ "slots_note_en": "Understanding without AI: see add_speak_slots_it.py. remark_acks ('Giusto!', 'Sì, esatto!') are only used AFTER a step was answered, never together with repeating the same question."
 }

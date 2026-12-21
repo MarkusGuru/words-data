@@ -2,7 +2,7 @@
  "schema": 1,
  "lang": "it",
  "how_to_apply": "Case-insensitive regex search on the learner's text (also try once with accents added back via orthography accent fixes). fix: template with $1 …, or map: replace the matched key word(s) (else: template). Patterns with 'when' apply only in that situation. One correction per match; real → counts as a grammar correction (amber), small → spelling-like.",
- "count": 39,
+ "count": 41,
  "patterns": [
   {
    "id": "quanto_costa",
@@ -422,6 +422,55 @@
    "negatives": [
     "Vivo in Italia",
     "a Roma"
+   ]
+  },
+  {
+   "id": "ticket_per",
+   "regex": "\\b(biglietto|biglietti|biglietta) (da|a|in) (roma|milano|firenze|napoli|venezia|torino|bologna|palermo|genova|bari|verona|pisa|siena|catania|trieste|parigi|londra|berlino|monaco|vienna|madrid|varsavia|cracovia|atene|augusta)\\b",
+   "fix": "$1 per $3",
+   "explain_en": "A ticket TO a place: per (un biglietto per Firenze). Da = from.",
+   "rule": "prep-place",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "un biglietto da Firenze",
+     "output": "un biglietto per firenze"
+    }
+   ],
+   "negatives": [
+    "un biglietto per Firenze",
+    "il treno da Firenze arriva"
+   ]
+  },
+  {
+   "id": "go_to_city",
+   "regex": "\\b(andare|vado|vai|va|andiamo|vanno|torno|tornare|arrivare|arrivo) da (roma|milano|firenze|napoli|venezia|torino|bologna|palermo|genova|bari|verona|pisa|siena|catania|trieste|parigi|londra|berlino|monaco|vienna|madrid|varsavia|cracovia|atene|augusta)\\b",
+   "fix": "$1 a $2",
+   "explain_en": "Going TO a city: a (vado a Firenze). Da = from (vengo da Firenze).",
+   "rule": "prep-place",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "vorrei andare da Firenze",
+     "output": "vorrei andare a firenze"
+    }
+   ],
+   "negatives": [
+    "vado a Firenze",
+    "vengo da Firenze",
+    "parto da Firenze"
    ]
   },
   {
