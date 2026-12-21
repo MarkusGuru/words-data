@@ -1,0 +1,1114 @@
+{
+ "schema": 1,
+ "lang": "it",
+ "how_to_apply": "Case-insensitive regex search on the learner's text (also try once with accents added back via orthography accent fixes). fix: template with $1 …, or map: replace the matched key word(s) (else: template). Patterns with 'when' apply only in that situation. One correction per match; real → counts as a grammar correction (amber), small → spelling-like.",
+ "count": 39,
+ "patterns": [
+  {
+   "id": "quanto_costa",
+   "regex": "\\bquant[aie] (costa|costano|viene|vengono)\\b",
+   "fix": "quanto $1",
+   "explain_en": "“How much” is quanto and doesn't change: Quanto costa? Quanto costano?",
+   "rule": "questions",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Quanta costa?",
+     "output": "quanto costa?"
+    },
+    {
+     "input": "quanti costano le pesche",
+     "output": "quanto costano le pesche"
+    }
+   ],
+   "negatives": [
+    "Quanto costa?",
+    "Quanta pasta vuoi?"
+   ]
+  },
+  {
+   "id": "qual_e",
+   "regex": "\\bqual'(è|e)\\b",
+   "fix": "qual è",
+   "explain_en": "Qual è is written without an apostrophe.",
+   "rule": "questions",
+   "severity": "small",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Qual'è il binario?",
+     "output": "qual è il binario?"
+    }
+   ],
+   "negatives": [
+    "Qual è il binario?"
+   ]
+  },
+  {
+   "id": "un_po",
+   "regex": "\\bun po\\b(?!')",
+   "fix": "un po'",
+   "explain_en": "Un po' (a bit) needs the apostrophe.",
+   "rule": "",
+   "severity": "small",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "un po di pane",
+     "output": "un po' di pane"
+    }
+   ],
+   "negatives": [
+    "un po' di pane",
+    "un posto"
+   ]
+  },
+  {
+   "id": "buonasera",
+   "regex": "\\bbuono (sera|giorno|notte)\\b",
+   "fix": "buona$1",
+   "explain_en": "Buonasera / buongiorno / buonanotte (or buona sera, buon giorno, buona notte).",
+   "rule": "adj-bello-buono",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Buono sera!",
+     "output": "buonasera!"
+    }
+   ],
+   "negatives": [
+    "Buonasera!",
+    "Il gelato è buono"
+   ]
+  },
+  {
+   "id": "un_apostrophe_masc",
+   "regex": "\\bun'(amico|uomo|anno|altro|albero|ufficio|ospedale|aereo|esempio|errore|orologio|ombrello)\\b",
+   "fix": "un $1",
+   "explain_en": "Masculine un never takes an apostrophe: un amico (but un'amica).",
+   "rule": "article-indefinite",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "un'amico",
+     "output": "un amico"
+    }
+   ],
+   "negatives": [
+    "un'amica",
+    "un amico"
+   ]
+  },
+  {
+   "id": "un_altra",
+   "regex": "\\bun altra\\b",
+   "fix": "un'altra",
+   "explain_en": "Feminine before a vowel: un'altra, un'amica.",
+   "rule": "article-indefinite",
+   "severity": "small",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "un altra volta",
+     "output": "un'altra volta"
+    }
+   ],
+   "negatives": [
+    "un'altra volta",
+    "un altro"
+   ]
+  },
+  {
+   "id": "uno_before_s",
+   "regex": "\\bun (s[bcdfgklmnpqrtvz][a-zàèéìòù]*|z[a-zàèéìòù]+|gn[a-zàèéìòù]+|ps[a-zàèéìòù]+)\\b",
+   "fix": "uno $1",
+   "explain_en": "Before s + consonant, z, gn, ps: uno (uno studente, uno zaino).",
+   "rule": "article-indefinite",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "un studente",
+     "output": "uno studente"
+    },
+    {
+     "input": "un zaino",
+     "output": "uno zaino"
+    }
+   ],
+   "negatives": [
+    "uno studente",
+    "un sole",
+    "un amico"
+   ]
+  },
+  {
+   "id": "lo_before_s",
+   "regex": "\\bil (s[bcdfgklmnpqrtvz][a-zàèéìòù]*|z[a-zàèéìòù]+|gn[a-zàèéìòù]+|ps[a-zàèéìòù]+)\\b",
+   "fix": "lo $1",
+   "explain_en": "Before s + consonant, z, gn, ps: lo (lo studente, lo zaino).",
+   "rule": "article-definite",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "il zaino",
+     "output": "lo zaino"
+    },
+    {
+     "input": "il sport",
+     "output": "lo sport"
+    }
+   ],
+   "negatives": [
+    "lo zaino",
+    "il sole",
+    "il suo"
+   ]
+  },
+  {
+   "id": "gli_before_vowel",
+   "regex": "\\bi (amici|anni|uomini|alberi|occhi|studenti|zaini|spaghetti|zii|italiani|amori|euro|aerei|orologi|ospedali|uffici)\\b",
+   "fix": "gli $1",
+   "explain_en": "Masculine plural before a vowel, s + consonant or z: gli (gli amici, gli studenti).",
+   "rule": "article-definite",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "i amici",
+     "output": "gli amici"
+    }
+   ],
+   "negatives": [
+    "gli amici",
+    "i libri"
+   ]
+  },
+  {
+   "id": "il_problema",
+   "regex": "\\bla (problema|sistema|programma|tema|clima|pianeta|telegramma|dramma)\\b",
+   "fix": "il $1",
+   "explain_en": "Masculine although it ends in -a: il problema, il sistema, il clima.",
+   "rule": "noun-gender",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "la problema",
+     "output": "il problema"
+    }
+   ],
+   "negatives": [
+    "il problema",
+    "la pasta"
+   ]
+  },
+  {
+   "id": "la_mano",
+   "regex": "\\bil mano\\b",
+   "fix": "la mano",
+   "explain_en": "La mano is feminine (plural le mani).",
+   "rule": "noun-gender",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "il mano",
+     "output": "la mano"
+    }
+   ],
+   "negatives": [
+    "la mano"
+   ]
+  },
+  {
+   "id": "prep_article",
+   "regex": "\\b(di|a|da|in|su) (il|lo|la|l'|i|gli|le)\\b",
+   "fix": {
+    "map": {
+     "di il": "del",
+     "di lo": "dello",
+     "di la": "della",
+     "di l'": "dell'",
+     "di i": "dei",
+     "di gli": "degli",
+     "di le": "delle",
+     "a il": "al",
+     "a lo": "allo",
+     "a la": "alla",
+     "a l'": "all'",
+     "a i": "ai",
+     "a gli": "agli",
+     "a le": "alle",
+     "da il": "dal",
+     "da lo": "dallo",
+     "da la": "dalla",
+     "da l'": "dall'",
+     "da i": "dai",
+     "da gli": "dagli",
+     "da le": "dalle",
+     "in il": "nel",
+     "in lo": "nello",
+     "in la": "nella",
+     "in l'": "nell'",
+     "in i": "nei",
+     "in gli": "negli",
+     "in le": "nelle",
+     "su il": "sul",
+     "su lo": "sullo",
+     "su la": "sulla",
+     "su l'": "sull'",
+     "su i": "sui",
+     "su gli": "sugli",
+     "su le": "sulle"
+    }
+   },
+   "explain_en": "di, a, da, in, su merge with the article: al mare, nel bar, della casa.",
+   "rule": "prep-articulated",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "vado a il mare",
+     "output": "vado al mare"
+    },
+    {
+     "input": "in la casa",
+     "output": "nella casa"
+    }
+   ],
+   "negatives": [
+    "vado al mare",
+    "a lui",
+    "da lei"
+   ]
+  },
+  {
+   "id": "possessive_family",
+   "regex": "\\b(la|il) (mia|mio|tua|tuo|sua|suo|nostra|nostro|vostra|vostro) (madre|padre|sorella|fratello|moglie|marito|nonna|nonno|zia|zio|figlia|figlio|cugina|cugino)\\b",
+   "fix": "$2 $3",
+   "explain_en": "Singular family members without addition take no article: mia madre, tuo fratello.",
+   "rule": "article-possessive",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "la mia madre",
+     "output": "mia madre"
+    },
+    {
+     "input": "il suo fratello",
+     "output": "suo fratello"
+    }
+   ],
+   "negatives": [
+    "mia madre",
+    "la mia mamma",
+    "le mie sorelle"
+   ]
+  },
+  {
+   "id": "in_city",
+   "regex": "\\bin (roma|milano|firenze|napoli|venezia|torino|bologna|palermo|genova|bari|verona|pisa|siena|catania|trieste|parigi|londra|berlino|monaco|vienna|madrid|varsavia|cracovia|atene|augusta)\\b",
+   "fix": "a $1",
+   "explain_en": "Cities take a: a Roma, a Firenze (countries/regions take in).",
+   "rule": "prep-place",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Abito in Roma",
+     "output": "abito a roma"
+    }
+   ],
+   "negatives": [
+    "Abito a Roma",
+    "in Italia"
+   ]
+  },
+  {
+   "id": "a_country",
+   "regex": "\\ba (italia|germania|francia|spagna|polonia|grecia|austria|svizzera|inghilterra|america|toscana|sicilia|sardegna|puglia|lombardia|liguria|umbria|calabria|campania|baviera)\\b",
+   "fix": "in $1",
+   "explain_en": "Countries, regions and big islands take in: in Italia, in Toscana.",
+   "rule": "prep-place",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Vivo a Italia",
+     "output": "vivo in italia"
+    }
+   ],
+   "negatives": [
+    "Vivo in Italia",
+    "a Roma"
+   ]
+  },
+  {
+   "id": "da_doctor",
+   "regex": "\\b(vado|andiamo|va|vai|vanno|sono stat[oaie]) al (medico|dottore|dentista)\\b",
+   "fix": "$1 dal $2",
+   "explain_en": "To a person's place: da (dal medico, da Marco).",
+   "rule": "prep-place",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "vado al medico",
+     "output": "vado dal medico"
+    }
+   ],
+   "negatives": [
+    "vado dal medico",
+    "telefono al medico"
+   ]
+  },
+  {
+   "id": "in_shop",
+   "regex": "\\b(vado|andiamo|va|vai|vanno|sono) a (farmacia|banca|ufficio|pizzeria|biblioteca|centro|montagna|chiesa|piscina|palestra|giardino|cucina|campagna)\\b",
+   "fix": "$1 in $2",
+   "explain_en": "Many places take in: in farmacia, in banca, in centro, in montagna.",
+   "rule": "prep-place",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "vado a farmacia",
+     "output": "vado in farmacia"
+    }
+   ],
+   "negatives": [
+    "vado in farmacia",
+    "vado a casa"
+   ]
+  },
+  {
+   "id": "da_duration",
+   "regex": "\\b((?:studio|vivo|abito|lavoro|aspetto|conosco|sono)(?: qui| l[iì]| [a-zàèéìòù]+)?) per ((?:\\d+|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|venti|trenta|quaranta|cinquanta|sessanta|settanta|ottanta|novanta)) (anni|mesi|settimane|giorni|ore|minuti)\\b",
+   "fix": "$1 da $2 $3",
+   "explain_en": "An action that is still going on: present + da (Studio italiano da due anni).",
+   "rule": "prep-da",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "vivo qui per tre anni",
+     "output": "vivo qui da tre anni"
+    }
+   ],
+   "negatives": [
+    "vivo qui da tre anni",
+    "ho lavorato per tre anni"
+   ]
+  },
+  {
+   "id": "sono_di",
+   "regex": "\\bsono da (roma|milano|firenze|napoli|venezia|torino|bologna|palermo|genova|bari|verona|pisa|siena|catania|trieste|parigi|londra|berlino|monaco|vienna|madrid|varsavia|cracovia|atene|augusta|italia|germania|francia|spagna|polonia|grecia|austria|svizzera|inghilterra|america|toscana|sicilia|sardegna|puglia|lombardia|liguria|umbria|calabria|campania|baviera)\\b",
+   "fix": "sono di $1",
+   "explain_en": "Origin with essere uses di: Sono di Milano (but vengo da Milano).",
+   "rule": "prep-da",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Sono da Milano",
+     "output": "sono di milano"
+    }
+   ],
+   "negatives": [
+    "Sono di Milano",
+    "Vengo da Milano"
+   ]
+  },
+  {
+   "id": "piacere_subject",
+   "regex": "^(?:e |ma |anche )?(max|brzuchi|anna|io|tu|lui|lei|noi|voi|loro|mio padre|mia madre)\\s+(non\\s+)?(piace|piacciono|interessa|interessano)\\b",
+   "fix": {
+    "map": {
+     "io": "mi",
+     "tu": "ti",
+     "lui": "gli",
+     "lei": "le",
+     "noi": "ci",
+     "voi": "vi",
+     "loro": "gli"
+    },
+    "else": "a $1"
+   },
+   "explain_en": "With piacere/interessare the person needs a (or mi, ti, gli …): A Max piace l'arte. Mi piace.",
+   "rule": "piacere",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "Max piace la storia",
+     "output": null
+    },
+    {
+     "input": "Io piace la pizza",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "A Max piace la storia",
+    "Mi piace la pizza",
+    "La pizza piace a Max"
+   ]
+  },
+  {
+   "id": "io_piaccio",
+   "regex": "\\bio piaccio\\b",
+   "fix": "mi piace",
+   "explain_en": "I like = mi piace (the thing liked is the subject).",
+   "rule": "piacere",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "io piaccio la pizza",
+     "output": "mi piace la pizza"
+    }
+   ],
+   "negatives": [
+    "mi piace la pizza"
+   ]
+  },
+  {
+   "id": "piace_plural",
+   "regex": "\\bpiace (i|gli|le) ",
+   "fix": "piacciono $1 ",
+   "explain_en": "Plural things: mi piacciono (i gatti, le pesche).",
+   "rule": "piacere",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "mi piace i gatti",
+     "output": "mi piacciono i gatti "
+    }
+   ],
+   "negatives": [
+    "mi piacciono i gatti",
+    "mi piace il gatto"
+   ]
+  },
+  {
+   "id": "piacciono_singular",
+   "regex": "\\bpiacciono (il|lo|la|l') ",
+   "fix": "piace $1 ",
+   "explain_en": "One thing: mi piace (il gatto).",
+   "rule": "piacere",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "mi piacciono la pizza",
+     "output": "mi piace la pizza "
+    }
+   ],
+   "negatives": [
+    "mi piace la pizza",
+    "mi piacciono le pizze"
+   ]
+  },
+  {
+   "id": "aux_essere",
+   "regex": "\\b(ho|hai|ha|abbiamo|avete|hanno) (andat|venut|arrivat|partit|tornat|uscit|entrat|stat|nat|mort|rimast|cadut|diventat|salit|sces)[oaie]\\b",
+   "fix": {
+    "map": {
+     "ho": "sono",
+     "hai": "sei",
+     "ha": "è",
+     "abbiamo": "siamo",
+     "avete": "siete",
+     "hanno": "sono"
+    }
+   },
+   "explain_en": "Movement and change of state take essere: sono andato, è arrivata, siamo partiti.",
+   "rule": "past-aux",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "ho andato a Roma",
+     "output": null
+    },
+    {
+     "input": "abbiamo arrivato",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "sono andato",
+    "ho mangiato",
+    "ho studiato"
+   ]
+  },
+  {
+   "id": "aux_avere",
+   "regex": "\\b(sono|sei|è|siamo|siete) (mangiato|bevuto|visto|detto|comprato|letto|scritto|lavorato|dormito|parlato|studiato|chiesto|ascoltato|guardato|trovato|giocato|cucinato)\\b",
+   "fix": {
+    "map": {
+     "sono": "ho",
+     "sei": "hai",
+     "è": "ha",
+     "siamo": "abbiamo",
+     "siete": "avete"
+    }
+   },
+   "explain_en": "Most verbs take avere: ho mangiato, abbiamo visto.",
+   "rule": "past-aux",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "sono mangiato",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "ho mangiato",
+    "è chiuso",
+    "è aperto",
+    "sono stanco"
+   ]
+  },
+  {
+   "id": "modal_di",
+   "regex": "\\b(posso|puoi|può|possiamo|potete|possono|voglio|vuoi|vuole|vogliamo|volete|vogliono|devo|devi|deve|dobbiamo|dovete|devono|vorrei|potrei|dovrei) di (?=[a-zàèéìòù]+(are|ere|ire)\\b)",
+   "fix": "$1 ",
+   "explain_en": "Modal verbs take the infinitive directly: posso entrare, vorrei mangiare.",
+   "rule": "modals",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "vorrei di mangiare",
+     "output": "vorrei mangiare"
+    }
+   ],
+   "negatives": [
+    "vorrei mangiare",
+    "ho voglia di mangiare"
+   ]
+  },
+  {
+   "id": "sapere_conoscere",
+   "regex": "\\b(conosco|conosci|conosce|conosciamo|conoscete|conoscono) (nuotare|guidare|cucinare|parlare|suonare|ballare|leggere|scrivere|sciare)\\b",
+   "fix": {
+    "map": {
+     "conosco": "so",
+     "conosci": "sai",
+     "conosce": "sa",
+     "conosciamo": "sappiamo",
+     "conoscete": "sapete",
+     "conoscono": "sanno"
+    }
+   },
+   "explain_en": "Knowing HOW to do something is sapere: so nuotare. Conoscere = to know a person or place.",
+   "rule": "sapere-conoscere",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "conosco nuotare",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "so nuotare",
+    "conosco Roma"
+   ]
+  },
+  {
+   "id": "penso_che",
+   "regex": "\\b(penso|credo|spero|voglio|immagino) che (è|sono|ha|hanno|fa|va|viene|può|vuole|sa)\\b",
+   "fix": {
+    "map": {
+     "è": "sia",
+     "sono": "siano",
+     "ha": "abbia",
+     "hanno": "abbiano",
+     "fa": "faccia",
+     "va": "vada",
+     "viene": "venga",
+     "può": "possa",
+     "vuole": "voglia",
+     "sa": "sappia"
+    }
+   },
+   "explain_en": "After penso/credo/spero/voglio che, standard Italian uses the subjunctive: penso che sia vero.",
+   "rule": "subjunctive",
+   "severity": "small",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "penso che è vero",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "penso che sia vero",
+    "so che è vero"
+   ]
+  },
+  {
+   "id": "avere_age",
+   "regex": "\\b(sono|sei|è|siamo|siete) ((?:\\d+|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|venti|trenta|quaranta|cinquanta|sessanta|settanta|ottanta|novanta)) anni\\b",
+   "fix": null,
+   "explain_en": "Age uses avere: Ho trent'anni (not sono).",
+   "rule": "avere-expressions",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "sono 30 anni",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "ho 30 anni",
+    "ha 30 anni"
+   ]
+  },
+  {
+   "id": "avere_state",
+   "regex": "\\b(sono|sei|è|siamo|siete) (fame|sete|sonno|fretta|paura|ragione|torto)\\b",
+   "fix": {
+    "map": {
+     "sono": "ho",
+     "sei": "hai",
+     "è": "ha",
+     "siamo": "abbiamo",
+     "siete": "avete"
+    }
+   },
+   "explain_en": "Hunger, thirst, sleepiness … use avere: ho fame, ho sete, ho ragione.",
+   "rule": "avere-expressions",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "sono fame",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "ho fame",
+    "è famoso"
+   ]
+  },
+  {
+   "id": "c_e_plural",
+   "regex": "\\bc'è (due|tre|quattro|cinque|molti|molte|tanti|tante|alcuni|alcune|dei|delle|degli)\\b",
+   "fix": "ci sono $1",
+   "explain_en": "Plural: ci sono (ci sono due bar).",
+   "rule": "ci-ne",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "c'è due bar",
+     "output": "ci sono due bar"
+    }
+   ],
+   "negatives": [
+    "ci sono due bar",
+    "c'è un bar"
+   ]
+  },
+  {
+   "id": "ci_sono_singular",
+   "regex": "\\bci sono (un|uno|una|un')\\b",
+   "fix": "c'è $1",
+   "explain_en": "Singular: c'è (c'è un bar).",
+   "rule": "ci-ne",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "ci sono un bar",
+     "output": "c'è un bar"
+    }
+   ],
+   "negatives": [
+    "c'è un bar",
+    "ci sono due bar"
+   ]
+  },
+  {
+   "id": "time_sono_le",
+   "regex": "\\bè le ((?:\\d+|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|venti|trenta|quaranta|cinquanta|sessanta|settanta|ottanta|novanta))\\b",
+   "fix": "sono le $1",
+   "explain_en": "Telling the time: sono le tre (but è l'una, è mezzogiorno).",
+   "rule": "time",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "è le tre",
+     "output": "sono le tre"
+    }
+   ],
+   "negatives": [
+    "sono le tre",
+    "è l'una"
+   ]
+  },
+  {
+   "id": "time_e_luna",
+   "regex": "\\bsono l'una\\b",
+   "fix": "è l'una",
+   "explain_en": "One o'clock is singular: è l'una.",
+   "rule": "time",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "sono l'una",
+     "output": "è l'una"
+    }
+   ],
+   "negatives": [
+    "è l'una"
+   ]
+  },
+  {
+   "id": "molto_plural",
+   "regex": "\\bmolto (amici|persone|cose|soldi|libri|anni|giorni|turisti|bambini|ragazzi|ragazze|negozi|ristoranti|macchine|case)\\b",
+   "fix": {
+    "map": {
+     "molto amici": "molti amici",
+     "molto soldi": "molti soldi",
+     "molto libri": "molti libri",
+     "molto anni": "molti anni",
+     "molto giorni": "molti giorni",
+     "molto turisti": "molti turisti",
+     "molto bambini": "molti bambini",
+     "molto ragazzi": "molti ragazzi",
+     "molto negozi": "molti negozi",
+     "molto ristoranti": "molti ristoranti",
+     "molto persone": "molte persone",
+     "molto cose": "molte cose",
+     "molto ragazze": "molte ragazze",
+     "molto macchine": "molte macchine",
+     "molto case": "molte case"
+    }
+   },
+   "explain_en": "Before a noun molto agrees: molti amici, molte persone, molta gente.",
+   "rule": "molto-tanto",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "molto amici",
+     "output": "molti amici"
+    },
+    {
+     "input": "molto persone",
+     "output": "molte persone"
+    }
+   ],
+   "negatives": [
+    "molti amici",
+    "molto bello"
+   ]
+  },
+  {
+   "id": "piu_bene",
+   "regex": "\\bpiù (bene|male)\\b",
+   "fix": {
+    "map": {
+     "bene": "meglio",
+     "male": "peggio"
+    }
+   },
+   "explain_en": "Better = meglio, worse = peggio (not più bene / più male).",
+   "rule": "comparison",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "più bene",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "meglio"
+   ]
+  },
+  {
+   "id": "piu_che_noun",
+   "regex": "\\bpiù (alt[oaie]|grand[ei]|piccol[oaie]|bell[oaie]|veloc[ei]|fort[ei]|buon[oaie]|vecch[io]|giovan[ei]) che (max|brzuchi|anna|luca|lui|lei|me|te|il|la|lo|i|gli|le)\\b",
+   "fix": "più $1 di $2",
+   "explain_en": "Comparing two people or things: più alto di Luca (che only between two adjectives, verbs …).",
+   "rule": "comparison",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "più alto che Luca",
+     "output": "più alto di luca"
+    }
+   ],
+   "negatives": [
+    "più alto di Luca",
+    "più bello che utile"
+   ]
+  },
+  {
+   "id": "negation_missing",
+   "regex": "(?<!non )\\b(ho|vedo|sento|conosco|faccio|mangio|capisco|so|voglio|trovo) (niente|nessuno|nulla|mai)\\b",
+   "fix": "non $1 $2",
+   "explain_en": "Italian uses double negation: non ho niente, non vedo nessuno.",
+   "rule": "negation",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write",
+    "typed"
+   ],
+   "when": {},
+   "examples": [
+    {
+     "input": "ho niente",
+     "output": "non ho niente"
+    }
+   ],
+   "negatives": [
+    "non ho niente",
+    "niente da fare"
+   ]
+  },
+  {
+   "id": "register_tu",
+   "regex": "\\b(dammi|dimmi|dai|prendi|scusa|senti|guarda|puoi|vuoi|hai|sei|ti dispiace|tu)\\b",
+   "fix": {
+    "map": {
+     "dammi": "mi dà",
+     "dimmi": "mi dica",
+     "dai": "dà",
+     "prendi": "prende",
+     "scusa": "scusi",
+     "senti": "senta",
+     "guarda": "guardi",
+     "puoi": "può",
+     "vuoi": "vuole",
+     "hai": "ha",
+     "sei": "è",
+     "ti dispiace": "le dispiace",
+     "tu": "Lei"
+    }
+   },
+   "explain_en": "With a waiter, seller, receptionist … use the polite form (Lei): mi dà, scusi, può.",
+   "rule": "subject-pronouns",
+   "severity": "real",
+   "scope": [
+    "speak",
+    "write"
+   ],
+   "when": {
+    "register": "formal"
+   },
+   "examples": [
+    {
+     "input": "Dammi tutte le pesche",
+     "output": null
+    }
+   ],
+   "negatives": [
+    "Mi dà tutte le pesche"
+   ]
+  }
+ ]
+}
