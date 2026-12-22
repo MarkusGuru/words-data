@@ -1,0 +1,281 @@
+{
+ "schema": 1,
+ "lang": "pl",
+ "title": "Rok Brzuchiego",
+ "speaker": "brzuchi",
+ "easter": "western",
+ "covers": "01-07..11-30 (Dec 1 – Jan 6 = advent.json)",
+ "how_to_apply": "Today's message: advent.json if today is in its window; else a moving entry whose rule gives today (easter: days from Easter Sunday of this year, western computus; nth_weekday: [month, weekday 0=Mon..6=Sun, n]); else the fixed entry with today's MM-DD. No entry → no message. scene missing → season scene (Dec–Feb winter, Mar–May spring, Jun–Aug summer, Sep–Nov autumn). Unknown anim → none.",
+ "entries": [
+  {
+   "rule": {
+    "easter": -52
+   },
+   "kind": "tradition",
+   "text": "Tłusty czwartek! Dziś cała Polska je pączki i faworki. Mój rekord: dwanaście. Na razie.",
+   "en": "Fat Thursday! Today all of Poland eats doughnuts and angel wings. My record: twelve. So far.",
+   "scene": "carnival",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": -47
+   },
+   "kind": "tradition",
+   "text": "Ostatki – ostatni dzień karnawału. Są zabawy, tańce i śledzik. Jutro zaczyna się post.",
+   "en": "Ostatki – the last day of carnival. There are parties, dancing and herring. Tomorrow the fast begins.",
+   "scene": "carnival",
+   "anim": "celebrating"
+  },
+  {
+   "rule": {
+    "easter": -46
+   },
+   "kind": "tradition",
+   "text": "Popielec: zaczyna się Wielki Post, czterdzieści dni przed Wielkanocą. Max je mniej. Ja… zastanawiam się.",
+   "en": "Ash Wednesday: Lent begins, forty days before Easter. Max eats less. Me… I'm thinking about it.",
+   "scene": "spring",
+   "anim": "thinking"
+  },
+  {
+   "rule": {
+    "easter": -7
+   },
+   "kind": "tradition",
+   "text": "Niedziela Palmowa! Na Kurpiach robią palmy wysokie na kilka metrów. Max niesie największą.",
+   "en": "Palm Sunday! In the Kurpie region they make palms several metres tall. Max carries the biggest one.",
+   "scene": "spring"
+  },
+  {
+   "rule": {
+    "easter": -1
+   },
+   "kind": "tradition",
+   "text": "Wielka Sobota: idziemy do kościoła ze święconką – koszyczkiem z jajkami, chlebem, solą i kiełbasą. Kiełbasa musi dojść cała!",
+   "en": "Holy Saturday: we take the święconka to church – a basket with eggs, bread, salt and sausage. The sausage has to arrive whole!",
+   "scene": "easter"
+  },
+  {
+   "rule": {
+    "easter": 0
+   },
+   "kind": "tradition",
+   "text": "Wesołych Świąt! Na śniadanie jajka, żurek, biała kiełbasa i mazurek. Dzielimy się jajkiem i składamy życzenia.",
+   "en": "Happy Easter! For breakfast: eggs, żurek, white sausage and mazurek cake. We share an egg and exchange wishes.",
+   "scene": "easter",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": 1
+   },
+   "kind": "tradition",
+   "text": "Śmigus-dyngus! Dziś wszyscy oblewają się wodą. Max ma wiadro. Uciekam!",
+   "en": "Wet Monday! Today everyone splashes each other with water. Max has a bucket. I'm running away!",
+   "scene": "easter"
+  },
+  {
+   "rule": {
+    "easter": 49
+   },
+   "kind": "tradition",
+   "text": "Zielone Świątki – Zesłanie Ducha Świętego. Na wsi domy dekoruje się zielonymi gałązkami.",
+   "en": "Pentecost. In the villages houses are decorated with green branches.",
+   "scene": "spring"
+  },
+  {
+   "rule": {
+    "easter": 60
+   },
+   "kind": "tradition",
+   "text": "Boże Ciało: procesje, kwiaty na ulicach i ołtarze przed domami. Dziewczynki sypią płatki kwiatów.",
+   "en": "Corpus Christi: processions, flowers in the streets and altars in front of houses. Little girls scatter flower petals.",
+   "scene": "summer"
+  },
+  {
+   "date": "01-07",
+   "kind": "fun",
+   "text": "Święta się skończyły, ale w lodówce jest jeszcze bigos. Bigos jest najlepszy siódmego dnia!",
+   "en": "The holidays are over, but there's still bigos in the fridge. Bigos is best on the seventh day!",
+   "scene": "winter",
+   "anim": "eating"
+  },
+  {
+   "date": "01-08",
+   "kind": "word",
+   "text": "Słowo dnia: mróz – frost. Dziś jest minus dziesięć stopni. Max chodzi w koszulce.",
+   "en": "Word of the day: mróz – frost. It's minus ten degrees today. Max walks around in a T-shirt.",
+   "scene": "winter",
+   "anim": "snowflakes"
+  },
+  {
+   "date": "01-09",
+   "kind": "food",
+   "text": "W styczniu jemy dużo kiszonej kapusty i ogórków. Dużo witamin – mówi babcia.",
+   "en": "In January we eat lots of sauerkraut and pickled cucumbers. Lots of vitamins, says Grandma.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-10",
+   "kind": "phrase",
+   "text": "Nowy rok, nowe postanowienia! Moje: jeść o jeden pączek mniej… w tygodniu.",
+   "en": "New year, new resolutions! Mine: eat one doughnut less… per week.",
+   "scene": "winter",
+   "anim": "resolution"
+  },
+  {
+   "date": "01-11",
+   "kind": "word",
+   "text": "Słowo dnia: sanki – sledge. Max ciągnie sanki, a na sankach siedzę ja. I babcia.",
+   "en": "Word of the day: sanki – sledge. Max pulls the sledge, and I sit on it. And Grandma.",
+   "scene": "winter",
+   "anim": "sleddingGag"
+  },
+  {
+   "date": "01-12",
+   "kind": "food",
+   "text": "Dziś na obiad żurek z jajkiem i kiełbasą. Zimą żurek grzeje lepiej niż kaloryfer.",
+   "en": "Żurek with egg and sausage for lunch today. In winter żurek warms you better than a radiator.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-13",
+   "kind": "phrase",
+   "text": "Gdzie kucharek sześć, tam nie ma co jeść. (Too many cooks spoil the broth.) Dlatego w kuchni jestem sam.",
+   "en": "Where there are six cooks, there's nothing to eat. That's why I'm alone in the kitchen.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-14",
+   "kind": "word",
+   "text": "Słowo dnia: kulig – a sleigh ride with horses and torches. Na końcu kuligu jest ognisko i kiełbaski!",
+   "en": "Word of the day: kulig – a sleigh ride with horses and torches. At the end there's a bonfire and sausages!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-15",
+   "kind": "fun",
+   "text": "Max zbudował w ogrodzie igloo. Ja wstawiłem do środka grill.",
+   "en": "Max built an igloo in the garden. I put a grill inside.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-16",
+   "kind": "word",
+   "text": "Słowo dnia: ślisko – slippery. Na chodniku jest ślisko, więc idę powoli… do piekarni.",
+   "en": "Word of the day: ślisko – slippery. The pavement is slippery, so I walk slowly… to the bakery.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-17",
+   "kind": "food",
+   "text": "Pączki są dobre cały rok, ale najlepsze są świeże, z różą. Do tłustego czwartku jeszcze daleko… trenuję.",
+   "en": "Doughnuts are good all year, but the best are fresh, with rose jam. Fat Thursday is still far away… I'm training.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-18",
+   "kind": "phrase",
+   "text": "Apetyt rośnie w miarę jedzenia. (Appetite grows with eating.) To prawda – sprawdziłem.",
+   "en": "Appetite grows as you eat. It's true – I checked.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-19",
+   "kind": "word",
+   "text": "Słowo dnia: rękawiczki – gloves. Rękawiczki Maxa są tak duże, że mieszczą się w nich dwa moje obiady.",
+   "en": "Word of the day: rękawiczki – gloves. Max's gloves are so big that two of my lunches fit inside.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-20",
+   "kind": "fun",
+   "text": "Babcia mówi, że w styczniu trzeba dużo spać. Słucham babci.",
+   "en": "Grandma says that in January you have to sleep a lot. I listen to Grandma.",
+   "scene": "winter",
+   "anim": "sleeping"
+  },
+  {
+   "date": "01-21",
+   "kind": "tradition",
+   "text": "Dzień Babci! Dziś dajemy babciom kwiaty, laurki i buziaki. Babcia Zosia dostała ode mnie sernik.",
+   "en": "Grandmother's Day! Today we give grandmas flowers, homemade cards and kisses. Grandma Zosia got a cheesecake from me.",
+   "scene": "winter",
+   "anim": "present"
+  },
+  {
+   "date": "01-22",
+   "kind": "tradition",
+   "text": "Dzień Dziadka! Dziadkowie dostają prezenty i całusy. A ja dostaję drugi kawałek sernika.",
+   "en": "Grandfather's Day! Grandpas get presents and kisses. And I get a second piece of cheesecake.",
+   "scene": "winter",
+   "anim": "present"
+  },
+  {
+   "date": "01-23",
+   "kind": "food",
+   "text": "Zimą babcia gotuje kompot z suszu. Pachnie wędzonymi śliwkami i świętami.",
+   "en": "In winter Grandma cooks dried-fruit compote. It smells of smoked plums and Christmas.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-24",
+   "kind": "word",
+   "text": "Słowo dnia: zaspa – snowdrift. Max wyciągnął z zaspy samochód sąsiada. Jedną ręką.",
+   "en": "Word of the day: zaspa – snowdrift. Max pulled the neighbour's car out of a snowdrift. With one hand.",
+   "scene": "winter",
+   "anim": "snowflakes"
+  },
+  {
+   "date": "01-25",
+   "kind": "phrase",
+   "text": "Co się odwlecze, to nie uciecze. (What's postponed won't run away.) Tak mówię o mojej diecie.",
+   "en": "What's put off won't run away. That's what I say about my diet.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-26",
+   "kind": "word",
+   "text": "Słowo dnia: studniówka – the ball 100 days before the final school exams. Wszyscy tańczą poloneza!",
+   "en": "Word of the day: studniówka – the ball 100 days before the final school exams. Everyone dances the polonaise!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-27",
+   "kind": "fun",
+   "text": "Dziś jest tak zimno, że moja kanapka zamarzła. Zjadłem ją jako lody.",
+   "en": "It's so cold today that my sandwich froze. I ate it as ice cream.",
+   "scene": "winter",
+   "anim": "iceCream"
+  },
+  {
+   "date": "01-28",
+   "kind": "food",
+   "text": "Gołąbki: liście kapusty z mięsem i ryżem, w sosie pomidorowym. Babcia robi pięćdziesiąt. Dla mnie dziesięć.",
+   "en": "Gołąbki: cabbage leaves with meat and rice in tomato sauce. Grandma makes fifty. Ten for me.",
+   "scene": "winter",
+   "anim": "cooking"
+  },
+  {
+   "date": "01-29",
+   "kind": "word",
+   "text": "Słowo dnia: kaloryfer – radiator. Zimą to mój ulubiony mebel.",
+   "en": "Word of the day: kaloryfer – radiator. In winter it's my favourite piece of furniture.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-30",
+   "kind": "phrase",
+   "text": "Jak się nie ma, co się lubi, to się lubi, co się ma. (If you don't have what you like, you like what you have.)",
+   "en": "If you don't have what you like, you like what you have.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-31",
+   "kind": "fun",
+   "text": "Ostatni dzień stycznia. Styczeń był długi, zimny i… bardzo smaczny.",
+   "en": "The last day of January. January was long, cold and… very tasty.",
+   "scene": "winter"
+  }
+ ]
+}

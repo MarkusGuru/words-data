@@ -1,0 +1,227 @@
+{
+ "schema": 1,
+ "lang": "la",
+ "title": "Annus Brzuchiī",
+ "speaker": "brzuchi",
+ "easter": "western",
+ "covers": "01-07..11-30 (Dec 1 – Jan 6 = advent.json)",
+ "how_to_apply": "Today's message: advent.json if today is in its window; else a moving entry whose rule gives today (easter: days from Easter Sunday of this year, western computus; nth_weekday: [month, weekday 0=Mon..6=Sun, n]); else the fixed entry with today's MM-DD. No entry → no message. scene missing → season scene (Dec–Feb winter, Mar–May spring, Jun–Aug summer, Sep–Nov autumn). Unknown anim → none.",
+ "entries": [
+  {
+   "rule": {
+    "easter": -46
+   },
+   "kind": "tradition",
+   "text": "Diēs Cinerum: Quadrāgēsima incipit, quadrāgintā diēs ante Pascha.",
+   "en": "Ash Wednesday: Lent begins, forty days before Easter.",
+   "scene": "spring"
+  },
+  {
+   "rule": {
+    "easter": -7
+   },
+   "kind": "tradition",
+   "text": "Dominica in Palmīs: rāmī olīvae et palmae in ecclēsiās feruntur.",
+   "en": "Palm Sunday: branches of olive and palm are carried into the churches.",
+   "scene": "spring"
+  },
+  {
+   "rule": {
+    "easter": 0
+   },
+   "kind": "tradition",
+   "text": "Pascha! Nōmen ā verbō Hebraicō 'pesach' venit. Ōva picta edimus – Brzuchi vīgintī.",
+   "en": "Easter! The name comes from the Hebrew word 'pesach'. We eat painted eggs – Brzuchi twenty.",
+   "scene": "easter",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": 49
+   },
+   "kind": "tradition",
+   "text": "Pentēcostē: diēs quīnquāgēsimus post Pascha (Graecē πεντηκοστή).",
+   "en": "Pentecost: the fiftieth day after Easter (Greek pentekoste).",
+   "scene": "spring"
+  },
+  {
+   "date": "01-07",
+   "kind": "fun",
+   "text": "Fēriae fīnītae sunt. Brzuchi trīstis est – sed culīna aperta manet.",
+   "en": "The holidays are over. Brzuchi is sad – but the kitchen stays open.",
+   "scene": "winter",
+   "anim": "eating"
+  },
+  {
+   "date": "01-08",
+   "kind": "word",
+   "text": "Verbum diēī: frīgus – cold. Hodiē magnum frīgus est; Max tamen tunicā sōlā ambulat.",
+   "en": "Word of the day: frigus – cold. It's very cold today; yet Max walks around in just a tunic.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-09",
+   "kind": "tradition",
+   "text": "Hodiē Agōnālia, diēs fēstus Iānī. Iānus deus portārum et initiōrum est; duās faciēs habet.",
+   "en": "Today is the Agonalia, a feast of Janus. Janus is the god of doors and beginnings; he has two faces.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-10",
+   "kind": "phrase",
+   "text": "Fēstīnā lentē! – Make haste slowly. Augustus hoc saepe dīcēbat.",
+   "en": "Festina lente! – Make haste slowly. Augustus often said this.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-11",
+   "kind": "tradition",
+   "text": "Hodiē Carmentālia, fēriae Carmentis, deae quae partūs et carmina cūrābat.",
+   "en": "Today is the Carmentalia, the festival of Carmenta, goddess of childbirth and of prophecy in song.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-12",
+   "kind": "word",
+   "text": "Verbum diēī: nix, nivis – snow. Nix in Alpibus alta est; Hannibal hoc bene sciēbat.",
+   "en": "Word of the day: nix, nivis – snow. The snow in the Alps is deep; Hannibal knew that well.",
+   "scene": "winter",
+   "anim": "snowflakes"
+  },
+  {
+   "date": "01-13",
+   "kind": "tradition",
+   "text": "Īdūs Iānuāriae! Īdūs mediī mēnsis sunt: in Iānuāriō diēs tertius decimus, in Mārtiō quīntus decimus.",
+   "en": "The Ides of January! The Ides are the middle of the month: in January the thirteenth day, in March the fifteenth.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-14",
+   "kind": "food",
+   "text": "Rōmānī hieme pultem edēbant – a thick porridge of spelt. Brzuchi pultem cum melle amat.",
+   "en": "In winter the Romans ate puls – a thick porridge of spelt. Brzuchi loves puls with honey.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-15",
+   "kind": "phrase",
+   "text": "Ūsus magister est optimus. – Practice is the best teacher. Itaque cotīdiē discimus!",
+   "en": "Usus magister est optimus. – Practice is the best teacher. That's why we learn every day!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-16",
+   "kind": "word",
+   "text": "Verbum diēī: focus – hearth. Ex hōc verbō Italicum 'fuoco' et Hispānicum 'fuego' venērunt.",
+   "en": "Word of the day: focus – hearth. From this word came Italian 'fuoco' and Spanish 'fuego'.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-17",
+   "kind": "fun",
+   "text": "Brzuchi Latīnē loquī cōnātur. Prīmum verbum quod discit: 'Ēsuriō!' – I'm hungry!",
+   "en": "Brzuchi is trying to speak Latin. The first word he learns: 'Esurio!' – I'm hungry!",
+   "scene": "winter",
+   "anim": "hungry"
+  },
+  {
+   "date": "01-18",
+   "kind": "word",
+   "text": "Verbum diēī: lāna – wool. Rōmānī hieme tunicās ex lānā gerēbant.",
+   "en": "Word of the day: lana – wool. In winter the Romans wore woollen tunics.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-19",
+   "kind": "food",
+   "text": "Garum! Rōmānī liquāmen ex piscibus in omnēs cibōs fundēbant. Brzuchi dubitat.",
+   "en": "Garum! The Romans poured fish sauce over every dish. Brzuchi has his doubts.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-20",
+   "kind": "phrase",
+   "text": "Carpe diem! – Seize the day (Horace). Brzuchi dīcit: 'Carpe cibum!'",
+   "en": "Carpe diem! – Seize the day (Horace). Brzuchi says: 'Seize the food!'",
+   "scene": "winter"
+  },
+  {
+   "date": "01-21",
+   "kind": "word",
+   "text": "Verbum diēī: thermae – the baths. Hieme Rōmānī in thermīs calidīs diū sedēbant.",
+   "en": "Word of the day: thermae – the baths. In winter the Romans sat for a long time in the warm baths.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-22",
+   "kind": "fun",
+   "text": "Max columnam marmoream ūnā manū tollit. Rōmānī eum 'Herculem' vocant.",
+   "en": "Max lifts a marble column with one hand. The Romans call him 'Hercules'.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-23",
+   "kind": "word",
+   "text": "Verbum diēī: lucerna – oil lamp. Hieme noctēs longae sunt, et lucernae ardent.",
+   "en": "Word of the day: lucerna – oil lamp. In winter the nights are long, and the lamps burn.",
+   "scene": "winter",
+   "anim": "starryNight"
+  },
+  {
+   "date": "01-24",
+   "kind": "tradition",
+   "text": "Hōc diē annō 76 p. Chr. n. Hadriānus imperātor nātus est. Mūrum longum in Britanniā aedificāvit.",
+   "en": "On this day in AD 76 the emperor Hadrian was born. He built a long wall in Britain.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-25",
+   "kind": "phrase",
+   "text": "Errāre hūmānum est. – To err is human. Itaque errōrēs nōn timēmus!",
+   "en": "Errare humanum est. – To err is human. So we're not afraid of mistakes!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-26",
+   "kind": "food",
+   "text": "Mulsum: vīnum cum melle mixtum. Rōmānī id ante cēnam bibēbant.",
+   "en": "Mulsum: wine mixed with honey. The Romans drank it before dinner.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-27",
+   "kind": "word",
+   "text": "Verbum diēī: amīcus – friend. Max et Brzuchi amīcī optimī sunt.",
+   "en": "Word of the day: amicus – friend. Max and Brzuchi are the best of friends.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-28",
+   "kind": "fun",
+   "text": "Brzuchi in culīnā Rōmānā rogat: 'Ubi est pizza?' Coquus rīdet: pizza nōndum inventa est.",
+   "en": "In a Roman kitchen Brzuchi asks: 'Where's the pizza?' The cook laughs: pizza hasn't been invented yet.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-29",
+   "kind": "phrase",
+   "text": "Mēns sāna in corpore sānō. – A healthy mind in a healthy body (Juvenal). Brzuchi corpus suum cibō cūrat.",
+   "en": "Mens sana in corpore sano (Juvenal). Brzuchi takes care of his body with food.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-30",
+   "kind": "tradition",
+   "text": "Hōc diē annō 9 a. Chr. n. Āra Pācis Augustae Rōmae dēdicāta est.",
+   "en": "On this day the Altar of Augustan Peace was dedicated in Rome (9 BC).",
+   "scene": "winter"
+  },
+  {
+   "date": "01-31",
+   "kind": "word",
+   "text": "Verbum diēī: Februārius – from februa, rites of purification. Crās mēnsis pūrgātiōnis incipit!",
+   "en": "Word of the day: Februarius – from februa, rites of purification. Tomorrow the month of purification begins!",
+   "scene": "winter"
+  }
+ ]
+}

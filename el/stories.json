@@ -267,7 +267,46 @@
     "κερνάω",
     "στο μεταξύ",
     "στόμα"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ και ο Μπζούχι πίνουν καφέ σε ένα καφενείο στο νησί. Ο Μαξ παίζει τάβλι με έναν παππού και κερδίζει. Στο μεταξύ ο Μπζούχι τρώει όλα τα κουλουράκια.",
+    "model_en": "Max and Brzuchi have coffee in a café on the island. Max plays backgammon with an old man and wins. Meanwhile Brzuchi eats all the biscuits.",
+    "points": [
+     {
+      "en": "A café on the island",
+      "match": [
+       "καφενε",
+       "καφέ",
+       "καφε",
+       "νησί"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max plays backgammon with an old man",
+      "match": [
+       "τάβλι",
+       "παππού"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max wins",
+      "match": [
+       "κερδίζ",
+       "κέρδισ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats all the biscuits",
+      "match": [
+       "κουλουράκ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-02",
@@ -543,7 +582,47 @@
     "βαρύς",
     "κουβαλάω",
     "λείπω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Το Σάββατο ο Μαξ και ο Μπζούχι πάνε στη λαϊκή. Ο Μπζούχι δοκιμάζει τα σταφύλια, ένα μετά το άλλο. Ο Μαξ κουβαλάει την τσάντα με ένα χέρι, αλλά στο σπίτι λείπουν όλα τα σταφύλια.",
+    "model_en": "On Saturday Max and Brzuchi go to the street market. Brzuchi tastes the grapes, one after the other. Max carries the bag with one hand, but at home all the grapes are missing.",
+    "points": [
+     {
+      "en": "The Saturday street market",
+      "match": [
+       "λαϊκ",
+       "αγορ",
+       "μανάβ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi tastes the grapes",
+      "match": [
+       "σταφύλ",
+       "δοκιμ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries the heavy bag with one hand",
+      "match": [
+       "τσάντ",
+       "χέρι",
+       "κουβαλ"
+      ],
+      "main": true
+     },
+     {
+      "en": "At home the grapes are gone",
+      "match": [
+       "λείπ",
+       "σπίτι"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-03",
@@ -789,7 +868,47 @@
     "χειροκροτώ",
     "γλάρος",
     "πεινασμένος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ και ο Μπζούχι πάνε στη Νάξο με το πλοίο. Ο αέρας παίρνει το καπέλο του Μπζούχι, αλλά ο Μαξ το πιάνει. Μετά ένας γλάρος κλέβει ένα σάντουιτς.",
+    "model_en": "Max and Brzuchi take the ferry to Naxos. The wind takes Brzuchi's hat, but Max catches it. Then a seagull steals a sandwich.",
+    "points": [
+     {
+      "en": "By ferry to Naxos",
+      "match": [
+       "πλοί",
+       "νάξο",
+       "πειραι"
+      ],
+      "main": true
+     },
+     {
+      "en": "The wind blows the hat away",
+      "match": [
+       "καπέλ",
+       "αέρα"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max catches it",
+      "match": [
+       "πιάν",
+       "έπιασ"
+      ],
+      "main": true
+     },
+     {
+      "en": "A seagull steals a sandwich",
+      "match": [
+       "γλάρ",
+       "σάντουιτσ",
+       "κλέβ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-04",
@@ -1063,7 +1182,53 @@
     "καληνύχτα",
     "ξανάρχομαι",
     "χαμόγελο"
-   ]
+   ],
+   "retell": {
+    "model_el": "Το βράδυ πάνε σε μια ταβέρνα δίπλα στη θάλασσα. Ο Μπζούχι παραγγέλνει ένα από όλα και τρώει και το ψωμί του Μαξ. Στο τέλος τρώει και γλυκό, γιατί για γλυκό υπάρχει πάντα χώρος.",
+    "model_en": "In the evening they go to a taverna by the sea. Brzuchi orders one of everything and also eats Max's bread. At the end he eats dessert too, because there's always room for dessert.",
+    "points": [
+     {
+      "en": "A taverna by the sea (Mrs Eleni)",
+      "match": [
+       "ταβέρν",
+       "ελένη"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi orders one of everything",
+      "match": [
+       "όλα",
+       "ένα από"
+      ],
+      "main": true
+     },
+     {
+      "en": "He eats a lot – even Max's bread",
+      "match": [
+       "ψωμί",
+       "μουσακ",
+       "τρώει"
+      ],
+      "main": true
+     },
+     {
+      "en": "Always room for dessert",
+      "match": [
+       "γλυκ",
+       "χώρο"
+      ],
+      "main": true
+     },
+     {
+      "en": "A bill as long as the menu",
+      "match": [
+       "λογαριασμ"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-05",
@@ -1314,7 +1479,51 @@
     "βάζω",
     "αντηλιακό",
     "περίπτερο"
-   ]
+   ],
+   "retell": {
+    "model_el": "Μια ζεστή μέρα πάνε στην παραλία. Ο αέρας παίρνει την ομπρέλα και ο Μαξ τρέχει και την πιάνει. Ο Μπζούχι κοιμάται χωρίς αντηλιακό και ξυπνάει κόκκινος σαν ντομάτα.",
+    "model_en": "On a hot day they go to the beach. The wind takes the umbrella and Max runs and catches it. Brzuchi sleeps without sunscreen and wakes up red as a tomato.",
+    "points": [
+     {
+      "en": "A hot day at the beach",
+      "match": [
+       "παραλί",
+       "ζέστ"
+      ],
+      "main": true
+     },
+     {
+      "en": "The wind takes the umbrella – Max catches it",
+      "match": [
+       "ομπρέλ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi sleeps without sunscreen",
+      "match": [
+       "κοιμ",
+       "αντηλιακ"
+      ],
+      "main": true
+     },
+     {
+      "en": "He wakes up red as a tomato",
+      "match": [
+       "κόκκιν",
+       "ντομάτ"
+      ],
+      "main": true
+     },
+     {
+      "en": "He runs for ice cream",
+      "match": [
+       "παγωτ"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-06",
@@ -1576,7 +1785,43 @@
     "πραγματικός",
     "θαύμα",
     "σκαλί"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στην Αθήνα ο Μαξ και ο Μπζούχι ανεβαίνουν στην Ακρόπολη και βλέπουν τον Παρθενώνα. Μετά κατεβαίνουν στην Πλάκα και ο Μπζούχι τρώει τρία σουβλάκια. Το βράδυ είναι και οι δύο κουρασμένοι.",
+    "model_en": "In Athens Max and Brzuchi climb up to the Acropolis and see the Parthenon. Then they go down to the Plaka and Brzuchi eats three souvlakia. In the evening they are both tired.",
+    "points": [
+     {
+      "en": "Athens – the Acropolis and the Parthenon",
+      "match": [
+       "αθήν",
+       "ακρόπολ",
+       "παρθεν"
+      ],
+      "main": true
+     },
+     {
+      "en": "The Plaka",
+      "match": [
+       "πλάκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats three souvlakia",
+      "match": [
+       "σουβλάκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Both are tired – from steps and souvlaki",
+      "match": [
+       "κουρασμ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-07",
@@ -1852,7 +2097,46 @@
     "βράχος",
     "πλατεία",
     "καλώς ήρθατε"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Νίκος τους καλεί στο χωριό του. Πηγαίνουν με το λεωφορείο στο βουνό με πολλές στροφές. Ο Μπζούχι τρώει τυρόπιτες και γίνεται πράσινος, και ο οδηγός σταματάει.",
+    "model_en": "Nikos invites them to his village. They go by bus up the mountain with many bends. Brzuchi eats cheese pies and turns green, and the driver stops.",
+    "points": [
+     {
+      "en": "Nikos invites them to his village",
+      "match": [
+       "νίκο",
+       "χωρι"
+      ],
+      "main": true
+     },
+     {
+      "en": "By bus up the winding mountain road",
+      "match": [
+       "λεωφορεί",
+       "στροφ",
+       "βουν"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats cheese pies and turns green",
+      "match": [
+       "τυρόπιτ",
+       "πράσιν"
+      ],
+      "main": true
+     },
+     {
+      "en": "The driver stops",
+      "match": [
+       "σταματ",
+       "οδηγ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-08",
@@ -2166,7 +2450,46 @@
     "βάζο",
     "αγαπημένος",
     "εγγονός"
-   ]
+   ],
+   "retell": {
+    "model_el": "Η γιαγιά του Νίκου μαγειρεύει πολλά φαγητά. Ο Μαξ τρώει ένα πιάτο και λέει «χόρτασα», αλλά η γιαγιά του βάζει κι άλλο. Ο Μπζούχι τρώει όλο το βάζο με το γλυκό του κουταλιού.",
+    "model_en": "Nikos's grandmother cooks lots of dishes. Max eats one plate and says 'I'm full', but Grandma gives him more. Brzuchi eats the whole jar of spoon sweet.",
+    "points": [
+     {
+      "en": "Nikos's grandmother cooks a big meal",
+      "match": [
+       "γιαγι",
+       "μαγειρ",
+       "τραπέζ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max says he's full – Grandma serves more",
+      "match": [
+       "χόρτασ",
+       "άλλο"
+      ],
+      "main": true
+     },
+     {
+      "en": "Spoon sweet with cherries – Brzuchi eats the whole jar",
+      "match": [
+       "γλυκό",
+       "βάζο",
+       "κεράσ"
+      ],
+      "main": true
+     },
+     {
+      "en": "'My favourite grandson'",
+      "match": [
+       "εγγον"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-09",
@@ -2446,7 +2769,55 @@
     "μεζές",
     "βήμα",
     "καλύτερος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στις έξι Δεκεμβρίου ο Νίκος γιορτάζει και όλο το χωριό έρχεται. Ο θείος παίζει μπουζούκι και όλοι χορεύουν. Ο Μαξ σηκώνει τον θείο με το μπουζούκι και την καρέκλα.",
+    "model_en": "On 6 December Nikos celebrates his name day and the whole village comes. The uncle plays the bouzouki and everyone dances. Max lifts the uncle with the bouzouki and the chair.",
+    "points": [
+     {
+      "en": "Nikos's name day – St Nicholas",
+      "match": [
+       "γιορτ",
+       "νικολά",
+       "χρόνια πολλά"
+      ],
+      "main": true
+     },
+     {
+      "en": "The whole village comes",
+      "match": [
+       "χωριό",
+       "όλοι"
+      ],
+      "main": true
+     },
+     {
+      "en": "Bouzouki and dancing",
+      "match": [
+       "μπουζούκ",
+       "χορεύ",
+       "συρτάκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max lifts the uncle, bouzouki and chair",
+      "match": [
+       "σηκών",
+       "θεί",
+       "καρέκλ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi dances by the meze table",
+      "match": [
+       "μεζ"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-10",
@@ -2737,7 +3108,46 @@
     "κομμάτι",
     "χορτάτος",
     "καλό Πάσχα"
-   ]
+   ],
+   "retell": {
+    "model_el": "Το Πάσχα ο Μαξ και ο Μπζούχι είναι στο χωριό. Τα μεσάνυχτα όλοι λένε «Χριστός Ανέστη». Το αυγό του Μαξ δεν σπάει ποτέ, και ο Μπζούχι «ελέγχει» το αρνί στη σούβλα πέντε ώρες.",
+    "model_en": "At Easter Max and Brzuchi are in the village. At midnight everyone says 'Christ is risen'. Max's egg never breaks, and Brzuchi 'checks' the lamb on the spit for five hours.",
+    "points": [
+     {
+      "en": "Easter in the village",
+      "match": [
+       "πάσχα"
+      ],
+      "main": true
+     },
+     {
+      "en": "Candles at midnight – 'Christ is risen'",
+      "match": [
+       "κερι",
+       "ανέστη",
+       "εκκλησ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max's red egg never breaks",
+      "match": [
+       "αυγ",
+       "τσουγκρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi checks the lamb on the spit",
+      "match": [
+       "αρνί",
+       "σούβλ",
+       "ελέγχ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-11",
@@ -3017,7 +3427,48 @@
     "ακολουθώ",
     "μυρωδιά",
     "ρακή"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στην Κρήτη ο Μαξ και ο Μπζούχι επισκέπτονται την Κνωσό. Ο Μπζούχι χάνεται στον λαβύρινθο. Ο Μαξ ακολουθεί τη μυρωδιά του ντάκου και τον βρίσκει σε ένα καφενείο.",
+    "model_en": "On Crete Max and Brzuchi visit Knossos. Brzuchi gets lost in the labyrinth. Max follows the smell of dakos and finds him in a café.",
+    "points": [
+     {
+      "en": "Crete – the palace of Knossos",
+      "match": [
+       "κρήτ",
+       "κνωσ",
+       "παλάτ"
+      ],
+      "main": true
+     },
+     {
+      "en": "The labyrinth and the Minotaur",
+      "match": [
+       "λαβύρινθ",
+       "μινώταυρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi is lost",
+      "match": [
+       "χάθηκ",
+       "χάνετ",
+       "λείπ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max follows the smell of dakos",
+      "match": [
+       "μυρωδι",
+       "ντάκο",
+       "καφενε"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-12",
@@ -3275,7 +3726,46 @@
     "φάρμακο",
     "πακέτο",
     "λυπημένος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μπζούχι έχει πόνο στην κοιλιά, γιατί έφαγε πάρα πολύ. Ο Μαξ τον πηγαίνει στον γιατρό. Η γιατρός λέει: σήμερα μόνο τσάι και φρυγανιές.",
+    "model_en": "Brzuchi has a stomach ache because he ate far too much. Max takes him to the doctor. The doctor says: today only tea and rusks.",
+    "points": [
+     {
+      "en": "Brzuchi has a stomach ache",
+      "match": [
+       "κοιλι",
+       "πονά",
+       "πόνο"
+      ],
+      "main": true
+     },
+     {
+      "en": "He ate far too much yesterday",
+      "match": [
+       "έφαγ",
+       "ντάκ",
+       "ρακή"
+      ],
+      "main": true
+     },
+     {
+      "en": "At the doctor's",
+      "match": [
+       "γιατρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Only tea and rusks",
+      "match": [
+       "τσάι",
+       "φρυγανι"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-13",
@@ -3547,7 +4037,47 @@
     "ησυχία",
     "ζαλίζομαι",
     "ηρεμώ"
-   ]
+   ],
+   "retell": {
+    "model_el": "Με το πλοίο της νύχτας έχει φουρτούνα. Τα πιάτα γλιστράνε, αλλά ο Μαξ κρατάει ένα τραπέζι με τα χέρια. Ο Μπζούχι κάθεται εκεί και τρώει ήσυχα μια τυρόπιτα.",
+    "model_en": "On the night ferry there is a storm. The plates slide, but Max holds a table with his hands. Brzuchi sits there and quietly eats a cheese pie.",
+    "points": [
+     {
+      "en": "A storm on the night ferry",
+      "match": [
+       "φουρτούν",
+       "κύματ",
+       "πλοί"
+      ],
+      "main": true
+     },
+     {
+      "en": "Passengers are pale and plates slide",
+      "match": [
+       "χλωμ",
+       "γλιστρ",
+       "πιάτ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max holds the table steady",
+      "match": [
+       "τραπέζ",
+       "κρατά"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats a cheese pie calmly",
+      "match": [
+       "τυρόπιτ",
+       "ήσυχ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-14",
@@ -3837,7 +4367,46 @@
     "κάτασπρος",
     "χιονίζει",
     "καλά Χριστούγεννα"
-   ]
+   ],
+   "retell": {
+    "model_el": "Την παραμονή των Χριστουγέννων τα παιδιά λένε τα κάλαντα. Η κυρία Σοφία φέρνει κουραμπιέδες. Ο Μπζούχι φυσάει και όλο το σαλόνι γίνεται άσπρο από τη ζάχαρη.",
+    "model_en": "On Christmas Eve the children sing carols. Mrs Sofia brings kourabiedes. Brzuchi blows and the whole living room turns white with sugar.",
+    "points": [
+     {
+      "en": "Christmas Eve in Athens",
+      "match": [
+       "χριστούγενν",
+       "παραμον"
+      ],
+      "main": true
+     },
+     {
+      "en": "Children sing the kalanta",
+      "match": [
+       "κάλαντ",
+       "παιδιά"
+      ],
+      "main": true
+     },
+     {
+      "en": "Mrs Sofia brings kourabiedes",
+      "match": [
+       "κουραμπι",
+       "σοφία"
+      ],
+      "main": true
+     },
+     {
+      "en": "Everything turns white with sugar",
+      "match": [
+       "άσπρ",
+       "ζάχαρ",
+       "χιονίζ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-15",
@@ -4103,7 +4672,48 @@
     "σύντομα",
     "καλή χρονιά",
     "καλό ταξίδι"
-   ]
+   ],
+   "retell": {
+    "model_el": "Την Πρωτοχρονιά η γιαγιά φέρνει βασιλόπιτα με ένα φλουρί μέσα. Ο Μπζούχι τρώει πολλά κομμάτια και βρίσκει το φλουρί. Μετά ο Μαξ και ο Μπζούχι φεύγουν.",
+    "model_en": "On New Year's Day Grandma brings a vasilopita with a coin inside. Brzuchi eats many pieces and finds the coin. Then Max and Brzuchi leave.",
+    "points": [
+     {
+      "en": "New Year's Day – the vasilopita",
+      "match": [
+       "πρωτοχρονι",
+       "βασιλόπιτ",
+       "πίτα"
+      ],
+      "main": true
+     },
+     {
+      "en": "A coin inside brings luck",
+      "match": [
+       "φλουρί",
+       "τύχ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi eats piece after piece and finds it",
+      "match": [
+       "κομμάτ",
+       "βρίσκ",
+       "βρήκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Goodbye at the airport",
+      "match": [
+       "αεροδρόμ",
+       "φεύγ",
+       "ταξίδ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-16",
@@ -4405,7 +5015,43 @@
     "εξηγώ",
     "νομίζω",
     "καλός"
-   ]
+   ],
+   "retell": {
+    "model_el": "Την άνοιξη πάνε στη Θεσσαλονίκη. Ο Νίκος τους δίνει μπουγάτσα για πρωινό και ο Μπζούχι τρώει τρεις. Από τον Λευκό Πύργο βλέπουν τον Όλυμπο.",
+    "model_en": "In spring they go to Thessaloniki. Nikos gives them bougatsa for breakfast and Brzuchi eats three. From the White Tower they see Mount Olympus.",
+    "points": [
+     {
+      "en": "Thessaloniki in spring",
+      "match": [
+       "θεσσαλονίκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Bougatsa for breakfast",
+      "match": [
+       "μπουγάτσ",
+       "πρωιν"
+      ],
+      "main": true
+     },
+     {
+      "en": "The White Tower",
+      "match": [
+       "πύργ"
+      ],
+      "main": true
+     },
+     {
+      "en": "The view of Olympus, home of the gods",
+      "match": [
+       "όλυμπ",
+       "θεο"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-17",
@@ -4707,7 +5353,47 @@
     "κουβαλάω",
     "λιώνω",
     "δεν πειράζει"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ και ο Μπζούχι πάνε στο σούπερ μάρκετ με μια λίστα. Ο Μπζούχι βάζει στο καρότσι πατατάκια, σοκολάτες και παγωτό από τη δική του λίστα. Στο σπίτι το παγωτό έχει λιώσει.",
+    "model_en": "Max and Brzuchi go to the supermarket with a list. Brzuchi puts crisps, chocolate and ice cream in the trolley from his own list. At home the ice cream has melted.",
+    "points": [
+     {
+      "en": "Shopping at the supermarket",
+      "match": [
+       "σούπερ",
+       "μάρκετ",
+       "καρότσ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max reads the list",
+      "match": [
+       "λίστ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi adds sweets and crisps",
+      "match": [
+       "πατατάκ",
+       "σοκολάτ",
+       "μπισκότ"
+      ],
+      "main": true
+     },
+     {
+      "en": "The ice cream melts – 'now it's a milkshake'",
+      "match": [
+       "παγωτ",
+       "λιώσ",
+       "μιλκσέικ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-18",
@@ -4995,7 +5681,46 @@
     "καινούργιος",
     "ράφι",
     "αγαπημένος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ αγοράζει μια κάρτα για το κινητό στο περίπτερο. Ο κύριος Στέλιος κάνει πολλές ερωτήσεις και ξέρει όλη τη γειτονιά. Ο Μπζούχι έρχεται κάθε μέρα και τώρα έχει το δικό του ράφι.",
+    "model_en": "Max buys a phone card at the kiosk. Mr Stelios asks lots of questions and knows the whole neighbourhood. Brzuchi comes every day and now has his own shelf.",
+    "points": [
+     {
+      "en": "The periptero sells almost everything",
+      "match": [
+       "περίπτερ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max buys a phone card",
+      "match": [
+       "κάρτ",
+       "κινητ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Mr Stelios knows everyone and asks a lot",
+      "match": [
+       "στέλι",
+       "ρωτά",
+       "ερωτήσ",
+       "γειτονι"
+      ],
+      "main": true
+     },
+     {
+      "en": "A special shelf for Brzuchi",
+      "match": [
+       "ράφι",
+       "αγαπημέν"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-19",
@@ -5313,7 +6038,47 @@
     "μαγικός",
     "δάσος",
     "κάμπος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στα Μετέωρα τα μοναστήρια είναι πάνω σε ψηλούς βράχους. Ο Μαξ ανεβαίνει τρέχοντας τα τριακόσια σκαλιά, ο Μπζούχι σταματάει συχνά. Στην κορυφή ένας μοναχός τους δίνει λουκούμι.",
+    "model_en": "At Meteora the monasteries are on top of high rocks. Max runs up the three hundred steps, Brzuchi stops often. At the top a monk gives them loukoumi.",
+    "points": [
+     {
+      "en": "Meteora – monasteries on rocks",
+      "match": [
+       "μετέωρ",
+       "μοναστήρ",
+       "βράχ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Three hundred steps",
+      "match": [
+       "σκαλιά",
+       "τριακόσ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max runs, Brzuchi stops",
+      "match": [
+       "τρέχ",
+       "σταματ",
+       "λαχαν"
+      ],
+      "main": true
+     },
+     {
+      "en": "A monk offers water and loukoumi",
+      "match": [
+       "μοναχ",
+       "λουκούμ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-20",
@@ -5631,7 +6396,47 @@
     "μήνυμα",
     "αλήθεια",
     "ευχαριστημένος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στους Δελφούς ο Μπζούχι κάνει στην Πυθία μια σημαντική ερώτηση: τι θα φάμε το βράδυ; Μια φωνή απαντάει: «Μουσακά!» Αλλά είναι ο Νίκος με το κινητό του.",
+    "model_en": "At Delphi Brzuchi asks the Pythia an important question: what will we eat tonight? A voice answers: 'Moussaka!' But it's Nikos with his phone.",
+    "points": [
+     {
+      "en": "Delphi – the ancient oracle",
+      "match": [
+       "δελφ",
+       "μαντεί"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi asks the Pythia about dinner",
+      "match": [
+       "πυθί",
+       "ερώτησ",
+       "φάμε"
+      ],
+      "main": true
+     },
+     {
+      "en": "A voice answers 'Moussaka!'",
+      "match": [
+       "μουσακ",
+       "φωνή"
+      ],
+      "main": true
+     },
+     {
+      "en": "It's Nikos with his phone",
+      "match": [
+       "νίκο",
+       "κινητ",
+       "μήνυμ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-21",
@@ -5963,7 +6768,46 @@
     "διαιτητής",
     "δυστυχώς",
     "κερδίζω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Νίκος παίρνει τους φίλους του σε έναν αγώνα μπάσκετ. Η μπάλα πετάει στα χέρια του Μαξ και ο Μαξ τη ρίχνει κατευθείαν στο καλάθι. Ο Μπζούχι δεν βλέπει τίποτα, γιατί κοιτάζει το φαγητό του.",
+    "model_en": "Nikos takes his friends to a basketball game. The ball flies into Max's hands and Max throws it straight into the basket. Brzuchi sees nothing because he's looking at his food.",
+    "points": [
+     {
+      "en": "A basketball game",
+      "match": [
+       "μπάσκετ",
+       "γήπεδ",
+       "αγών"
+      ],
+      "main": true
+     },
+     {
+      "en": "The ball flies to Max",
+      "match": [
+       "μπάλ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max throws it straight into the basket",
+      "match": [
+       "καλάθ",
+       "ρίχν"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi only watches his food",
+      "match": [
+       "φαγητ",
+       "γύρο",
+       "πίτ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-22",
@@ -6265,7 +7109,43 @@
     "μυρίζω",
     "υπέροχος",
     "επόμενος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Η γιαγιά μαθαίνει στους φίλους να φτιάχνουν μουσακά. Ο Μαξ κόβει τις μελιτζάνες πολύ γρήγορα. Ο Μπζούχι δοκιμάζει τόσο πολύ που ο μουσακάς γίνεται μικρός.",
+    "model_en": "Grandma teaches the friends to make moussaka. Max slices the aubergines very fast. Brzuchi tastes so much that the moussaka gets small.",
+    "points": [
+     {
+      "en": "Grandma teaches them moussaka",
+      "match": [
+       "μουσακ",
+       "γιαγι"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max slices aubergines fast",
+      "match": [
+       "μελιτζάν",
+       "κόβ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's job: tasting",
+      "match": [
+       "δοκιμ"
+      ],
+      "main": true
+     },
+     {
+      "en": "The moussaka is small",
+      "match": [
+       "μικρ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-23",
@@ -6547,7 +7427,47 @@
     "σπανακόπιτα",
     "βλάβη",
     "ζωή"
-   ]
+   ],
+   "retell": {
+    "model_el": "Το αυτοκίνητο χαλάει στο βουνό και το κινητό δεν έχει σήμα. Ο Μαξ σπρώχνει το αυτοκίνητο μέχρι το χωριό. Ο μηχανικός πρώτα τελειώνει τον καφέ του, και ο Μπζούχι παίζει τάβλι.",
+    "model_en": "The car breaks down in the mountains and the phone has no signal. Max pushes the car to the village. The mechanic first finishes his coffee, and Brzuchi plays backgammon.",
+    "points": [
+     {
+      "en": "The hire car breaks down",
+      "match": [
+       "αυτοκίνητ",
+       "χαλ",
+       "βλάβ"
+      ],
+      "main": true
+     },
+     {
+      "en": "No signal",
+      "match": [
+       "σήμα"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max pushes it to the village",
+      "match": [
+       "σπρώχν",
+       "χωρι"
+      ],
+      "main": true
+     },
+     {
+      "en": "The mechanic finishes his coffee first",
+      "match": [
+       "μηχανικ",
+       "μανώλ",
+       "καφέ",
+       "καφε"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-24",
@@ -6839,7 +7759,46 @@
     "κατάλογος",
     "ντοματοκεφτές",
     "φάβα"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στη Σαντορίνη όλοι περιμένουν το ηλιοβασίλεμα στην Οία. Όταν ο ήλιος χάνεται, όλοι χειροκροτούν. Ο Μπζούχι όμως κοιτάζει προς την άλλη πλευρά και διαβάζει τον κατάλογο μιας ταβέρνας.",
+    "model_en": "In Santorini everyone waits for the sunset in Oia. When the sun disappears, everyone claps. But Brzuchi is looking the other way, reading a taverna menu.",
+    "points": [
+     {
+      "en": "Santorini – white houses, an old volcano",
+      "match": [
+       "σαντορίν",
+       "ηφαίστει"
+      ],
+      "main": true
+     },
+     {
+      "en": "Everyone waits for the sunset in Oia",
+      "match": [
+       "ηλιοβασίλ",
+       "οία",
+       "ήλι"
+      ],
+      "main": true
+     },
+     {
+      "en": "Everyone claps",
+      "match": [
+       "χειροκροτ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi reads a taverna menu",
+      "match": [
+       "κατάλογ",
+       "άλλη πλευρ",
+       "ταβέρν"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-25",
@@ -7167,7 +8126,46 @@
     "καρπούζι",
     "άμμος",
     "ολόκληρος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Τον Ιούλιο έχει καύσωνα και το κλιματιστικό χαλάει. Ο Μαξ κάνει αέρα με μια εφημερίδα και ο Μπζούχι κάθεται μπροστά στο ψυγείο. Το βράδυ κολυμπάνε και τρώνε καρπούζι.",
+    "model_en": "In July there is a heatwave and the air conditioning breaks. Max fans everyone with a newspaper and Brzuchi sits in front of the fridge. In the evening they swim and eat watermelon.",
+    "points": [
+     {
+      "en": "A heatwave – 42 degrees",
+      "match": [
+       "καύσων",
+       "βαθμ",
+       "ζεστ"
+      ],
+      "main": true
+     },
+     {
+      "en": "The air conditioning breaks",
+      "match": [
+       "κλιματιστ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max fans with a newspaper, Brzuchi sits at the fridge",
+      "match": [
+       "εφημερίδ",
+       "ψυγεί"
+      ],
+      "main": true
+     },
+     {
+      "en": "A night swim and watermelon",
+      "match": [
+       "καρπούζ",
+       "μπάνι",
+       "κολυμπ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-26",
@@ -7469,7 +8467,46 @@
     "μουσικός",
     "κουράζομαι",
     "σαγόνι"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στις δεκαπέντε Αυγούστου το χωριό έχει πανηγύρι. Ο Μαξ χορεύει και σηκώνει όλο τον κύκλο στον αέρα. Ο Μπζούχι μένει όλη τη νύχτα δίπλα στη σχάρα.",
+    "model_en": "On 15 August the village has a festival. Max dances and lifts the whole circle into the air. Brzuchi stays by the grill all night.",
+    "points": [
+     {
+      "en": "The village festival on 15 August",
+      "match": [
+       "πανηγύρ",
+       "αυγούστ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Music and dancing in a circle",
+      "match": [
+       "χορ",
+       "κύκλ",
+       "κλαρίν"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max lifts the whole circle",
+      "match": [
+       "σηκών"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi stays by the grill",
+      "match": [
+       "σχάρ",
+       "σουβλάκ",
+       "ψήστ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-27",
@@ -7771,7 +8808,46 @@
     "μπότα",
     "πέφτω",
     "τοίχος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο παππούς του Νίκου τους παίρνει για ψάρεμα με το καΐκι του. Ο Μαξ τραβάει τα δίχτυα με μια κίνηση. Ο Μπζούχι πιάνει μια παλιά μπότα και την κρεμάει στον τοίχο.",
+    "model_en": "Nikos's grandfather takes them fishing in his caique. Max pulls in the nets in one go. Brzuchi catches an old boot and hangs it on the wall.",
+    "points": [
+     {
+      "en": "Fishing with Grandpa at dawn",
+      "match": [
+       "ψάρ",
+       "παππού",
+       "καΐκ",
+       "καικ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max pulls in the full nets",
+      "match": [
+       "δίχτυ",
+       "τραβ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi catches an old boot",
+      "match": [
+       "μπότ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Grilled fish and octopus for lunch",
+      "match": [
+       "χταπόδ",
+       "ψήν"
+      ],
+      "main": false
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-28",
@@ -8019,7 +9095,48 @@
     "προσπαθώ",
     "σκιά",
     "ομπρέλα"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ και ο Μπζούχι αποκοιμιούνται στην παραλία χωρίς αντηλιακό. Ο Μπζούχι είναι κόκκινος με ένα άσπρο τετράγωνο από το σάντουιτς. Στο φαρμακείο παίρνουν μια κρέμα.",
+    "model_en": "Max and Brzuchi fall asleep on the beach without sunscreen. Brzuchi is red with a white square from the sandwich. At the pharmacy they get a cream.",
+    "points": [
+     {
+      "en": "They fall asleep on the beach – no sunscreen",
+      "match": [
+       "αποκοιμ",
+       "κοιμ",
+       "αντηλιακ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Sunburnt, red as tomatoes",
+      "match": [
+       "κόκκιν",
+       "καήκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "A white sandwich-shaped patch",
+      "match": [
+       "τετράγων",
+       "σάντουιτσ",
+       "άσπρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "At the pharmacy: cream and shade",
+      "match": [
+       "φαρμακ",
+       "κρέμ",
+       "σκιά"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-29",
@@ -8351,7 +9468,46 @@
     "ηθοποιός",
     "δίκιο",
     "ψιθυρίζω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στην Επίδαυρο η ακουστική του θεάτρου είναι τέλεια. Το βράδυ, στην πιο δραματική στιγμή, ο Μπζούχι ανοίγει ένα σακουλάκι πατατάκια. Όλο το θέατρο το ακούει.",
+    "model_en": "At Epidaurus the theatre's acoustics are perfect. In the evening, at the most dramatic moment, Brzuchi opens a bag of crisps. The whole theatre hears it.",
+    "points": [
+     {
+      "en": "The ancient theatre of Epidaurus",
+      "match": [
+       "επίδαυρ",
+       "θέατρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Perfect acoustics – a coin can be heard",
+      "match": [
+       "ακουστικ",
+       "κέρμα"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi opens crisps during the play",
+      "match": [
+       "πατατάκ",
+       "σακουλάκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Everyone hears and turns round",
+      "match": [
+       "ακού",
+       "γυρίζ",
+       "κεφάλ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L1-30",
@@ -8603,7 +9759,49 @@
     "δάκρυ",
     "ξανάρχομαι",
     "πια"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στο τέλος του καλοκαιριού όλοι οι φίλοι έρχονται στην αυλή της γιαγιάς. Ο Μπζούχι κάνει πρόποση και ευχαριστεί για το φαγητό και τη φιλία. Ο Μαξ λέει ότι η Ελλάδα είναι το δεύτερο σπίτι τους.",
+    "model_en": "At the end of summer all their friends come to Grandma's courtyard. Brzuchi makes a toast and thanks everyone for the food and the friendship. Max says Greece is their second home.",
+    "points": [
+     {
+      "en": "End of summer – a big table at Grandma's",
+      "match": [
+       "καλοκαίρ",
+       "γιαγι",
+       "αυλή"
+      ],
+      "main": true
+     },
+     {
+      "en": "All their friends come",
+      "match": [
+       "όλοι",
+       "φίλ",
+       "στέλι",
+       "μανώλ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's toast – thanks for food and friendship",
+      "match": [
+       "υγειά",
+       "ευχαριστ",
+       "φιλία"
+      ],
+      "main": true
+     },
+     {
+      "en": "'Greece is our second home'",
+      "match": [
+       "δεύτερο σπίτι",
+       "ξαναέρθ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-01",
@@ -8906,7 +10104,47 @@
     "κάτω",
     "θαυμασμός",
     "γίνομαι"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ και ο Μπζούχι νοίκιασαν ένα διαμέρισμα στο Παγκράτι για έξι μήνες. Η ιδιοκτήτρια, η κυρία Βούλα, μένει από κάτω. Το βράδυ τους έφερε ένα ταψί γεμιστά.",
+    "model_en": "Max and Brzuchi rented a flat in Pangrati for six months. The landlady, Mrs Voula, lives downstairs. In the evening she brought them a tray of stuffed vegetables.",
+    "points": [
+     {
+      "en": "Six months in Athens",
+      "match": [
+       "έξι μήν",
+       "αθήν"
+      ],
+      "main": true
+     },
+     {
+      "en": "A flat in Pangrati",
+      "match": [
+       "διαμέρισμ",
+       "παγκράτ",
+       "νοίκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Mrs Voula, the landlady",
+      "match": [
+       "βούλα",
+       "ιδιοκτήτρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "She brought a tray of food",
+      "match": [
+       "ταψί",
+       "γεμιστ",
+       "μαγειρ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-02",
@@ -9175,7 +10413,48 @@
     "ρήμα",
     "θρανίο",
     "θυμάμαι"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ γράφτηκε σε ένα φροντιστήριο ελληνικών. Το μάθημα ήταν για τον αόριστο. Ο Μπζούχι φώναξε από την πόρτα «Έφαγα, έφαγα και έφαγα!» και τώρα μαθαίνει κι αυτός.",
+    "model_en": "Max signed up for a Greek course. The lesson was about the past tense. Brzuchi shouted from the door 'I ate, I ate and I ate!' and now he learns too.",
+    "points": [
+     {
+      "en": "Max starts a Greek course",
+      "match": [
+       "φροντιστήρ",
+       "μάθημ",
+       "τάξη"
+      ],
+      "main": true
+     },
+     {
+      "en": "The lesson is about the past tense",
+      "match": [
+       "αόριστ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi shouts 'I ate, ate, ate!'",
+      "match": [
+       "έφαγα",
+       "φώναξ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Now he learns with them",
+      "match": [
+       "θρανί",
+       "μαζί",
+       "μέσα",
+       "μαθαίν",
+       "έμαθ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-03",
@@ -9484,7 +10763,45 @@
     "συνταγή",
     "σερβίρω",
     "προσθέτω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μπζούχι βρήκε δουλειά σε μια ταβέρνα στην Πλάκα. Πενήντα τουρίστες παρήγγειλαν μουσακά και ο μουσακάς τελείωσε. Ο Μπζούχι έφτιαξε πιερόγκι με φέτα και έσωσε την ταβέρνα.",
+    "model_en": "Brzuchi found a job in a taverna in the Plaka. Fifty tourists ordered moussaka and the moussaka ran out. Brzuchi made pierogi with feta and saved the taverna.",
+    "points": [
+     {
+      "en": "A job in a Plaka taverna (Babis)",
+      "match": [
+       "δουλει",
+       "ταβέρν",
+       "μπάμπ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Fifty tourists order moussaka",
+      "match": [
+       "τουρίστ",
+       "πενήντα"
+      ],
+      "main": true
+     },
+     {
+      "en": "The moussaka runs out",
+      "match": [
+       "τελείωσ",
+       "μουσακ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's pierogi with feta save the day",
+      "match": [
+       "πιερόγκ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-04",
@@ -9742,7 +11059,44 @@
     "παζάρι",
     "τιμή",
     "κατεβαίνω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Η κυρία Βούλα πήρε τον Μπζούχι στη λαϊκή και του εξήγησε πώς παζαρεύουμε. Ο Μπζούχι προσπάθησε κι αυτός, αλλά είπε μεγαλύτερη τιμή: «Δέκα!» Η τιμή πρέπει να κατεβαίνει, όχι να ανεβαίνει.",
+    "model_en": "Mrs Voula took Brzuchi to the street market and explained how to haggle. Brzuchi tried too, but he named a higher price: 'Ten!' The price should go down, not up.",
+    "points": [
+     {
+      "en": "The Friday street market with Mrs Voula",
+      "match": [
+       "λαϊκ",
+       "βούλα"
+      ],
+      "main": true
+     },
+     {
+      "en": "She teaches him to haggle",
+      "match": [
+       "παζαρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi offers a higher price – ten!",
+      "match": [
+       "δέκα",
+       "τιμ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Prices should go down, not up",
+      "match": [
+       "κατεβαίν",
+       "ανεβαίν"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-05",
@@ -10000,7 +11354,49 @@
     "τσέπη",
     "μόνος",
     "γραφειοκρατία"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μπζούχι χρειαζόταν ΑΦΜ για να δουλέψει. Στην εφορία περίμεναν πολλές ώρες και έλειπε πάντα ένα χαρτί. Στο τέλος ο Μπζούχι έδωσε μια φωτογραφία ενός μουσακά και ο υπάλληλος γέλασε.",
+    "model_en": "Brzuchi needed a tax number to work. At the tax office they waited for hours and a document was always missing. In the end Brzuchi gave a photo of a moussaka and the clerk laughed.",
+    "points": [
+     {
+      "en": "Brzuchi needs a tax number",
+      "match": [
+       "αφμ",
+       "φορολογ"
+      ],
+      "main": true
+     },
+     {
+      "en": "A long queue at the tax office",
+      "match": [
+       "εφορί",
+       "ουρά"
+      ],
+      "main": true
+     },
+     {
+      "en": "A document is always missing",
+      "match": [
+       "λείπ",
+       "έλειπ",
+       "έγγραφ",
+       "βεβαίωσ",
+       "διάλειμμ",
+       "χαρτ"
+      ],
+      "main": true
+     },
+     {
+      "en": "A photo of a moussaka – the clerk laughs",
+      "match": [
+       "φωτογραφ",
+       "γέλασ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-06",
@@ -10290,7 +11686,46 @@
     "συνταγή",
     "κοτόσουπα",
     "τρέχω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ ξύπνησε με πυρετό. Η κυρία Βούλα έφερε τσάι του βουνού και ο γιατρός είπε: ξεκούραση και σούπα. Ο Μπζούχι έφαγε κι αυτός τέσσερα πιάτα κοτόσουπα.",
+    "model_en": "Max woke up with a fever. Mrs Voula brought mountain tea and the doctor said: rest and soup. Brzuchi also ate four plates of chicken soup.",
+    "points": [
+     {
+      "en": "Max has a fever and a sore throat",
+      "match": [
+       "πυρετ",
+       "πονόλαιμ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Mrs Voula brings mountain tea",
+      "match": [
+       "τσάι",
+       "βούλα"
+      ],
+      "main": true
+     },
+     {
+      "en": "The doctor: a virus, rest, fluids",
+      "match": [
+       "γιατρ",
+       "ίωσ",
+       "ξεκούρασ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Soup – Brzuchi eats four plates",
+      "match": [
+       "σούπ",
+       "κοτόσουπ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-07",
@@ -10590,7 +12025,45 @@
     "τουλάχιστον",
     "κουρασμένος",
     "ευχαριστημένος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Το μετρό είχε απεργία και τα ταξί ήταν γεμάτα. Ο Μπζούχι νοίκιασε δύο ποδήλατα. Ο Μαξ έφτασε στο μάθημα μόνο πέντε λεπτά αργά.",
+    "model_en": "The metro was on strike and the taxis were full. Brzuchi rented two bikes. Max got to class only five minutes late.",
+    "points": [
+     {
+      "en": "A metro strike",
+      "match": [
+       "απεργί",
+       "μετρό"
+      ],
+      "main": true
+     },
+     {
+      "en": "No taxis, traffic jams",
+      "match": [
+       "ταξί",
+       "κίνησ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi rents two bikes",
+      "match": [
+       "ποδήλατ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max is only five minutes late",
+      "match": [
+       "αργά",
+       "πέντε λεπτ",
+       "μάθημ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-08",
@@ -10881,7 +12354,46 @@
     "περνάω",
     "γιορτάζω",
     "παραγγέλνω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μαξ έδωσε τις πρώτες του εξετάσεις στα ελληνικά, γραπτά και προφορικά. Ήταν νευρικός, αλλά στο τέλος μίλησε για τον Μπζούχι. Πέρασε με ογδόντα οκτώ και το γιόρτασαν σε μια ταβέρνα.",
+    "model_en": "Max took his first Greek exams, written and oral. He was nervous, but at the end he talked about Brzuchi. He passed with eighty-eight and they celebrated in a taverna.",
+    "points": [
+     {
+      "en": "Max's first Greek exam",
+      "match": [
+       "εξετάσ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Written and oral parts – he's nervous",
+      "match": [
+       "γραπτ",
+       "προφορικ",
+       "νευρικ"
+      ],
+      "main": true
+     },
+     {
+      "en": "His last sentence about Brzuchi's cooking",
+      "match": [
+       "μαγειρεύ",
+       "μπζούχι"
+      ],
+      "main": true
+     },
+     {
+      "en": "He passes with 88 – a celebration",
+      "match": [
+       "πέρασ",
+       "ογδόντα",
+       "γιόρτασ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-09",
@@ -11197,7 +12709,46 @@
     "μένω",
     "ευτυχισμένος",
     "γείτονας"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μπζούχι πήρε τον πρώτο του μισθό και άνοιξε λογαριασμό στην τράπεζα. Αγόρασε γλυκά για την κυρία Βούλα και ένα λεξικό για τον Μαξ. Του έμειναν πενήντα ευρώ και πολλοί ευτυχισμένοι γείτονες.",
+    "model_en": "Brzuchi got his first salary and opened a bank account. He bought sweets for Mrs Voula and a dictionary for Max. He had fifty euros left and lots of happy neighbours.",
+    "points": [
+     {
+      "en": "Brzuchi's first salary",
+      "match": [
+       "μισθ",
+       "φάκελ"
+      ],
+      "main": true
+     },
+     {
+      "en": "He opens a bank account",
+      "match": [
+       "τράπεζ",
+       "λογαριασμ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Gifts: sweets, a dictionary, a frying pan",
+      "match": [
+       "γλυκ",
+       "λεξικ",
+       "τηγάν"
+      ],
+      "main": true
+     },
+     {
+      "en": "Fifty euros left and happy neighbours",
+      "match": [
+       "πενήντα",
+       "γείτον"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-10",
@@ -11515,7 +13066,52 @@
     "επιστροφή",
     "σακίδιο",
     "μουρμουρίζω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Πήγαν με το πλοίο στην Αίγινα. Ο Μπζούχι δοκίμασε φιστίκια σε κάθε πάγκο, και μετά είδαν τον ναό της Αφαίας και κολύμπησαν. Στο πλοίο ο Μαξ βρήκε τρία κιλά φιστίκια στο σακίδιό του.",
+    "model_en": "They went to Aegina by ferry. Brzuchi tasted pistachios at every stall, and then they saw the temple of Aphaia and swam. On the ferry Max found three kilos of pistachios in his backpack.",
+    "points": [
+     {
+      "en": "A day trip to Aegina by ferry",
+      "match": [
+       "αίγιν",
+       "πλοί"
+      ],
+      "main": true
+     },
+     {
+      "en": "Pistachios at the port",
+      "match": [
+       "φιστίκ"
+      ],
+      "main": true
+     },
+     {
+      "en": "The temple of Aphaia",
+      "match": [
+       "ναό",
+       "αφαί"
+      ],
+      "main": true
+     },
+     {
+      "en": "A swim and fish by the sea",
+      "match": [
+       "κολύμπ",
+       "ψάρι"
+      ],
+      "main": true
+     },
+     {
+      "en": "Three kilos of pistachios in the backpack",
+      "match": [
+       "σακίδι",
+       "τρία κιλ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-11",
@@ -11838,7 +13434,46 @@
     "μαγικός",
     "χρόνος",
     "ξανάρχομαι"
-   ]
+   ],
+   "retell": {
+    "model_el": "Στο Ναύπλιο ο Μπζούχι ήθελε να μετρήσει τα 999 σκαλιά του Παλαμηδίου. Στα εκατό σταμάτησε να μετράει και σκέφτηκε το φαγητό. Από το κάστρο η θέα ήταν μαγική.",
+    "model_en": "In Nafplio Brzuchi wanted to count the 999 steps of the Palamidi. At a hundred he stopped counting and thought about food. From the castle the view was magical.",
+    "points": [
+     {
+      "en": "A weekend in Nafplio, the first capital",
+      "match": [
+       "ναύπλι",
+       "πρωτεύουσ"
+      ],
+      "main": true
+     },
+     {
+      "en": "The 999 steps of the Palamidi",
+      "match": [
+       "σκαλιά",
+       "παλαμήδ",
+       "999"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi stops counting at a hundred",
+      "match": [
+       "μετρ",
+       "εκατό"
+      ],
+      "main": true
+     },
+     {
+      "en": "A magical view from the castle",
+      "match": [
+       "θέα",
+       "κάστρ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-12",
@@ -12177,7 +13812,47 @@
     "αντί",
     "κοιτάζω",
     "ανήσυχος"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μπζούχι έμαθε στην κυρία Βούλα και στις φίλες της να φτιάχνουν πιερόγκι. Οι κυρίες άνοιξαν τη ζύμη λεπτή σαν φύλλο και έβαλαν φέτα και σπανάκι. Έτσι έγιναν τα «πιεροπιτάκια».",
+    "model_en": "Brzuchi taught Mrs Voula and her friends to make pierogi. The ladies rolled the dough thin like filo and added feta and spinach. That's how 'pieropitakia' were born.",
+    "points": [
+     {
+      "en": "A cooking lesson: pierogi",
+      "match": [
+       "πιερόγκ",
+       "μάθημα"
+      ],
+      "main": true
+     },
+     {
+      "en": "The ladies roll the dough very thin",
+      "match": [
+       "ζύμη",
+       "λεπτ",
+       "φύλλο"
+      ],
+      "main": true
+     },
+     {
+      "en": "Feta, spinach – baked, not boiled",
+      "match": [
+       "φέτα",
+       "σπανάκ",
+       "φούρν"
+      ],
+      "main": true
+     },
+     {
+      "en": "A new dish: pieropitakia",
+      "match": [
+       "πιεροπιτάκ",
+       "καλύτερ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-13",
@@ -12522,7 +14197,45 @@
     "ανεβάζω",
     "καθισμένος",
     "μετακομίζω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Νίκος μετακόμισε και το ασανσέρ δεν λειτουργούσε. Ο Μαξ κατέβασε το τεράστιο ψυγείο από τις σκάλες και μετά το ανέβασε στον τέταρτο όροφο. Ο Μπζούχι κουβαλούσε μόνο την κούτα με τα τρόφιμα.",
+    "model_en": "Nikos moved house and the lift wasn't working. Max carried the huge fridge down the stairs and then up to the fourth floor. Brzuchi only carried the box with the food.",
+    "points": [
+     {
+      "en": "Nikos moves house",
+      "match": [
+       "μετακόμισ",
+       "μετακόμιζ",
+       "σπίτι"
+      ],
+      "main": true
+     },
+     {
+      "en": "The lift doesn't work",
+      "match": [
+       "ασανσέρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max carries the fridge – twice",
+      "match": [
+       "ψυγεί",
+       "σκάλ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi only carries the food box",
+      "match": [
+       "κούτ",
+       "τρόφιμ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-14",
@@ -12845,7 +14558,48 @@
     "ρίχνω",
     "ολόκληρος",
     "πάντα"
-   ]
+   ],
+   "retell": {
+    "model_el": "Ο Μπάμπης τους κάλεσε στο χωριό του για λιομάζωμα. Ο Μαξ χτυπούσε τα κλαδιά και ο Μπζούχι μάζευε τις ελιές. Στο ελαιοτριβείο δοκίμασαν το καινούργιο λάδι με ψωμί.",
+    "model_en": "Babis invited them to his village for the olive harvest. Max beat the branches and Brzuchi gathered the olives. At the olive mill they tasted the new oil on bread.",
+    "points": [
+     {
+      "en": "Olive picking in Babis's village",
+      "match": [
+       "ελι",
+       "λιομάζωμ",
+       "μπάμπ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max beats the branches",
+      "match": [
+       "κλαδι",
+       "χτυπ",
+       "ραβδ"
+      ],
+      "main": true
+     },
+     {
+      "en": "A picnic in the field",
+      "match": [
+       "χωράφ",
+       "ψωμί",
+       "τυρί"
+      ],
+      "main": true
+     },
+     {
+      "en": "Tasting the new oil at the mill",
+      "match": [
+       "λάδι",
+       "ελαιοτριβ"
+      ],
+      "main": true
+     }
+    ]
+   }
   },
   {
    "id": "el-L2-15",
@@ -13166,7 +14920,48 @@
     "κοιλιά",
     "πολιτισμός",
     "ξεκινάω"
-   ]
+   ],
+   "retell": {
+    "model_el": "Μετά τις γιορτές ο Μαξ και ο Μπζούχι έγραψαν σχέδια για τους δύο τελευταίους μήνες. Ο Μαξ θέλει εξετάσεις και εκδρομές, ο Μπζούχι μόνο φαγητό. «Η σπανακόπιτα είναι πολιτισμός», λέει.",
+    "model_en": "After the holidays Max and Brzuchi wrote plans for their last two months. Max wants exams and trips, Brzuchi only food. 'Spinach pie is culture,' he says.",
+    "points": [
+     {
+      "en": "Plans for the last two months in Athens",
+      "match": [
+       "σχέδι",
+       "λίστ",
+       "μήνες"
+      ],
+      "main": true
+     },
+     {
+      "en": "Max: exams, Hymettus, carnival in Patras",
+      "match": [
+       "εξετάσ",
+       "υμηττ",
+       "απόκρι",
+       "πάτρ"
+      ],
+      "main": true
+     },
+     {
+      "en": "Brzuchi's list: only food",
+      "match": [
+       "φαγητ",
+       "σουβλάκ",
+       "σπανακόπιτ"
+      ],
+      "main": true
+     },
+     {
+      "en": "'Spinach pie is culture'",
+      "match": [
+       "πολιτισμ"
+      ],
+      "main": true
+     }
+    ]
+   }
   }
  ]
 }

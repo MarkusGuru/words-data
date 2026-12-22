@@ -1,0 +1,532 @@
+{
+ "schema": 1,
+ "pair": "el-en",
+ "language": "el",
+ "base": "en",
+ "matching": "Same as it/grammar_ref.json (codes +3, triggers +2, keywords +2, weak_triggers +1; top 2 with score >= 2).",
+ "count": 14,
+ "rules": [
+  {
+   "id": "el-articles",
+   "title": "Gender and the article: ο, η, το",
+   "level": "A1",
+   "rule": "Every noun has a gender, shown by the article: ο (masculine: ο καφές, ο φίλος), η (feminine: η μπίρα, η θάλασσα), το (neuter: το νερό, το σπίτι). Typical endings: -ος, -ας, -ης → ο; -α, -η → η; -ο, -ι, -μα → το.",
+   "examples": [
+    {
+     "el": "ο καφές, η πίτα, το τσάι",
+     "en": "the coffee, the pie, the tea"
+    },
+    {
+     "el": "Ο Μαξ είναι ψηλός.",
+     "en": "Max is tall."
+    }
+   ],
+   "exceptions": [
+    "Some -ος words are feminine: η οδός. Foreign words are usually neuter: το σουβλάκι, το ταξί, το μετρό."
+   ],
+   "mistakes": [],
+   "codes": [
+    "nn.gender",
+    "nn.article",
+    "nn.nominative"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "η",
+    "ο",
+    "το"
+   ],
+   "keywords": [
+    "article",
+    "feminine",
+    "gender",
+    "masculine",
+    "neuter"
+   ],
+   "see": [
+    "el-accusative",
+    "el-names-article"
+   ]
+  },
+  {
+   "id": "el-accusative",
+   "title": "Accusative: τον καφέ, την μπίρα",
+   "level": "A1",
+   "rule": "The object of a verb (and the noun after most prepositions) is in the accusative. Article: ο → τον, η → τη(ν), το → το. Masculine nouns drop the final -ς: ο καφές → τον καφέ, ο φίλος → τον φίλο, ένας → έναν. Feminine and neuter nouns don't change in the singular.",
+   "examples": [
+    {
+     "el": "Θέλω έναν καφέ και μια μπίρα.",
+     "en": "I'd like a coffee and a beer."
+    },
+    {
+     "el": "Ξέρεις τον Νίκο;",
+     "en": "Do you know Nikos?"
+    }
+   ],
+   "exceptions": [
+    "τον / την keep the -ν before a vowel and κ, π, τ, μπ, ντ, γκ, τσ, τζ, ξ, ψ: την Αθήνα, την μπίρα, but τη σαλάτα."
+   ],
+   "mistakes": [
+    "*Θέλω ένας καφές → Θέλω έναν καφέ",
+    "*Φέρτε μου ο λογαριασμός → τον λογαριασμό"
+   ],
+   "codes": [
+    "nn.acc_m",
+    "nn.acc"
+   ],
+   "triggers": [
+    "έναν"
+   ],
+   "weak_triggers": [
+    "την",
+    "τον"
+   ],
+   "keywords": [
+    "accusative",
+    "case",
+    "object"
+   ],
+   "see": [
+    "el-articles",
+    "el-accusative-plural"
+   ]
+  },
+  {
+   "id": "el-accusative-plural",
+   "title": "Plural: οι φίλοι → τους φίλους",
+   "level": "A1",
+   "rule": "Plural articles: οι (m./f. nominative), τα (neuter); accusative τους (m.), τις (f.), τα (n.). Masculine -οι → -ους (τους φίλους), feminine -ες stays (τις ντομάτες), neuter -α / -ια stays (τα σουβλάκια).",
+   "examples": [
+    {
+     "el": "Αγοράζω τις ντομάτες.",
+     "en": "I'm buying the tomatoes."
+    },
+    {
+     "el": "Βλέπω τους φίλους μου.",
+     "en": "I see my friends."
+    }
+   ],
+   "exceptions": [],
+   "mistakes": [
+    "*Αγοράζω οι ντομάτες → τις ντομάτες"
+   ],
+   "codes": [
+    "nn.number"
+   ],
+   "triggers": [],
+   "weak_triggers": [
+    "οι",
+    "τα",
+    "τις",
+    "τους"
+   ],
+   "keywords": [
+    "accusative plural",
+    "plural"
+   ],
+   "see": [
+    "el-accusative"
+   ]
+  },
+  {
+   "id": "el-se-article",
+   "title": "σε + article: στο, στη(ν), στον",
+   "level": "A1",
+   "rule": "σε (to, in, at) merges with the article: σε + το = στο, σε + τη(ν) = στη(ν), σε + τον = στον, σε + τα = στα, σε + τους = στους, σε + τις = στις. Πάω στην Αθήνα. Μένω στο Παγκράτι. Είμαι στη θάλασσα.",
+   "examples": [
+    {
+     "el": "Πάμε στην παραλία;",
+     "en": "Shall we go to the beach?"
+    },
+    {
+     "el": "Μένω στον δεύτερο όροφο.",
+     "en": "I live on the second floor."
+    }
+   ],
+   "exceptions": [
+    "Without an article σε stays: σε ένα καφενείο, σε δύο λεπτά."
+   ],
+   "mistakes": [
+    "*σε την Αθήνα → στην Αθήνα"
+   ],
+   "codes": [],
+   "triggers": [
+    "στα"
+   ],
+   "weak_triggers": [
+    "σε",
+    "στη",
+    "στην",
+    "στο",
+    "στον"
+   ],
+   "keywords": [
+    "at",
+    "in",
+    "preposition",
+    "se",
+    "to",
+    "where"
+   ],
+   "see": []
+  },
+  {
+   "id": "el-numbers-gender",
+   "title": "ένας / μία / ένα, τρεις / τρία, τέσσερις / τέσσερα",
+   "level": "A1",
+   "rule": "1, 3 and 4 agree with the noun: ένας καφές, μία (μια) μπίρα, ένα τσάι; τρεις μέρες / τρεις καφέδες (m./f.), τρία ευρώ / τρία παιδιά (n.); τέσσερις νύχτες, τέσσερα άτομα. Accusative: έναν καφέ, μία μπίρα.",
+   "examples": [
+    {
+     "el": "Μία σαλάτα και τρία σουβλάκια.",
+     "en": "One salad and three souvlakia."
+    },
+    {
+     "el": "Για τρεις νύχτες.",
+     "en": "For three nights."
+    }
+   ],
+   "exceptions": [
+    "ευρώ is neuter: τρία ευρώ, τέσσερα ευρώ."
+   ],
+   "mistakes": [
+    "*ένα μπίρα → μία μπίρα",
+    "*τρεις ευρώ → τρία ευρώ",
+    "*τρία νύχτες → τρεις νύχτες"
+   ],
+   "codes": [],
+   "triggers": [
+    "ένας",
+    "μία",
+    "μια",
+    "τέσσερα",
+    "τέσσερις",
+    "τρία",
+    "τρεις"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "four",
+    "number",
+    "numbers",
+    "one",
+    "three"
+   ],
+   "see": [
+    "el-articles"
+   ]
+  },
+  {
+   "id": "el-poly",
+   "title": "πολύ or πολλή / πολλά / πολλοί?",
+   "level": "A1",
+   "rule": "πολύ alone means 'very' (πολύ καλά, πολύ ζεστό). Before a noun 'much / many' agrees with it: πολλή ζέστη (f.), πολύ κρασί (n. sg.), πολλοί φίλοι / πολλούς φίλους (m. pl.), πολλές μέρες (f. pl.), πολλά λεφτά (n. pl.).",
+   "examples": [
+    {
+     "el": "Κάνει πολλή ζέστη.",
+     "en": "It's very hot."
+    },
+    {
+     "el": "Έχω πολλούς φίλους στην Αθήνα.",
+     "en": "I have many friends in Athens."
+    }
+   ],
+   "exceptions": [
+    "Χρόνια πολλά! – fixed greeting with πολλά after the noun."
+   ],
+   "mistakes": [
+    "*πολύ λεφτά → πολλά λεφτά",
+    "*πολύ φορές → πολλές φορές"
+   ],
+   "codes": [],
+   "triggers": [
+    "πολλά",
+    "πολλές",
+    "πολλή",
+    "πολλοί",
+    "πολλούς",
+    "πολύ"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "many",
+    "much",
+    "poly",
+    "very"
+   ],
+   "see": []
+  },
+  {
+   "id": "el-aresei",
+   "title": "Μου αρέσει / μου αρέσουν",
+   "level": "A1",
+   "rule": "'I like X' is 'X pleases me': μου αρέσει + singular (μου αρέσει ο καφές), μου αρέσουν + plural (μου αρέσουν τα σουβλάκια). The person is μου, σου, του, της, μας, σας, τους; the thing is the subject (nominative).",
+   "examples": [
+    {
+     "el": "Σου αρέσει η Αθήνα;",
+     "en": "Do you like Athens?"
+    },
+    {
+     "el": "Μας αρέσουν οι γάτες.",
+     "en": "We like cats."
+    }
+   ],
+   "exceptions": [
+    "αρέσω means 'I am liked': Σου αρέσω; (Do you like me?)"
+   ],
+   "mistakes": [
+    "*Εγώ αρέσω τον καφέ → Μου αρέσει ο καφές",
+    "*Μου αρέσει τα σουβλάκια → Μου αρέσουν"
+   ],
+   "codes": [],
+   "triggers": [
+    "αρέσει",
+    "αρέσουν",
+    "αρέσω"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "aresei",
+    "like",
+    "like it",
+    "please"
+   ],
+   "see": []
+  },
+  {
+   "id": "el-me-lene",
+   "title": "Με λένε … (my name is)",
+   "level": "A1",
+   "rule": "Με λένε Μαξ = they call me Max. Πώς σε λένε; (informal) / Πώς σας λένε; (formal). Also: Λέγομαι Μαξ, Το όνομά μου είναι Μαξ.",
+   "examples": [
+    {
+     "el": "Με λένε Μαξ. Εσένα;",
+     "en": "My name is Max. And you?"
+    }
+   ],
+   "exceptions": [],
+   "mistakes": [
+    "*Μου λένε Μαξ → Με λένε Μαξ"
+   ],
+   "codes": [],
+   "triggers": [
+    "λέγομαι",
+    "λένε"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "called",
+    "introduce",
+    "name"
+   ],
+   "see": []
+  },
+  {
+   "id": "el-age",
+   "title": "Age: Είμαι … χρονών",
+   "level": "A1",
+   "rule": "Είμαι τριάντα χρονών (or just Είμαι τριάντα). Πόσων χρονών είσαι; / Πόσο χρονών είστε;",
+   "examples": [
+    {
+     "el": "Είμαι σαράντα δύο χρονών.",
+     "en": "I'm forty-two."
+    }
+   ],
+   "exceptions": [
+    "Έχω τρία χρόνια στην Αθήνα = I've been in Athens for three years."
+   ],
+   "mistakes": [
+    "*Έχω 30 χρόνια → Είμαι 30 χρονών"
+   ],
+   "codes": [],
+   "triggers": [
+    "χρονών",
+    "χρόνια"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "age",
+    "old",
+    "years"
+   ],
+   "see": []
+  },
+  {
+   "id": "el-formal",
+   "title": "Formal you: εσείς (plural)",
+   "level": "A1",
+   "rule": "To a waiter, doctor, clerk or an older stranger use the 2nd person plural: Τι θέλετε; Έχετε wifi; Μπορείτε να …; Γεια σας, Καλησπέρα σας, Ευχαριστώ πολύ. Among friends and family: εσύ (Τι θέλεις; Γεια σου).",
+   "examples": [
+    {
+     "el": "Έχετε ελεύθερο δωμάτιο;",
+     "en": "Do you have a free room?"
+    },
+    {
+     "el": "Μπορείτε να επαναλάβετε;",
+     "en": "Could you repeat that?"
+    }
+   ],
+   "exceptions": [],
+   "mistakes": [
+    "*Έχεις wifi; (to a receptionist) → Έχετε wifi;"
+   ],
+   "codes": [],
+   "triggers": [
+    "γεια",
+    "εσείς",
+    "σας"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "eseis",
+    "formal",
+    "polite",
+    "you"
+   ],
+   "see": []
+  },
+  {
+   "id": "el-names-article",
+   "title": "Names take the article",
+   "level": "A1",
+   "rule": "In Greek, names normally have the article: Ο Μαξ είναι ψηλός. Η Ελένη έχει ταβέρνα. Ξέρω τον Νίκο. Only when you speak TO someone is there no article: Γεια σου, Μαξ! Νίκο, έλα!",
+   "examples": [
+    {
+     "el": "Ο Νίκος μένει στο χωριό.",
+     "en": "Nikos lives in the village."
+    },
+    {
+     "el": "Μιλάω με την Ελένη.",
+     "en": "I'm talking with Eleni."
+    }
+   ],
+   "exceptions": [
+    "Calling someone uses the vocative: Νίκο!, Μπζούχι!"
+   ],
+   "mistakes": [
+    "*Μαξ είναι ψηλός → Ο Μαξ είναι ψηλός"
+   ],
+   "codes": [],
+   "triggers": [],
+   "weak_triggers": [],
+   "keywords": [
+    "article",
+    "name",
+    "names",
+    "proper noun"
+   ],
+   "see": [
+    "el-articles"
+   ]
+  },
+  {
+   "id": "el-present",
+   "title": "Present tense: verb groups",
+   "level": "A1",
+   "rule": "Group A (-ω): γράφω, γράφεις, γράφει, γράφουμε, γράφετε, γράφουν. Group B1 (-άω): μιλάω, μιλάς, μιλάει, μιλάμε, μιλάτε, μιλάνε. Group B2 (-ώ): οδηγώ, οδηγείς, οδηγεί, οδηγούμε, οδηγείτε, οδηγούν. -ομαι: έρχομαι, έρχεσαι, έρχεται …",
+   "examples": [
+    {
+     "el": "Μιλάς ελληνικά;",
+     "en": "Do you speak Greek?"
+    },
+    {
+     "el": "Πού μένετε;",
+     "en": "Where do you live?"
+    }
+   ],
+   "exceptions": [
+    "Short verbs: λέω, τρώω, ακούω, πάω (λες, τρως, ακούς, πας)."
+   ],
+   "mistakes": [],
+   "codes": [
+    "conj."
+   ],
+   "triggers": [],
+   "weak_triggers": [],
+   "keywords": [
+    "conjugation",
+    "endings",
+    "present",
+    "verb"
+   ],
+   "see": [
+    "el-past",
+    "el-future"
+   ]
+  },
+  {
+   "id": "el-past",
+   "title": "Simple past (αόριστος): έγραψα, μίλησα, έφαγα",
+   "level": "A2",
+   "rule": "For one finished action: a past stem + -α, -ες, -ε, -αμε, -ατε, -αν. -σα: έγραψα, διάβασα; -ησα: μίλησα, τηλεφώνησα. The stress moves back, and short forms get an ε- (augment): γράφω → έγραψα, τρώω → έφαγα. Irregular: πήγα, ήρθα, είδα, ήπια, είπα.",
+   "examples": [
+    {
+     "el": "Χθες έφαγα σουβλάκι.",
+     "en": "Yesterday I ate souvlaki."
+    },
+    {
+     "el": "Πήγαμε στην Αίγινα.",
+     "en": "We went to Aegina."
+    }
+   ],
+   "exceptions": [
+    "The augment ε- disappears when the stress moves: έφαγα but φάγαμε."
+   ],
+   "mistakes": [],
+   "codes": [
+    "past."
+   ],
+   "triggers": [
+    "πέρσι",
+    "χθες",
+    "χτες"
+   ],
+   "weak_triggers": [],
+   "keywords": [
+    "aorist",
+    "past",
+    "yesterday",
+    "αόριστος"
+   ],
+   "see": [
+    "el-present",
+    "el-future"
+   ]
+  },
+  {
+   "id": "el-future",
+   "title": "Future: θα + verb",
+   "level": "A1",
+   "rule": "θα + present = repeated or ongoing (θα γράφω κάθε μέρα); θα + aorist stem = one action (θα γράψω ένα γράμμα). Irregular: θα πάω, θα έρθω, θα φάω, θα δω, θα πιω, θα πω.",
+   "examples": [
+    {
+     "el": "Αύριο θα πάμε στη θάλασσα.",
+     "en": "Tomorrow we'll go to the sea."
+    },
+    {
+     "el": "Θα σου γράφω κάθε μέρα.",
+     "en": "I'll write to you every day."
+    }
+   ],
+   "exceptions": [],
+   "mistakes": [],
+   "codes": [
+    "fut."
+   ],
+   "triggers": [
+    "αύριο"
+   ],
+   "weak_triggers": [
+    "θα"
+   ],
+   "keywords": [
+    "future",
+    "tomorrow",
+    "will",
+    "θα"
+   ],
+   "see": [
+    "el-past"
+   ]
+  }
+ ]
+}

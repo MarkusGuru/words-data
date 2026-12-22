@@ -1,0 +1,292 @@
+{
+ "schema": 1,
+ "lang": "it",
+ "title": "L'anno di Brzuchi",
+ "speaker": "brzuchi",
+ "easter": "western",
+ "covers": "01-07..11-30 (Dec 1 – Jan 6 = advent.json)",
+ "how_to_apply": "Today's message: advent.json if today is in its window; else a moving entry whose rule gives today (easter: days from Easter Sunday of this year, western computus; nth_weekday: [month, weekday 0=Mon..6=Sun, n]); else the fixed entry with today's MM-DD. No entry → no message. scene missing → season scene (Dec–Feb winter, Mar–May spring, Jun–Aug summer, Sep–Nov autumn). Unknown anim → none.",
+ "entries": [
+  {
+   "rule": {
+    "easter": -52
+   },
+   "kind": "tradition",
+   "text": "Giovedì grasso! È Carnevale: chiacchiere, frittelle e castagnole. «Grasso» è la parola giusta per me.",
+   "en": "Fat Thursday! It's Carnival: chiacchiere, fritters and castagnole. 'Fat' is the right word for me.",
+   "scene": "carnival",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": -47
+   },
+   "kind": "tradition",
+   "text": "Martedì grasso, l'ultimo giorno di Carnevale. A Venezia ci sono le maschere, a Viareggio carri enormi. Io mi vesto da pizza.",
+   "en": "Shrove Tuesday, the last day of Carnival. In Venice there are masks, in Viareggio huge floats. I'm dressing up as a pizza.",
+   "scene": "carnival",
+   "anim": "celebrating"
+  },
+  {
+   "rule": {
+    "easter": -46
+   },
+   "kind": "tradition",
+   "text": "Mercoledì delle Ceneri: comincia la Quaresima, quaranta giorni prima di Pasqua. Max mangia meno. Io… ci penso.",
+   "en": "Ash Wednesday: Lent begins, forty days before Easter. Max eats less. Me… I'm thinking about it.",
+   "scene": "spring",
+   "anim": "thinking"
+  },
+  {
+   "rule": {
+    "easter": -7
+   },
+   "kind": "tradition",
+   "text": "Domenica delle Palme: in chiesa si portano rametti di ulivo. Tra una settimana è Pasqua!",
+   "en": "Palm Sunday: people bring olive twigs to church. Easter is in a week!",
+   "scene": "spring"
+  },
+  {
+   "rule": {
+    "easter": -2
+   },
+   "kind": "tradition",
+   "text": "Venerdì Santo: in molti paesi c'è una processione la sera. A cena niente carne.",
+   "en": "Good Friday: many towns have a procession in the evening. No meat for dinner.",
+   "scene": "spring"
+  },
+  {
+   "rule": {
+    "easter": 0
+   },
+   "kind": "tradition",
+   "text": "Buona Pasqua! Uova di cioccolato con la sorpresa e la colomba, il dolce a forma di colomba. Nella mia sorpresa c'era… un altro uovo.",
+   "en": "Happy Easter! Chocolate eggs with a surprise inside, and the colomba, the dove-shaped cake. In my surprise there was… another egg.",
+   "scene": "easter",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": 1
+   },
+   "kind": "tradition",
+   "text": "Pasquetta! Tutti fanno una gita fuori porta con un picnic. Io porto il cestino. Quello grande.",
+   "en": "Easter Monday! Everyone goes on a trip out of town with a picnic. I'm carrying the basket. The big one.",
+   "scene": "spring",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": 49
+   },
+   "kind": "tradition",
+   "text": "Pentecoste: cinquanta giorni dopo Pasqua. In alcune chiese cadono petali di rose rosse dal soffitto.",
+   "en": "Pentecost: fifty days after Easter. In some churches red rose petals fall from the ceiling.",
+   "scene": "spring"
+  },
+  {
+   "rule": {
+    "easter": 60
+   },
+   "kind": "tradition",
+   "text": "Corpus Domini: in alcune città, come Spello, le strade si coprono di tappeti di fiori, le infiorate.",
+   "en": "Corpus Christi: in some towns, like Spello, the streets are covered with flower carpets, the infiorate.",
+   "scene": "summer"
+  },
+  {
+   "rule": {
+    "nth_weekday": [
+     5,
+     6,
+     2
+    ]
+   },
+   "kind": "tradition",
+   "text": "Festa della mamma! Oggi le mamme ricevono fiori, baci e la colazione a letto. Io preparo la colazione. E la mangio un po'.",
+   "en": "Mother's Day! Today mums get flowers, kisses and breakfast in bed. I make the breakfast. And eat a bit of it.",
+   "scene": "spring",
+   "anim": "present"
+  },
+  {
+   "date": "01-07",
+   "kind": "fun",
+   "text": "Le feste sono finite, ma il frigo è pieno di avanzi. Per me è ancora festa!",
+   "en": "The holidays are over, but the fridge is full of leftovers. For me it's still a holiday!",
+   "scene": "winter",
+   "anim": "eating"
+  },
+  {
+   "date": "01-08",
+   "kind": "word",
+   "text": "Parola del giorno: gli avanzi – leftovers. Con gli avanzi del cenone faccio una frittata enorme.",
+   "en": "Word of the day: gli avanzi – leftovers. With the leftovers from the big dinner I make a huge frittata.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-09",
+   "kind": "food",
+   "text": "A gennaio arrivano le arance rosse di Sicilia: dolci e rosse dentro. Sono le mie preferite.",
+   "en": "In January the blood oranges from Sicily arrive: sweet and red inside. They're my favourite.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-10",
+   "kind": "phrase",
+   "text": "Anno nuovo, vita nuova! (New year, new life.) Io comincio… domani.",
+   "en": "New year, new life! I'm starting… tomorrow.",
+   "scene": "winter",
+   "anim": "resolution"
+  },
+  {
+   "date": "01-11",
+   "kind": "fun",
+   "text": "Max va in palestra per i buoni propositi. Io faccio sollevamento… forchetta.",
+   "en": "Max goes to the gym for his resolutions. I do weightlifting… with a fork.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-12",
+   "kind": "word",
+   "text": "Parola del giorno: la nebbia – fog. In Pianura Padana c'è tanta nebbia che non vedo il mio panino.",
+   "en": "Word of the day: la nebbia – fog. In the Po Valley there's so much fog I can't see my sandwich.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-13",
+   "kind": "food",
+   "text": "Il radicchio di Treviso è di stagione: rosso e un po' amaro. Nel risotto è perfetto.",
+   "en": "Radicchio from Treviso is in season: red and a bit bitter. In risotto it's perfect.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-14",
+   "kind": "phrase",
+   "text": "Chi va piano va sano e va lontano. (Slow and steady wins the race.) Io mangio piano: così mangio di più.",
+   "en": "Whoever goes slowly goes safely and far. I eat slowly: that way I eat more.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-15",
+   "kind": "word",
+   "text": "Parola del giorno: il cappotto – coat. Il cappotto di Max è grande come una tenda.",
+   "en": "Word of the day: il cappotto – coat. Max's coat is as big as a tent.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-16",
+   "kind": "food",
+   "text": "Oggi polenta! Al Nord si mangia con il formaggio o con il ragù. Bisogna mescolare un'ora: Max ci mette cinque minuti.",
+   "en": "Polenta today! In the north it's eaten with cheese or ragù. You have to stir for an hour: Max takes five minutes.",
+   "scene": "winter",
+   "anim": "cooking"
+  },
+  {
+   "date": "01-17",
+   "kind": "tradition",
+   "text": "Sant'Antonio Abate, il protettore degli animali. In molti paesi si benedicono cani, gatti e mucche, e la sera si accendono i falò.",
+   "en": "Saint Anthony the Abbot, protector of animals. In many villages dogs, cats and cows are blessed, and in the evening bonfires are lit.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-18",
+   "kind": "fun",
+   "text": "Ho trovato un panettone dimenticato nell'armadio. È ancora buono? Lo scopro subito.",
+   "en": "I found a forgotten panettone in the cupboard. Is it still good? I'll find out right away.",
+   "scene": "winter",
+   "anim": "eating"
+  },
+  {
+   "date": "01-19",
+   "kind": "word",
+   "text": "Parola del giorno: la sciarpa – scarf. La mia è lunga tre metri: l'ha fatta Nonna Rosa.",
+   "en": "Word of the day: la sciarpa – scarf. Mine is three metres long: Grandma Rosa made it.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-20",
+   "kind": "phrase",
+   "text": "Rosso di sera, bel tempo si spera. (Red sky at night…) Io guardo il cielo e penso alla pizza.",
+   "en": "Red sky in the evening, we hope for good weather. I look at the sky and think of pizza.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-21",
+   "kind": "food",
+   "text": "Con la farina di castagne si fa il castagnaccio: una torta toscana con pinoli e rosmarino.",
+   "en": "Chestnut flour makes castagnaccio: a Tuscan cake with pine nuts and rosemary.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-22",
+   "kind": "word",
+   "text": "Parola del giorno: il termosifone – radiator. D'inverno è il mio migliore amico, dopo Max.",
+   "en": "Word of the day: il termosifone – radiator. In winter it's my best friend, after Max.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-23",
+   "kind": "fun",
+   "text": "Max ha spalato la neve di tutta la strada in dieci minuti. I vicini gli portano il caffè.",
+   "en": "Max shovelled the snow off the whole street in ten minutes. The neighbours bring him coffee.",
+   "scene": "winter",
+   "anim": "snowflakes"
+  },
+  {
+   "date": "01-24",
+   "kind": "phrase",
+   "text": "Meglio un uovo oggi che una gallina domani. (A bird in the hand…) Io preferisco tutti e due.",
+   "en": "Better an egg today than a hen tomorrow. I'd rather have both.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-25",
+   "kind": "word",
+   "text": "Parola del giorno: il brodo – broth. Quando fa freddo, un brodo caldo è la cura per tutto.",
+   "en": "Word of the day: il brodo – broth. When it's cold, a hot broth cures everything.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-26",
+   "kind": "food",
+   "text": "Sai cos'è la ribollita? Una zuppa toscana di pane, cavolo nero e fagioli. «Ribollita» vuol dire: bollita due volte!",
+   "en": "Do you know ribollita? A Tuscan soup of bread, black cabbage and beans. 'Ribollita' means: boiled twice!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-27",
+   "kind": "word",
+   "text": "Parola del giorno: la coperta – blanket. Divano, coperta, un libro: la sera perfetta.",
+   "en": "Word of the day: la coperta – blanket. Sofa, blanket, a book: the perfect evening.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-28",
+   "kind": "fun",
+   "text": "Oggi piove. Programma: divano, coperta, cioccolata calda. Max dice che è pigrizia. Io dico che è cultura.",
+   "en": "It's raining today. Plan: sofa, blanket, hot chocolate. Max says it's laziness. I say it's culture.",
+   "scene": "winter",
+   "anim": "hotChocolate"
+  },
+  {
+   "date": "01-29",
+   "kind": "tradition",
+   "text": "Oggi cominciano i «giorni della merla», gli ultimi tre giorni di gennaio, i più freddi dell'anno.",
+   "en": "Today the 'days of the blackbird' begin, the last three days of January, the coldest of the year.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-30",
+   "kind": "word",
+   "text": "Parola del giorno: il merlo – blackbird. La leggenda dice: per il freddo si nascose in un camino e diventò nero.",
+   "en": "Word of the day: il merlo – blackbird. The legend says: because of the cold it hid in a chimney and turned black.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-31",
+   "kind": "fun",
+   "text": "Ultimo giorno di gennaio. Gennaio è stato lungo, freddo e… molto gustoso.",
+   "en": "The last day of January. January was long, cold and… very tasty.",
+   "scene": "winter"
+  }
+ ]
+}

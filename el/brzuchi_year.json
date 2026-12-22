@@ -1,0 +1,294 @@
+{
+ "schema": 1,
+ "lang": "el",
+ "title": "Η χρονιά του Μπζούχι",
+ "speaker": "brzuchi",
+ "easter": "orthodox",
+ "covers": "01-07..11-30 (Dec 1 – Jan 6 = advent.json)",
+ "how_to_apply": "Today's message: advent.json if today is in its window; else a moving entry whose rule gives today (easter: days from Easter Sunday of this year, orthodox computus; nth_weekday: [month, weekday 0=Mon..6=Sun, n]); else the fixed entry with today's MM-DD. No entry → no message. scene missing → season scene (Dec–Feb winter, Mar–May spring, Jun–Aug summer, Sep–Nov autumn). Unknown anim → none.",
+ "entries": [
+  {
+   "rule": {
+    "easter": -59
+   },
+   "kind": "tradition",
+   "text": "Τσικνοπέμπτη! Σε όλη την Ελλάδα μυρίζει ψητό κρέας. Ο κυρ Θανάσης ανάβει όλες τις σχάρες.",
+   "en": "Tsiknopempti (Smoky Thursday)! All over Greece it smells of grilled meat. Mr Thanasis lights every grill.",
+   "scene": "carnival",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": -49
+   },
+   "kind": "tradition",
+   "text": "Τελευταία Κυριακή της Αποκριάς! Στην Πάτρα γίνεται μεγάλη παρέλαση με άρματα και μασκαράδες.",
+   "en": "The last Sunday of Carnival! In Patras there's a big parade with floats and people in costume.",
+   "scene": "carnival",
+   "anim": "celebrating"
+  },
+  {
+   "rule": {
+    "easter": -48
+   },
+   "kind": "tradition",
+   "text": "Καθαρά Δευτέρα! Πετάμε χαρταετό και τρώμε λαγάνα, ταραμοσαλάτα και ελιές. Χωρίς κρέας – αλλά με πολύ φαγητό.",
+   "en": "Clean Monday! We fly kites and eat lagana bread, taramosalata and olives. No meat – but lots of food.",
+   "scene": "spring",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": -8
+   },
+   "kind": "tradition",
+   "text": "Του Λαζάρου: ψήνουμε λαζαράκια, μικρά γλυκά ψωμάκια σε σχήμα ανθρώπου. Το δικό μου έχει μεγάλη κοιλιά.",
+   "en": "Lazarus Saturday: we bake lazarakia, small sweet breads shaped like a person. Mine has a big belly.",
+   "scene": "spring",
+   "anim": "cooking"
+  },
+  {
+   "rule": {
+    "easter": -3
+   },
+   "kind": "tradition",
+   "text": "Μεγάλη Πέμπτη: βάφουμε τα αυγά κόκκινα και ζυμώνουμε τσουρέκια. Η κουζίνα μυρίζει μαχλέπι.",
+   "en": "Holy Thursday: we dye the eggs red and knead tsoureki. The kitchen smells of mahlab.",
+   "scene": "easter",
+   "anim": "cooking"
+  },
+  {
+   "rule": {
+    "easter": -2
+   },
+   "kind": "tradition",
+   "text": "Μεγάλη Παρασκευή: το βράδυ ο Επιτάφιος περνάει από τους δρόμους, γεμάτος λουλούδια.",
+   "en": "Good Friday: in the evening the Epitaphios, covered in flowers, is carried through the streets.",
+   "scene": "easter"
+  },
+  {
+   "rule": {
+    "easter": -1
+   },
+   "kind": "tradition",
+   "text": "Μεγάλο Σάββατο: τα μεσάνυχτα όλοι λένε «Χριστός Ανέστη!» – και μετά τρώμε μαγειρίτσα.",
+   "en": "Holy Saturday: at midnight everyone says 'Christ is risen!' – and then we eat magiritsa soup.",
+   "scene": "easter",
+   "anim": "starryNight"
+  },
+  {
+   "rule": {
+    "easter": 0
+   },
+   "kind": "tradition",
+   "text": "Χριστός Ανέστη! Αρνί στη σούβλα από το πρωί, κόκκινα αυγά και χορός. Εγώ ελέγχω το αρνί κάθε μισή ώρα.",
+   "en": "Christ is risen! Lamb on the spit from the morning, red eggs and dancing. I check the lamb every half hour.",
+   "scene": "easter",
+   "anim": "eating"
+  },
+  {
+   "rule": {
+    "easter": 50
+   },
+   "kind": "tradition",
+   "text": "Του Αγίου Πνεύματος: αργία για τα σχολεία. Πολλοί πάνε στη θάλασσα για το πρώτο μπάνιο!",
+   "en": "Whit Monday: a school holiday. Many people go to the sea for the first swim of the year!",
+   "scene": "beach"
+  },
+  {
+   "rule": {
+    "nth_weekday": [
+     5,
+     6,
+     2
+    ]
+   },
+   "kind": "tradition",
+   "text": "Γιορτή της Μητέρας! Σήμερα οι μαμάδες παίρνουν λουλούδια και φιλιά. Εγώ φέρνω πρωινό στο κρεβάτι. Μισό.",
+   "en": "Mother's Day! Today mums get flowers and kisses. I bring breakfast in bed. Half of it.",
+   "scene": "spring",
+   "anim": "present"
+  },
+  {
+   "date": "01-07",
+   "kind": "tradition",
+   "text": "Του Αγίου Ιωάννη! Σήμερα γιορτάζουν όλοι οι Γιάννηδες και οι Γιάννες. Χρόνια πολλά!",
+   "en": "St John's Day! Today all the Giannises and Giannas celebrate. Many happy returns!",
+   "scene": "winter",
+   "anim": "celebrating"
+  },
+  {
+   "date": "01-08",
+   "kind": "word",
+   "text": "Λέξη της ημέρας: το κρύο – the cold. Για τους Αθηναίους, δέκα βαθμοί είναι Σιβηρία.",
+   "en": "Word of the day: to kryo – the cold. For Athenians, ten degrees is Siberia.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-09",
+   "kind": "food",
+   "text": "Τον Ιανουάριο τρώμε πορτοκάλια και μανταρίνια. Ο Μαξ στύβει δέκα πορτοκάλια με ένα χέρι.",
+   "en": "In January we eat oranges and mandarins. Max squeezes ten oranges with one hand.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-10",
+   "kind": "phrase",
+   "text": "Σιγά σιγά – slowly, slowly. Στην Ελλάδα όλα γίνονται σιγά σιγά. Εκτός από το φαγητό μου.",
+   "en": "Siga siga – slowly, slowly. In Greece everything happens slowly. Except my eating.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-11",
+   "kind": "word",
+   "text": "Λέξη της ημέρας: η ομπρέλα – umbrella. Τον χειμώνα στην Αθήνα βρέχει λίγο, αλλά δυνατά.",
+   "en": "Word of the day: i ombrela – umbrella. In winter it doesn't rain often in Athens, but when it does, it pours.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-12",
+   "kind": "food",
+   "text": "Χειμώνας σημαίνει φασολάδα! Η κυρία Βούλα λέει ότι είναι το εθνικό φαγητό της Ελλάδας.",
+   "en": "Winter means fasolada! Mrs Voula says it's the national dish of Greece.",
+   "scene": "winter",
+   "anim": "cooking"
+  },
+  {
+   "date": "01-13",
+   "kind": "fun",
+   "text": "Βρήκα ένα κομμάτι βασιλόπιτα στο ντουλάπι. Ψάχνω μήπως έχει κι άλλο φλουρί.",
+   "en": "I found a piece of vasilopita in the cupboard. I'm checking whether there's another coin.",
+   "scene": "winter",
+   "anim": "eating"
+  },
+  {
+   "date": "01-14",
+   "kind": "phrase",
+   "text": "Καλή όρεξη! – Enjoy your meal! Η αγαπημένη μου φράση. Τη λέω πριν από το πρωινό και πριν από το δεύτερο πρωινό.",
+   "en": "Kali orexi! My favourite phrase. I say it before breakfast and before second breakfast.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-15",
+   "kind": "word",
+   "text": "Λέξη της ημέρας: το τζάκι – fireplace. Γύρω από το τζάκι ψήνουμε κάστανα.",
+   "en": "Word of the day: to tzaki – fireplace. Around the fireplace we roast chestnuts.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-16",
+   "kind": "food",
+   "text": "Ζεστά κάστανα στον δρόμο! Ο καστανάς τα ψήνει σε ένα μεγάλο ταψί και μυρίζει όλη η πλατεία.",
+   "en": "Hot chestnuts in the street! The chestnut seller roasts them on a big tray and the whole square smells of them.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-17",
+   "kind": "tradition",
+   "text": "Του Αγίου Αντωνίου: γιορτάζουν ο Αντώνης και η Αντωνία. Ο κύριος Αντώνης στο ταμείο της Ακρόπολης κερνάει γλυκά!",
+   "en": "St Anthony's Day: Antonis and Antonia celebrate. Mr Antonis at the Acropolis ticket office is treating everyone to sweets!",
+   "scene": "winter",
+   "anim": "celebrating"
+  },
+  {
+   "date": "01-18",
+   "kind": "tradition",
+   "text": "Του Αγίου Αθανασίου: χρόνια πολλά σε όλους τους Θανάσηδες! Ο κυρ Θανάσης ανάβει τη σχάρα, ακόμα και τον χειμώνα.",
+   "en": "St Athanasius's Day: many happy returns to all the Thanasises! Mr Thanasis lights his grill, even in winter.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-19",
+   "kind": "word",
+   "text": "Λέξη της ημέρας: η σούπα – soup. Η σούπα αυγολέμονο έχει αυγό και λεμόνι. Θεραπεία για όλα!",
+   "en": "Word of the day: i soupa – soup. Avgolemono soup has egg and lemon in it. A cure for everything!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-20",
+   "kind": "tradition",
+   "text": "Αλκυονίδες μέρες! Στη μέση του χειμώνα έρχονται ζεστές, ηλιόλουστες μέρες. Πάμε για καφέ έξω!",
+   "en": "Halcyon days! In the middle of winter come warm, sunny days. Let's have coffee outside!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-21",
+   "kind": "fun",
+   "text": "Ο Μαξ πήγε για τρέξιμο στον Υμηττό. Εγώ πήγα για τρέξιμο… μέχρι τον φούρνο.",
+   "en": "Max went running on Mount Hymettus. I went running… to the bakery.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-22",
+   "kind": "word",
+   "text": "Λέξη της ημέρας: το χιόνι – snow. Όταν χιονίζει στην Αθήνα, όλη η πόλη βγάζει φωτογραφίες.",
+   "en": "Word of the day: to chioni – snow. When it snows in Athens, the whole city takes photos.",
+   "scene": "winter",
+   "anim": "snowflakes"
+  },
+  {
+   "date": "01-23",
+   "kind": "food",
+   "text": "Σήμερα γίγαντες στον φούρνο: μεγάλα φασόλια με ντομάτα. Γίγαντες, όπως ο Μαξ!",
+   "en": "Gigantes from the oven today: big beans with tomato. Giants, like Max!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-24",
+   "kind": "phrase",
+   "text": "Τα λέμε! – See you! Οι Έλληνες λένε «τα λέμε» και μετά μιλάνε άλλη μισή ώρα στην πόρτα.",
+   "en": "Ta leme! – See you! Greeks say 'ta leme' and then talk for another half hour at the door.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-25",
+   "kind": "tradition",
+   "text": "Του Αγίου Γρηγορίου: χρόνια πολλά στους Γρηγόρηδες και στις Γρηγορίες!",
+   "en": "St Gregory's Day: many happy returns to all the Grigorises and Grigorias!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-26",
+   "kind": "word",
+   "text": "Λέξη της ημέρας: η κουβέρτα – blanket. Η κυρία Βούλα μού έπλεξε μία τόσο μεγάλη που χωράει και ο Μαξ.",
+   "en": "Word of the day: i kouverta – blanket. Mrs Voula knitted me one so big that Max fits under it too.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-27",
+   "kind": "food",
+   "text": "Ξέρεις τους λουκουμάδες; Μικρές τηγανητές μπαλίτσες με μέλι και κανέλα. Τρώω δώδεκα για να ζεσταθώ.",
+   "en": "Do you know loukoumades? Little fried balls with honey and cinnamon. I eat twelve to warm up.",
+   "scene": "winter",
+   "anim": "eating"
+  },
+  {
+   "date": "01-28",
+   "kind": "phrase",
+   "text": "Υπομονή! – Patience! Τη χρειάζεσαι στην εφορία, στη λαϊκή και στην ουρά για τον φούρνο.",
+   "en": "Ypomoni! – Patience! You need it at the tax office, at the market and in the queue at the bakery.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-29",
+   "kind": "word",
+   "text": "Λέξη της ημέρας: το καφενείο – traditional café. Εκεί οι παππούδες παίζουν τάβλι και λύνουν όλα τα προβλήματα του κόσμου.",
+   "en": "Word of the day: to kafeneio – traditional café. There the grandpas play backgammon and solve all the world's problems.",
+   "scene": "winter"
+  },
+  {
+   "date": "01-30",
+   "kind": "tradition",
+   "text": "Των Τριών Ιεραρχών: η γιορτή των γραμμάτων και της παιδείας. Τα σχολεία κάνουν γιορτή!",
+   "en": "The Three Holy Hierarchs: the feast of letters and education. Schools hold a celebration!",
+   "scene": "winter"
+  },
+  {
+   "date": "01-31",
+   "kind": "fun",
+   "text": "Ο Ιανουάριος τελείωσε. Ήταν κρύος, βροχερός και πολύ νόστιμος.",
+   "en": "January is over. It was cold, rainy and very tasty.",
+   "scene": "winter"
+  }
+ ]
+}
