@@ -62,6 +62,13 @@
    "optional": true,
    "default_on": true,
    "count": 350
+  },
+  {
+   "band": "places",
+   "file": "band-places.json",
+   "optional": true,
+   "default_on": true,
+   "count": 41
   }
  ],
  "grammar": [
@@ -69,7 +76,8 @@
   "grammar-it-past.json",
   "grammar-pronouns.json",
   "grammar-it-articles.json",
-  "grammar-it-moods.json"
+  "grammar-it-moods.json",
+  "grammar-it-places.json"
  ],
  "orthography": "orthography.json",
  "speak": "speak.json"
