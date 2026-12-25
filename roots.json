@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "how_to_apply": "Show on the card BACK only (after answering), collapsed as a '🌳 Family' chip; also in the vocabulary list and Ask. index['<lang>:<lemma without accents, lowercase>'] → family ids. Show the root (root.lang word + gloss; la = Latin, grc = Ancient Greek, gem = Germanic, de, tr, ar, fa, zh, nah, hu, hr, en) and members for the languages the learner picked in the setting (any of it, pl, el, la, en, de; default: studied languages + English + German). Max 3 members per language. Types: from = ← from Latin, gr = Latin took it from Greek, cog = ~ same Indo-European root, rel = related. Members with deck:true are tappable (open that card if the learner studies the language). false_friends: show '⚠ False friend' on that word's card back. Setting: Off / Latin roots only / On + language choice.",
- "count": 1052,
+ "count": 1158,
  "families": [
   {
    "id": "la:aperio",
@@ -289,6 +289,11 @@
       "w": "interesse",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "interessante",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -298,6 +303,10 @@
      },
      {
       "w": "interest",
+      "type": "from"
+     },
+     {
+      "w": "interesting",
       "type": "from"
      }
     ],
@@ -561,6 +570,11 @@
       "w": "metà",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "immediatamente",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -571,6 +585,10 @@
      {
       "w": "middle",
       "type": "rel"
+     },
+     {
+      "w": "immediate",
+      "type": "from"
      }
     ],
     "de": [
@@ -579,7 +597,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "Immediate = 'with nothing in the middle'."
   },
   {
    "id": "la:gratias ago",
@@ -833,6 +852,11 @@
      },
      {
       "w": "voglia",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "volontà",
       "type": "from",
       "deck": true
      }
@@ -1253,6 +1277,11 @@
       "w": "avanti",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "anzi",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -1444,11 +1473,39 @@
       "w": "possibilità",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "impossibile",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "potenza",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "possible",
+      "type": "from"
+     },
+     {
+      "w": "impossible",
+      "type": "from"
+     },
+     {
+      "w": "potent",
+      "type": "from"
+     },
+     {
+      "w": "potential",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "potent",
       "type": "from"
      }
     ]
@@ -1669,6 +1726,16 @@
       "w": "clamore",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "chiamata",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "chiamare",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -1686,9 +1753,18 @@
      {
       "w": "exclaim",
       "type": "rel"
+     },
+     {
+      "w": "claim",
+      "type": "from"
+     },
+     {
+      "w": "clamour",
+      "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "To call someone was to 'shout' for them."
   },
   {
    "id": "la:nos",
@@ -1753,6 +1829,11 @@
       "w": "condurre",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "traduzione",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -1763,6 +1844,10 @@
      {
       "w": "produce",
       "type": "rel"
+     },
+     {
+      "w": "traduce",
+      "type": "from"
      }
     ],
     "de": [
@@ -1771,7 +1856,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "To translate is to 'lead across'."
   },
   {
    "id": "la:fabula",
@@ -2006,6 +2092,16 @@
       "w": "azienda",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "effetto",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "perfetto",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -2013,6 +2109,11 @@
       "w": "fakt",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "efekt",
+      "type": "from",
+      "deck": false
      }
     ],
     "en": [
@@ -2023,11 +2124,27 @@
      {
       "w": "factory",
       "type": "from"
+     },
+     {
+      "w": "effect",
+      "type": "from"
+     },
+     {
+      "w": "perfect",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "Fakt",
+      "type": "from"
+     },
+     {
+      "w": "Effekt",
+      "type": "from"
+     },
+     {
+      "w": "perfekt",
       "type": "from"
      }
     ]
@@ -2233,6 +2350,16 @@
       "w": "partita",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "partecipazione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "dipartimento",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -2246,6 +2373,14 @@
      },
      {
       "w": "party",
+      "type": "from"
+     },
+     {
+      "w": "participation",
+      "type": "from"
+     },
+     {
+      "w": "department",
       "type": "from"
      }
     ],
@@ -3356,6 +3491,16 @@
       "w": "scelta",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "scegliere",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "elettorale",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -3376,6 +3521,10 @@
      },
      {
       "w": "elegant",
+      "type": "from"
+     },
+     {
+      "w": "electoral",
       "type": "from"
      }
     ]
@@ -3541,6 +3690,11 @@
       "w": "ospite",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "ospedale",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -3551,6 +3705,18 @@
      {
       "w": "host",
       "type": "rel"
+     },
+     {
+      "w": "hospital",
+      "type": "from"
+     },
+     {
+      "w": "hotel",
+      "type": "from"
+     },
+     {
+      "w": "hostel",
+      "type": "from"
      }
     ],
     "el": [
@@ -3558,6 +3724,23 @@
       "w": "σπίτι (from hospitium)",
       "type": "from",
       "deck": false
+     }
+    ],
+    "de": [
+     {
+      "w": "Hospital",
+      "type": "from"
+     },
+     {
+      "w": "Hotel",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "hotel",
+      "type": "from",
+      "deck": true
      }
     ]
    },
@@ -3651,6 +3834,31 @@
       "w": "vedere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "video",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "vista",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "visita",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "visione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "rivista",
+      "type": "from",
+      "deck": true
      }
     ],
     "de": [
@@ -3671,6 +3879,24 @@
       "w": "widzieć",
       "type": "cog",
       "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "video",
+      "type": "from"
+     },
+     {
+      "w": "vision",
+      "type": "from"
+     },
+     {
+      "w": "visit",
+      "type": "from"
+     },
+     {
+      "w": "review",
+      "type": "from"
      }
     ]
    }
@@ -3748,6 +3974,11 @@
       "w": "chiudere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "chiuso",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -3765,6 +3996,16 @@
      {
       "w": "clause",
       "type": "rel"
+     },
+     {
+      "w": "include",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Klausur",
+      "type": "from"
      }
     ]
    }
@@ -3886,6 +4127,16 @@
       "w": "unico",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "unità",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "unione",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -3907,6 +4158,10 @@
      {
       "w": "unicorn",
       "type": "from"
+     },
+     {
+      "w": "union",
+      "type": "from"
      }
     ],
     "de": [
@@ -3916,6 +4171,10 @@
      },
      {
       "w": "Unikat",
+      "type": "from"
+     },
+     {
+      "w": "Union",
       "type": "from"
      }
     ]
@@ -4767,6 +5026,21 @@
       "w": "popolazione",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "popolare",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "pubblicazione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "pubblicità",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -4796,6 +5070,14 @@
      },
      {
       "w": "population",
+      "type": "from"
+     },
+     {
+      "w": "publication",
+      "type": "from"
+     },
+     {
+      "w": "publicity",
       "type": "from"
      }
     ],
@@ -5353,6 +5635,16 @@
       "w": "seguito",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "seguente",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "conseguenza",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -5817,12 +6109,22 @@
       "w": "opera",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "operazione",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
      {
       "w": "opera",
       "type": "rel",
+      "deck": false
+     },
+     {
+      "w": "operacja",
+      "type": "from",
       "deck": false
      }
     ],
@@ -5834,6 +6136,20 @@
      {
       "w": "operate",
       "type": "rel"
+     },
+     {
+      "w": "operation",
+      "type": "from"
+     },
+     {
+      "w": "opera",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Operation",
+      "type": "from"
      }
     ]
    }
@@ -5922,6 +6238,11 @@
       "w": "scrivere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "scritto",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -5939,6 +6260,10 @@
      {
       "w": "script",
       "type": "rel"
+     },
+     {
+      "w": "scripture",
+      "type": "from"
      }
     ],
     "de": [
@@ -5965,6 +6290,11 @@
       "w": "legge",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "legale",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -5978,6 +6308,16 @@
      {
       "w": "legal",
       "type": "rel"
+     },
+     {
+      "w": "legislation",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "legal",
+      "type": "from"
      }
     ]
    }
@@ -6031,6 +6371,16 @@
       "w": "facile",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "facilmente",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "difficoltà",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -6041,9 +6391,14 @@
      {
       "w": "facility",
       "type": "rel"
+     },
+     {
+      "w": "difficult",
+      "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "difficilis = dis + facilis, 'not doable'."
   },
   {
    "id": "la:liber",
@@ -6087,6 +6442,11 @@
       "w": "lungo",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "lontano",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -6097,6 +6457,12 @@
      {
       "w": "longitude",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "lang",
+      "type": "cog"
      }
     ]
    }
@@ -6194,6 +6560,16 @@
       "w": "venire",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "diventare",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "evento",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -6204,6 +6580,14 @@
      {
       "w": "event",
       "type": "rel"
+     },
+     {
+      "w": "adventure",
+      "type": "from"
+     },
+     {
+      "w": "convention",
+      "type": "from"
      }
     ],
     "de": [
@@ -6584,6 +6968,11 @@
       "w": "natura",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "naturale",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -6597,6 +6986,10 @@
      {
       "w": "nature",
       "type": "rel"
+     },
+     {
+      "w": "natural",
+      "type": "from"
      }
     ],
     "de": [
@@ -6866,6 +7259,11 @@
      },
      {
       "w": "capitale",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "capitano",
       "type": "from",
       "deck": true
      }
@@ -7148,6 +7546,16 @@
       "w": "rapporto",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "sport",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "supporto",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -7177,6 +7585,14 @@
      {
       "w": "report",
       "type": "from"
+     },
+     {
+      "w": "sport",
+      "type": "from"
+     },
+     {
+      "w": "support",
+      "type": "from"
      }
     ],
     "de": [
@@ -7185,7 +7601,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "Sport comes from English disport: 'to carry yourself away' from work."
   },
   {
    "id": "la:mors",
@@ -7359,6 +7776,21 @@
       "w": "contratto",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "trattato",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "tratta",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "treno",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -7373,6 +7805,14 @@
      {
       "w": "contract",
       "type": "from"
+     },
+     {
+      "w": "treaty",
+      "type": "from"
+     },
+     {
+      "w": "train",
+      "type": "from"
      }
     ],
     "de": [
@@ -7381,7 +7821,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "treno came via French and English train – 'something drawn along'."
   },
   {
    "id": "la:ager",
@@ -7890,6 +8331,11 @@
       "w": "segno",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "significato",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -7907,6 +8353,10 @@
      {
       "w": "signal",
       "type": "rel"
+     },
+     {
+      "w": "signify",
+      "type": "from"
      }
     ],
     "de": [
@@ -7940,6 +8390,14 @@
      {
       "w": "reject",
       "type": "from"
+     },
+     {
+      "w": "object",
+      "type": "from"
+     },
+     {
+      "w": "objective",
+      "type": "from"
      }
     ],
     "pl": [
@@ -7947,6 +8405,11 @@
       "w": "projekt",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "obiekt",
+      "type": "from",
+      "deck": false
      }
     ],
     "it": [
@@ -7954,11 +8417,29 @@
       "w": "progetto",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "obiettivo",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "oggetto",
+      "type": "from",
+      "deck": true
      }
     ],
     "de": [
      {
       "w": "Projekt",
+      "type": "from"
+     },
+     {
+      "w": "Objekt",
+      "type": "from"
+     },
+     {
+      "w": "Objektiv",
       "type": "from"
      }
     ]
@@ -8238,12 +8719,22 @@
       "w": "lettera",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "letteratura",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
      {
       "w": "litera",
       "type": "rel",
+      "deck": false
+     },
+     {
+      "w": "literatura",
+      "type": "from",
       "deck": false
      }
     ],
@@ -8255,6 +8746,12 @@
      {
       "w": "literature",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Literatur",
+      "type": "from"
      }
     ]
    }
@@ -8700,6 +9197,11 @@
       "w": "certo",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "certamente",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -8820,6 +9322,16 @@
       "w": "uso",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "utile",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "inutile",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -8829,6 +9341,14 @@
      },
      {
       "w": "usual",
+      "type": "from"
+     },
+     {
+      "w": "utility",
+      "type": "from"
+     },
+     {
+      "w": "useful",
       "type": "from"
      }
     ],
@@ -9084,6 +9604,11 @@
       "w": "dominare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "domenica",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -9101,9 +9626,14 @@
      {
       "w": "domain",
       "type": "rel"
+     },
+     {
+      "w": "Dominic",
+      "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "domenica = dies dominica, 'the Lord's day'."
   },
   {
    "id": "la:thesaurus",
@@ -9191,6 +9721,11 @@
       "w": "patire",
       "type": "from",
       "deck": false
+     },
+     {
+      "w": "passione",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -9344,6 +9879,11 @@
     "it": [
      {
       "w": "amico",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "amica",
       "type": "from",
       "deck": true
      }
@@ -10159,7 +10699,7 @@
    }
   },
   {
-   "id": "la:labor",
+   "id": "la:labor-2",
    "la": "labor",
    "la_display": "labor, labōris",
    "gloss": "work",
@@ -10409,6 +10949,11 @@
       "w": "personale",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "personaggio",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -10434,6 +10979,10 @@
      },
      {
       "w": "personal",
+      "type": "from"
+     },
+     {
+      "w": "personage",
       "type": "from"
      }
     ],
@@ -11900,6 +12449,16 @@
       "w": "atto",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "attuale",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "attualmente",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -11930,6 +12489,10 @@
      {
       "w": "activity",
       "type": "from"
+     },
+     {
+      "w": "actual",
+      "type": "from"
      }
     ],
     "de": [
@@ -11938,7 +12501,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "⚠ attuale means current, not 'actual'."
   },
   {
    "id": "la:nocturnus",
@@ -12306,6 +12870,11 @@
       "w": "retro",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "indietro",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -12321,7 +12890,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "indietro = in + de + retro."
   },
   {
    "id": "la:invenio",
@@ -12664,6 +13234,26 @@
       "w": "ottenere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "continuare",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "continuo",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "contenuto",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "mantenere",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -12681,6 +13271,18 @@
      },
      {
       "w": "contain",
+      "type": "from"
+     },
+     {
+      "w": "continue",
+      "type": "from"
+     },
+     {
+      "w": "content",
+      "type": "from"
+     },
+     {
+      "w": "maintain",
       "type": "from"
      }
     ]
@@ -13282,6 +13884,11 @@
       "w": "questione",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "richiesta",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -13302,6 +13909,14 @@
      },
      {
       "w": "quest",
+      "type": "from"
+     },
+     {
+      "w": "request",
+      "type": "from"
+     },
+     {
+      "w": "require",
       "type": "from"
      }
     ]
@@ -13610,6 +14225,11 @@
       "w": "volta",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "rivoluzione",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -13774,6 +14394,16 @@
       "w": "catturare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "capacità",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "caccia",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -13784,9 +14414,22 @@
      {
       "w": "captive",
       "type": "rel"
+     },
+     {
+      "w": "capacity",
+      "type": "from"
+     },
+     {
+      "w": "catch",
+      "type": "from"
+     },
+     {
+      "w": "chase",
+      "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "catch and chase are the same Latin word (captiare), borrowed twice."
   },
   {
    "id": "la:mitto",
@@ -13819,6 +14462,21 @@
       "w": "commissione",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "permesso",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "missione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "comitato",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -13843,6 +14501,14 @@
      },
      {
       "w": "commission",
+      "type": "from"
+     },
+     {
+      "w": "permit",
+      "type": "from"
+     },
+     {
+      "w": "committee",
       "type": "from"
      }
     ],
@@ -14264,12 +14930,21 @@
       "w": "vendere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "vendita",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "vendor",
       "type": "rel"
+     },
+     {
+      "w": "vend",
+      "type": "from"
      }
     ]
    }
@@ -14467,15 +15142,25 @@
       "w": "gioco",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "giocare",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "joke",
       "type": "rel"
+     },
+     {
+      "w": "jocular",
+      "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "Latin ludus (play, game) lost to iocus (joke): playing is joking."
   },
   {
    "id": "la:rotundus",
@@ -14940,6 +15625,11 @@
       "w": "cogliere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "raccolta",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -15236,6 +15926,11 @@
       "w": "docente",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "documento",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -15243,6 +15938,11 @@
       "w": "doktor",
       "type": "rel",
       "deck": true
+     },
+     {
+      "w": "dokument",
+      "type": "from",
+      "deck": false
      }
     ],
     "en": [
@@ -15253,11 +15953,19 @@
      {
       "w": "doctrine",
       "type": "rel"
+     },
+     {
+      "w": "document",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "Dozent",
+      "type": "from"
+     },
+     {
+      "w": "Dokument",
       "type": "from"
      }
     ]
@@ -16078,6 +16786,11 @@
       "w": "passare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "passaggio",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -16300,6 +17013,11 @@
     "it": [
      {
       "w": "aumentare",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "aumento",
       "type": "from",
       "deck": true
      }
@@ -16922,6 +17640,21 @@
       "w": "discorso",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "scorso",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "percorso",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "concorso",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -16942,6 +17675,10 @@
      },
      {
       "w": "discourse",
+      "type": "from"
+     },
+     {
+      "w": "concourse",
       "type": "from"
      }
     ]
@@ -16983,6 +17720,26 @@
       "w": "stare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "distanza",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "stazione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "costo",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "resistenza",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -17005,15 +17762,40 @@
      {
       "w": "station",
       "type": "rel"
+     },
+     {
+      "w": "distance",
+      "type": "from"
+     },
+     {
+      "w": "cost",
+      "type": "from"
+     },
+     {
+      "w": "constant",
+      "type": "from"
+     },
+     {
+      "w": "resist",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "stehen",
       "type": "cog"
+     },
+     {
+      "w": "Station",
+      "type": "from"
+     },
+     {
+      "w": "kosten",
+      "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "German kosten is an old loan from Latin constare."
   },
   {
    "id": "la:tango",
@@ -17031,6 +17813,11 @@
       "w": "toccare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "contatto",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -17041,6 +17828,23 @@
      {
       "w": "contact",
       "type": "rel"
+     },
+     {
+      "w": "tangent",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kontakt",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "kontakt",
+      "type": "from",
+      "deck": false
      }
     ]
    }
@@ -17751,6 +18555,11 @@
       "w": "arrivare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "arrivo",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -18288,6 +19097,16 @@
       "w": "risposta",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "responsabilità",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "responsabile",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -18297,6 +19116,16 @@
      },
      {
       "w": "response",
+      "type": "from"
+     },
+     {
+      "w": "responsible",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Responsabilität",
       "type": "from"
      }
     ]
@@ -18733,12 +19562,31 @@
      {
       "w": "edible",
       "type": "rel"
+     },
+     {
+      "w": "edition",
+      "type": "from"
+     },
+     {
+      "w": "editor",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "essen",
       "type": "cog"
+     },
+     {
+      "w": "Edition",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "edizione",
+      "type": "from",
+      "deck": true
      }
     ]
    }
@@ -19247,6 +20095,31 @@
       "w": "posto",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "proposta",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "proposito",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "disposizione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "posta",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "disponibile",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -19268,6 +20141,18 @@
      {
       "w": "post",
       "type": "from"
+     },
+     {
+      "w": "propose",
+      "type": "from"
+     },
+     {
+      "w": "purpose",
+      "type": "from"
+     },
+     {
+      "w": "disposition",
+      "type": "from"
      }
     ],
     "de": [
@@ -19280,7 +20165,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "posta was a 'placed' relay station for messengers."
   },
   {
    "id": "la:timidus",
@@ -19324,6 +20210,11 @@
       "w": "credere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "credo",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -19341,6 +20232,10 @@
      {
       "w": "credible",
       "type": "rel"
+     },
+     {
+      "w": "creed",
+      "type": "from"
      }
     ]
    }
@@ -19516,7 +20411,7 @@
    }
   },
   {
-   "id": "la:liber",
+   "id": "la:liber-2",
    "la": "līber",
    "la_display": "līber, -era, -erum",
    "gloss": "free",
@@ -20855,6 +21750,16 @@
       "w": "formazione",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "riforma",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "informazione",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -20871,6 +21776,14 @@
      },
      {
       "w": "formation",
+      "type": "from"
+     },
+     {
+      "w": "reform",
+      "type": "from"
+     },
+     {
+      "w": "information",
       "type": "from"
      }
     ],
@@ -21020,6 +21933,11 @@
     "it": [
      {
       "w": "femmina",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "femminile",
       "type": "from",
       "deck": true
      }
@@ -21319,6 +22237,11 @@
       "w": "regione",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "regionale",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -21332,6 +22255,10 @@
      },
      {
       "w": "region",
+      "type": "from"
+     },
+     {
+      "w": "regional",
       "type": "from"
      }
     ],
@@ -21831,6 +22758,11 @@
       "w": "ricordare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "coraggio",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -21844,6 +22776,10 @@
      },
      {
       "w": "record",
+      "type": "from"
+     },
+     {
+      "w": "courage",
       "type": "from"
      }
     ],
@@ -22278,6 +23214,11 @@
       "w": "albume",
       "type": "from",
       "deck": false
+     },
+     {
+      "w": "album",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -22289,8 +23230,15 @@
       "w": "album",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Album",
+      "type": "from"
+     }
     ]
-   }
+   },
+   "note_en": "An album was a white tablet for notices."
   },
   {
    "id": "la:odium",
@@ -22527,6 +23475,11 @@
     "it": [
      {
       "w": "tentare",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "tentativo",
       "type": "from",
       "deck": true
      }
@@ -22796,6 +23749,11 @@
       "w": "creare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "creato",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -22803,12 +23761,23 @@
       "w": "kreacja",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "kreatywny",
+      "type": "from",
+      "deck": false
      }
     ],
     "en": [
      {
       "w": "create",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "kreativ",
+      "type": "from"
      }
     ]
    }
@@ -23365,6 +24334,11 @@
       "w": "pregare",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "prego",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -23377,7 +24351,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "Precarious = 'obtained by praying' – uncertain."
   },
   {
    "id": "la:recipio",
@@ -23680,12 +24655,34 @@
       "w": "giusto",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "giustizia",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "just",
       "type": "rel"
+     },
+     {
+      "w": "justice",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Justiz",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "justycja",
+      "type": "from",
+      "deck": false
      }
     ]
    }
@@ -23784,6 +24781,11 @@
       "w": "cedere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "accesso",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -23794,6 +24796,14 @@
      {
       "w": "concede",
       "type": "rel"
+     },
+     {
+      "w": "access",
+      "type": "from"
+     },
+     {
+      "w": "accede",
+      "type": "from"
      }
     ]
    }
@@ -23894,6 +24904,11 @@
     "it": [
      {
       "w": "aspettare",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "spettacolo",
       "type": "from",
       "deck": true
      }
@@ -24541,6 +25556,11 @@
       "w": "offrire",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "offerta",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -24811,6 +25831,17 @@
      {
       "w": "discern",
       "type": "rel"
+     },
+     {
+      "w": "decree",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "decreto",
+      "type": "from",
+      "deck": true
      }
     ]
    }
@@ -25060,6 +26091,16 @@
       "w": "premere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "pressione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "espressione",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -25073,6 +26114,14 @@
      {
       "w": "press",
       "type": "rel"
+     },
+     {
+      "w": "pressure",
+      "type": "from"
+     },
+     {
+      "w": "expression",
+      "type": "from"
      }
     ]
    }
@@ -25681,6 +26730,11 @@
       "w": "giungere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "raggiungere",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -25691,6 +26745,12 @@
      {
       "w": "junction",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Joch",
+      "type": "cog"
      }
     ]
    }
@@ -26946,6 +28006,11 @@
     "it": [
      {
       "w": "economia",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "economico",
       "type": "from",
       "deck": true
      }
@@ -29590,6 +30655,11 @@
       "w": "giornata",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "giornale",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -29934,6 +31004,11 @@
       "w": "sociale",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "associazione",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -29943,6 +31018,10 @@
      },
      {
       "w": "social",
+      "type": "from"
+     },
+     {
+      "w": "association",
       "type": "from"
      }
     ],
@@ -30412,6 +31491,11 @@
       "w": "comunità",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "comunicazione",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -30422,17 +31506,30 @@
      {
       "w": "community",
       "type": "from"
+     },
+     {
+      "w": "communication",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "Kommune",
       "type": "from"
+     },
+     {
+      "w": "Kommunikation",
+      "type": "from"
      }
     ],
     "pl": [
      {
       "w": "komuna",
+      "type": "from",
+      "deck": false
+     },
+     {
+      "w": "komunikacja",
       "type": "from",
       "deck": false
      }
@@ -30603,6 +31700,16 @@
       "w": "direttamente",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "direzione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "diretto",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -30613,6 +31720,10 @@
      {
       "w": "director",
       "type": "from"
+     },
+     {
+      "w": "direction",
+      "type": "from"
      }
     ],
     "de": [
@@ -30622,6 +31733,10 @@
      },
      {
       "w": "Direktor",
+      "type": "from"
+     },
+     {
+      "w": "Direktion",
       "type": "from"
      }
     ],
@@ -30880,6 +31995,11 @@
       "w": "prendere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "presa",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -30889,6 +32009,14 @@
      },
      {
       "w": "prehensile",
+      "type": "from"
+     },
+     {
+      "w": "prize",
+      "type": "from"
+     },
+     {
+      "w": "comprehend",
       "type": "from"
      }
     ]
@@ -30946,6 +32074,11 @@
       "w": "conto",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "computer",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -30978,7 +32111,8 @@
    },
    "la": "computō",
    "la_display": "computāre, computō",
-   "gloss": "to count up"
+   "gloss": "to count up",
+   "note_en": "A computer is 'one who counts'."
   },
   {
    "id": "grc:γυρος",
@@ -31163,6 +32297,11 @@
     "it": [
      {
       "w": "domanda",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "mandato",
       "type": "from",
       "deck": true
      }
@@ -31355,6 +32494,11 @@
       "w": "bello",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "bellezza",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -31468,6 +32612,11 @@
       "w": "prova",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "provare",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -31481,6 +32630,10 @@
      },
      {
       "w": "probe",
+      "type": "from"
+     },
+     {
+      "w": "approve",
       "type": "from"
      }
     ],
@@ -31544,11 +32697,20 @@
       "w": "pensiero",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "peso",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "pensive",
+      "type": "from"
+     },
+     {
+      "w": "pension",
       "type": "from"
      }
     ]
@@ -31786,6 +32948,16 @@
       "w": "mercato",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "commerciale",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "commercio",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -31799,6 +32971,10 @@
      },
      {
       "w": "commerce",
+      "type": "from"
+     },
+     {
+      "w": "commercial",
       "type": "from"
      }
     ],
@@ -31940,6 +33116,11 @@
       "w": "fronte",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "affrontare",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -31949,6 +33130,14 @@
      },
      {
       "w": "frontier",
+      "type": "from"
+     },
+     {
+      "w": "affront",
+      "type": "from"
+     },
+     {
+      "w": "confront",
       "type": "from"
      }
     ],
@@ -32007,6 +33196,11 @@
     "it": [
      {
       "w": "attenzione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "attesa",
       "type": "from",
       "deck": true
      }
@@ -32481,6 +33675,11 @@
       "w": "fondo",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "fondamentale",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -32614,11 +33813,29 @@
       "w": "ministro",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "ministero",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "amministrazione",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "minister",
+      "type": "from"
+     },
+     {
+      "w": "ministry",
+      "type": "from"
+     },
+     {
+      "w": "administration",
       "type": "from"
      }
     ],
@@ -32781,6 +33998,11 @@
       "w": "perdere",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "perdita",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -32923,6 +34145,11 @@
       "w": "inizio",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "iniziare",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -32932,6 +34159,10 @@
      },
      {
       "w": "initiative",
+      "type": "from"
+     },
+     {
+      "w": "initiate",
       "type": "from"
      }
     ]
@@ -32951,6 +34182,11 @@
     "it": [
      {
       "w": "nota",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "notare",
       "type": "from",
       "deck": true
      }
@@ -33028,11 +34264,20 @@
       "w": "necessario",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "necessità",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "necessary",
+      "type": "from"
+     },
+     {
+      "w": "necessity",
       "type": "from"
      }
     ]
@@ -33054,6 +34299,11 @@
       "w": "testo",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "contesto",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -33067,6 +34317,10 @@
      },
      {
       "w": "texture",
+      "type": "from"
+     },
+     {
+      "w": "context",
       "type": "from"
      }
     ],
@@ -33573,6 +34827,16 @@
       "w": "notizia",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "noto",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "conoscenza",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -33582,6 +34846,14 @@
      },
      {
       "w": "notion",
+      "type": "from"
+     },
+     {
+      "w": "notorious",
+      "type": "from"
+     },
+     {
+      "w": "cognition",
       "type": "from"
      }
     ]
@@ -33603,6 +34875,11 @@
       "w": "crisi",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "critica",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -33613,11 +34890,19 @@
      {
       "w": "critic",
       "type": "from"
+     },
+     {
+      "w": "criticism",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "Krise",
+      "type": "from"
+     },
+     {
+      "w": "Kritik",
       "type": "from"
      }
     ],
@@ -33626,11 +34911,21 @@
       "w": "kryzys",
       "type": "from",
       "deck": false
+     },
+     {
+      "w": "krytyka",
+      "type": "from",
+      "deck": false
      }
     ],
     "el": [
      {
       "w": "κρίση",
+      "type": "from",
+      "deck": false
+     },
+     {
+      "w": "κριτική",
       "type": "from",
       "deck": false
      }
@@ -33836,6 +35131,11 @@
       "w": "settore",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "sezione",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -33907,6 +35207,11 @@
     "it": [
      {
       "w": "uscire",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "uscita",
       "type": "from",
       "deck": true
      }
@@ -34085,6 +35390,3628 @@
    "la": "status",
    "la_display": "status",
    "gloss": "standing, condition (stāre)"
+  },
+  {
+   "id": "la:maior",
+   "root": {
+    "lang": "la",
+    "word": "maior",
+    "gloss": "greater"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "maggiore",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "maggioranza",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "major",
+      "type": "from"
+     },
+     {
+      "w": "majority",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "maior",
+   "la_display": "maior",
+   "gloss": "greater"
+  },
+  {
+   "id": "la:rotulus",
+   "root": {
+    "lang": "la",
+    "word": "rotulus",
+    "gloss": "little wheel, roll"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "ruolo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "role",
+      "type": "from"
+     },
+     {
+      "w": "roll",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Rolle",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "rola",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "rotulus",
+   "la_display": "rotulus",
+   "gloss": "little wheel, roll",
+   "note_en": "An actor's role was the roll of paper with his lines."
+  },
+  {
+   "id": "la:contra",
+   "root": {
+    "lang": "la",
+    "word": "contrā",
+    "gloss": "against"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "incontro",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "contrario",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "contrary",
+      "type": "from"
+     },
+     {
+      "w": "counter",
+      "type": "from"
+     },
+     {
+      "w": "encounter",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "konträr",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "contrā",
+   "la_display": "contrā",
+   "gloss": "against"
+  },
+  {
+   "id": "la:bassus",
+   "root": {
+    "lang": "la",
+    "word": "bassus",
+    "gloss": "low, stout"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "basso",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "bass",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "bassus",
+   "la_display": "bassus",
+   "gloss": "low, stout"
+  },
+  {
+   "id": "la:matutinus",
+   "root": {
+    "lang": "la",
+    "word": "mātūtīnus",
+    "gloss": "of the morning (Mātūta, goddess of dawn)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "mattina",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "matins",
+      "type": "from"
+     },
+     {
+      "w": "matinée",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Matinee",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "mātūtīnus",
+   "la_display": "mātūtīnus",
+   "gloss": "of the morning (Mātūta, goddess of dawn)"
+  },
+  {
+   "id": "la:cano",
+   "root": {
+    "lang": "la",
+    "word": "canere, canō",
+    "gloss": "to sing"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "canzone",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "chant",
+      "type": "from"
+     },
+     {
+      "w": "cantata",
+      "type": "from"
+     },
+     {
+      "w": "accent",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "canō",
+   "la_display": "canere, canō",
+   "gloss": "to sing"
+  },
+  {
+   "id": "la:dubium",
+   "root": {
+    "lang": "la",
+    "word": "dubium",
+    "gloss": "doubt (from duo, two)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "dubbio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "doubt",
+      "type": "from"
+     },
+     {
+      "w": "dubious",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "dubium",
+   "la_display": "dubium",
+   "gloss": "doubt (from duo, two)",
+   "note_en": "To doubt is to be 'of two minds'."
+  },
+  {
+   "id": "la:vito",
+   "root": {
+    "lang": "la",
+    "word": "vītāre, vītō",
+    "gloss": "to avoid"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "evitare",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "inevitable",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "vītō",
+   "la_display": "vītāre, vītō",
+   "gloss": "to avoid"
+  },
+  {
+   "id": "la:struo",
+   "root": {
+    "lang": "la",
+    "word": "struere, struō",
+    "gloss": "to build, pile up"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "struttura",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "costruzione",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "strumento",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "structure",
+      "type": "from"
+     },
+     {
+      "w": "construction",
+      "type": "from"
+     },
+     {
+      "w": "instrument",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Struktur",
+      "type": "from"
+     },
+     {
+      "w": "Instrument",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "struktura",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "struō",
+   "la_display": "struere, struō",
+   "gloss": "to build, pile up"
+  },
+  {
+   "id": "la:com_+_panis",
+   "root": {
+    "lang": "la",
+    "word": "com + pānis",
+    "gloss": "bread-sharer"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "compagnia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "company",
+      "type": "from"
+     },
+     {
+      "w": "companion",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kompanie",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "kompania",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "com + pānis",
+   "la_display": "com + pānis",
+   "gloss": "bread-sharer",
+   "note_en": "A companion is someone you share bread (panis) with."
+  },
+  {
+   "id": "gem:blank",
+   "root": {
+    "lang": "gem",
+    "word": "*blank",
+    "gloss": "shining, white"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "bianco",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "bianca",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "blank",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "blank",
+      "type": "cog"
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:mereor",
+   "root": {
+    "lang": "la",
+    "word": "merērī, mereor",
+    "gloss": "to earn"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "merito",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "merit",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "mereor",
+   "la_display": "merērī, mereor",
+   "gloss": "to earn"
+  },
+  {
+   "id": "la:norma",
+   "root": {
+    "lang": "la",
+    "word": "nōrma",
+    "gloss": "carpenter's square, rule"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "normale",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "enorme",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "normal",
+      "type": "from"
+     },
+     {
+      "w": "norm",
+      "type": "from"
+     },
+     {
+      "w": "enormous",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "normal",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "normalny",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "nōrma",
+   "la_display": "nōrma",
+   "gloss": "carpenter's square, rule",
+   "note_en": "Enormous = 'out of the norm'."
+  },
+  {
+   "id": "la:laxo",
+   "root": {
+    "lang": "la",
+    "word": "laxāre, laxō",
+    "gloss": "to loosen"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "lasciare",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "relax",
+      "type": "from"
+     },
+     {
+      "w": "lax",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "laxō",
+   "la_display": "laxāre, laxō",
+   "gloss": "to loosen"
+  },
+  {
+   "id": "la:par",
+   "root": {
+    "lang": "la",
+    "word": "pār",
+    "gloss": "equal, pair"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "paio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "pair",
+      "type": "from"
+     },
+     {
+      "w": "peer",
+      "type": "from"
+     },
+     {
+      "w": "par",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Paar",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "para",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "pār",
+   "la_display": "pār",
+   "gloss": "equal, pair"
+  },
+  {
+   "id": "la:copula",
+   "root": {
+    "lang": "la",
+    "word": "cōpula",
+    "gloss": "bond, link"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "coppia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "couple",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kopula",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "cōpula",
+   "la_display": "cōpula",
+   "gloss": "bond, link"
+  },
+  {
+   "id": "la:origo",
+   "root": {
+    "lang": "la",
+    "word": "orīgō, orīginis",
+    "gloss": "beginning, source"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "origine",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "originale",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "origin",
+      "type": "from"
+     },
+     {
+      "w": "original",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Original",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "oryginał",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "orīgō",
+   "la_display": "orīgō, orīginis",
+   "gloss": "beginning, source"
+  },
+  {
+   "id": "la:bucca",
+   "root": {
+    "lang": "la",
+    "word": "bucca",
+    "gloss": "puffed cheek"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "bocca",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "bucca",
+   "la_display": "bucca",
+   "gloss": "puffed cheek",
+   "note_en": "Classical os, oris (mouth) lost to the funnier bucca, 'cheek'."
+  },
+  {
+   "id": "grc:φασις",
+   "root": {
+    "lang": "grc",
+    "word": "φάσις",
+    "gloss": "appearance"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "fase",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "phase",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Phase",
+      "type": "from"
+     }
+    ],
+    "el": [
+     {
+      "w": "φάση",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:peior",
+   "root": {
+    "lang": "la",
+    "word": "peior",
+    "gloss": "worse"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "peggio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "pejorative",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "peior",
+   "la_display": "peior",
+   "gloss": "worse"
+  },
+  {
+   "id": "grc:σαββατον",
+   "root": {
+    "lang": "grc",
+    "word": "σάββατον",
+    "gloss": "sabbath (from Hebrew shabbat)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "sabato",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "Sabbath",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Samstag",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "sobota",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "Σάββατο",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "Polish sobota and German Samstag both come from the Sabbath too."
+  },
+  {
+   "id": "grc:αναλυσις",
+   "root": {
+    "lang": "grc",
+    "word": "ἀνάλυσις",
+    "gloss": "loosening up"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "analisi",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "analysis",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Analyse",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "analiza",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "el": [
+     {
+      "w": "ανάλυση",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:materia",
+   "root": {
+    "lang": "la",
+    "word": "māteria",
+    "gloss": "wood, building stuff"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "materiale",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "materia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "matter",
+      "type": "from"
+     },
+     {
+      "w": "material",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Material",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "materiał",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "māteria",
+   "la_display": "māteria",
+   "gloss": "wood, building stuff",
+   "note_en": "materia comes from mater: the tree's 'mother stuff'."
+  },
+  {
+   "id": "la:paco",
+   "root": {
+    "lang": "la",
+    "word": "pācāre, pācō",
+    "gloss": "to pacify (pāx, peace)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "pagare",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "pagamento",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "pay",
+      "type": "from"
+     },
+     {
+      "w": "peace",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "pācō",
+   "la_display": "pācāre, pācō",
+   "gloss": "to pacify (pāx, peace)",
+   "note_en": "To pay was to 'pacify' a creditor."
+  },
+  {
+   "id": "la:palatium",
+   "root": {
+    "lang": "la",
+    "word": "palātium",
+    "gloss": "the Palatine (palace hill)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "palazzo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "palace",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Palast",
+      "type": "from"
+     },
+     {
+      "w": "Pfalz",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "pałac",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "palātium",
+   "la_display": "palātium",
+   "gloss": "the Palatine (palace hill)",
+   "note_en": "The emperors lived on the Palatine – every palace is named after it."
+  },
+  {
+   "id": "la:ligo",
+   "root": {
+    "lang": "la",
+    "word": "ligāre, ligō",
+    "gloss": "to bind"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "lega",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "league",
+      "type": "from"
+     },
+     {
+      "w": "ligament",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "ligō",
+   "la_display": "ligāre, ligō",
+   "gloss": "to bind"
+  },
+  {
+   "id": "la:area",
+   "root": {
+    "lang": "la",
+    "word": "ārea",
+    "gloss": "open space"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "area",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "area",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Areal",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "ārea",
+   "la_display": "ārea",
+   "gloss": "open space"
+  },
+  {
+   "id": "la:capillus",
+   "root": {
+    "lang": "la",
+    "word": "capillus",
+    "gloss": "hair"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "capelli",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "capillary",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "capillus",
+   "la_display": "capillus",
+   "gloss": "hair"
+  },
+  {
+   "id": "la:sanctus",
+   "root": {
+    "lang": "la",
+    "word": "sānctus",
+    "gloss": "holy"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "santa",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "santo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "saint",
+      "type": "from"
+     },
+     {
+      "w": "sanctuary",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Sankt",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "sānctus",
+   "la_display": "sānctus",
+   "gloss": "holy"
+  },
+  {
+   "id": "la:mensura",
+   "root": {
+    "lang": "la",
+    "word": "mēnsūra",
+    "gloss": "measure"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "misura",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "measure",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "mēnsūra",
+   "la_display": "mēnsūra",
+   "gloss": "measure"
+  },
+  {
+   "id": "la:canalis",
+   "root": {
+    "lang": "la",
+    "word": "canālis",
+    "gloss": "pipe, channel"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "canale",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "canal",
+      "type": "from"
+     },
+     {
+      "w": "channel",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kanal",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "kanał",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "canālis",
+   "la_display": "canālis",
+   "gloss": "pipe, channel"
+  },
+  {
+   "id": "la:battuo",
+   "root": {
+    "lang": "la",
+    "word": "battuere, battuō",
+    "gloss": "to beat"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "battaglia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "battle",
+      "type": "from"
+     },
+     {
+      "w": "battery",
+      "type": "from"
+     },
+     {
+      "w": "combat",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "battuō",
+   "la_display": "battuere, battuō",
+   "gloss": "to beat"
+  },
+  {
+   "id": "gem:austra-",
+   "root": {
+    "lang": "gem",
+    "word": "*austra-",
+    "gloss": "east (dawn)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "est",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "east",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Ost",
+      "type": "cog"
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:fungor",
+   "root": {
+    "lang": "la",
+    "word": "fungī, fungor",
+    "gloss": "to perform"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "funzione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "function",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Funktion",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "funkcja",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "fungor",
+   "la_display": "fungī, fungor",
+   "gloss": "to perform"
+  },
+  {
+   "id": "la:statuo",
+   "root": {
+    "lang": "la",
+    "word": "statuere, statuō",
+    "gloss": "to set up"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "costituzione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "constitution",
+      "type": "from"
+     },
+     {
+      "w": "statute",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Statut",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "statuō",
+   "la_display": "statuere, statuō",
+   "gloss": "to set up"
+  },
+  {
+   "id": "la:pettia",
+   "root": {
+    "lang": "la",
+    "word": "pettia",
+    "gloss": "piece (Late Latin, from Gaulish)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "pezzo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "piece",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "pettia",
+   "la_display": "pettia",
+   "gloss": "piece (Late Latin, from Gaulish)"
+  },
+  {
+   "id": "grc:μαζα",
+   "root": {
+    "lang": "grc",
+    "word": "μᾶζα",
+    "gloss": "barley cake, lump"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "massa",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "mass",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Masse",
+      "type": "from"
+     }
+    ],
+    "el": [
+     {
+      "w": "μάζα",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:opinio",
+   "root": {
+    "lang": "la",
+    "word": "opīniō",
+    "gloss": "opinion"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "opinione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "opinion",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "opīniō",
+   "la_display": "opīniō",
+   "gloss": "opinion"
+  },
+  {
+   "id": "la:optimus",
+   "root": {
+    "lang": "la",
+    "word": "optimus",
+    "gloss": "best"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "ottimo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "optimum",
+      "type": "from"
+     },
+     {
+      "w": "optimist",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "optimal",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "optimus",
+   "la_display": "optimus",
+   "gloss": "best"
+  },
+  {
+   "id": "la:humanus",
+   "root": {
+    "lang": "la",
+    "word": "hūmānus",
+    "gloss": "human (homō)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "umano",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "human",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "human",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "hūmānus",
+   "la_display": "hūmānus",
+   "gloss": "human (homō)"
+  },
+  {
+   "id": "la:caedo",
+   "root": {
+    "lang": "la",
+    "word": "caedere, caedō",
+    "gloss": "to cut"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "decisione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "decision",
+      "type": "from"
+     },
+     {
+      "w": "precise",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "caedō",
+   "la_display": "caedere, caedō",
+   "gloss": "to cut",
+   "note_en": "To decide is to 'cut off' the other options."
+  },
+  {
+   "id": "grc:ενεργεια",
+   "root": {
+    "lang": "grc",
+    "word": "ἐνέργεια",
+    "gloss": "activity"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "energia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "energy",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Energie",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "energia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "ενέργεια",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "gem:sal",
+   "root": {
+    "lang": "gem",
+    "word": "*sal",
+    "gloss": "hall"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "sala",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "saloon",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Saal",
+      "type": "cog"
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:figura",
+   "root": {
+    "lang": "la",
+    "word": "figūra",
+    "gloss": "shape"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "figura",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "figure",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Figur",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "figura",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "figūra",
+   "la_display": "figūra",
+   "gloss": "shape"
+  },
+  {
+   "id": "la:promptus",
+   "root": {
+    "lang": "la",
+    "word": "prōmptus",
+    "gloss": "brought out, ready"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "pronto",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "prompt",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "prōmptus",
+   "la_display": "prōmptus",
+   "gloss": "brought out, ready",
+   "note_en": "pronto? – the Italian 'hello' on the phone: 'ready?'."
+  },
+  {
+   "id": "la:cresco",
+   "root": {
+    "lang": "la",
+    "word": "crēscere, crēscō",
+    "gloss": "to grow"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "crescita",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "crescent",
+      "type": "from"
+     },
+     {
+      "w": "increase",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "crēscō",
+   "la_display": "crēscere, crēscō",
+   "gloss": "to grow"
+  },
+  {
+   "id": "gem:parruk",
+   "root": {
+    "lang": "gem",
+    "word": "*parruk",
+    "gloss": "enclosure"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "parco",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "park",
+      "type": "from"
+     },
+     {
+      "w": "paddock",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Pferch",
+      "type": "cog"
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:serius",
+   "root": {
+    "lang": "la",
+    "word": "sērius",
+    "gloss": "earnest"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "serio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "serious",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "seriös",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "sērius",
+   "la_display": "sērius",
+   "gloss": "earnest"
+  },
+  {
+   "id": "la:quatio",
+   "root": {
+    "lang": "la",
+    "word": "quatere, quatiō",
+    "gloss": "to shake"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "discussione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "discussion",
+      "type": "from"
+     },
+     {
+      "w": "percussion",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Diskussion",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "dyskusja",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "quatiō",
+   "la_display": "quatere, quatiō",
+   "gloss": "to shake"
+  },
+  {
+   "id": "la:fiducia",
+   "root": {
+    "lang": "la",
+    "word": "fīdūcia",
+    "gloss": "trust (fidēs)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "fiducia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "fiduciary",
+      "type": "from"
+     },
+     {
+      "w": "faith",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "fīdūcia",
+   "la_display": "fīdūcia",
+   "gloss": "trust (fidēs)"
+  },
+  {
+   "id": "la:filum",
+   "root": {
+    "lang": "la",
+    "word": "fīlum",
+    "gloss": "thread"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "profilo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "profile",
+      "type": "from"
+     },
+     {
+      "w": "file",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "fīlum",
+   "la_display": "fīlum",
+   "gloss": "thread"
+  },
+  {
+   "id": "grc:κολαφος",
+   "root": {
+    "lang": "grc",
+    "word": "κόλαφος",
+    "gloss": "punch"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "colpo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "coup",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "A coup d'état is a 'blow' against the state."
+  },
+  {
+   "id": "gem:bank",
+   "root": {
+    "lang": "gem",
+    "word": "*bank",
+    "gloss": "bench"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "banca",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "bank",
+      "type": "cog"
+     },
+     {
+      "w": "bench",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Bank",
+      "type": "cog"
+     }
+    ]
+   },
+   "note_en": "Money changers worked at benches – the bank is a bench."
+  },
+  {
+   "id": "la:commentum",
+   "root": {
+    "lang": "la",
+    "word": "commentum",
+    "gloss": "invention, note"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "commento",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "comment",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "commentum",
+   "la_display": "commentum",
+   "gloss": "invention, note"
+  },
+  {
+   "id": "la:comes",
+   "root": {
+    "lang": "la",
+    "word": "comes, comitis",
+    "gloss": "companion"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "conte",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "count",
+      "type": "from"
+     },
+     {
+      "w": "county",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "comes",
+   "la_display": "comes, comitis",
+   "gloss": "companion",
+   "note_en": "A count was the king's companion."
+  },
+  {
+   "id": "la:concipio",
+   "root": {
+    "lang": "la",
+    "word": "concipere, concipiō",
+    "gloss": "to take in, conceive"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "concetto",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "concept",
+      "type": "from"
+     },
+     {
+      "w": "conceive",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "concipiō",
+   "la_display": "concipere, concipiō",
+   "gloss": "to take in, conceive"
+  },
+  {
+   "id": "la:peccatum",
+   "root": {
+    "lang": "la",
+    "word": "peccātum",
+    "gloss": "sin"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "peccato",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "peccadillo",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "peccātum",
+   "la_display": "peccātum",
+   "gloss": "sin",
+   "note_en": "Che peccato! = what a pity (literally: what a sin)."
+  },
+  {
+   "id": "la:quantitas",
+   "root": {
+    "lang": "la",
+    "word": "quantitās",
+    "gloss": "amount"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "quantità",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "quantity",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "quantitās",
+   "la_display": "quantitās",
+   "gloss": "amount"
+  },
+  {
+   "id": "la:religio",
+   "root": {
+    "lang": "la",
+    "word": "religiō",
+    "gloss": "religion, scruple"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "religione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "religion",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Religion",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "religia",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "religiō",
+   "la_display": "religiō",
+   "gloss": "religion, scruple"
+  },
+  {
+   "id": "grc:συνδικος",
+   "root": {
+    "lang": "grc",
+    "word": "σύνδικος",
+    "gloss": "advocate"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "sindaco",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "syndicate",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:tribunal",
+   "root": {
+    "lang": "la",
+    "word": "tribūnal",
+    "gloss": "judges' platform"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "tribunale",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "tribunal",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Tribunal",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "tribūnal",
+   "la_display": "tribūnal",
+   "gloss": "judges' platform"
+  },
+  {
+   "id": "grc:βαλανειον",
+   "root": {
+    "lang": "grc",
+    "word": "βαλανεῖον",
+    "gloss": "bath"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "bagno",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "μπάνιο",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "Greek μπάνιο is a 'returnee': it came back from Italian bagno."
+  },
+  {
+   "id": "grc:κατηγορια",
+   "root": {
+    "lang": "grc",
+    "word": "κατηγορία",
+    "gloss": "accusation, statement"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "categoria",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "category",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kategorie",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "kategoria",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "el": [
+     {
+      "w": "κατηγορία",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:ambio",
+   "root": {
+    "lang": "la",
+    "word": "ambīre, ambiō",
+    "gloss": "to go around"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "ambiente",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "ambient",
+      "type": "from"
+     },
+     {
+      "w": "ambition",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "ambiō",
+   "la_display": "ambīre, ambiō",
+   "gloss": "to go around",
+   "note_en": "Ambition was 'going around' asking for votes."
+  },
+  {
+   "id": "la:pellis",
+   "root": {
+    "lang": "la",
+    "word": "pellis",
+    "gloss": "skin, hide"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "pelle",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Pelz",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "pellis",
+   "la_display": "pellis",
+   "gloss": "skin, hide"
+  },
+  {
+   "id": "grc:θεωρια",
+   "root": {
+    "lang": "grc",
+    "word": "θεωρία",
+    "gloss": "looking at"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "teoria",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "theory",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Theorie",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "teoria",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "el": [
+     {
+      "w": "θεωρία",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:violentia",
+   "root": {
+    "lang": "la",
+    "word": "violentia",
+    "gloss": "force"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "violenza",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "violence",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "violentia",
+   "la_display": "violentia",
+   "gloss": "force"
+  },
+  {
+   "id": "la:privatus",
+   "root": {
+    "lang": "la",
+    "word": "prīvātus",
+    "gloss": "set apart, private"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "privato",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "private",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "privat",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "prywatny",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "prīvātus",
+   "la_display": "prīvātus",
+   "gloss": "set apart, private"
+  },
+  {
+   "id": "la:spiritus",
+   "root": {
+    "lang": "la",
+    "word": "spīritus",
+    "gloss": "breath"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "spirito",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "spirit",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Spiritus",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "spīritus",
+   "la_display": "spīritus",
+   "gloss": "breath"
+  },
+  {
+   "id": "la:integer",
+   "root": {
+    "lang": "la",
+    "word": "integer",
+    "gloss": "untouched, whole"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "intero",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "entire",
+      "type": "from"
+     },
+     {
+      "w": "integer",
+      "type": "from"
+     },
+     {
+      "w": "integrity",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "integer",
+   "la_display": "integer",
+   "gloss": "untouched, whole"
+  },
+  {
+   "id": "grc:οργανον",
+   "root": {
+    "lang": "grc",
+    "word": "ὄργανον",
+    "gloss": "tool, instrument"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "organizzazione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "organ",
+      "type": "from"
+     },
+     {
+      "w": "organisation",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Organisation",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "organizacja",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "οργάνωση",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:membrum",
+   "root": {
+    "lang": "la",
+    "word": "membrum",
+    "gloss": "limb"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "membro",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "member",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "membrum",
+   "la_display": "membrum",
+   "gloss": "limb"
+  },
+  {
+   "id": "la:tego",
+   "root": {
+    "lang": "la",
+    "word": "tegere, tegō",
+    "gloss": "to cover"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "protezione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "protect",
+      "type": "from"
+     },
+     {
+      "w": "protection",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "tegō",
+   "la_display": "tegere, tegō",
+   "gloss": "to cover"
+  },
+  {
+   "id": "la:velox",
+   "root": {
+    "lang": "la",
+    "word": "vēlōx",
+    "gloss": "fast"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "velocità",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "veloce",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "velocity",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "vēlōx",
+   "la_display": "vēlōx",
+   "gloss": "fast"
+  },
+  {
+   "id": "la:male_habitus",
+   "root": {
+    "lang": "la",
+    "word": "male habitus",
+    "gloss": "in a bad state"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "malattia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "malady",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "male habitus",
+   "la_display": "male habitus",
+   "gloss": "in a bad state"
+  },
+  {
+   "id": "grc:χαρακτηρ",
+   "root": {
+    "lang": "grc",
+    "word": "χαρακτήρ",
+    "gloss": "engraved mark"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "carattere",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "character",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Charakter",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "charakter",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "el": [
+     {
+      "w": "χαρακτήρας",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:duplus",
+   "root": {
+    "lang": "la",
+    "word": "duplus",
+    "gloss": "double"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "doppio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "double",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "doppelt",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "duplus",
+   "la_display": "duplus",
+   "gloss": "double"
+  },
+  {
+   "id": "la:anima",
+   "root": {
+    "lang": "la",
+    "word": "anima",
+    "gloss": "breath, soul"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "anima",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "animal",
+      "type": "from"
+     },
+     {
+      "w": "animate",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "anima",
+   "la_display": "anima",
+   "gloss": "breath, soul"
+  },
+  {
+   "id": "la:caro",
+   "root": {
+    "lang": "la",
+    "word": "carō, carnis",
+    "gloss": "meat, flesh"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "carne",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "carnival",
+      "type": "from"
+     },
+     {
+      "w": "carnivore",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "carō",
+   "la_display": "carō, carnis",
+   "gloss": "meat, flesh",
+   "note_en": "Carnival = carne levare, 'putting meat away' before Lent."
+  },
+  {
+   "id": "la:centum",
+   "root": {
+    "lang": "la",
+    "word": "centum",
+    "gloss": "hundred"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "cento",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "cent",
+      "type": "from"
+     },
+     {
+      "w": "century",
+      "type": "from"
+     },
+     {
+      "w": "percent",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Prozent",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "procent",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "centum",
+   "la_display": "centum",
+   "gloss": "hundred"
+  },
+  {
+   "id": "grc:μεθοδος",
+   "root": {
+    "lang": "grc",
+    "word": "μέθοδος",
+    "gloss": "way after"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "metodo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "method",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Methode",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "metoda",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "el": [
+     {
+      "w": "μέθοδος",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:τεχνη",
+   "root": {
+    "lang": "grc",
+    "word": "τέχνη",
+    "gloss": "craft, art"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "tecnica",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "tecnico",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "tecnologia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "technique",
+      "type": "from"
+     },
+     {
+      "w": "technology",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Technik",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "technika",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "el": [
+     {
+      "w": "τεχνική",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:complexus",
+   "root": {
+    "lang": "la",
+    "word": "complexus",
+    "gloss": "embrace, joined together"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "complesso",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "complex",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "komplex",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "complexus",
+   "la_display": "complexus",
+   "gloss": "embrace, joined together"
+  },
+  {
+   "id": "la:rosa",
+   "root": {
+    "lang": "la",
+    "word": "rosa",
+    "gloss": "rose"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "rosa",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "rose",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Rose",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "róża",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "rosa",
+   "la_display": "rosa",
+   "gloss": "rose"
+  },
+  {
+   "id": "la:clavis",
+   "root": {
+    "lang": "la",
+    "word": "clāvis",
+    "gloss": "key"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "chiave",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "clavicle",
+      "type": "from"
+     },
+     {
+      "w": "clef",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Klavier",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "clāvis",
+   "la_display": "clāvis",
+   "gloss": "key",
+   "note_en": "A Klavier is a 'thing with keys'."
+  },
+  {
+   "id": "grc:φαινομενον",
+   "root": {
+    "lang": "grc",
+    "word": "φαινόμενον",
+    "gloss": "what appears"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "fenomeno",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "phenomenon",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Phänomen",
+      "type": "from"
+     }
+    ],
+    "el": [
+     {
+      "w": "φαινόμενο",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:argumentum",
+   "root": {
+    "lang": "la",
+    "word": "argūmentum",
+    "gloss": "proof"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "argomento",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "argument",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Argument",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "argument",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "argūmentum",
+   "la_display": "argūmentum",
+   "gloss": "proof"
+  },
+  {
+   "id": "la:comparo",
+   "root": {
+    "lang": "la",
+    "word": "comparāre, comparō",
+    "gloss": "to get, procure"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "comprare",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "comparō",
+   "la_display": "comparāre, comparō",
+   "gloss": "to get, procure",
+   "note_en": "comprare = comparare, 'to procure' – shopping."
+  },
+  {
+   "id": "ar:sifr",
+   "root": {
+    "lang": "ar",
+    "word": "ṣifr",
+    "gloss": "empty, nothing"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "zero",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "zero",
+      "type": "from"
+     },
+     {
+      "w": "cipher",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Ziffer",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "zero",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "Through Italian zefiro → zero, with the Arabic numbers."
+  },
+  {
+   "id": "la:internus",
+   "root": {
+    "lang": "la",
+    "word": "internus",
+    "gloss": "inner"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "interno",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "internal",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "intern",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "internus",
+   "la_display": "internus",
+   "gloss": "inner"
+  },
+  {
+   "id": "la:cella",
+   "root": {
+    "lang": "la",
+    "word": "cella",
+    "gloss": "small room"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "cellulare",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "cell",
+      "type": "from"
+     },
+     {
+      "w": "cellular",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Zelle",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "cella",
+   "la_display": "cella",
+   "gloss": "small room"
+  },
+  {
+   "id": "la:condicio",
+   "root": {
+    "lang": "la",
+    "word": "condiciō",
+    "gloss": "agreement, terms"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "condizione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "condition",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "condiciō",
+   "la_display": "condiciō",
+   "gloss": "agreement, terms"
+  },
+  {
+   "id": "la:deorsum",
+   "root": {
+    "lang": "la",
+    "word": "deōrsum",
+    "gloss": "downward"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "giù",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "deōrsum",
+   "la_display": "deōrsum",
+   "gloss": "downward",
+   "note_en": "giù comes from deorsum, 'downward'."
+  },
+  {
+   "id": "la:examen",
+   "root": {
+    "lang": "la",
+    "word": "exāmen",
+    "gloss": "weighing"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "esame",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "exam",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Examen",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "exāmen",
+   "la_display": "exāmen",
+   "gloss": "weighing"
+  },
+  {
+   "id": "la:carrus",
+   "root": {
+    "lang": "la",
+    "word": "carrus",
+    "gloss": "wagon (from Gaulish)"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "carriera",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "carico",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "carica",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "car",
+      "type": "from"
+     },
+     {
+      "w": "career",
+      "type": "from"
+     },
+     {
+      "w": "carry",
+      "type": "from"
+     },
+     {
+      "w": "charge",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Karre",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "carrus",
+   "la_display": "carrus",
+   "gloss": "wagon (from Gaulish)",
+   "note_en": "A career was a racetrack for chariots."
+  },
+  {
+   "id": "la:cerebellum",
+   "root": {
+    "lang": "la",
+    "word": "cerebellum",
+    "gloss": "little brain"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "cervello",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "cerebral",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "cerebellum",
+   "la_display": "cerebellum",
+   "gloss": "little brain"
+  },
+  {
+   "id": "grc:δημοκρατια",
+   "root": {
+    "lang": "grc",
+    "word": "δημοκρατία",
+    "gloss": "rule of the people"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "democrazia",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "democracy",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Demokratie",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "demokracja",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "el": [
+     {
+      "w": "δημοκρατία",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:επεισοδιον",
+   "root": {
+    "lang": "grc",
+    "word": "ἐπεισόδιον",
+    "gloss": "added part"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "episodio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "episode",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Episode",
+      "type": "from"
+     }
+    ],
+    "el": [
+     {
+      "w": "επεισόδιο",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:veneris_dies",
+   "root": {
+    "lang": "la",
+    "word": "Veneris diēs",
+    "gloss": "Venus's day"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "venerdì",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "Veneris diēs",
+   "la_display": "Veneris diēs",
+   "gloss": "Venus's day",
+   "note_en": "venerdì is Venus's day; English Friday is Frigg's day – the Germanic Venus."
+  },
+  {
+   "id": "la:post_meridiem",
+   "root": {
+    "lang": "la",
+    "word": "post merīdiem",
+    "gloss": "after midday"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "pomeriggio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "p.m.",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "post merīdiem",
+   "la_display": "post merīdiem",
+   "gloss": "after midday",
+   "note_en": "pomeriggio is literally p.m.: post meridiem."
+  },
+  {
+   "id": "la:singulus",
+   "root": {
+    "lang": "la",
+    "word": "singulus",
+    "gloss": "one by one"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "singolo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "single",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "singulus",
+   "la_display": "singulus",
+   "gloss": "one by one"
+  },
+  {
+   "id": "la:inferior",
+   "root": {
+    "lang": "la",
+    "word": "īnferior",
+    "gloss": "lower"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "inferiore",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "inferior",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "īnferior",
+   "la_display": "īnferior",
+   "gloss": "lower"
+  },
+  {
+   "id": "la:cooperio",
+   "root": {
+    "lang": "la",
+    "word": "cooperīre, cooperiō",
+    "gloss": "to cover"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "scoprire",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "discover",
+      "type": "from"
+     },
+     {
+      "w": "cover",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "cooperiō",
+   "la_display": "cooperīre, cooperiō",
+   "gloss": "to cover"
+  },
+  {
+   "id": "la:victima",
+   "root": {
+    "lang": "la",
+    "word": "victima",
+    "gloss": "sacrificial animal"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "vittima",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "victim",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "victima",
+   "la_display": "victima",
+   "gloss": "sacrificial animal"
+  },
+  {
+   "id": "la:ob_portum",
+   "root": {
+    "lang": "la",
+    "word": "ob portum",
+    "gloss": "towards the harbour"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "opportunità",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "opportunity",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "ob portum",
+   "la_display": "ob portum",
+   "gloss": "towards the harbour",
+   "note_en": "An opportunity was a wind blowing 'towards the harbour'."
+  },
+  {
+   "id": "la:profiteor",
+   "root": {
+    "lang": "la",
+    "word": "profitērī, profiteor",
+    "gloss": "to declare publicly"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "professore",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "professor",
+      "type": "from"
+     },
+     {
+      "w": "profess",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Professor",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "profesor",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "profiteor",
+   "la_display": "profitērī, profiteor",
+   "gloss": "to declare publicly"
   }
  ],
  "index": {
@@ -35222,7 +40149,7 @@
   ],
   "la:liber": [
    "la:liber",
-   "la:liber"
+   "la:liber-2"
   ],
   "it:libro": [
    "la:liber"
@@ -35377,7 +40304,7 @@
   ],
   "la:labor": [
    "la:labor",
-   "la:labor"
+   "la:labor-2"
   ],
   "la:ceterus": [
    "la:ceterus"
@@ -35987,7 +40914,7 @@
    "la:vinea"
   ],
   "it:lavoro": [
-   "la:labor"
+   "la:labor-2"
   ],
   "la:comoedia": [
    "la:comoedia"
@@ -37742,7 +42669,7 @@
    "la:gloria"
   ],
   "it:libero": [
-   "la:liber"
+   "la:liber-2"
   ],
   "la:miser": [
    "la:miser"
@@ -38557,7 +43484,8 @@
    "la:fateor"
   ],
   "pl:profesor": [
-   "la:fateor"
+   "la:fateor",
+   "la:profiteor"
   ],
   "la:occido": [
    "la:occido"
@@ -40313,6 +45241,813 @@
   ],
   "it:stato": [
    "la:status"
+  ],
+  "it:video": [
+   "la:video"
+  ],
+  "it:vista": [
+   "la:video"
+  ],
+  "it:visita": [
+   "la:video"
+  ],
+  "it:visione": [
+   "la:video"
+  ],
+  "it:rivista": [
+   "la:video"
+  ],
+  "it:credo": [
+   "la:credo"
+  ],
+  "it:scritto": [
+   "la:scribo"
+  ],
+  "it:maggiore": [
+   "la:maior"
+  ],
+  "it:maggioranza": [
+   "la:maior"
+  ],
+  "it:ruolo": [
+   "la:rotulus"
+  ],
+  "it:diventare": [
+   "la:venio"
+  ],
+  "it:evento": [
+   "la:venio"
+  ],
+  "it:anzi": [
+   "la:ante"
+  ],
+  "it:incontro": [
+   "la:contra"
+  ],
+  "it:contrario": [
+   "la:contra"
+  ],
+  "it:basso": [
+   "la:bassus"
+  ],
+  "it:mattina": [
+   "la:matutinus"
+  ],
+  "it:facilmente": [
+   "la:facilis"
+  ],
+  "it:difficolta": [
+   "la:facilis"
+  ],
+  "it:canzone": [
+   "la:cano"
+  ],
+  "it:giustizia": [
+   "la:iustus"
+  ],
+  "it:effetto": [
+   "la:facio"
+  ],
+  "it:perfetto": [
+   "la:facio"
+  ],
+  "it:noto": [
+   "la:nosco"
+  ],
+  "it:conoscenza": [
+   "la:nosco"
+  ],
+  "it:scorso": [
+   "la:curro"
+  ],
+  "it:percorso": [
+   "la:curro"
+  ],
+  "it:concorso": [
+   "la:curro"
+  ],
+  "it:dubbio": [
+   "la:dubium"
+  ],
+  "it:evitare": [
+   "la:vito"
+  ],
+  "it:struttura": [
+   "la:struo"
+  ],
+  "it:costruzione": [
+   "la:struo"
+  ],
+  "it:strumento": [
+   "la:struo"
+  ],
+  "it:compagnia": [
+   "la:com_+_panis"
+  ],
+  "it:bianco": [
+   "gem:blank"
+  ],
+  "it:bianca": [
+   "gem:blank"
+  ],
+  "it:merito": [
+   "la:mereor"
+  ],
+  "it:normale": [
+   "la:norma"
+  ],
+  "it:enorme": [
+   "la:norma"
+  ],
+  "it:ministero": [
+   "la:minister"
+  ],
+  "it:amministrazione": [
+   "la:minister"
+  ],
+  "it:richiesta": [
+   "la:quaero"
+  ],
+  "it:comunicazione": [
+   "la:communis"
+  ],
+  "it:capacita": [
+   "la:capio"
+  ],
+  "it:caccia": [
+   "la:capio"
+  ],
+  "it:direzione": [
+   "la:dirigo"
+  ],
+  "it:diretto": [
+   "la:dirigo"
+  ],
+  "it:lasciare": [
+   "la:laxo"
+  ],
+  "it:interessante": [
+   "la:sum"
+  ],
+  "it:paio": [
+   "la:par"
+  ],
+  "pl:para": [
+   "la:par"
+  ],
+  "it:coppia": [
+   "la:copula"
+  ],
+  "it:origine": [
+   "la:origo"
+  ],
+  "it:originale": [
+   "la:origo"
+  ],
+  "it:bocca": [
+   "la:bucca"
+  ],
+  "it:edizione": [
+   "la:edo"
+  ],
+  "it:fase": [
+   "grc:φασις"
+  ],
+  "it:giocare": [
+   "la:iocus"
+  ],
+  "it:peggio": [
+   "la:peior"
+  ],
+  "it:attuale": [
+   "la:ago"
+  ],
+  "it:attualmente": [
+   "la:ago"
+  ],
+  "it:naturale": [
+   "la:natura"
+  ],
+  "it:sezione": [
+   "la:seco"
+  ],
+  "it:presa": [
+   "la:prehendo"
+  ],
+  "it:domenica": [
+   "la:dominus"
+  ],
+  "it:sabato": [
+   "grc:σαββατον"
+  ],
+  "pl:sobota": [
+   "grc:σαββατον"
+  ],
+  "el:σαββατο": [
+   "grc:σαββατον"
+  ],
+  "it:responsabilita": [
+   "la:respondeo"
+  ],
+  "it:responsabile": [
+   "la:respondeo"
+  ],
+  "it:sport": [
+   "la:porto"
+  ],
+  "it:supporto": [
+   "la:porto"
+  ],
+  "it:proposta": [
+   "la:pono"
+  ],
+  "it:proposito": [
+   "la:pono"
+  ],
+  "it:disposizione": [
+   "la:pono"
+  ],
+  "it:posta": [
+   "la:pono"
+  ],
+  "it:disponibile": [
+   "la:pono"
+  ],
+  "it:accesso": [
+   "la:cedo"
+  ],
+  "it:analisi": [
+   "grc:αναλυσις"
+  ],
+  "it:materiale": [
+   "la:materia"
+  ],
+  "it:materia": [
+   "la:materia"
+  ],
+  "it:uscita": [
+   "la:exeo"
+  ],
+  "it:arrivo": [
+   "la:ripa"
+  ],
+  "it:distanza": [
+   "la:sto"
+  ],
+  "it:stazione": [
+   "la:sto"
+  ],
+  "it:costo": [
+   "la:sto"
+  ],
+  "it:resistenza": [
+   "la:sto"
+  ],
+  "it:pagare": [
+   "la:paco"
+  ],
+  "it:pagamento": [
+   "la:paco"
+  ],
+  "it:palazzo": [
+   "la:palatium"
+  ],
+  "it:lega": [
+   "la:ligo"
+  ],
+  "it:obiettivo": [
+   "la:iacio"
+  ],
+  "it:oggetto": [
+   "la:iacio"
+  ],
+  "it:area": [
+   "la:area"
+  ],
+  "it:economico": [
+   "grc:oikos"
+  ],
+  "it:capelli": [
+   "la:capillus"
+  ],
+  "it:necessita": [
+   "la:necesse"
+  ],
+  "it:santa": [
+   "la:sanctus"
+  ],
+  "it:santo": [
+   "la:sanctus"
+  ],
+  "it:misura": [
+   "la:mensura"
+  ],
+  "it:provare": [
+   "la:probo"
+  ],
+  "it:canale": [
+   "la:canalis"
+  ],
+  "it:battaglia": [
+   "la:battuo"
+  ],
+  "it:est": [
+   "gem:austra-"
+  ],
+  "it:peso": [
+   "la:penso"
+  ],
+  "it:funzione": [
+   "la:fungor"
+  ],
+  "it:lontano": [
+   "la:longus"
+  ],
+  "it:costituzione": [
+   "la:statuo"
+  ],
+  "it:pezzo": [
+   "la:pettia"
+  ],
+  "it:contatto": [
+   "la:tango"
+  ],
+  "it:impossibile": [
+   "la:possum"
+  ],
+  "it:potenza": [
+   "la:possum"
+  ],
+  "it:massa": [
+   "grc:μαζα"
+  ],
+  "it:opinione": [
+   "la:opinio"
+  ],
+  "it:ottimo": [
+   "la:optimus"
+  ],
+  "it:umano": [
+   "la:humanus"
+  ],
+  "it:utile": [
+   "la:utor"
+  ],
+  "it:inutile": [
+   "la:utor"
+  ],
+  "it:decisione": [
+   "la:caedo"
+  ],
+  "it:raggiungere": [
+   "la:iungo"
+  ],
+  "it:raccolta": [
+   "la:colligo"
+  ],
+  "it:unita": [
+   "la:unus"
+  ],
+  "it:unione": [
+   "la:unus"
+  ],
+  "it:energia": [
+   "grc:ενεργεια"
+  ],
+  "pl:energia": [
+   "grc:ενεργεια"
+  ],
+  "it:permesso": [
+   "la:mitto"
+  ],
+  "it:missione": [
+   "la:mitto"
+  ],
+  "it:comitato": [
+   "la:mitto"
+  ],
+  "it:sala": [
+   "gem:sal"
+  ],
+  "it:aumento": [
+   "la:augeo"
+  ],
+  "it:figura": [
+   "la:figura"
+  ],
+  "it:critica": [
+   "grc:κρισις"
+  ],
+  "it:pronto": [
+   "la:promptus"
+  ],
+  "it:continuare": [
+   "la:teneo"
+  ],
+  "it:continuo": [
+   "la:teneo"
+  ],
+  "it:contenuto": [
+   "la:teneo"
+  ],
+  "it:mantenere": [
+   "la:teneo"
+  ],
+  "it:crescita": [
+   "la:cresco"
+  ],
+  "it:parco": [
+   "gem:parruk"
+  ],
+  "it:seguente": [
+   "la:sequor"
+  ],
+  "it:conseguenza": [
+   "la:sequor"
+  ],
+  "it:indietro": [
+   "la:retro"
+  ],
+  "it:serio": [
+   "la:serius"
+  ],
+  "it:discussione": [
+   "la:quatio"
+  ],
+  "it:prego": [
+   "la:precor"
+  ],
+  "it:creato": [
+   "la:creo"
+  ],
+  "it:fiducia": [
+   "la:fiducia"
+  ],
+  "it:profilo": [
+   "la:filum"
+  ],
+  "it:colpo": [
+   "grc:κολαφος"
+  ],
+  "it:passaggio": [
+   "la:passus"
+  ],
+  "it:banca": [
+   "gem:bank"
+  ],
+  "it:commento": [
+   "la:commentum"
+  ],
+  "it:conte": [
+   "la:comes"
+  ],
+  "it:iniziare": [
+   "la:ineo"
+  ],
+  "it:scegliere": [
+   "la:eligo"
+  ],
+  "it:elettorale": [
+   "la:eligo"
+  ],
+  "it:popolare": [
+   "la:populus"
+  ],
+  "it:pubblicazione": [
+   "la:populus"
+  ],
+  "it:pubblicita": [
+   "la:populus"
+  ],
+  "it:chiamata": [
+   "la:clamo"
+  ],
+  "it:chiamare": [
+   "la:clamo"
+  ],
+  "it:computer": [
+   "la:computo"
+  ],
+  "it:concetto": [
+   "la:concipio"
+  ],
+  "it:peccato": [
+   "la:peccatum"
+  ],
+  "it:quantita": [
+   "la:quantitas"
+  ],
+  "it:religione": [
+   "la:religio"
+  ],
+  "it:riforma": [
+   "la:forma"
+  ],
+  "it:informazione": [
+   "la:forma"
+  ],
+  "it:sindaco": [
+   "grc:συνδικος"
+  ],
+  "it:tribunale": [
+   "la:tribunal"
+  ],
+  "it:vendita": [
+   "la:vendo"
+  ],
+  "it:bagno": [
+   "grc:βαλανειον"
+  ],
+  "el:μπανιο": [
+   "grc:βαλανειον"
+  ],
+  "it:mandato": [
+   "la:mando"
+  ],
+  "it:categoria": [
+   "grc:κατηγορια"
+  ],
+  "it:ambiente": [
+   "la:ambio"
+  ],
+  "it:pelle": [
+   "la:pellis"
+  ],
+  "it:associazione": [
+   "la:socius"
+  ],
+  "it:decreto": [
+   "la:cerno"
+  ],
+  "it:significato": [
+   "la:signum"
+  ],
+  "it:teoria": [
+   "grc:θεωρια"
+  ],
+  "it:violenza": [
+   "la:violentia"
+  ],
+  "it:legale": [
+   "la:lex"
+  ],
+  "it:privato": [
+   "la:privatus"
+  ],
+  "it:spettacolo": [
+   "la:specto"
+  ],
+  "it:spirito": [
+   "la:spiritus"
+  ],
+  "it:amica": [
+   "la:amicus"
+  ],
+  "it:contesto": [
+   "la:texo"
+  ],
+  "it:intero": [
+   "la:integer"
+  ],
+  "it:offerta": [
+   "la:offero"
+  ],
+  "it:organizzazione": [
+   "grc:οργανον"
+  ],
+  "pl:organizacja": [
+   "grc:οργανον"
+  ],
+  "it:pressione": [
+   "la:premo"
+  ],
+  "it:espressione": [
+   "la:premo"
+  ],
+  "it:partecipazione": [
+   "la:pars"
+  ],
+  "it:dipartimento": [
+   "la:pars"
+  ],
+  "it:coraggio": [
+   "la:cor"
+  ],
+  "it:membro": [
+   "la:membrum"
+  ],
+  "it:protezione": [
+   "la:tego"
+  ],
+  "it:velocita": [
+   "la:velox"
+  ],
+  "it:veloce": [
+   "la:velox"
+  ],
+  "it:malattia": [
+   "la:male_habitus"
+  ],
+  "it:carattere": [
+   "grc:χαρακτηρ"
+  ],
+  "it:doppio": [
+   "la:duplus"
+  ],
+  "it:anima": [
+   "la:anima"
+  ],
+  "it:carne": [
+   "la:caro"
+  ],
+  "it:cento": [
+   "la:centum"
+  ],
+  "it:femminile": [
+   "la:femina"
+  ],
+  "it:giornale": [
+   "la:diurnum"
+  ],
+  "it:metodo": [
+   "grc:μεθοδος"
+  ],
+  "it:tecnica": [
+   "grc:τεχνη"
+  ],
+  "it:tecnico": [
+   "grc:τεχνη"
+  ],
+  "it:tecnologia": [
+   "grc:τεχνη"
+  ],
+  "it:complesso": [
+   "la:complexus"
+  ],
+  "it:rosa": [
+   "la:rosa"
+  ],
+  "pl:roza": [
+   "la:rosa"
+  ],
+  "it:chiave": [
+   "la:clavis"
+  ],
+  "it:fenomeno": [
+   "grc:φαινομενον"
+  ],
+  "it:argomento": [
+   "la:argumentum"
+  ],
+  "it:bellezza": [
+   "la:bellus"
+  ],
+  "it:comprare": [
+   "la:comparo"
+  ],
+  "it:immediatamente": [
+   "la:medius"
+  ],
+  "it:zero": [
+   "ar:sifr"
+  ],
+  "pl:zero": [
+   "ar:sifr"
+  ],
+  "it:interno": [
+   "la:internus"
+  ],
+  "it:cellulare": [
+   "la:cella"
+  ],
+  "it:condizione": [
+   "la:condicio"
+  ],
+  "it:giu": [
+   "la:deorsum"
+  ],
+  "it:attesa": [
+   "la:tendo"
+  ],
+  "it:documento": [
+   "la:doceo"
+  ],
+  "it:fondamentale": [
+   "la:fundus"
+  ],
+  "it:notare": [
+   "la:nota"
+  ],
+  "it:traduzione": [
+   "la:duco"
+  ],
+  "it:volonta": [
+   "la:volo"
+  ],
+  "it:chiuso": [
+   "la:claudo"
+  ],
+  "it:esame": [
+   "la:examen"
+  ],
+  "it:capitano": [
+   "la:caput"
+  ],
+  "it:carriera": [
+   "la:carrus"
+  ],
+  "it:carico": [
+   "la:carrus"
+  ],
+  "it:carica": [
+   "la:carrus"
+  ],
+  "it:cervello": [
+   "la:cerebellum"
+  ],
+  "it:democrazia": [
+   "grc:δημοκρατια"
+  ],
+  "it:episodio": [
+   "grc:επεισοδιον"
+  ],
+  "it:venerdi": [
+   "la:veneris_dies"
+  ],
+  "it:operazione": [
+   "la:opus"
+  ],
+  "it:trattato": [
+   "la:traho"
+  ],
+  "it:tratta": [
+   "la:traho"
+  ],
+  "it:treno": [
+   "la:traho"
+  ],
+  "it:album": [
+   "la:albus"
+  ],
+  "it:certamente": [
+   "la:certus"
+  ],
+  "it:commerciale": [
+   "la:merx"
+  ],
+  "it:commercio": [
+   "la:merx"
+  ],
+  "it:pomeriggio": [
+   "la:post_meridiem"
+  ],
+  "it:singolo": [
+   "la:singulus"
+  ],
+  "it:affrontare": [
+   "la:frons"
+  ],
+  "it:inferiore": [
+   "la:inferior"
+  ],
+  "it:letteratura": [
+   "la:littera"
+  ],
+  "it:ospedale": [
+   "la:hospes"
+  ],
+  "pl:hotel": [
+   "la:hospes"
+  ],
+  "it:perdita": [
+   "la:perdo"
+  ],
+  "it:rivoluzione": [
+   "la:volvo"
+  ],
+  "it:scoprire": [
+   "la:cooperio"
+  ],
+  "it:tentativo": [
+   "la:tempto"
+  ],
+  "it:vittima": [
+   "la:victima"
+  ],
+  "it:opportunita": [
+   "la:ob_portum"
+  ],
+  "it:passione": [
+   "la:patior"
+  ],
+  "it:personaggio": [
+   "la:persona"
+  ],
+  "it:regionale": [
+   "la:rego"
+  ],
+  "it:professore": [
+   "la:profiteor"
   ]
  },
  "false_friends": {
