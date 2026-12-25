@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "how_to_apply": "Show on the card BACK only (after answering), collapsed as a '🌳 Family' chip; also in the vocabulary list and Ask. index['<lang>:<lemma without accents, lowercase>'] → family ids. Show the root (root.lang word + gloss; la = Latin, grc = Ancient Greek, gem = Germanic, de, tr, ar, fa, zh, nah, hu, hr, en) and members for the languages the learner picked in the setting (any of it, pl, el, la, en, de; default: studied languages + English + German). Max 3 members per language. Types: from = ← from Latin, gr = Latin took it from Greek, cog = ~ same Indo-European root, rel = related. Members with deck:true are tappable (open that card if the learner studies the language). false_friends: show '⚠ False friend' on that word's card back. Setting: Off / Latin roots only / On + language choice.",
- "count": 1158,
+ "count": 1216,
  "families": [
   {
    "id": "la:aperio",
@@ -253,12 +253,27 @@
       "w": "okulary",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "oko",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "ocular",
       "type": "rel"
+     },
+     {
+      "w": "eye",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Auge",
+      "type": "cog"
      }
     ]
    }
@@ -308,6 +323,10 @@
      {
       "w": "interesting",
       "type": "from"
+     },
+     {
+      "w": "be",
+      "type": "cog"
      }
     ],
     "de": [
@@ -318,6 +337,10 @@
      {
       "w": "Interesse",
       "type": "from"
+     },
+     {
+      "w": "bin",
+      "type": "cog"
      }
     ],
     "pl": [
@@ -325,6 +348,18 @@
       "w": "interes",
       "type": "from",
       "deck": false
+     },
+     {
+      "w": "być",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "είμαι",
+      "type": "cog",
+      "deck": true
      }
     ]
    },
@@ -1339,6 +1374,11 @@
       "w": "plenarny",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "pełny",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -1349,6 +1389,10 @@
      {
       "w": "plenary",
       "type": "rel"
+     },
+     {
+      "w": "full",
+      "type": "cog"
      }
     ],
     "de": [
@@ -1356,8 +1400,16 @@
       "w": "voll",
       "type": "cog"
      }
+    ],
+    "el": [
+     {
+      "w": "πληρώνω",
+      "type": "cog",
+      "deck": true
+     }
     ]
-   }
+   },
+   "note_en": "To pay (πληρώνω) is 'to make full'."
   },
   {
    "id": "la:poculum",
@@ -2036,8 +2088,22 @@
       "w": "zeigen",
       "type": "cog"
      }
+    ],
+    "el": [
+     {
+      "w": "δείχνω",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "teach",
+      "type": "cog"
+     }
     ]
-   }
+   },
+   "note_en": "δείχνω (show) ~ dicere ~ zeigen: one root 'to point out'."
   },
   {
    "id": "la:vos",
@@ -2582,8 +2648,22 @@
       "w": "verify",
       "type": "rel"
      }
+    ],
+    "pl": [
+     {
+      "w": "wierzyć",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "wahr",
+      "type": "cog"
+     }
     ]
-   }
+   },
+   "note_en": "wierzyć (believe) = to hold something true."
   },
   {
    "id": "la:gaudeo",
@@ -2748,6 +2828,23 @@
      {
       "w": "diurnal",
       "type": "rel"
+     }
+    ],
+    "pl": [
+     {
+      "w": "dzień",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "dziś",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "dzisiaj",
+      "type": "cog",
+      "deck": true
      }
     ]
    }
@@ -2981,6 +3078,11 @@
       "w": "mila",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "milion",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -3466,6 +3568,21 @@
      {
       "w": "magnitude",
       "type": "rel"
+     },
+     {
+      "w": "mega-",
+      "type": "from"
+     },
+     {
+      "w": "megaphone",
+      "type": "from"
+     }
+    ],
+    "el": [
+     {
+      "w": "μεγάλος",
+      "type": "cog",
+      "deck": true
      }
     ]
    }
@@ -3565,6 +3682,13 @@
      {
       "w": "domestic",
       "type": "rel"
+     }
+    ],
+    "el": [
+     {
+      "w": "δωμάτιο",
+      "type": "cog",
+      "deck": true
      }
     ]
    }
@@ -3879,6 +4003,16 @@
       "w": "widzieć",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "wiedzieć",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "powiedzieć",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -3897,9 +4031,18 @@
      {
       "w": "review",
       "type": "from"
+     },
+     {
+      "w": "wit",
+      "type": "cog"
+     },
+     {
+      "w": "wise",
+      "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "wiedzieć (know) and widzieć (see) are one root: knowing is having seen."
   },
   {
    "id": "la:noster",
@@ -4007,6 +4150,13 @@
       "w": "Klausur",
       "type": "from"
      }
+    ],
+    "el": [
+     {
+      "w": "κλείνω",
+      "type": "cog",
+      "deck": true
+     }
     ]
    }
   },
@@ -4043,6 +4193,11 @@
       "w": "δίνω",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "δώρο",
+      "type": "cog",
+      "deck": true
      }
     ],
     "pl": [
@@ -4055,6 +4210,11 @@
       "w": "data",
       "type": "from",
       "deck": false
+     },
+     {
+      "w": "dawać",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -5431,6 +5591,11 @@
       "w": "γένος",
       "type": "cog",
       "deck": false
+     },
+     {
+      "w": "γίνομαι",
+      "type": "cog",
+      "deck": true
      }
     ],
     "de": [
@@ -7626,6 +7791,23 @@
      {
       "w": "mortal",
       "type": "rel"
+     },
+     {
+      "w": "murder",
+      "type": "cog"
+     }
+    ],
+    "pl": [
+     {
+      "w": "śmierć",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Mord",
+      "type": "cog"
      }
     ]
    }
@@ -8075,12 +8257,27 @@
      {
       "w": "novice",
       "type": "rel"
+     },
+     {
+      "w": "new",
+      "type": "cog"
+     },
+     {
+      "w": "neon",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "neu",
       "type": "cog"
+     }
+    ],
+    "el": [
+     {
+      "w": "νέος",
+      "type": "cog",
+      "deck": true
      }
     ]
    }
@@ -9488,6 +9685,24 @@
      {
       "w": "offer",
       "type": "rel"
+     },
+     {
+      "w": "bear",
+      "type": "cog"
+     }
+    ],
+    "pl": [
+     {
+      "w": "brać",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "φέρνω",
+      "type": "cog",
+      "deck": true
      }
     ]
    }
@@ -10528,15 +10743,25 @@
       "w": "mentalny",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "pamiętać",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
      {
       "w": "mental",
       "type": "rel"
+     },
+     {
+      "w": "mind",
+      "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "pa-mięć = 'what stays in the mind'."
   },
   {
    "id": "la:vacca",
@@ -10828,6 +11053,11 @@
       "w": "τρία",
       "type": "cog",
       "deck": false
+     },
+     {
+      "w": "τρεις",
+      "type": "cog",
+      "deck": true
      }
     ]
    }
@@ -12945,6 +13175,18 @@
      {
       "w": "mansion",
       "type": "rel"
+     }
+    ],
+    "el": [
+     {
+      "w": "μένω",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "περιμένω",
+      "type": "cog",
+      "deck": true
      }
     ]
    }
@@ -16418,6 +16660,13 @@
       "w": "beverage",
       "type": "rel"
      }
+    ],
+    "el": [
+     {
+      "w": "πίνω",
+      "type": "cog",
+      "deck": true
+     }
     ]
    }
   },
@@ -17752,6 +18001,16 @@
       "w": "stać",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "stan",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "stanąć",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -17778,6 +18037,10 @@
      {
       "w": "resist",
       "type": "from"
+     },
+     {
+      "w": "stand",
+      "type": "cog"
      }
     ],
     "de": [
@@ -17792,6 +18055,13 @@
      {
       "w": "kosten",
       "type": "from"
+     }
+    ],
+    "el": [
+     {
+      "w": "σταθμός",
+      "type": "cog",
+      "deck": true
      }
     ]
    },
@@ -19672,6 +19942,23 @@
      {
       "w": "plain",
       "type": "rel"
+     },
+     {
+      "w": "plan",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "plan",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Plan",
+      "type": "from"
      }
     ]
    }
@@ -21238,6 +21525,25 @@
       "w": "survive",
       "type": "rel"
      }
+    ],
+    "pl": [
+     {
+      "w": "żyć",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "życie",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "ζω",
+      "type": "cog",
+      "deck": true
+     }
     ]
    }
   },
@@ -21765,6 +22071,11 @@
     "pl": [
      {
       "w": "forma",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "informacja",
       "type": "from",
       "deck": true
      }
@@ -22781,6 +23092,10 @@
      {
       "w": "courage",
       "type": "from"
+     },
+     {
+      "w": "heart",
+      "type": "cog"
      }
     ],
     "de": [
@@ -22796,6 +23111,13 @@
     "el": [
      {
       "w": "καρδιά",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "pl": [
+     {
+      "w": "serce",
       "type": "cog",
       "deck": true
      }
@@ -23591,6 +23913,13 @@
       "w": "vier",
       "type": "cog"
      }
+    ],
+    "el": [
+     {
+      "w": "τέσσερα",
+      "type": "cog",
+      "deck": true
+     }
     ]
    }
   },
@@ -24111,12 +24440,23 @@
      {
       "w": "quintet",
       "type": "rel"
+     },
+     {
+      "w": "pentagon",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "fünf",
       "type": "cog"
+     }
+    ],
+    "el": [
+     {
+      "w": "πέντε",
+      "type": "cog",
+      "deck": true
      }
     ]
    }
@@ -24349,6 +24689,24 @@
      {
       "w": "precarious",
       "type": "rel"
+     }
+    ],
+    "pl": [
+     {
+      "w": "prosić",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "proszę",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "fragen",
+      "type": "cog"
      }
     ]
    },
@@ -25804,6 +26162,16 @@
       "w": "επτά",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "εβδομάδα",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "Σεπτέμβριος",
+      "type": "from",
+      "deck": true
      }
     ],
     "pl": [
@@ -26853,9 +27221,15 @@
       "w": "οκτώ",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "Οκτώβριος",
+      "type": "from",
+      "deck": true
      }
     ]
-   }
+   },
+   "note_en": "October was the eighth month of the old Roman year."
   },
   {
    "id": "la:scutum",
@@ -28224,6 +28598,11 @@
       "w": "φωτογραφία",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "γραφείο",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -28388,6 +28767,11 @@
       "w": "λεξικό",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "λέω",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -28398,11 +28782,23 @@
      {
       "w": "dyslexia",
       "type": "from"
+     },
+     {
+      "w": "logic",
+      "type": "from"
+     },
+     {
+      "w": "dialogue",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "Lexikon",
+      "type": "from"
+     },
+     {
+      "w": "Logik",
       "type": "from"
      }
     ],
@@ -28411,6 +28807,18 @@
       "w": "lessico",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "logica",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "pl": [
+     {
+      "w": "logika",
+      "type": "from",
+      "deck": false
      }
     ]
    }
@@ -28539,6 +28947,11 @@
       "w": "πολιτισμός",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "πολιτική",
+      "type": "from",
+      "deck": false
      }
     ],
     "en": [
@@ -28549,17 +28962,39 @@
      {
       "w": "metropolis",
       "type": "from"
+     },
+     {
+      "w": "police",
+      "type": "from"
+     },
+     {
+      "w": "policy",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "Politik",
       "type": "from"
+     },
+     {
+      "w": "Polizei",
+      "type": "from"
      }
     ],
     "it": [
      {
       "w": "politica",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "polizia",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "politico",
       "type": "from",
       "deck": true
      }
@@ -28572,6 +29007,11 @@
      },
      {
       "w": "polityczny",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "policja",
       "type": "from",
       "deck": true
      }
@@ -28888,6 +29328,16 @@
       "w": "παιδί",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "παίζω",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "παιχνίδι",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -28897,6 +29347,10 @@
      },
      {
       "w": "encyclopedia",
+      "type": "from"
+     },
+     {
+      "w": "pediatrician",
       "type": "from"
      }
     ],
@@ -29161,6 +29615,11 @@
       "w": "centro",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "centrale",
+      "type": "from",
+      "deck": true
      }
     ],
     "de": [
@@ -29175,7 +29634,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "The centre is where the compass point goes in."
   },
   {
    "id": "grc:mousike",
@@ -32871,71 +33331,6 @@
    }
   },
   {
-   "id": "grc:πολις",
-   "root": {
-    "lang": "grc",
-    "word": "πόλις",
-    "gloss": "city"
-   },
-   "members": {
-    "it": [
-     {
-      "w": "polizia",
-      "type": "from",
-      "deck": true
-     },
-     {
-      "w": "politico",
-      "type": "from",
-      "deck": true
-     }
-    ],
-    "en": [
-     {
-      "w": "police",
-      "type": "from"
-     },
-     {
-      "w": "politics",
-      "type": "from"
-     },
-     {
-      "w": "policy",
-      "type": "from"
-     }
-    ],
-    "de": [
-     {
-      "w": "Polizei",
-      "type": "from"
-     },
-     {
-      "w": "Politik",
-      "type": "from"
-     }
-    ],
-    "pl": [
-     {
-      "w": "policja",
-      "type": "from",
-      "deck": true
-     },
-     {
-      "w": "polityka",
-      "type": "from",
-      "deck": true
-     }
-    ],
-    "el": [
-     {
-      "w": "πολιτική",
-      "type": "from",
-      "deck": false
-     }
-    ]
-   }
-  },
-  {
    "id": "la:merx",
    "root": {
     "lang": "la",
@@ -33942,50 +34337,6 @@
    "note_en": "Football is calcio: kicking with the heel."
   },
   {
-   "id": "grc:κεντρον",
-   "root": {
-    "lang": "grc",
-    "word": "κέντρον",
-    "gloss": "sharp point"
-   },
-   "members": {
-    "it": [
-     {
-      "w": "centrale",
-      "type": "from",
-      "deck": true
-     }
-    ],
-    "en": [
-     {
-      "w": "centre",
-      "type": "from"
-     }
-    ],
-    "de": [
-     {
-      "w": "Zentrum",
-      "type": "from"
-     }
-    ],
-    "pl": [
-     {
-      "w": "centrum",
-      "type": "from",
-      "deck": true
-     }
-    ],
-    "el": [
-     {
-      "w": "κέντρο",
-      "type": "from",
-      "deck": true
-     }
-    ]
-   },
-   "note_en": "The centre is where the compass point goes in."
-  },
-  {
    "id": "la:perdo",
    "root": {
     "lang": "la",
@@ -34855,6 +35206,39 @@
      {
       "w": "cognition",
       "type": "from"
+     },
+     {
+      "w": "know",
+      "type": "cog"
+     },
+     {
+      "w": "diagnosis",
+      "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "znać",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "kennen",
+      "type": "cog"
+     }
+    ],
+    "el": [
+     {
+      "w": "γνωρίζω",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "συγγνώμη",
+      "type": "cog",
+      "deck": true
      }
     ]
    },
@@ -35019,6 +35403,13 @@
      {
       "w": "Leiste",
       "type": "cog"
+     }
+    ],
+    "pl": [
+     {
+      "w": "lista",
+      "type": "from",
+      "deck": true
      }
     ]
    }
@@ -36858,6 +37249,13 @@
       "w": "precise",
       "type": "from"
      }
+    ],
+    "pl": [
+     {
+      "w": "decyzja",
+      "type": "from",
+      "deck": true
+     }
     ]
    },
    "la": "caedō",
@@ -38115,12 +38513,20 @@
      {
       "w": "percent",
       "type": "from"
+     },
+     {
+      "w": "hundred",
+      "type": "cog"
      }
     ],
     "de": [
      {
       "w": "Prozent",
       "type": "from"
+     },
+     {
+      "w": "hundert",
+      "type": "cog"
      }
     ],
     "pl": [
@@ -38128,6 +38534,23 @@
       "w": "procent",
       "type": "from",
       "deck": false
+     },
+     {
+      "w": "sto",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "εκατό",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "εκατομμύριο",
+      "type": "cog",
+      "deck": true
      }
     ]
    },
@@ -38174,6 +38597,11 @@
       "w": "μέθοδος",
       "type": "from",
       "deck": false
+     },
+     {
+      "w": "οδηγώ",
+      "type": "from",
+      "deck": true
      }
     ]
    }
@@ -39012,6 +39440,1916 @@
    "la": "profiteor",
    "la_display": "profitērī, profiteor",
    "gloss": "to declare publicly"
+  },
+  {
+   "id": "la:castellum",
+   "root": {
+    "lang": "la",
+    "word": "castellum",
+    "gloss": "fort, castle"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "kościół",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "castle",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kastell",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "castello",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "castellum",
+   "la_display": "castellum",
+   "gloss": "fort, castle",
+   "note_en": "kościół (church) comes from castellum: the first churches were fortified."
+  },
+  {
+   "id": "la:minutus",
+   "root": {
+    "lang": "la",
+    "word": "minūtus",
+    "gloss": "small (minuere, to lessen)"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "minuta",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "minute",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Minute",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "minuto",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "minūtus",
+   "la_display": "minūtus",
+   "gloss": "small (minuere, to lessen)",
+   "note_en": "A minute is a 'small part' of the hour."
+  },
+  {
+   "id": "la:maius",
+   "root": {
+    "lang": "la",
+    "word": "Māius",
+    "gloss": "May (month of the goddess Maia)"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "maj",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "May",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Mai",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "maggio",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "el": [
+     {
+      "w": "Μάιος",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "Māius",
+   "la_display": "Māius",
+   "gloss": "May (month of the goddess Maia)"
+  },
+  {
+   "id": "grc:μετρον",
+   "root": {
+    "lang": "grc",
+    "word": "μέτρον",
+    "gloss": "measure"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "metr",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "metre",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Meter",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "metro",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "μέτρο",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "μετράω",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:υδωρ",
+   "root": {
+    "lang": "grc",
+    "word": "ὕδωρ",
+    "gloss": "water"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "woda",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "water",
+      "type": "cog"
+     },
+     {
+      "w": "hydrogen",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Wasser",
+      "type": "cog"
+     }
+    ],
+    "it": [
+     {
+      "w": "idraulico",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "woda, water and Wasser are cognates of Greek ὕδωρ (hydro-)."
+  },
+  {
+   "id": "gem:gulþa",
+   "root": {
+    "lang": "gem",
+    "word": "*gulþa",
+    "gloss": "gold"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "złoto",
+      "type": "cog",
+      "deck": false
+     },
+     {
+      "w": "złoty",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "gold",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Gold",
+      "type": "cog"
+     }
+    ]
+   },
+   "note_en": "The złoty is 'the golden one'."
+  },
+  {
+   "id": "gem:liudi",
+   "root": {
+    "lang": "gem",
+    "word": "*liudi",
+    "gloss": "people"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "ludzie",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Leute",
+      "type": "cog"
+     }
+    ]
+   },
+   "note_en": "Latin liberi (the free ones, children) comes from the same root."
+  },
+  {
+   "id": "gem:mag-",
+   "root": {
+    "lang": "gem",
+    "word": "*mag-",
+    "gloss": "to be able"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "móc",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "pomoc",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "pomóc",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "may",
+      "type": "cog"
+     },
+     {
+      "w": "might",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "mögen",
+      "type": "cog"
+     },
+     {
+      "w": "Macht",
+      "type": "cog"
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:pingo",
+   "root": {
+    "lang": "la",
+    "word": "pingere, pingō",
+    "gloss": "to paint"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "pisać",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "napisać",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "picture",
+      "type": "from"
+     },
+     {
+      "w": "paint",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "pittura",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "la": "pingō",
+   "la_display": "pingere, pingō",
+   "gloss": "to paint",
+   "note_en": "pisać (write) first meant 'to paint, to decorate' – like pisanki, painted eggs."
+  },
+  {
+   "id": "grc:πολυς",
+   "root": {
+    "lang": "grc",
+    "word": "πολύς",
+    "gloss": "much, many"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "πολύς",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "πολύ",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "polygon",
+      "type": "from"
+     },
+     {
+      "w": "polyglot",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Polygon",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "poligono",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:ολος",
+   "root": {
+    "lang": "grc",
+    "word": "ὅλος",
+    "gloss": "whole"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "όλος",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "ολόκληρος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "holistic",
+      "type": "from"
+     },
+     {
+      "w": "catholic",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "katholisch",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "cattolico",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "Catholic = 'concerning the whole'."
+  },
+  {
+   "id": "grc:καλος",
+   "root": {
+    "lang": "grc",
+    "word": "καλός",
+    "gloss": "beautiful, good"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "καλός",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "καλά",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "καλημέρα",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "καλοκαίρι",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "calligraphy",
+      "type": "from"
+     },
+     {
+      "w": "kaleidoscope",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "καλοκαίρι (summer) = 'good weather'."
+  },
+  {
+   "id": "la:alius",
+   "root": {
+    "lang": "la",
+    "word": "alius",
+    "gloss": "other"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "άλλος",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "αλλάζω",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "else",
+      "type": "cog"
+     },
+     {
+      "w": "alien",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "alius",
+   "la_display": "alius",
+   "gloss": "other"
+  },
+  {
+   "id": "grc:μονος",
+   "root": {
+    "lang": "grc",
+    "word": "μόνος",
+    "gloss": "alone"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "μόνος",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "μόνο",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "monk",
+      "type": "from"
+     },
+     {
+      "w": "monopoly",
+      "type": "from"
+     },
+     {
+      "w": "mono-",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Mönch",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "monaco",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "pl": [
+     {
+      "w": "mnich",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "note_en": "A monk is 'one who lives alone'."
+  },
+  {
+   "id": "grc:ευρισκω",
+   "root": {
+    "lang": "grc",
+    "word": "εὑρίσκω",
+    "gloss": "to find"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "βρίσκω",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "eureka",
+      "type": "from"
+     },
+     {
+      "w": "heuristic",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "Archimedes shouted εὕρηκα – I have found (it)!"
+  },
+  {
+   "id": "grc:πρωτος",
+   "root": {
+    "lang": "grc",
+    "word": "πρῶτος",
+    "gloss": "first"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "πρώτος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "prototype",
+      "type": "from"
+     },
+     {
+      "w": "proton",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:ιδιος",
+   "root": {
+    "lang": "grc",
+    "word": "ἴδιος",
+    "gloss": "one's own, private"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "ίδιος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "idiom",
+      "type": "from"
+     },
+     {
+      "w": "idiot",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "An ἰδιώτης was a private person – someone who stayed out of public life. Hence 'idiot'."
+  },
+  {
+   "id": "grc:ημερα",
+   "root": {
+    "lang": "grc",
+    "word": "ἡμέρα",
+    "gloss": "day"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "μέρα",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "σήμερα",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "ephemeral",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "σήμερα (today) = τῇ ἡμέρᾳ, 'on this day'."
+  },
+  {
+   "id": "grc:κυριος",
+   "root": {
+    "lang": "grc",
+    "word": "κύριος",
+    "gloss": "lord, master"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "κύριος",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "κυρία",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "Κυριακή",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "Kyrie",
+      "type": "from"
+     },
+     {
+      "w": "church",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kirche",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "Church and Kirche come from κυριακόν, 'the Lord's (house)'; Κυριακή is 'the Lord's day'."
+  },
+  {
+   "id": "grc:πας",
+   "root": {
+    "lang": "grc",
+    "word": "πᾶς, παντός",
+    "gloss": "all"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "πάντα",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "πανεπιστήμιο",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "panorama",
+      "type": "from"
+     },
+     {
+      "w": "pandemic",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Panorama",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "πανεπιστήμιο (university) = 'all knowledge'."
+  },
+  {
+   "id": "grc:μικρος",
+   "root": {
+    "lang": "grc",
+    "word": "μικρός",
+    "gloss": "small"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "μικρός",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "microscope",
+      "type": "from"
+     },
+     {
+      "w": "micro-",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Mikroskop",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:τελος",
+   "root": {
+    "lang": "grc",
+    "word": "τέλος",
+    "gloss": "end, goal"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "τελευταίος",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "τελικός",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "τελειώνω",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "τέλειος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "teleology",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:θεσις",
+   "root": {
+    "lang": "grc",
+    "word": "θέσις",
+    "gloss": "placing"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "θέση",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "thesis",
+      "type": "from"
+     },
+     {
+      "w": "hypothesis",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "These",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:ομιλεω",
+   "root": {
+    "lang": "grc",
+    "word": "ὁμιλέω",
+    "gloss": "to talk with"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "μιλάω",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "homily",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:ακουω",
+   "root": {
+    "lang": "grc",
+    "word": "ἀκούω",
+    "gloss": "to hear"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "ακούω",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "acoustic",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Akustik",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:σημα",
+   "root": {
+    "lang": "grc",
+    "word": "σῆμα",
+    "gloss": "sign"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "σημαντικός",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "semantic",
+      "type": "from"
+     },
+     {
+      "w": "semaphore",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:αρχη",
+   "root": {
+    "lang": "grc",
+    "word": "ἀρχή",
+    "gloss": "beginning, rule"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "αρχίζω",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "αρχαίος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "archaic",
+      "type": "from"
+     },
+     {
+      "w": "monarchy",
+      "type": "from"
+     },
+     {
+      "w": "architect",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Archiv",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "archeologia",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:βιβλιον",
+   "root": {
+    "lang": "grc",
+    "word": "βιβλίον",
+    "gloss": "book"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "βιβλίο",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "Bible",
+      "type": "from"
+     },
+     {
+      "w": "bibliography",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Bibel",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "biblioteca",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "pl": [
+     {
+      "w": "biblioteka",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "note_en": "Named after Byblos, the port that sold papyrus."
+  },
+  {
+   "id": "grc:στελλω",
+   "root": {
+    "lang": "grc",
+    "word": "στέλλω",
+    "gloss": "to send"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "στέλνω",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "apostle",
+      "type": "from"
+     },
+     {
+      "w": "epistle",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "An apostle is 'one who is sent'."
+  },
+  {
+   "id": "grc:χειρ",
+   "root": {
+    "lang": "grc",
+    "word": "χείρ",
+    "gloss": "hand"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "χέρι",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "surgery",
+      "type": "from"
+     },
+     {
+      "w": "chiropractor",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "chirurgo",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "Surgery = χειρουργία, 'hand work'."
+  },
+  {
+   "id": "grc:κακος",
+   "root": {
+    "lang": "grc",
+    "word": "κακός",
+    "gloss": "bad"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "κακός",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "cacophony",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:νεαρον_υδωρ",
+   "root": {
+    "lang": "grc",
+    "word": "νεαρὸν ὕδωρ",
+    "gloss": "fresh water"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "νερό",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "νερό comes from νεαρὸν ὕδωρ, 'fresh water' – the ὕδωρ got dropped."
+  },
+  {
+   "id": "grc:βραδυς",
+   "root": {
+    "lang": "grc",
+    "word": "βραδύς",
+    "gloss": "slow"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "βράδυ",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "bradycardia",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "The evening is the 'slow' part of the day."
+  },
+  {
+   "id": "grc:αγαπη",
+   "root": {
+    "lang": "grc",
+    "word": "ἀγάπη",
+    "gloss": "love"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "αγάπη",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "αγαπώ",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "αγαπημένος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "agape",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:ευχαριστεω",
+   "root": {
+    "lang": "grc",
+    "word": "εὐχαριστέω",
+    "gloss": "to be thankful"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "ευχαριστώ",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "Eucharist",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:δρομος",
+   "root": {
+    "lang": "grc",
+    "word": "δρόμος",
+    "gloss": "running, race"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "δρόμος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "hippodrome",
+      "type": "from"
+     },
+     {
+      "w": "dromedary",
+      "type": "from"
+     },
+     {
+      "w": "palindrome",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "A dromedary is a 'runner'."
+  },
+  {
+   "id": "grc:αληθεια",
+   "root": {
+    "lang": "grc",
+    "word": "ἀλήθεια",
+    "gloss": "truth (un-forgetting)"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "αλήθεια",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "Lethe",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "ἀ-λήθεια = 'not forgetting' (λήθη, the river of forgetting)."
+  },
+  {
+   "id": "grc:δυσ-",
+   "root": {
+    "lang": "grc",
+    "word": "δυσ-",
+    "gloss": "bad, hard"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "δύσκολος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "dysfunction",
+      "type": "from"
+     },
+     {
+      "w": "dyslexia",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:μωρος",
+   "root": {
+    "lang": "grc",
+    "word": "μωρός",
+    "gloss": "foolish"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "μωρό",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "moron",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "A baby is a 'little fool' – and so is a moron."
+  },
+  {
+   "id": "grc:σωμα",
+   "root": {
+    "lang": "grc",
+    "word": "σῶμα",
+    "gloss": "body"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "σώμα",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "chromosome",
+      "type": "from"
+     },
+     {
+      "w": "psychosomatic",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:τραγωδια",
+   "root": {
+    "lang": "grc",
+    "word": "τραγῳδία",
+    "gloss": "tragedy (goat song)"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "τραγούδι",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "tragedy",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Tragödie",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "tragedia",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "τραγούδι (song) and tragedy are the same word: a 'goat song'."
+  },
+  {
+   "id": "grc:αγων",
+   "root": {
+    "lang": "grc",
+    "word": "ἀγών",
+    "gloss": "contest"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "αγώνας",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "agony",
+      "type": "from"
+     },
+     {
+      "w": "protagonist",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:παλαιος",
+   "root": {
+    "lang": "grc",
+    "word": "παλαιός",
+    "gloss": "old"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "παλιός",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "paleontology",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:πολεμος",
+   "root": {
+    "lang": "grc",
+    "word": "πόλεμος",
+    "gloss": "war"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "πόλεμος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "polemic",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:κομμα",
+   "root": {
+    "lang": "grc",
+    "word": "κόμμα",
+    "gloss": "piece cut off"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "κομμάτι",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "comma",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:υγιεια",
+   "root": {
+    "lang": "grc",
+    "word": "ὑγίεια",
+    "gloss": "health"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "υγεία",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "hygiene",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:φοβος",
+   "root": {
+    "lang": "grc",
+    "word": "φόβος",
+    "gloss": "fear"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "φοβάμαι",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "phobia",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:εποχη",
+   "root": {
+    "lang": "grc",
+    "word": "ἐποχή",
+    "gloss": "stop, fixed point in time"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "εποχή",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "epoch",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:αριθμος",
+   "root": {
+    "lang": "grc",
+    "word": "ἀριθμός",
+    "gloss": "number"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "αριθμός",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "arithmetic",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:ταξις",
+   "root": {
+    "lang": "grc",
+    "word": "τάξις",
+    "gloss": "order, arrangement"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "ταξίδι",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "syntax",
+      "type": "from"
+     },
+     {
+      "w": "taxonomy",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:χρωμα",
+   "root": {
+    "lang": "grc",
+    "word": "χρῶμα",
+    "gloss": "colour"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "χρώμα",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "chromatic",
+      "type": "from"
+     },
+     {
+      "w": "chrome",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:δυναμις",
+   "root": {
+    "lang": "grc",
+    "word": "δύναμις",
+    "gloss": "power"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "δυνατός",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "dynamic",
+      "type": "from"
+     },
+     {
+      "w": "dynamite",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:κοιμαω",
+   "root": {
+    "lang": "grc",
+    "word": "κοιμάω",
+    "gloss": "to put to sleep"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "κοιμάμαι",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "cemetery",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "A cemetery (κοιμητήριον) is a 'sleeping place'."
+  },
+  {
+   "id": "grc:διπλοος",
+   "root": {
+    "lang": "grc",
+    "word": "διπλόος",
+    "gloss": "double"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "δίπλα",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "diploma",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "A diploma was a 'folded double' document."
+  },
+  {
+   "id": "grc:γαμος",
+   "root": {
+    "lang": "grc",
+    "word": "γάμος",
+    "gloss": "marriage"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "γάμος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "monogamy",
+      "type": "from"
+     },
+     {
+      "w": "polygamy",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:γη",
+   "root": {
+    "lang": "grc",
+    "word": "γῆ",
+    "gloss": "earth"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "γη",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "geography",
+      "type": "from"
+     },
+     {
+      "w": "geology",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:φαγειν",
+   "root": {
+    "lang": "grc",
+    "word": "φαγεῖν",
+    "gloss": "to eat"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "φαγητό",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "sarcophagus",
+      "type": "from"
+     },
+     {
+      "w": "esophagus",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "A sarcophagus is a 'flesh-eater'."
+  },
+  {
+   "id": "grc:αγορα",
+   "root": {
+    "lang": "grc",
+    "word": "ἀγορά",
+    "gloss": "assembly, market"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "αγορά",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "αγοράζω",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "agoraphobia",
+      "type": "from"
+     }
+    ]
+   }
+  },
+  {
+   "id": "grc:βορεας",
+   "root": {
+    "lang": "grc",
+    "word": "Βορέας",
+    "gloss": "the north wind"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "βόρειος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "boreal",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "aurora borealis = 'northern dawn'."
+  },
+  {
+   "id": "la:augustus",
+   "root": {
+    "lang": "la",
+    "word": "Augustus",
+    "gloss": "the emperor Augustus"
+   },
+   "members": {
+    "el": [
+     {
+      "w": "Αύγουστος",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "August",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "August",
+      "type": "from"
+     }
+    ],
+    "it": [
+     {
+      "w": "agosto",
+      "type": "from",
+      "deck": false
+     }
+    ]
+   },
+   "la": "Augustus",
+   "la_display": "Augustus",
+   "gloss": "the emperor Augustus"
   }
  ],
  "index": {
@@ -40054,7 +42392,8 @@
    "la:castra"
   ],
   "it:castello": [
-   "la:castra"
+   "la:castra",
+   "la:castellum"
   ],
   "el:καστρο": [
    "la:castra"
@@ -41489,7 +43828,8 @@
    "la:bibliotheca"
   ],
   "it:biblioteca": [
-   "la:bibliotheca"
+   "la:bibliotheca",
+   "grc:βιβλιον"
   ],
   "la:quaero": [
    "la:quaero"
@@ -44106,8 +46446,7 @@
    "grc:polis"
   ],
   "pl:polityka": [
-   "grc:polis",
-   "grc:πολις"
+   "grc:polis"
   ],
   "pl:polityczny": [
    "grc:polis"
@@ -44209,12 +46548,10 @@
    "grc:kentron"
   ],
   "pl:centrum": [
-   "grc:kentron",
-   "grc:κεντρον"
+   "grc:kentron"
   ],
   "el:κεντρο": [
-   "grc:kentron",
-   "grc:κεντρον"
+   "grc:kentron"
   ],
   "it:musica": [
    "grc:mousike"
@@ -44850,13 +47187,13 @@
    "grc:προγραμμα"
   ],
   "it:polizia": [
-   "grc:πολις"
+   "grc:polis"
   ],
   "it:politico": [
-   "grc:πολις"
+   "grc:polis"
   ],
   "pl:policja": [
-   "grc:πολις"
+   "grc:polis"
   ],
   "it:mercato": [
    "la:merx"
@@ -44997,7 +47334,7 @@
    "la:calx"
   ],
   "it:centrale": [
-   "grc:κεντρον"
+   "grc:kentron"
   ],
   "it:stile": [
    "la:stilus"
@@ -46048,6 +48385,459 @@
   ],
   "it:professore": [
    "la:profiteor"
+  ],
+  "pl:byc": [
+   "la:sum"
+  ],
+  "pl:wiedziec": [
+   "la:video"
+  ],
+  "pl:powiedziec": [
+   "la:video"
+  ],
+  "pl:dzien": [
+   "la:dies"
+  ],
+  "pl:dzis": [
+   "la:dies"
+  ],
+  "pl:dzisiaj": [
+   "la:dies"
+  ],
+  "pl:zyc": [
+   "la:vivo"
+  ],
+  "pl:zycie": [
+   "la:vivo"
+  ],
+  "el:ζω": [
+   "la:vivo"
+  ],
+  "pl:oko": [
+   "la:oculus"
+  ],
+  "pl:stan": [
+   "la:sto"
+  ],
+  "pl:stanac": [
+   "la:sto"
+  ],
+  "pl:znac": [
+   "la:nosco"
+  ],
+  "pl:smierc": [
+   "la:mors"
+  ],
+  "pl:serce": [
+   "la:cor"
+  ],
+  "pl:brac": [
+   "la:fero"
+  ],
+  "el:φερνω": [
+   "la:fero"
+  ],
+  "pl:dawac": [
+   "la:do"
+  ],
+  "el:δωρο": [
+   "la:do"
+  ],
+  "pl:pełny": [
+   "la:plenus"
+  ],
+  "el:πληρωνω": [
+   "la:plenus"
+  ],
+  "pl:wierzyc": [
+   "la:verus"
+  ],
+  "pl:prosic": [
+   "la:precor"
+  ],
+  "pl:prosze": [
+   "la:precor"
+  ],
+  "pl:sto": [
+   "la:centum"
+  ],
+  "el:εκατο": [
+   "la:centum"
+  ],
+  "pl:pamietac": [
+   "la:mens"
+  ],
+  "pl:decyzja": [
+   "la:caedo"
+  ],
+  "pl:informacja": [
+   "la:forma"
+  ],
+  "pl:koscioł": [
+   "la:castellum"
+  ],
+  "it:minuto": [
+   "la:minutus"
+  ],
+  "pl:minuta": [
+   "la:minutus"
+  ],
+  "pl:milion": [
+   "la:mille"
+  ],
+  "pl:maj": [
+   "la:maius"
+  ],
+  "el:μαιος": [
+   "la:maius"
+  ],
+  "pl:plan": [
+   "la:planus"
+  ],
+  "it:metro": [
+   "grc:μετρον"
+  ],
+  "pl:metr": [
+   "grc:μετρον"
+  ],
+  "el:μετρο": [
+   "grc:μετρον"
+  ],
+  "it:idraulico": [
+   "grc:υδωρ"
+  ],
+  "pl:woda": [
+   "grc:υδωρ"
+  ],
+  "pl:złoty": [
+   "gem:gulþa"
+  ],
+  "pl:ludzie": [
+   "gem:liudi"
+  ],
+  "pl:moc": [
+   "gem:mag-"
+  ],
+  "pl:pomoc": [
+   "gem:mag-"
+  ],
+  "pl:lista": [
+   "gem:lista"
+  ],
+  "it:pittura": [
+   "la:pingo"
+  ],
+  "pl:pisac": [
+   "la:pingo"
+  ],
+  "pl:napisac": [
+   "la:pingo"
+  ],
+  "el:ειμαι": [
+   "la:sum"
+  ],
+  "it:logica": [
+   "grc:lexis"
+  ],
+  "el:λεω": [
+   "grc:lexis"
+  ],
+  "it:poligono": [
+   "grc:πολυς"
+  ],
+  "el:πολυς": [
+   "grc:πολυς"
+  ],
+  "el:πολυ": [
+   "grc:πολυς"
+  ],
+  "el:γινομαι": [
+   "la:genus"
+  ],
+  "it:cattolico": [
+   "grc:ολος"
+  ],
+  "el:ολος": [
+   "grc:ολος"
+  ],
+  "el:ολοκληρος": [
+   "grc:ολος"
+  ],
+  "el:καλος": [
+   "grc:καλος"
+  ],
+  "el:καλα": [
+   "grc:καλος"
+  ],
+  "el:καλημερα": [
+   "grc:καλος"
+  ],
+  "el:καλοκαιρι": [
+   "grc:καλος"
+  ],
+  "el:αλλος": [
+   "la:alius"
+  ],
+  "el:αλλαζω": [
+   "la:alius"
+  ],
+  "it:monaco": [
+   "grc:μονος"
+  ],
+  "el:μονος": [
+   "grc:μονος"
+  ],
+  "el:μονο": [
+   "grc:μονος"
+  ],
+  "el:βρισκω": [
+   "grc:ευρισκω"
+  ],
+  "el:μεγαλος": [
+   "la:magnus"
+  ],
+  "el:νεος": [
+   "la:novus"
+  ],
+  "el:πρωτος": [
+   "grc:πρωτος"
+  ],
+  "el:ιδιος": [
+   "grc:ιδιος"
+  ],
+  "el:μερα": [
+   "grc:ημερα"
+  ],
+  "el:σημερα": [
+   "grc:ημερα"
+  ],
+  "el:κυριος": [
+   "grc:κυριος"
+  ],
+  "el:κυρια": [
+   "grc:κυριος"
+  ],
+  "el:κυριακη": [
+   "grc:κυριος"
+  ],
+  "el:παντα": [
+   "grc:πας"
+  ],
+  "el:πανεπιστημιο": [
+   "grc:πας"
+  ],
+  "el:μικρος": [
+   "grc:μικρος"
+  ],
+  "el:τελευταιος": [
+   "grc:τελος"
+  ],
+  "el:τελικος": [
+   "grc:τελος"
+  ],
+  "el:τελειωνω": [
+   "grc:τελος"
+  ],
+  "el:τελειος": [
+   "grc:τελος"
+  ],
+  "el:θεση": [
+   "grc:θεσις"
+  ],
+  "el:μιλαω": [
+   "grc:ομιλεω"
+  ],
+  "el:ακουω": [
+   "grc:ακουω"
+  ],
+  "el:μενω": [
+   "la:maneo"
+  ],
+  "el:περιμενω": [
+   "la:maneo"
+  ],
+  "el:σημαντικος": [
+   "grc:σημα"
+  ],
+  "it:archeologia": [
+   "grc:αρχη"
+  ],
+  "el:αρχιζω": [
+   "grc:αρχη"
+  ],
+  "el:αρχαιος": [
+   "grc:αρχη"
+  ],
+  "el:παιζω": [
+   "grc:pais"
+  ],
+  "el:παιχνιδι": [
+   "grc:pais"
+  ],
+  "el:δειχνω": [
+   "la:dico"
+  ],
+  "el:βιβλιο": [
+   "grc:βιβλιον"
+  ],
+  "el:στελνω": [
+   "grc:στελλω"
+  ],
+  "it:chirurgo": [
+   "grc:χειρ"
+  ],
+  "el:χερι": [
+   "grc:χειρ"
+  ],
+  "el:κακος": [
+   "grc:κακος"
+  ],
+  "el:γνωριζω": [
+   "la:nosco"
+  ],
+  "el:συγγνωμη": [
+   "la:nosco"
+  ],
+  "el:νερο": [
+   "grc:νεαρον_υδωρ"
+  ],
+  "el:βραδυ": [
+   "grc:βραδυς"
+  ],
+  "el:αγαπη": [
+   "grc:αγαπη"
+  ],
+  "el:αγαπω": [
+   "grc:αγαπη"
+  ],
+  "el:αγαπημενος": [
+   "grc:αγαπη"
+  ],
+  "el:ευχαριστω": [
+   "grc:ευχαριστεω"
+  ],
+  "el:δρομος": [
+   "grc:δρομος"
+  ],
+  "el:τρεις": [
+   "la:tres"
+  ],
+  "el:κλεινω": [
+   "la:claudo"
+  ],
+  "el:αληθεια": [
+   "grc:αληθεια"
+  ],
+  "el:οδηγω": [
+   "grc:μεθοδος"
+  ],
+  "el:δυσκολος": [
+   "grc:δυσ-"
+  ],
+  "el:μωρο": [
+   "grc:μωρος"
+  ],
+  "el:σωμα": [
+   "grc:σωμα"
+  ],
+  "el:πεντε": [
+   "la:quinque"
+  ],
+  "it:tragedia": [
+   "grc:τραγωδια"
+  ],
+  "el:τραγουδι": [
+   "grc:τραγωδια"
+  ],
+  "el:αγωνας": [
+   "grc:αγων"
+  ],
+  "el:παλιος": [
+   "grc:παλαιος"
+  ],
+  "el:πολεμος": [
+   "grc:πολεμος"
+  ],
+  "el:εβδομαδα": [
+   "la:septem"
+  ],
+  "el:σεπτεμβριος": [
+   "la:septem"
+  ],
+  "el:κομματι": [
+   "grc:κομμα"
+  ],
+  "el:γραφειο": [
+   "grc:graphō"
+  ],
+  "el:υγεια": [
+   "grc:υγιεια"
+  ],
+  "el:φοβαμαι": [
+   "grc:φοβος"
+  ],
+  "el:εποχη": [
+   "grc:εποχη"
+  ],
+  "el:αριθμος": [
+   "grc:αριθμος"
+  ],
+  "el:μετραω": [
+   "grc:μετρον"
+  ],
+  "el:ταξιδι": [
+   "grc:ταξις"
+  ],
+  "el:χρωμα": [
+   "grc:χρωμα"
+  ],
+  "el:δυνατος": [
+   "grc:δυναμις"
+  ],
+  "el:εκατομμυριο": [
+   "la:centum"
+  ],
+  "el:πινω": [
+   "la:bibo"
+  ],
+  "el:κοιμαμαι": [
+   "grc:κοιμαω"
+  ],
+  "el:διπλα": [
+   "grc:διπλοος"
+  ],
+  "el:γαμος": [
+   "grc:γαμος"
+  ],
+  "el:γη": [
+   "grc:γη"
+  ],
+  "el:φαγητο": [
+   "grc:φαγειν"
+  ],
+  "el:τεσσερα": [
+   "la:quattuor"
+  ],
+  "el:σταθμος": [
+   "la:sto"
+  ],
+  "el:δωματιο": [
+   "la:domus"
+  ],
+  "el:αγορα": [
+   "grc:αγορα"
+  ],
+  "el:αγοραζω": [
+   "grc:αγορα"
+  ],
+  "el:βορειος": [
+   "grc:βορεας"
+  ],
+  "el:αυγουστος": [
+   "la:augustus"
+  ],
+  "el:οκτωβριος": [
+   "la:octo"
   ]
  },
  "false_friends": {
