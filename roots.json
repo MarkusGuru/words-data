@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "how_to_apply": "Show on the card BACK only (after answering), collapsed as a '🌳 Family' chip; also in the vocabulary list and Ask. index['<lang>:<lemma without accents, lowercase>'] → family ids. Show the root (root.lang word + gloss; la = Latin, grc = Ancient Greek, gem = Germanic, de, tr, ar, fa, zh, nah, hu, hr, en) and members for the languages the learner picked in the setting (any of it, pl, el, la, en, de; default: studied languages + English + German). Max 3 members per language. Types: from = ← from Latin, gr = Latin took it from Greek, cog = ~ same Indo-European root, rel = related. Members with deck:true are tappable (open that card if the learner studies the language). false_friends: show '⚠ False friend' on that word's card back. Setting: Off / Latin roots only / On + language choice.",
- "count": 1245,
+ "count": 1274,
  "families": [
   {
    "id": "la:aperio",
@@ -27,7 +27,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "aperīre = to open → aprire; aperto = open. An aperture is an opening; an apéritif 'opens' the appetite."
   },
   {
    "id": "la:dormio",
@@ -63,7 +64,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "dormīre → dormire. A dormitory is a sleeping room; dormant = sleeping."
   },
   {
    "id": "la:puer",
@@ -89,7 +91,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "puer = boy. puerile = childish."
   },
   {
    "id": "la:salve",
@@ -141,7 +144,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ubi = where. ubique = everywhere → ubiquitous. Italian dove is dē + ubi."
   },
   {
    "id": "la:gero",
@@ -414,7 +418,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "et = and → Italian e(d). The sign & is a joined 'et'; etc. = et cetera, 'and the rest'."
   },
   {
    "id": "la:rideo",
@@ -539,7 +544,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "templum = a space marked out for watching the sky for omens → tempio, temple. contemplate = 'look at the templum'."
   },
   {
    "id": "la:quis",
@@ -579,7 +585,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "quis, quid = who, what → Italian chi, che. English who/what and German wer/was are cognates (qu → wh → w)."
   },
   {
    "id": "la:toga",
@@ -618,7 +625,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "toga = the Roman citizen's robe (tegere, to cover). A candidātus wore a white (candidus) toga – our candidate."
   },
   {
    "id": "la:venter",
@@ -731,7 +739,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "grātiās agō = 'I give thanks'. The plural grātiās became Italian grazie."
   },
   {
    "id": "la:mensa",
@@ -817,7 +826,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "ad = to, towards → Italian a. Hidden in many verbs: ad + venīre → advent, ad + mittere → admit."
   },
   {
    "id": "la:panis",
@@ -875,7 +885,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "cum = with → con. As a prefix it becomes com-/con-/col-: compagno, conoscere, collega."
   },
   {
    "id": "la:sine",
@@ -952,7 +963,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "ego = I → Italian io, German ich (both from one root). ego, egoist, alter ego = 'other I'."
   },
   {
    "id": "la:quaeso",
@@ -971,7 +983,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "quaesō = 'I ask (you)', please – from quaerere, to seek. query, quest."
   },
   {
    "id": "la:volo",
@@ -1006,6 +1019,16 @@
       "w": "wola",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "woleć",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "wolny",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -1029,7 +1052,7 @@
      }
     ]
    },
-   "note_en": "velle, volō = want → volere, voglia, volontà. German wollen and English will are cognates."
+   "note_en": "velle, volō = want → volere, voglia, volontà. German wollen and English will are cognates. Polish wola (will), woleć and wolny ('by one's own will') share the root."
   },
   {
    "id": "la:si",
@@ -1049,7 +1072,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "sī = if → Italian se."
   },
   {
    "id": "la:as",
@@ -1082,7 +1106,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "The as was a copper coin and the unit of weight. In dice it was the 'one' → asso, ace."
   },
   {
    "id": "la:caseus",
@@ -1125,7 +1150,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "cāseus = cheese → cacio (pecorino is 'sheep cheese'). Borrowed early: German Käse, English cheese. Italian formaggio is another word."
   },
   {
    "id": "la:caupo",
@@ -1184,7 +1210,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "ille, illa = that one. Its short forms became the Italian articles il, la and the pronouns lui, lei."
   },
   {
    "id": "la:nemo",
@@ -1204,7 +1231,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "nēmō = ne + homō, 'no human' = nobody. Captain Nemo is 'Captain Nobody'."
   },
   {
    "id": "la:comedo",
@@ -1233,7 +1261,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "comedere = com + edere, 'to eat up'. edere is a cognate of English eat and German essen."
   },
   {
    "id": "la:non",
@@ -1259,7 +1288,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "nōn = not → non. non-; null; nonsense."
   },
   {
    "id": "la:faba",
@@ -1404,7 +1434,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "tū = you → tu. German du and English thou are cognates."
   },
   {
    "id": "la:nummus",
@@ -1423,7 +1454,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nummus = coin. numismatics = the study of coins."
   },
   {
    "id": "la:olla",
@@ -1449,7 +1481,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "olla = cooking pot → Spanish olla, Italian olla. A dish of stew in it gave 'olla podrida'."
   },
   {
    "id": "la:ante",
@@ -1511,7 +1544,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "sē = himself, herself → sé, si. German sich is a cognate."
   },
   {
    "id": "la:plenus",
@@ -1590,7 +1624,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "pōculum = drinking cup. German Pokal came from it via Italian boccale."
   },
   {
    "id": "la:ovum",
@@ -1632,9 +1667,16 @@
       "type": "cog",
       "deck": true
      }
+    ],
+    "pl": [
+     {
+      "w": "jajko",
+      "type": "cog",
+      "deck": true
+     }
     ]
    },
-   "note_en": "ōvum → uovo (o → uo). Oval = egg-shaped. English egg and German Ei are cognates."
+   "note_en": "ōvum → uovo (o → uo). Oval = egg-shaped. English egg and German Ei are cognates. Polish jajo, jajko is a cognate."
   },
   {
    "id": "la:calidus",
@@ -1681,7 +1723,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "possum = potis sum, 'I am able'. The infinitive posse; potere, possible, potent."
   },
   {
    "id": "la:alter",
@@ -1744,7 +1787,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "suus = his/her own → suo. German sein is a cognate."
   },
   {
    "id": "la:frigidus",
@@ -1795,7 +1839,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "aut = or → Italian o, Spanish o."
   },
   {
    "id": "la:postremo",
@@ -1814,7 +1859,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "postrēmō = 'at last', from postrēmus, the very last (post). A postern is a back door."
   },
   {
    "id": "la:salio",
@@ -2000,7 +2046,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "nōs = we, us → noi. German uns and English us are cognates."
   },
   {
    "id": "la:per",
@@ -2020,7 +2067,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "per = through → per. per cent = 'through (each) hundred'; perfect = 'made through'."
   },
   {
    "id": "la:duco",
@@ -2233,7 +2281,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "senātor = member of the senātus, the council of elders (senex, old)."
   },
   {
    "id": "la:dico",
@@ -2300,7 +2349,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "vōs = you (plural) → voi, French vous."
   },
   {
    "id": "la:facio",
@@ -2404,7 +2454,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "tandem = 'at last, at length'. A tandem bicycle has riders 'at length' – one behind the other (a Latin joke)."
   },
   {
    "id": "la:iam",
@@ -2515,7 +2566,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ubīque = everywhere (ubi + -que). ubiquitous."
   },
   {
    "id": "la:deus",
@@ -2568,7 +2620,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "valdē = very, strongly – short for validē (valēre, to be strong). valid."
   },
   {
    "id": "la:pars",
@@ -2680,7 +2733,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "īrātus = angry (īra) → irato. irate."
   },
   {
    "id": "la:homo",
@@ -2731,7 +2785,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "aliquis = someone (alius + quis). Italian qualcuno = quale + uno."
   },
   {
    "id": "la:color",
@@ -2794,7 +2849,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "īre, eō = to go. exit = 'he goes out' (stage direction); transit = 'goes across'; also initium, a start."
   },
   {
    "id": "la:equus",
@@ -2827,7 +2883,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "equus = horse. equino, equestrian. Italian cavallo comes from caballus, a work horse."
   },
   {
    "id": "la:verus",
@@ -3089,7 +3146,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "trīstis = sad → triste."
   },
   {
    "id": "la:idem",
@@ -3108,7 +3166,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "īdem = the same. identical, identity = 'sameness'; ibīdem → ibid."
   },
   {
    "id": "la:circum",
@@ -3192,7 +3251,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "caeruleus = sky-blue (caelum, sky) → ceruleo, cerulean."
   },
   {
    "id": "la:celeriter",
@@ -3218,7 +3278,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "celeriter = quickly (celer, swift). accelerate; celerity."
   },
   {
    "id": "la:tuus",
@@ -3257,7 +3318,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "tuus = your → tuo. English thy and German dein are cognates."
   },
   {
    "id": "la:ludus",
@@ -3283,7 +3345,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lūdus = game, play, also school (!) → ludico. ludicrous = 'playful, laughable'; a prelude is played before."
   },
   {
    "id": "la:mille",
@@ -3365,7 +3428,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "meus = my → mio. German mein and English mine are cognates."
   },
   {
    "id": "la:ambo",
@@ -3391,7 +3455,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ambō = both. ambidextrous = 'right-handed on both sides'; ambiguous = 'driving both ways'."
   },
   {
    "id": "la:romanus",
@@ -3424,7 +3489,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "Rōmānus = of Rome. Romance languages are those that grew from 'Roman' speech; a romance was first a tale in that language."
   },
   {
    "id": "la:nux",
@@ -3514,7 +3580,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nihil = nothing → nil, nihilism. Italian nulla comes from nūlla rēs, 'no thing'."
   },
   {
    "id": "la:ruber",
@@ -3642,7 +3709,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "vester = your (plural) → vostro."
   },
   {
    "id": "la:locus",
@@ -3936,7 +4004,7 @@
      }
     ]
    },
-   "note_en": "domus = house → duomo (the domus Deī, 'house of God' = cathedral), domestico. Domestic."
+   "note_en": "domus = house → duomo (the domus Deī, 'house of God' = cathedral), domestico. Domestic. Polish dom is the same Indo-European word – inherited, not borrowed."
   },
   {
    "id": "la:causa",
@@ -4004,7 +4072,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "glīs, glīris = dormouse → ghiro. 'Dormire come un ghiro' = to sleep like a log. The Romans fattened them as a delicacy."
   },
   {
    "id": "la:animus",
@@ -4041,7 +4110,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "animus = mind, spirit, courage → animo ('Coraggio! Animo!'). unanimous = 'one mind'; animosity."
   },
   {
    "id": "la:hospes",
@@ -4139,7 +4209,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "iacēre = to lie → giacere. adjacent = 'lying next to'."
   },
   {
    "id": "la:hostis",
@@ -4174,6 +4245,13 @@
       "type": "from"
      }
     ],
+    "pl": [
+     {
+      "w": "gość",
+      "type": "cog",
+      "deck": true
+     }
+    ],
     "de": [
      {
       "w": "Gast",
@@ -4182,7 +4260,7 @@
      }
     ]
    },
-   "note_en": "hostis first meant 'stranger' – the same word as Gast and guest. A stranger can be a guest or an enemy."
+   "note_en": "hostis first meant 'stranger' – the same word as Gast and guest. A stranger can be a guest or an enemy. Polish gość (guest) is a cognate – hostis first meant 'stranger'."
   },
   {
    "id": "la:lectus",
@@ -4276,6 +4354,11 @@
       "w": "powiedzieć",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "widać",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -4337,7 +4420,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "noster = our → nostro. English our and German unser are cognates; 'Pater noster' = Our Father."
   },
   {
    "id": "la:tempus",
@@ -4510,6 +4594,16 @@
       "w": "dawać",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "sprzedawać",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "wydawać",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -4533,7 +4627,7 @@
      }
     ]
    },
-   "note_en": "A date is the day 'given' at the top of a Roman letter: data Romae…"
+   "note_en": "A date is the day 'given' at the top of a Roman letter: data Romae… Polish dać, dawać, sprzedawać ('give away' = sell) are cognates."
   },
   {
    "id": "la:ceno",
@@ -4559,7 +4653,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cēnāre = to dine (cēna) → cenare. The Cenacle is the room of the Last Supper."
   },
   {
    "id": "la:unus",
@@ -4983,7 +5078,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "cōnsul = one of the two annual chief magistrates of Rome (cōnsulere, to deliberate). consult."
   },
   {
    "id": "la:porcus",
@@ -5043,7 +5139,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "tantus = so great → tanto. tantamount = 'amounting to as much'."
   },
   {
    "id": "la:saluto",
@@ -5120,7 +5217,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "prō = for, in front of → per (with per). pro and contra; English for and German für are cognates."
   },
   {
    "id": "la:sic",
@@ -5146,7 +5244,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sīc = so, thus → Italian sì (yes). [sic] in a quote = 'thus (in the original)'."
   },
   {
    "id": "la:triclinium",
@@ -5172,7 +5271,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "triclīnium = dining room with three couches (Greek τρι- + κλίνη, couch). Romans ate lying down."
   },
   {
    "id": "la:vesper",
@@ -5197,8 +5297,16 @@
       "w": "vespers",
       "type": "rel"
      }
+    ],
+    "pl": [
+     {
+      "w": "wieczór",
+      "type": "cog",
+      "deck": true
+     }
     ]
-   }
+   },
+   "note_en": "vesper = evening, the evening star → vespro, vespers. Greek ἕσπερος is a cognate. Polish wieczór is a cognate."
   },
   {
    "id": "la:anser",
@@ -5223,7 +5331,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "ānser = goose. English goose/gander and German Gans are cognates (the h- was lost in Latin)."
   },
   {
    "id": "la:corpus",
@@ -5294,7 +5403,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "emere = to take, buy. redeem = 'buy back', exempt = 'taken out', premium = 'taken first'."
   },
   {
    "id": "la:bonus",
@@ -5833,7 +5943,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "mīles, mīlitis = soldier → militare, military; militia."
   },
   {
    "id": "la:ficus",
@@ -5872,7 +5983,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "fīcus = fig → fico. Borrowed early: German Feige, English fig."
   },
   {
    "id": "la:duo",
@@ -6060,7 +6172,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "annus = year → anno. annual, anniversary ('the year turning round'), perennial ('through the years')."
   },
   {
    "id": "la:pomum",
@@ -6131,7 +6244,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "recēns = fresh, new → recente, recent."
   },
   {
    "id": "la:magis",
@@ -6435,7 +6549,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "vīvus = alive → vivo. vivid; revive = 'to make alive again'."
   },
   {
    "id": "la:post",
@@ -6492,7 +6607,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "discipulus = learner (discere, to learn) → discepolo, disciple. discipline = training of the learner."
   },
   {
    "id": "la:terra",
@@ -6743,7 +6859,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "prandium = the Roman late-morning meal → pranzo, lunch."
   },
   {
    "id": "la:arma",
@@ -6791,7 +6908,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "arma = weapons, gear → arma, armi. army, armour, alarm (all' arme! 'to arms!')."
   },
   {
    "id": "la:scribo",
@@ -7049,9 +7167,16 @@
       "w": "lang",
       "type": "cog"
      }
+    ],
+    "pl": [
+     {
+      "w": "długi",
+      "type": "cog",
+      "deck": true
+     }
     ]
    },
-   "note_en": "lungo also means 'along' (lungomare = along the sea). Longitude = 'length' on the globe."
+   "note_en": "lungo also means 'along' (lungomare = along the sea). Longitude = 'length' on the globe. Polish długi is a distant cognate."
   },
   {
    "id": "la:totus",
@@ -7095,7 +7220,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "tōtus = whole → tutto, totale. total."
   },
   {
    "id": "la:numerus",
@@ -7380,7 +7506,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "amphora = a two-handled jar, from Greek ἀμφορεύς, 'carried on both sides' → anfora."
   },
   {
    "id": "la:filius",
@@ -7529,7 +7656,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "frūmentum = grain (fruī, to enjoy) → frumento, wheat."
   },
   {
    "id": "la:nauta",
@@ -7652,7 +7780,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "nāvis = ship → nave (also a church nave). navy, naval, navigate."
   },
   {
    "id": "la:fides",
@@ -7702,7 +7831,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "paene = almost. A peninsula is 'almost an island' (paene + īnsula)."
   },
   {
    "id": "la:ratio",
@@ -7783,7 +7913,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "frangere = to break → frangere. fragile, fracture, fraction (a broken piece)."
   },
   {
    "id": "la:ius",
@@ -7900,6 +8031,11 @@
       "w": "kapitan",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "szef",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -7917,6 +8053,10 @@
      },
      {
       "w": "chief",
+      "type": "from"
+     },
+     {
+      "w": "chef",
       "type": "from"
      }
     ],
@@ -7961,7 +8101,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "labōrāre = to work → lavorare. laborious; laboratory = 'workplace'."
   },
   {
    "id": "la:aqua",
@@ -8032,7 +8173,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lābī, lābor = to slip, fall. lapse; a landslide is a 'slipping' – and labour (work) is a different word."
   },
   {
    "id": "la:ceterus",
@@ -8051,7 +8193,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cēterī = the others → et cetera, 'and the rest'."
   },
   {
    "id": "la:oleum",
@@ -8122,7 +8265,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "sub = under → sotto (from subtus). submarine, subway; sub- in many words: supporto, soggetto."
   },
   {
    "id": "la:portus",
@@ -8161,7 +8305,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "portus = harbour → porto. port; opportunity = 'wind blowing towards the port'."
   },
   {
    "id": "la:porto",
@@ -8206,6 +8351,11 @@
       "w": "transport",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "portfel",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -8377,7 +8527,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ergō = therefore. Descartes: 'Cogito, ergo sum' – I think, therefore I am."
   },
   {
    "id": "la:tollo",
@@ -8404,7 +8555,8 @@
       "note": "'lift up'"
      }
     ]
-   }
+   },
+   "note_en": "tollere = to lift, take away → togliere. extol = 'lift up' (praise)."
   },
   {
    "id": "la:eques",
@@ -8423,7 +8575,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "eques = horseman (equus). The equitēs were the Roman knights. equestrian."
   },
   {
    "id": "la:traho",
@@ -8693,7 +8846,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "plūs = more → più. plus, plural ('more than one'), surplus."
   },
   {
    "id": "la:celebro",
@@ -8870,7 +9024,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "quantus = how great → quanto. quantity; a quantum is 'how much' energy."
   },
   {
    "id": "la:accipio",
@@ -9001,7 +9156,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "cantāre = to keep singing (canere) → cantare. cantata, chant; German Kantor."
   },
   {
    "id": "la:corona",
@@ -9040,7 +9196,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "corōna = garland, crown (Greek κορώνη) → corona. crown, coronation; the corona of the sun."
   },
   {
    "id": "la:signum",
@@ -9250,7 +9407,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "imperāre = to command → imperare. imperative, emperor (imperātor)."
   },
   {
    "id": "la:summus",
@@ -9287,7 +9445,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "summus = highest → sommo. summit; a sum was added from the bottom up to the top line."
   },
   {
    "id": "la:ludo",
@@ -9317,7 +9476,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lūdere = to play → illudere (to deceive). illusion = 'mocking play', prelude, interlude."
   },
   {
    "id": "la:debeo",
@@ -9398,9 +9558,16 @@
       "type": "cog",
       "deck": true
      }
+    ],
+    "pl": [
+     {
+      "w": "miesiąc",
+      "type": "cog",
+      "deck": true
+     }
     ]
    },
-   "note_en": "mese = mēnsis; menstrual = 'monthly'. English month/moon and German Monat/Mond are cognates."
+   "note_en": "mese = mēnsis; menstrual = 'monthly'. English month/moon and German Monat/Mond are cognates. Polish miesiąc (month, also moon) is a cognate."
   },
   {
    "id": "la:consilium",
@@ -9501,7 +9668,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "littera = letter of the alphabet; litterae (plural) = a letter, literature → lettera."
   },
   {
    "id": "la:coquo",
@@ -9676,7 +9844,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cēreus = made of wax (cēra) → cero, a big church candle."
   },
   {
    "id": "la:fortuna",
@@ -9788,7 +9957,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sōlus = alone → solo. sole, solo, solitude, desolate."
   },
   {
    "id": "la:lux",
@@ -9985,7 +10155,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "dōnāre = to give as a present (dōnum) → donare. donate, donor."
   },
   {
    "id": "la:certus",
@@ -10016,7 +10187,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "certus = sure, decided (cernere, to sift) → certo. certain, certificate."
   },
   {
    "id": "la:hiems",
@@ -10047,10 +10219,15 @@
       "w": "zima",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "zimny",
+      "type": "cog",
+      "deck": true
      }
     ]
    },
-   "note_en": "inverno comes from hībernum (tempus), 'the wintry time'. To hibernate."
+   "note_en": "inverno comes from hībernum (tempus), 'the wintry time'. To hibernate. Polish zima and zimny share the root."
   },
   {
    "id": "la:gens",
@@ -10113,7 +10290,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "lūcēre = to shine (lūx) → lucere. lucid; German leuchten is a cognate."
   },
   {
    "id": "la:utor",
@@ -10172,7 +10350,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "ūtī = to use → usare, utile. use, usual, utility, utensil."
   },
   {
    "id": "la:nox",
@@ -10248,9 +10427,16 @@
       "w": "oral",
       "type": "rel"
      }
+    ],
+    "pl": [
+     {
+      "w": "usta",
+      "type": "cog",
+      "deck": true
+     }
     ]
    },
-   "note_en": "ōs, ōris = mouth → orale (spoken). Oral; oration = mouth-work; also osculum, 'little mouth' = kiss."
+   "note_en": "ōs, ōris = mouth → orale (spoken). Oral; oration = mouth-work; also osculum, 'little mouth' = kiss. Polish usta (mouth) shares the root."
   },
   {
    "id": "la:patina",
@@ -10406,7 +10592,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "dolor = pain → dolore. dolorous; Via Dolorosa = 'the painful way'."
   },
   {
    "id": "la:sigillum",
@@ -10675,7 +10862,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sanguis, sanguinis = blood → sangue. sanguine."
   },
   {
    "id": "la:collis",
@@ -10701,7 +10889,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "collis = hill → colle. The Quirinal is one of Rome's seven hills."
   },
   {
    "id": "la:lac",
@@ -10773,7 +10962,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "amīcus = friend (amāre) → amico. amicable."
   },
   {
    "id": "la:placeo",
@@ -10839,7 +11029,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "honor = honour, public office → onore. honorary; honest."
   },
   {
    "id": "la:villa",
@@ -10886,7 +11077,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "vīlla = country estate → villa. village = the houses around it; villain = a farm worker (vīllānus)."
   },
   {
    "id": "la:sententia",
@@ -10919,7 +11111,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sententia = opinion, judgement (sentīre) → sentenza (court sentence). A sentence is a 'thought'."
   },
   {
    "id": "la:cornu",
@@ -10982,7 +11175,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "similis = like → simile. similar, simulate, assimilate."
   },
   {
    "id": "la:faenum",
@@ -11199,7 +11393,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "pāx, pācis = peace → pace. peace, pacify, Pacific ('peaceful' ocean)."
   },
   {
    "id": "la:lente",
@@ -11252,7 +11447,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "prope = near; proximus = nearest. propinquity; approach = 'come near' (ad + prope)."
   },
   {
    "id": "la:mulgeo",
@@ -11284,7 +11480,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "mulgēre = to milk → mungere. English milk and German melken are cognates."
   },
   {
    "id": "la:scio",
@@ -11334,7 +11531,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "pellere = to push, drive → expel, repel, compel, pulse (a push of the heart)."
   },
   {
    "id": "la:cura",
@@ -11408,7 +11606,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "grātia = favour, thanks → grazia, grazie. grace, grateful, gratis."
   },
   {
    "id": "la:rus",
@@ -11541,7 +11740,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "putāre = to prune, reckon, think → reputare. compute = 'reckon together' (computer!); reputation."
   },
   {
    "id": "la:vilicus",
@@ -11560,7 +11760,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "vīlicus = the farm manager of a villa. Related: villain = a farm worker, later a scoundrel."
   },
   {
    "id": "la:civis",
@@ -12339,7 +12540,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "avārus = greedy → avaro. avarice."
   },
   {
    "id": "la:pes",
@@ -12447,7 +12649,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "perīculum = trial, danger (experīrī, to try) → pericolo. peril; experiment."
   },
   {
    "id": "la:cogito",
@@ -12473,7 +12676,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cōgitāre = co + agitāre, 'to drive together' (thoughts). 'Cogito, ergo sum.'"
   },
   {
    "id": "la:caelum",
@@ -12520,7 +12724,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "ingēns = huge → ingente."
   },
   {
    "id": "la:via",
@@ -12779,7 +12984,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "spectātor = onlooker (spectāre) → spettatore."
   },
   {
    "id": "la:stupeo",
@@ -12950,7 +13156,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "āctor = doer, performer (agere, to do) → attore. actor, active, act."
   },
   {
    "id": "la:ignis",
@@ -13010,7 +13217,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "botulus = sausage → budello (gut). botulism was first found in bad sausages."
   },
   {
    "id": "la:ars",
@@ -13043,7 +13251,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ars, artis = skill, art → arte. art, artist, artificial ('made by skill')."
   },
   {
    "id": "la:focus",
@@ -13238,7 +13447,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "Graecus = Greek → greco. The Romans named all Greeks after one tribe, the Graikoi."
   },
   {
    "id": "la:niger",
@@ -13265,7 +13475,8 @@
       "note": "'to blacken'"
      }
     ]
-   }
+   },
+   "note_en": "niger = black → nero (gr → r). Niger and Nigeria; denigrate = 'blacken'."
   },
   {
    "id": "la:voco",
@@ -13326,7 +13537,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "vigil = awake, watchman → vigile (vigili del fuoco = firefighters, Rome's night watch). vigilant."
   },
   {
    "id": "la:salus",
@@ -13458,7 +13670,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "fūmāre = to smoke → fumare. fume, perfume ('through smoke')."
   },
   {
    "id": "la:pugna",
@@ -13484,7 +13697,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "pugna = fight (pugnus, fist) → pugna; pugno = fist. pugnacious."
   },
   {
    "id": "la:iubeo",
@@ -13503,7 +13717,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "iubēre = to order. 'Jussive' is the grammar of commands."
   },
   {
    "id": "la:ago",
@@ -13622,7 +13837,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nocturnus = of the night (nox) → notturno. nocturnal; a nocturne is 'night music'."
   },
   {
    "id": "la:olfacio",
@@ -13648,7 +13864,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "olfacere = olēre (to smell) + facere → olfatto. olfactory."
   },
   {
    "id": "la:amor",
@@ -13728,7 +13945,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "incipere = in + capere, 'to take on' = begin. incipient. capere again!"
   },
   {
    "id": "la:licet",
@@ -13761,7 +13979,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "licet = it is allowed → lecito. licence; 'scilicet' = scīre licet, 'it is allowed to know' = namely."
   },
   {
    "id": "la:paulum",
@@ -13780,7 +13999,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "paulum = a little (paucus). The name Paul = 'the little one'."
   },
   {
    "id": "la:strena",
@@ -13800,7 +14020,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "strēna = a lucky New Year's gift → strenna; French étrennes."
   },
   {
    "id": "la:kalendae",
@@ -13898,7 +14119,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "faustus = lucky, favourable → fausto. Faust's name means 'the lucky one' – ironically."
   },
   {
    "id": "la:lego",
@@ -13961,7 +14183,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "palmula = 'little palm', a date → also the palm of the hand; the palm tree's leaves look like a hand."
   },
   {
    "id": "la:retro",
@@ -14137,7 +14360,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "Valē! = 'stay well!', the Roman goodbye (valēre). valediction."
   },
   {
    "id": "la:argenteus",
@@ -14227,7 +14451,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sacculus = 'little sack' → sacchetto. satchel."
   },
   {
    "id": "la:exspecto",
@@ -14353,7 +14578,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "iterum = again. iterate, reiterate."
   },
   {
    "id": "la:teneo",
@@ -14510,7 +14736,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "tunica = the Roman shirt-like garment → tunica, tunic."
   },
   {
    "id": "la:vestis",
@@ -14573,7 +14800,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "angustus = narrow → angusto. anguish = a 'tight' feeling; German Angst is a cognate."
   },
   {
    "id": "la:convenio",
@@ -14599,7 +14827,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "convenīre = 'to come together', to fit → convenire. convene, convent, convenient."
   },
   {
    "id": "la:corium",
@@ -14639,7 +14868,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "palla = a woman's cloak. A pall is a cloth over a coffin."
   },
   {
    "id": "la:scindo",
@@ -14665,7 +14895,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "scindere = to split → scindere. scissors (by folk spelling); rescind."
   },
   {
    "id": "la:vestiarius",
@@ -14684,7 +14915,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "vestiārium = a wardrobe (vestis, clothes). A vestry is where the priest's robes are kept."
   },
   {
    "id": "la:doleo",
@@ -14710,7 +14942,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "dolēre = to hurt → dolere. condolence = 'hurting with'."
   },
   {
    "id": "la:medicus",
@@ -14743,7 +14976,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "medicus = doctor (medērī, to heal) → medico. medical, remedy."
   },
   {
    "id": "la:medicina",
@@ -14782,7 +15016,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "medicīna = the healing art (medicus) → medicina, medicine."
   },
   {
    "id": "la:morbus",
@@ -14883,7 +15118,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "gemere = to groan → gemere."
   },
   {
    "id": "la:gula",
@@ -14935,6 +15171,11 @@
       "w": "lingwistyka",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "język",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -14954,7 +15195,7 @@
      }
     ]
    },
-   "note_en": "lingua = tongue, then language. linguine are 'little tongues'."
+   "note_en": "lingua = tongue, then language. linguine are 'little tongues'. Polish język shares the old root (old Latin dingua)."
   },
   {
    "id": "la:quasso",
@@ -14973,7 +15214,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "quassāre = to shake hard → quash."
   },
   {
    "id": "la:bibliotheca",
@@ -15110,7 +15352,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "silentium = silence (silēre, to be silent) → silenzio."
   },
   {
    "id": "la:volumen",
@@ -15177,7 +15420,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "bibliothēcārius = keeper of the bibliothēca (Greek 'book chest') → bibliotecario."
   },
   {
    "id": "la:charta",
@@ -15327,7 +15571,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "lēctor = reader (legere) → lettore. lecturer; German Lektor."
   },
   {
    "id": "la:servo",
@@ -15352,6 +15597,11 @@
       "w": "konserwa",
       "type": "rel",
       "deck": false
+     },
+     {
+      "w": "rezerwacja",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -15384,7 +15634,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "stertere = to snore. stertorous = with heavy snoring breath."
   },
   {
    "id": "la:volvo",
@@ -15502,7 +15753,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "epistula (Greek ἐπιστολή, 'sent to') = letter → epistola. epistle; the Epistles of Paul."
   },
   {
    "id": "la:lapis",
@@ -15555,7 +15807,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "addere = ad + dare, 'to give to' = add → addizione."
   },
   {
    "id": "la:capio",
@@ -15722,7 +15975,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nescīre = ne + scīre, 'not to know'. nescience; nice first meant 'ignorant' (nescius)!"
   },
   {
    "id": "la:stilus",
@@ -15975,7 +16229,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "ostrea (Greek ὄστρεον) = oyster → ostrica. German Auster."
   },
   {
    "id": "la:dubito",
@@ -16022,7 +16277,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "longē = far → lungi (formal). 'Lungi da me!' = far be it from me."
   },
   {
    "id": "la:litus",
@@ -16048,7 +16304,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lītus, lītoris = shore → lido (the Lido of Venice). littoral."
   },
   {
    "id": "la:sapio",
@@ -16105,7 +16362,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sorbēre = to slurp → sorbire. absorb."
   },
   {
    "id": "la:vendo",
@@ -16140,7 +16398,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "vendere = vēnum + dare, 'to give for sale' → vendere. vendor, vend."
   },
   {
    "id": "la:ardeo",
@@ -16235,7 +16494,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "mōns, montis = mountain → monte. mountain, mount; Montenegro = 'black mountain'."
   },
   {
    "id": "la:murus",
@@ -16294,7 +16554,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "pistor = baker, first 'grinder' (pīnsere, to crush). pestle, pistil."
   },
   {
    "id": "la:pompeianus",
@@ -16320,7 +16581,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "Pompeiānus = of Pompeii, the town buried by Vesuvius in AD 79."
   },
   {
    "id": "la:iocus",
@@ -16483,7 +16745,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cubiculum = bedroom (cubāre, to lie). cubicle; incubate = 'lie on' eggs."
   },
   {
    "id": "la:pluvia",
@@ -16590,7 +16853,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "fulget = 'it flashes' (lightning) → fulgore. refulgent; fulmine = lightning."
   },
   {
    "id": "la:haereo",
@@ -16613,7 +16877,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "haerēre = to stick → adhere, coherent, cohesion; hesitate = 'stick fast'."
   },
   {
    "id": "la:tonat",
@@ -16639,7 +16904,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "tonat = 'it thunders' → tuonare, tuono. English thunder and German Donner are cognates."
   },
   {
    "id": "la:viator",
@@ -16679,7 +16945,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nūbere = to marry (of the bride: 'to veil oneself') → nozze, nuptial."
   },
   {
    "id": "la:nuptiae",
@@ -16739,7 +17006,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "placenta = a flat cake (Greek πλακοῦς). Anatomists named the organ after its shape."
   },
   {
    "id": "la:sponsa",
@@ -16963,7 +17231,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "frustum = a piece, scrap → frusto. In maths, a frustum is a cone with the top cut off."
   },
   {
    "id": "la:ianua",
@@ -16986,7 +17255,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "iānua = door, from Iānus, two-faced god of doors and beginnings. January opens the year; a janitor is a doorkeeper."
   },
   {
    "id": "la:qualis",
@@ -17050,7 +17320,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nūptiālis = of the wedding (nūptiae) → nuziale."
   },
   {
    "id": "la:quando",
@@ -17070,7 +17341,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "quandō = when → quando."
   },
   {
    "id": "la:rubeo",
@@ -17089,7 +17361,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "rubēre = to be red, blush (ruber). rubicund; the Rubicon was a 'red' river."
   },
   {
    "id": "la:velum",
@@ -17143,7 +17416,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "tālis = such → tale."
   },
   {
    "id": "la:doceo",
@@ -17256,7 +17530,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nātālis (diēs) = birthday (nāscī) → Natale = Christmas, Christ's birthday. natal."
   },
   {
    "id": "la:absum",
@@ -17534,7 +17809,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "implēre = to fill in → implement (first 'to fulfil'). complete, replete."
   },
   {
    "id": "la:natus",
@@ -17560,7 +17836,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nātus = born (nāscī) → nato. native, née."
   },
   {
    "id": "la:odor",
@@ -17586,7 +17863,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "odor = smell → odore. odour; deodorant."
   },
   {
    "id": "la:tus",
@@ -17605,7 +17883,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "tūs, tūris = incense. A thurible is the swinging incense burner."
   },
   {
    "id": "la:aquaeductus",
@@ -17741,7 +18020,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ostendere = to show (ob + tendere, stretch out) → ostentare. ostensible, ostentatious."
   },
   {
    "id": "la:sustineo",
@@ -17798,7 +18078,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "arcus = bow, arch → arco. arc, arch; archer; arcobaleno = 'rainbow' (bow of light)."
   },
   {
    "id": "la:columna",
@@ -18169,7 +18450,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cūria = the Senate house, a council → curia (the papal Curia)."
   },
   {
    "id": "la:fames",
@@ -18195,7 +18477,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "famēs = hunger → fame ('Ho fame' = I'm hungry). famine."
   },
   {
    "id": "la:pretium",
@@ -18258,7 +18541,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "vīlis = cheap → vile (cowardly). vile."
   },
   {
    "id": "la:orator",
@@ -18291,7 +18575,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ōrātor = speaker (ōrāre, to speak, pray) → oratore. orator."
   },
   {
    "id": "la:augeo",
@@ -18362,7 +18647,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "disputāre = 'to reckon apart', discuss → disputare. dispute."
   },
   {
    "id": "la:minime",
@@ -18442,7 +18728,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "dea = goddess (deus) → dea. deity."
   },
   {
    "id": "la:luna",
@@ -18468,7 +18755,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lūna = moon (lūcēre, to shine: 'the shining one') → luna. lunar; lunatic = 'moonstruck'."
   },
   {
    "id": "la:stella",
@@ -18538,7 +18826,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "tēctum = roof (tegere, to cover) → tetto. protect = 'cover in front'."
   },
   {
    "id": "la:ascendo",
@@ -18564,7 +18853,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ascendere = ad + scandere, 'to climb up' → ascendere. ascend; ascensore = lift."
   },
   {
    "id": "la:monstro",
@@ -18637,7 +18927,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "rēgīna = queen (rēx) → regina."
   },
   {
    "id": "la:susurro",
@@ -18657,7 +18948,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "susurrāre = to whisper (a sound word) → sussurrare."
   },
   {
    "id": "la:liquesco",
@@ -18683,7 +18975,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "liquēscere = to melt (liquēre, to be fluid) → liquefare. liquid."
   },
   {
    "id": "la:nix",
@@ -18703,6 +18996,13 @@
       "deck": true
      }
     ],
+    "pl": [
+     {
+      "w": "śnieg",
+      "type": "cog",
+      "deck": true
+     }
+    ],
     "de": [
      {
       "w": "Schnee",
@@ -18716,7 +19016,7 @@
      }
     ]
    },
-   "note_en": "nix, nivis → neve. English snow and German Schnee are cognates (s + n)."
+   "note_en": "nix, nivis → neve. English snow and German Schnee are cognates (s + n). Polish śnieg is a cognate too."
   },
   {
    "id": "la:nasus",
@@ -18782,7 +19082,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "rārus = loose, thin, rare → raro. rare."
   },
   {
    "id": "la:nivalis",
@@ -18808,7 +19109,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "nivālis = snowy (nix, nivis) → nevoso."
   },
   {
    "id": "la:nubilus",
@@ -18895,7 +19197,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "antīquus = old (ante, before) → antico. antique, antiquity."
   },
   {
    "id": "la:dilectus",
@@ -18921,7 +19224,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "dīlēctus = beloved (dīligere, to choose out) → diletto. delight (by false spelling after 'light')."
   },
   {
    "id": "la:finio",
@@ -19033,7 +19337,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "pallium = a cloak → the pope's wool stole. pall."
   },
   {
    "id": "la:sto",
@@ -19093,6 +19398,21 @@
       "w": "stanąć",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "stawać",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "zostać",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "zostawać",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -19147,7 +19467,7 @@
      }
     ]
    },
-   "note_en": "German kosten is an old loan from Latin constare."
+   "note_en": "German kosten is an old loan from Latin constare. Polish stać, stawać, zostać ('to stay') are cognates."
   },
   {
    "id": "la:tango",
@@ -19223,7 +19543,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "agnōscere = ad + (g)nōscere, 'to recognise'. recognise, cognition."
   },
   {
    "id": "la:bracae",
@@ -19249,7 +19570,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "brācae = trousers – a Gaulish garment; Romans found them barbaric → brache, breeches."
   },
   {
    "id": "la:flo",
@@ -19268,7 +19590,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "flāre = to blow. inflate, deflate; Italian fiato (breath) comes from flātus."
   },
   {
    "id": "la:iuvenis",
@@ -19340,7 +19663,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "legiō = a 'levy', the men picked (legere, to pick) → legione. legion."
   },
   {
    "id": "la:museum",
@@ -19465,7 +19789,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "ventus = wind → vento. vent, ventilate; English wind and German Wind are cognates."
   },
   {
    "id": "la:evanesco",
@@ -19529,7 +19854,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "lārdum = bacon fat → lardo. lard."
   },
   {
    "id": "la:puls",
@@ -19681,7 +20007,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "festīnāre = to hurry. 'Festina lente' = hurry slowly, the motto of Augustus."
   },
   {
    "id": "la:misceo",
@@ -19714,7 +20041,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "miscēre = to mix → mescere (to pour). mix, miscellaneous; mescolare."
   },
   {
    "id": "la:vultus",
@@ -19734,7 +20062,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "vultus = face, expression → volto."
   },
   {
    "id": "la:consto",
@@ -19979,7 +20308,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "alere = to nourish. alimony, aliment; alumnus = 'nursling'."
   },
   {
    "id": "la:calor",
@@ -20069,7 +20399,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "fornāx = furnace (furnus) → fornace."
   },
   {
    "id": "la:glacies",
@@ -20218,7 +20549,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "vestīgium = footprint → vestigio. vestige; investigate = 'track the footprints'."
   },
   {
    "id": "la:vulpes",
@@ -20393,7 +20725,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "oblīvīscī = to forget → oblio. oblivion."
   },
   {
    "id": "la:papyrus",
@@ -20500,7 +20833,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "equitāre = to ride (equus). equestrian."
   },
   {
    "id": "la:respondeo",
@@ -20687,7 +21021,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "vēnātiō = hunting (vēnārī) → venison, the hunted meat."
   },
   {
    "id": "la:centurio",
@@ -20713,7 +21048,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "centuriō = commander of a centuria, about 100 men (centum)."
   },
   {
    "id": "la:cervus",
@@ -20739,7 +21075,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "cervus = deer → cervo. Related to cornū (horn); German Hirsch is a cognate."
   },
   {
    "id": "la:hasta",
@@ -20813,7 +21150,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "pugnāre = to fight (pugnus, fist). pugnacious; impugn."
   },
   {
    "id": "la:quiesco",
@@ -20832,7 +21170,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "quiēscere = to rest. quiet, acquiesce; requiem = 'rest' (first word of the Mass for the dead)."
   },
   {
    "id": "la:rete",
@@ -20879,7 +21218,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "suspīrāre = sub + spīrāre, 'to breathe from below' = sigh → sospirare. Venice's Ponte dei Sospiri."
   },
   {
    "id": "la:erumpo",
@@ -20898,7 +21238,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ērumpere = ē + rumpere, 'to break out'. erupt; rupture, bankrupt (broken bench)."
   },
   {
    "id": "la:appareo",
@@ -20951,7 +21292,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "trānsīre = to go across. transit, transition."
   },
   {
    "id": "la:durus",
@@ -20996,6 +21338,11 @@
       "w": "jeść",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "jedzenie",
+      "type": "cog",
+      "deck": true
      }
     ],
     "en": [
@@ -21030,7 +21377,7 @@
      }
     ]
    },
-   "note_en": "Two words meet here: edere 'to eat' (edible; German essen) and ēdere = ē + dare, 'to give out' (edizione, edition, editor)."
+   "note_en": "Two words meet here: edere 'to eat' (edible; German essen) and ēdere = ē + dare, 'to give out' (edizione, edition, editor). Polish jeść and jedzenie are cognates."
   },
   {
    "id": "la:elephantus",
@@ -21094,7 +21441,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "pervenīre = 'to come through' = arrive → pervenire."
   },
   {
    "id": "la:planus",
@@ -21127,6 +21475,11 @@
     "pl": [
      {
       "w": "plan",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "pianino",
       "type": "from",
       "deck": true
      }
@@ -21164,7 +21517,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "tremere = to tremble → tremare. tremble, tremor, tremendous ('to be trembled at')."
   },
   {
    "id": "la:gladius",
@@ -21276,7 +21630,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "vallis = valley → valle. valley; Val d'Aosta."
   },
   {
    "id": "la:abicio",
@@ -21295,7 +21650,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "abicere = ab + iacere, 'to throw away'. abject = 'cast down'."
   },
   {
    "id": "la:lateo",
@@ -21314,7 +21670,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "latēre = to lie hidden. latent."
   },
   {
    "id": "la:stringo",
@@ -21367,7 +21724,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "fīdus = loyal (fidēs) → fido. Fido is the classic dog's name: 'faithful'."
   },
   {
    "id": "la:gaudium",
@@ -21424,7 +21782,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lēgātus = an envoy, one 'sent with a mandate' (lēgāre) → legato. legate, delegate."
   },
   {
    "id": "la:pratum",
@@ -21671,7 +22030,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "timidus = fearful (timēre) → timido. timid."
   },
   {
    "id": "la:credo",
@@ -22001,7 +22361,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "paucus = few → poco. paucity; English few is a cognate."
   },
   {
    "id": "la:patria",
@@ -22034,7 +22395,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "patria = fatherland (pater) → patria. patriot."
   },
   {
    "id": "la:ordo",
@@ -22357,7 +22719,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "īra = anger → ira. ire, irate."
   },
   {
    "id": "la:poena",
@@ -22428,7 +22791,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "iūdex = iūs + dīcere, 'the one who speaks the law' → giudice. judge, judicial."
   },
   {
    "id": "la:officium",
@@ -22536,7 +22900,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "exemplum = 'something taken out' (eximere) as a sample → esempio. example, sample."
   },
   {
    "id": "la:servus",
@@ -22620,7 +22985,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "victor = winner (vincere) → vincitore. victor, the name Victor."
   },
   {
    "id": "la:porta",
@@ -22697,7 +23063,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "uxor = wife. uxoricida = wife-killer; uxorious = too fond of one's wife."
   },
   {
    "id": "la:victoria",
@@ -22730,7 +23097,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "victōria = victory (vincere), also the goddess → vittoria."
   },
   {
    "id": "la:vivo",
@@ -22878,7 +23246,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "memoria = memory (memor, mindful) → memoria. memory, memorial; memento = 'remember!'."
   },
   {
    "id": "la:praeda",
@@ -22998,7 +23367,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "crīmen = an accusation, then the crime → crimine. criminal."
   },
   {
    "id": "la:mundus",
@@ -23124,7 +23494,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "arbitrārī = to judge (arbiter, a judge) → arbitrare. arbitrate, arbitrary."
   },
   {
    "id": "la:certe",
@@ -23150,7 +23521,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "certē = certainly (certus) → certo."
   },
   {
    "id": "la:fatum",
@@ -23214,7 +23586,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "iniūria = in + iūs, 'against the law' → ingiuria (insult). injury."
   },
   {
    "id": "la:morior",
@@ -23545,7 +23918,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "fēmina = woman (first 'the one who suckles') → femmina. female, feminine."
   },
   {
    "id": "la:carmen",
@@ -23626,7 +24000,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lībertās = freedom (līber) → libertà. liberty."
   },
   {
    "id": "la:sentio",
@@ -23742,7 +24117,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "unda = wave → onda. undulate; abound = 'overflow' (ab + undāre)."
   },
   {
    "id": "la:cibus",
@@ -23762,7 +24138,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "cibus = food → cibo."
   },
   {
    "id": "la:exerceo",
@@ -23935,9 +24312,23 @@
       "w": "somnolent",
       "type": "rel"
      }
+    ],
+    "pl": [
+     {
+      "w": "spać",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "el": [
+     {
+      "w": "ύπνος",
+      "type": "cog",
+      "deck": false
+     }
     ]
    },
-   "note_en": "sonno = somnus (sleep); sogno = somnium (dream). Insomnia = no sleep."
+   "note_en": "sonno = somnus (sleep); sogno = somnium (dream). Insomnia = no sleep. Polish spać and Greek ὕπνος share the root."
   },
   {
    "id": "la:trado",
@@ -24039,7 +24430,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "scelus = crime → scellerato (wicked)."
   },
   {
    "id": "la:incertus",
@@ -24065,7 +24457,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "incertus = in + certus, 'not sure' → incerto."
   },
   {
    "id": "la:terror",
@@ -24098,7 +24491,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "terror = fear (terrēre, to frighten) → terrore. terror, terrible."
   },
   {
    "id": "la:cursus",
@@ -24164,7 +24558,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lūmen = light, lamp (lūcēre) → lume. luminous, illuminate."
   },
   {
    "id": "la:moveo",
@@ -24595,7 +24990,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "timor = fear (timēre) → timore. timorous."
   },
   {
    "id": "la:barbarus",
@@ -24666,7 +25062,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "falsus = deceived (fallere, to deceive) → falso. false, fault, fail."
   },
   {
    "id": "la:praemium",
@@ -24726,7 +25123,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "fīlia = daughter → figlia (-li- → -gli-). filial."
   },
   {
    "id": "la:negotium",
@@ -24779,7 +25177,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "turpis = shameful → turpe. turpitude."
   },
   {
    "id": "la:auctoritas",
@@ -24812,7 +25211,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "auctōritās = authority (auctor, the one who 'makes grow') → autorità."
   },
   {
    "id": "la:familia",
@@ -24851,7 +25251,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "familia = the household, including the slaves (famulus, servant) → famiglia. family."
   },
   {
    "id": "la:albus",
@@ -24919,7 +25320,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "odium = hatred → odio ('Ti odio' = I hate you). odious."
   },
   {
    "id": "la:amo",
@@ -24983,7 +25385,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "error = a wandering, mistake (errāre) → errore. error, erratic."
   },
   {
    "id": "la:intellego",
@@ -25057,7 +25460,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "mūnus = duty, gift. munificent = 'gift-making'; commūnis = sharing duties → common."
   },
   {
    "id": "la:coniunx",
@@ -25254,6 +25658,13 @@
       "type": "cog"
      }
     ],
+    "pl": [
+     {
+      "w": "cztery",
+      "type": "cog",
+      "deck": true
+     }
+    ],
     "el": [
      {
       "w": "τέσσερα",
@@ -25262,7 +25673,7 @@
      }
     ]
    },
-   "note_en": "Inherited: Latin quattuor, Greek τέσσαρες, English four, German vier – one Indo-European word, changed beyond recognition."
+   "note_en": "Inherited: Latin quattuor, Greek τέσσαρες, English four, German vier – one Indo-European word, changed beyond recognition. Polish cztery is a cognate too."
   },
   {
    "id": "la:audeo",
@@ -25351,7 +25762,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sapiēns = wise (sapere, to taste) → sapiente. Homo sapiens."
   },
   {
    "id": "la:telum",
@@ -25371,7 +25783,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "tēlum = a missile, spear. Italian telo (cloth) is a different word."
   },
   {
    "id": "la:saeculum",
@@ -25453,7 +25866,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "creāre = to make grow, create → creare. create, creature."
   },
   {
    "id": "la:preces",
@@ -25566,7 +25980,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "īnsidiae = an ambush, 'sitting in' wait (in + sedēre) → insidie. insidious."
   },
   {
    "id": "la:oro",
@@ -25596,7 +26011,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ōrāre = to speak, pray (ōs, mouth) → orare. orator, oration, oracle."
   },
   {
    "id": "la:canis",
@@ -25719,7 +26135,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "meminī = I remember (a perfect with present meaning). memento = 'remember!'."
   },
   {
    "id": "la:avis",
@@ -25820,6 +26237,13 @@
       "type": "cog"
      }
     ],
+    "pl": [
+     {
+      "w": "pięć",
+      "type": "cog",
+      "deck": true
+     }
+    ],
     "el": [
      {
       "w": "πέντε",
@@ -25828,7 +26252,7 @@
      }
     ]
    },
-   "note_en": "Inherited: Latin quīnque, Greek πέντε, English five, German fünf – one Indo-European word. pentagon = 'five corners'."
+   "note_en": "Inherited: Latin quīnque, Greek πέντε, English five, German fünf – one Indo-European word. pentagon = 'five corners'. Polish pięć shares the root."
   },
   {
    "id": "la:difficilis",
@@ -25916,7 +26340,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "orīrī = to rise. orient = where the sun rises; origin = a rising, source."
   },
   {
    "id": "la:sapientia",
@@ -25942,7 +26367,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sapientia = wisdom (sapere) → sapienza. Rome's university is 'La Sapienza'."
   },
   {
    "id": "la:decem",
@@ -26032,7 +26458,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "dēfendere = to ward off → difendere. defend, defence; fence is short for defence."
   },
   {
    "id": "la:precor",
@@ -26116,6 +26543,11 @@
       "w": "recepcja",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "recepcjonistka",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -26192,7 +26624,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ōtium = leisure → ozio (idleness). otiose. negōtium = 'no leisure' = business → negozio."
   },
   {
    "id": "la:asper",
@@ -26249,7 +26682,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "accēdere = ad + cēdere, 'to go towards' → accedere. access, accede."
   },
   {
    "id": "la:constituo",
@@ -26309,7 +26743,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "perīre = 'to go through' = perish → perire. perish."
   },
   {
    "id": "la:sex",
@@ -26386,7 +26821,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cognōscere = co + (g)nōscere, 'to get to know' → conoscere. cognition; English know and German kennen are cognates."
   },
   {
    "id": "la:iustus",
@@ -26461,7 +26897,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "marītus = husband → marito. marital."
   },
   {
    "id": "la:spero",
@@ -26719,7 +27156,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "hortārī = to encourage → esortare. exhort."
   },
   {
    "id": "la:poeta",
@@ -26838,7 +27276,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "puella = girl (puer, boy) → pulzella (maiden). Joan of Arc was 'la Pucelle'."
   },
   {
    "id": "la:vereor",
@@ -26857,7 +27296,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "verērī = to revere, fear. revere, reverend."
   },
   {
    "id": "la:tardus",
@@ -26883,7 +27323,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "tardus = slow → tardi (late). tardy; ritardo = delay."
   },
   {
    "id": "la:imago",
@@ -26909,7 +27350,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "imāgō = likeness (imitārī, to imitate) → immagine. image, imagine, imitate."
   },
   {
    "id": "la:beatus",
@@ -26959,7 +27401,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "mīrus = wonderful. miracle, admire, mirror."
   },
   {
    "id": "la:disco",
@@ -26992,7 +27435,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "discere = to learn → discepolo. disciple, discipline."
   },
   {
    "id": "la:doctus",
@@ -27160,7 +27604,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "contendere = to stretch, strive, hurry → contendere. contend, contention."
   },
   {
    "id": "la:postulo",
@@ -27193,7 +27638,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "postulāre = to demand → postulare. postulate."
   },
   {
    "id": "la:oceanus",
@@ -27263,7 +27709,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "revertī = to turn back (vertere). revert, reverse."
   },
   {
    "id": "la:celer",
@@ -27323,7 +27770,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "dēcernere = to decide (cernere, to sift) → decretare. decree."
   },
   {
    "id": "la:offero",
@@ -27392,7 +27840,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cupere = to desire → cupido. Cupid, the god of desire; cupidity."
   },
   {
    "id": "la:cena",
@@ -27418,7 +27867,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cēna = the main Roman meal, eaten late afternoon → cena, dinner."
   },
   {
    "id": "la:divido",
@@ -27525,7 +27975,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cōnscrīptus = 'written together' (on a list). Senators were 'patrēs cōnscrīptī'; a conscript is enrolled."
   },
   {
    "id": "la:acer",
@@ -27551,7 +28002,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ācer = sharp → acre. acrid; acid (acidus) and acetum (vinegar) share the root."
   },
   {
    "id": "la:septem",
@@ -27837,7 +28289,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "errāre = to wander, err → errare. 'Errare humanum est' – to err is human."
   },
   {
    "id": "la:egregius",
@@ -27863,7 +28316,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ēgregius = 'out of the herd' (ē + grex) = outstanding → egregio (Egregio Signore = Dear Sir). English egregious turned negative."
   },
   {
    "id": "la:moneo",
@@ -27893,7 +28347,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "monēre = to warn, remind → ammonire. monitor, admonish, monument (a reminder), money (Juno Moneta)."
   },
   {
    "id": "la:premo",
@@ -27964,7 +28419,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "iuvāre = to help → aiutare (adiūtāre). adjutant."
   },
   {
    "id": "la:cogo",
@@ -27983,7 +28439,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cōgere = co + agere, 'to drive together', force. cogent."
   },
   {
    "id": "la:lupus",
@@ -28009,7 +28466,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "lupus = wolf → lupo. lupine; 'In bocca al lupo!' = good luck."
   },
   {
    "id": "la:veto",
@@ -28120,7 +28578,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "sūmere = to take up. assume, consume, resume, presume."
   },
   {
    "id": "la:navigo",
@@ -28206,7 +28665,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cōnārī = to try. conation (effort)."
   },
   {
    "id": "la:pulcher",
@@ -28225,7 +28685,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "pulcher = beautiful. pulchritude."
   },
   {
    "id": "la:permitto",
@@ -28251,7 +28712,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "permittere = per + mittere, 'to let through' → permettere; permesso. permit."
   },
   {
    "id": "la:careo",
@@ -28292,7 +28754,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "laetitia = joy (laetus) → letizia; the name Letizia/Laetitia = 'joy'."
   },
   {
    "id": "la:mereo",
@@ -28338,7 +28801,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ingredī = in + gradī, 'to step in'. ingredient = what goes in."
   },
   {
    "id": "la:infelix",
@@ -28469,7 +28933,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "opprimere = ob + premere, 'to press against' → opprimere. oppress."
   },
   {
    "id": "la:promitto",
@@ -28522,7 +28987,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "terrēre = to frighten → atterrire. terrify, terror, deter."
   },
   {
    "id": "la:dimitto",
@@ -28555,7 +29021,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "dīmittere = 'to send away' → dimettere (dimettersi = to resign). dismiss."
   },
   {
    "id": "la:iungo",
@@ -28616,7 +29083,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ēgredī = ē + gradī, 'to step out'. egress."
   },
   {
    "id": "la:rusticus",
@@ -28649,7 +29117,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "rūsticus = of the country (rūs) → rustico. rustic."
   },
   {
    "id": "la:octo",
@@ -28816,7 +29285,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cōnspicere = to catch sight of (specere, to look). conspicuous = easy to see."
   },
   {
    "id": "la:possideo",
@@ -28862,7 +29332,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "praebēre = prae + habēre, 'to hold out' = provide. prebend."
   },
   {
    "id": "la:erigo",
@@ -28888,7 +29359,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ērigere = ē + regere, 'to raise up straight' → erigere. erect."
   },
   {
    "id": "la:parco",
@@ -28907,7 +29379,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "parcere = to spare. parsimony = sparingness."
   },
   {
    "id": "la:agricola",
@@ -28933,7 +29406,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "agricola = ager + colere, 'field-tiller' → agricoltore. agriculture."
   },
   {
    "id": "la:oppugno",
@@ -28952,7 +29426,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "oppugnāre = ob + pugnāre, 'to fight against' = attack. impugn."
   },
   {
    "id": "la:schola",
@@ -29143,7 +29618,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "ignōtus = in + (g)nōtus, 'unknown' → ignoto. 'Milite ignoto' = Unknown Soldier."
   },
   {
    "id": "la:impedio",
@@ -29189,7 +29665,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "cōnficere = con + facere, 'to make complete'. confection; confetti were 'prepared' sweets."
   },
   {
    "id": "la:ambulo",
@@ -29226,7 +29703,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ambulāre = to walk → ambulante (street vendor). ambulance = 'walking hospital'; amble; perambulator = pram."
   },
   {
    "id": "la:oraculum",
@@ -29259,7 +29737,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "ōrāculum = a divine utterance (ōrāre, to speak) → oracolo. oracle."
   },
   {
    "id": "la:studeo",
@@ -29298,7 +29777,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "studēre = to be eager → studiare. student, study, studio."
   },
   {
    "id": "la:faveo",
@@ -29331,7 +29811,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "favēre = to favour → favorire. favour, favourite; 'Per favore' = please."
   },
   {
    "id": "la:deleo",
@@ -29350,7 +29831,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "dēlēre = to destroy, wipe out. delete. 'Carthago delenda est'."
   },
   {
    "id": "la:oliva",
@@ -29425,7 +29907,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "vulnerāre = to wound (vulnus) → vulnerable."
   },
   {
    "id": "la:aedifico",
@@ -29471,7 +29954,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "crās = tomorrow. procrastinate = to put off 'until tomorrow'."
   },
   {
    "id": "la:ceratus",
@@ -29491,7 +29975,8 @@
       "deck": false
      }
     ]
-   }
+   },
+   "note_en": "cērātus = waxed (cēra) → cerato. Roman writing tablets were waxed."
   },
   {
    "id": "la:heri",
@@ -29511,7 +29996,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "herī = yesterday → ieri. English yesterday and German gestern are distant cognates."
   },
   {
    "id": "la:tepidarium",
@@ -29536,8 +30022,21 @@
       "w": "tepid",
       "type": "rel"
      }
+    ],
+    "pl": [
+     {
+      "w": "ciepły",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "ciepło",
+      "type": "cog",
+      "deck": true
+     }
     ]
-   }
+   },
+   "note_en": "The tepidārium was the warm room of a Roman bath (tepidus) → tiepido. tepid. Polish ciepły (warm) shares the root."
   },
   {
    "id": "la:caldarium",
@@ -29590,7 +30089,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "The frīgidārium was the cold bath (frīgidus) → frigido, freddo. frigid, fridge."
   },
   {
    "id": "grc:mathema",
@@ -30860,7 +31360,7 @@
      }
     ]
    },
-   "note_en": "γυνή = woman (plural γυναῖκες → γυναίκα). gynaecology = study of women's health. Cognate with English queen!"
+   "note_en": "γυνή = woman (plural γυναῖκες → γυναίκα). gynaecology = study of women's health. Cognate with English queen! Polish żona (wife) is a cognate."
   },
   {
    "id": "grc:pais",
@@ -33792,6 +34292,11 @@
       "w": "idea",
       "type": "from",
       "deck": false
+     },
+     {
+      "w": "idealny",
+      "type": "from",
+      "deck": true
      }
     ],
     "el": [
@@ -34961,12 +35466,19 @@
       "w": "vicinity",
       "type": "from"
      }
+    ],
+    "pl": [
+     {
+      "w": "wieś",
+      "type": "cog",
+      "deck": true
+     }
     ]
    },
    "la": "vīcus",
    "la_display": "vīcus",
    "gloss": "village, street",
-   "note_en": "A vicinus was someone 'from the same street'."
+   "note_en": "A vicinus was someone 'from the same street'. Polish wieś (village) and Greek οἶκος share the root."
   },
   {
    "id": "grc:ζωνη",
@@ -35614,6 +36126,13 @@
      {
       "w": "speziell",
       "type": "from"
+     }
+    ],
+    "pl": [
+     {
+      "w": "specjalny",
+      "type": "from",
+      "deck": true
      }
     ]
    },
@@ -36554,12 +37073,19 @@
       "w": "tertiary",
       "type": "from"
      }
+    ],
+    "pl": [
+     {
+      "w": "trzeci",
+      "type": "cog",
+      "deck": true
+     }
     ]
    },
    "la": "tertius",
    "la_display": "tertius",
    "gloss": "third",
-   "note_en": "tertius = third → terzo (ti → z). Tertiary."
+   "note_en": "tertius = third → terzo (ti → z). Tertiary. Polish trzeci is a cognate."
   },
   {
    "id": "grc:καμαρα",
@@ -37009,6 +37535,21 @@
       "w": "znać",
       "type": "cog",
       "deck": true
+     },
+     {
+      "w": "poznać",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "znany",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "znak",
+      "type": "cog",
+      "deck": true
      }
     ],
     "de": [
@@ -37033,7 +37574,7 @@
    "la": "nōscō",
    "la_display": "nōscere, nōscō",
    "gloss": "to get to know",
-   "note_en": "(g)nōscere = to get to know → conoscere, notizia, noto. English know and German kennen are cognates."
+   "note_en": "(g)nōscere = to get to know → conoscere, notizia, noto. English know and German kennen are cognates. Polish znać, poznać, znany, znak are cognates."
   },
   {
    "id": "grc:κρισις",
@@ -42482,6 +43023,11 @@
       "w": "metr",
       "type": "from",
       "deck": true
+     },
+     {
+      "w": "kilometr",
+      "type": "from",
+      "deck": true
      }
     ],
     "en": [
@@ -42708,6 +43254,948 @@
    "la_display": "pingere, pingō",
    "gloss": "to paint",
    "note_en": "pisać (write) first meant 'to paint, to decorate' – like pisanki, painted eggs."
+  },
+  {
+   "id": "grc:γυνη",
+   "root": {
+    "lang": "grc",
+    "word": "γυνή",
+    "gloss": "woman"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "żona",
+      "type": "cog",
+      "deck": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:fores",
+   "root": {
+    "lang": "la",
+    "word": "forēs",
+    "gloss": "door"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "drzwi",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "door",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Tür",
+      "type": "cog"
+     }
+    ],
+    "el": [
+     {
+      "w": "θύρα",
+      "type": "cog",
+      "deck": false
+     }
+    ]
+   },
+   "la": "forēs",
+   "la_display": "forēs",
+   "gloss": "door",
+   "note_en": "drzwi, English door, German Tür, Greek θύρα and Latin forēs all come from one Indo-European word."
+  },
+  {
+   "id": "la:humus",
+   "root": {
+    "lang": "la",
+    "word": "humus",
+    "gloss": "earth, soil"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "ziemia",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "human",
+      "type": "cog"
+     }
+    ],
+    "el": [
+     {
+      "w": "χθών",
+      "type": "cog",
+      "deck": false
+     }
+    ]
+   },
+   "la": "humus",
+   "la_display": "humus",
+   "gloss": "earth, soil",
+   "note_en": "ziemia and Latin humus are one old word for the earth. homō (human) is 'the earthly one' – so ziemia and human are distant cousins."
+  },
+  {
+   "id": "la:lubet",
+   "root": {
+    "lang": "la",
+    "word": "lubet, libet",
+    "gloss": "it pleases"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "lubić",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "love",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "lieb",
+      "type": "cog"
+     },
+     {
+      "w": "Liebe",
+      "type": "cog"
+     }
+    ]
+   },
+   "la": "lubet",
+   "la_display": "lubet, libet",
+   "gloss": "it pleases",
+   "note_en": "lubić, English love, German lieb and Latin libet ('it pleases') share one Indo-European root."
+  },
+  {
+   "id": "la:serum",
+   "root": {
+    "lang": "la",
+    "word": "serum",
+    "gloss": "whey"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "ser",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "serum",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "serum",
+   "la_display": "serum",
+   "gloss": "whey",
+   "note_en": "ser (cheese) and Latin serum (whey, the watery part of milk) come from one root. Medicine later took serum for blood fluid."
+  },
+  {
+   "id": "gem:sunuz",
+   "root": {
+    "lang": "gem",
+    "word": "*sunuz",
+    "gloss": "son"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "syn",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "son",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Sohn",
+      "type": "cog"
+     }
+    ],
+    "el": [
+     {
+      "w": "υιός",
+      "type": "cog",
+      "deck": false
+     }
+    ]
+   },
+   "note_en": "syn, English son and German Sohn are one Indo-European word – not borrowed, inherited."
+  },
+  {
+   "id": "gem:dohter",
+   "root": {
+    "lang": "gem",
+    "word": "*dohtēr",
+    "gloss": "daughter"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "córka",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "daughter",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Tochter",
+      "type": "cog"
+     }
+    ],
+    "el": [
+     {
+      "w": "θυγατέρα",
+      "type": "cog",
+      "deck": false
+     }
+    ]
+   },
+   "note_en": "córka (older cór) is the same word as English daughter and German Tochter, worn down over the centuries."
+  },
+  {
+   "id": "gem:aplaz",
+   "root": {
+    "lang": "gem",
+    "word": "*aplaz",
+    "gloss": "apple"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "jabłko",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "apple",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Apfel",
+      "type": "cog"
+     }
+    ]
+   },
+   "note_en": "jabłko, English apple and German Apfel are one old northern-European word."
+  },
+  {
+   "id": "gem:þusundi",
+   "root": {
+    "lang": "gem",
+    "word": "*þūsundī",
+    "gloss": "thousand"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "tysiąc",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "thousand",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "tausend",
+      "type": "cog"
+     }
+    ]
+   },
+   "note_en": "tysiąc, thousand and tausend are a shared word of Slavic and Germanic – literally 'a swollen hundred'."
+  },
+  {
+   "id": "gem:ligjana",
+   "root": {
+    "lang": "gem",
+    "word": "*ligjaną",
+    "gloss": "to lie (down)"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "leżeć",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "lie",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "liegen",
+      "type": "cog"
+     }
+    ],
+    "el": [
+     {
+      "w": "λέχος",
+      "type": "cog",
+      "deck": false
+     }
+    ]
+   },
+   "note_en": "leżeć, English lie and German liegen share one root; Greek λέχος is a bed."
+  },
+  {
+   "id": "grc:κλεος",
+   "root": {
+    "lang": "grc",
+    "word": "κλέος",
+    "gloss": "fame (what is heard)"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "słowo",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "słuchać",
+      "type": "cog",
+      "deck": true
+     },
+     {
+      "w": "słyszeć",
+      "type": "cog",
+      "deck": true
+     }
+    ],
+    "la": [
+     {
+      "w": "cluēre",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "loud",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "laut",
+      "type": "cog"
+     }
+    ]
+   },
+   "note_en": "słowo (word), słuchać and słyszeć come from an old root 'to hear'. Greek κλέος (fame) is 'what is heard about you'; English loud, German laut."
+  },
+  {
+   "id": "grc:πετρα",
+   "root": {
+    "lang": "grc",
+    "word": "πέτρα",
+    "gloss": "rock"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "peron",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "la:restauro",
+   "root": {
+    "lang": "la",
+    "word": "restaurāre, restaurō",
+    "gloss": "restore"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "restauracja",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "restaurare",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "restaurant",
+      "type": "from"
+     },
+     {
+      "w": "restore",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Restaurant",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "restaurō",
+   "la_display": "restaurāre, restaurō",
+   "gloss": "restore",
+   "note_en": "A restaurant first served a 'restoring' broth (French restaurer, from Latin restaurāre). restauracja keeps the old meaning 'restoring' too."
+  },
+  {
+   "id": "la:capsa",
+   "root": {
+    "lang": "la",
+    "word": "capsa",
+    "gloss": "box"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "kasa",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "kasjerka",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "cassa",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "cash",
+      "type": "from"
+     },
+     {
+      "w": "case",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kasse",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "capsa",
+   "la_display": "capsa",
+   "gloss": "box",
+   "note_en": "capsa = a box → Italian cassa, the money box; kasa, Kasse, cash. The same capsa is a capsule ('little box')."
+  },
+  {
+   "id": "la:cliens",
+   "root": {
+    "lang": "la",
+    "word": "cliēns, clientis",
+    "gloss": "dependant"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "klient",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "cliente",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "client",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Klient",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "cliēns",
+   "la_display": "cliēns, clientis",
+   "gloss": "dependant",
+   "note_en": "A Roman cliēns depended on a powerful patron; today the client is the one who pays."
+  },
+  {
+   "id": "la:collega",
+   "root": {
+    "lang": "la",
+    "word": "collēga",
+    "gloss": "colleague"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "kolega",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "collega",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "colleague",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kollege",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "collēga",
+   "la_display": "collēga",
+   "gloss": "colleague",
+   "note_en": "collēga = col + lēgāre, 'chosen together' – officials appointed at the same time."
+  },
+  {
+   "id": "la:collatio",
+   "root": {
+    "lang": "la",
+    "word": "collātiō, collātiōnis",
+    "gloss": "a bringing together"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "kolacja",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "colazione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "collation",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "collātiō",
+   "la_display": "collātiō, collātiōnis",
+   "gloss": "a bringing together",
+   "note_en": "Monks ended the day with a collātiō – readings and a light meal brought together. Polish kolacja became supper, Italian colazione breakfast!"
+  },
+  {
+   "id": "la:torta",
+   "root": {
+    "lang": "la",
+    "word": "torta",
+    "gloss": "round loaf"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "tort",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "torta",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Torte",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "torta",
+   "la_display": "torta",
+   "gloss": "round loaf",
+   "note_en": "Late Latin torta (a round flat loaf) → Italian torta → German Torte → Polish tort."
+  },
+  {
+   "id": "la:martius",
+   "root": {
+    "lang": "la",
+    "word": "Mārtius",
+    "gloss": "month of Mars"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "marzec",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "marzo",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "en": [
+     {
+      "w": "March",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "März",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "Mārtius",
+   "la_display": "Mārtius",
+   "gloss": "month of Mars",
+   "note_en": "March is the month of Mars, god of war – the old Roman campaigning season began then."
+  },
+  {
+   "id": "grc:κωνωπειον",
+   "root": {
+    "lang": "grc",
+    "word": "κωνωπεῖον",
+    "gloss": "mosquito net"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "kanapa",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "kanapka",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "canapè",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "en": [
+     {
+      "w": "canopy",
+      "type": "from"
+     },
+     {
+      "w": "canapé",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kanapee",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "κωνωπεῖον was a bed with a mosquito net (κώνωψ, mosquito) → canopy, French canapé (sofa). A canapé snack sits on bread like a person on a sofa – hence kanapka."
+  },
+  {
+   "id": "grc:τηλε",
+   "root": {
+    "lang": "grc",
+    "word": "τῆλε",
+    "gloss": "far"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "telewizja",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "it": [
+     {
+      "w": "televisione",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "television",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Fernsehen",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "telewizja = Greek τῆλε (far) + Latin vīsiō (seeing): 'far-seeing' – exactly like German Fern-sehen."
+  },
+  {
+   "id": "la:burra",
+   "root": {
+    "lang": "la",
+    "word": "burra",
+    "gloss": "coarse wool cloth"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "biuro",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "bureau",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Büro",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "burra",
+   "la_display": "burra",
+   "gloss": "coarse wool cloth",
+   "note_en": "French bureau first meant the wool cloth covering a writing desk (Latin burra), then the desk, then the office."
+  },
+  {
+   "id": "de:waffel",
+   "root": {
+    "lang": "de",
+    "word": "Waffel",
+    "gloss": "waffle"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "gofr",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "waffle",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "gofr came from French gaufre, a cousin of German Waffel and English waffle – the pattern of a honeycomb."
+  },
+  {
+   "id": "de:sauer",
+   "root": {
+    "lang": "de",
+    "word": "sauer",
+    "gloss": "sour"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "żurek",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "sour",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "żurek, the sour rye soup, takes its name from German sauer (sour)."
+  },
+  {
+   "id": "de:kugel",
+   "root": {
+    "lang": "de",
+    "word": "Kugel",
+    "gloss": "ball"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "kula",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "kula came from German Kugel (ball, sphere)."
+  },
+  {
+   "id": "de:retten",
+   "root": {
+    "lang": "de",
+    "word": "retten",
+    "gloss": "to rescue"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "ratownik",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "rid",
+      "type": "cog"
+     }
+    ]
+   },
+   "note_en": "ratować came from German retten (to rescue); ratownik = rescuer, lifeguard."
+  },
+  {
+   "id": "de:winde",
+   "root": {
+    "lang": "de",
+    "word": "Winde",
+    "gloss": "winch"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "winda",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "wind (to turn)",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "winda is a German Winde (winch): early lifts were wound up on a winch."
+  },
+  {
+   "id": "de:schal",
+   "root": {
+    "lang": "de",
+    "word": "Schal",
+    "gloss": "scarf"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "szalik",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "shawl",
+      "type": "from"
+     }
+    ]
+   },
+   "note_en": "szalik is a 'little Schal'. The word came from Persian shāl through English and German."
+  },
+  {
+   "id": "de:schaff",
+   "root": {
+    "lang": "de",
+    "word": "Schaff",
+    "gloss": "cupboard, tub"
+   },
+   "members": {
+    "pl": [
+     {
+      "w": "szafa",
+      "type": "from",
+      "deck": true
+     }
+    ]
+   },
+   "note_en": "szafa came from an old German Schaff (a vessel, a cupboard)."
   },
   {
    "id": "grc:πολυς",
@@ -51545,6 +53033,234 @@
   ],
   "pl:napisac": [
    "la:pingo"
+  ],
+  "pl:spac": [
+   "la:somnus"
+  ],
+  "pl:snieg": [
+   "la:nix"
+  ],
+  "pl:miesiac": [
+   "la:mensis"
+  ],
+  "pl:długi": [
+   "la:longus"
+  ],
+  "pl:ciepły": [
+   "la:tepidarium"
+  ],
+  "pl:ciepło": [
+   "la:tepidarium"
+  ],
+  "pl:zimny": [
+   "la:hiems"
+  ],
+  "pl:cztery": [
+   "la:quattuor"
+  ],
+  "pl:piec": [
+   "la:quinque"
+  ],
+  "pl:trzeci": [
+   "la:tertius"
+  ],
+  "pl:jajko": [
+   "la:ovum"
+  ],
+  "pl:usta": [
+   "la:os"
+  ],
+  "pl:wolec": [
+   "la:volo"
+  ],
+  "pl:wolny": [
+   "la:volo"
+  ],
+  "pl:wieczor": [
+   "la:vesper"
+  ],
+  "pl:jezyk": [
+   "la:lingua"
+  ],
+  "pl:jedzenie": [
+   "la:edo"
+  ],
+  "pl:poznac": [
+   "la:nosco"
+  ],
+  "pl:znany": [
+   "la:nosco"
+  ],
+  "pl:znak": [
+   "la:nosco"
+  ],
+  "pl:widac": [
+   "la:video"
+  ],
+  "pl:stawac": [
+   "la:sto"
+  ],
+  "pl:zostac": [
+   "la:sto"
+  ],
+  "pl:zostawac": [
+   "la:sto"
+  ],
+  "pl:sprzedawac": [
+   "la:do"
+  ],
+  "pl:wydawac": [
+   "la:do"
+  ],
+  "pl:gosc": [
+   "la:hostis"
+  ],
+  "pl:wies": [
+   "la:vicus"
+  ],
+  "pl:zona": [
+   "grc:γυνη"
+  ],
+  "pl:drzwi": [
+   "la:fores"
+  ],
+  "pl:ziemia": [
+   "la:humus"
+  ],
+  "pl:lubic": [
+   "la:lubet"
+  ],
+  "pl:ser": [
+   "la:serum"
+  ],
+  "pl:syn": [
+   "gem:sunuz"
+  ],
+  "pl:corka": [
+   "gem:dohter"
+  ],
+  "pl:jabłko": [
+   "gem:aplaz"
+  ],
+  "pl:tysiac": [
+   "gem:þusundi"
+  ],
+  "pl:lezec": [
+   "gem:ligjana"
+  ],
+  "pl:słowo": [
+   "grc:κλεος"
+  ],
+  "pl:słuchac": [
+   "grc:κλεος"
+  ],
+  "pl:słyszec": [
+   "grc:κλεος"
+  ],
+  "pl:szef": [
+   "la:caput"
+  ],
+  "pl:recepcjonistka": [
+   "la:recipio"
+  ],
+  "pl:rezerwacja": [
+   "la:servo"
+  ],
+  "pl:pianino": [
+   "la:planus"
+  ],
+  "pl:portfel": [
+   "la:porto"
+  ],
+  "pl:peron": [
+   "grc:πετρα"
+  ],
+  "pl:kilometr": [
+   "grc:μετρον"
+  ],
+  "pl:idealny": [
+   "grc:ιδεα"
+  ],
+  "pl:specjalny": [
+   "la:species"
+  ],
+  "it:restaurare": [
+   "la:restauro"
+  ],
+  "pl:restauracja": [
+   "la:restauro"
+  ],
+  "it:cassa": [
+   "la:capsa"
+  ],
+  "pl:kasa": [
+   "la:capsa"
+  ],
+  "pl:kasjerka": [
+   "la:capsa"
+  ],
+  "it:cliente": [
+   "la:cliens"
+  ],
+  "pl:klient": [
+   "la:cliens"
+  ],
+  "it:collega": [
+   "la:collega"
+  ],
+  "pl:kolega": [
+   "la:collega"
+  ],
+  "it:colazione": [
+   "la:collatio"
+  ],
+  "pl:kolacja": [
+   "la:collatio"
+  ],
+  "it:torta": [
+   "la:torta"
+  ],
+  "pl:tort": [
+   "la:torta"
+  ],
+  "pl:marzec": [
+   "la:martius"
+  ],
+  "pl:kanapa": [
+   "grc:κωνωπειον"
+  ],
+  "pl:kanapka": [
+   "grc:κωνωπειον"
+  ],
+  "it:televisione": [
+   "grc:τηλε"
+  ],
+  "pl:telewizja": [
+   "grc:τηλε"
+  ],
+  "pl:biuro": [
+   "la:burra"
+  ],
+  "pl:gofr": [
+   "de:waffel"
+  ],
+  "pl:zurek": [
+   "de:sauer"
+  ],
+  "pl:kula": [
+   "de:kugel"
+  ],
+  "pl:ratownik": [
+   "de:retten"
+  ],
+  "pl:winda": [
+   "de:winde"
+  ],
+  "pl:szalik": [
+   "de:schal"
+  ],
+  "pl:szafa": [
+   "de:schaff"
   ],
   "el:ειμαι": [
    "la:sum"
