@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "how_to_apply": "Show on the card BACK only (after answering), collapsed as a '🌳 Family' chip; also in the vocabulary list and Ask. index['<lang>:<lemma without accents, lowercase>'] → family ids. Show the root (root.lang word + gloss; la = Latin, grc = Ancient Greek, gem = Germanic, de, tr, ar, fa, zh, nah, hu, hr, en) and members for the languages the learner picked in the setting (any of it, pl, el, la, en, de; default: studied languages + English + German). Max 3 members per language. Types: from = ← from Latin, gr = Latin took it from Greek, cog = ~ same Indo-European root, rel = related. Members with deck:true are tappable (open that card if the learner studies the language). false_friends: show '⚠ False friend' on that word's card back. Setting: Off / Latin roots only / On + language choice.",
- "count": 1216,
+ "count": 1245,
  "families": [
   {
    "id": "la:aperio",
@@ -56,6 +56,12 @@
       "w": "dormant",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Dormitorium",
+      "type": "from"
+     }
     ]
    }
   },
@@ -107,6 +113,12 @@
      {
       "w": "salvation",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Salve",
+      "type": "from"
      }
     ]
    }
@@ -327,6 +339,10 @@
      {
       "w": "be",
       "type": "cog"
+     },
+     {
+      "w": "is",
+      "type": "cog"
      }
     ],
     "de": [
@@ -340,6 +356,10 @@
      },
      {
       "w": "bin",
+      "type": "cog"
+     },
+     {
+      "w": "ist",
       "type": "cog"
      }
     ],
@@ -428,6 +448,18 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "de": [
+     {
+      "w": "in",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "in",
+      "type": "cog"
+     }
     ]
    }
   },
@@ -513,6 +545,26 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "de": [
+     {
+      "w": "wer",
+      "type": "cog"
+     },
+     {
+      "w": "was",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "who",
+      "type": "cog"
+     },
+     {
+      "w": "what",
+      "type": "cog"
+     }
     ]
    }
   },
@@ -545,6 +597,12 @@
      {
       "w": "toga",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Toga",
+      "type": "from"
      }
     ]
    }
@@ -684,8 +742,15 @@
       "w": "mensa",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Mensa",
+      "type": "from"
+     }
     ]
-   }
+   },
+   "note_en": "The student canteen (Mensa) is just 'the table'."
   },
   {
    "id": "la:pecunia",
@@ -711,7 +776,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "pecunia comes from pecus, cattle – the oldest money."
   },
   {
    "id": "la:ad",
@@ -729,6 +795,12 @@
       "w": "a",
       "type": "from",
       "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "at",
+      "type": "cog"
      }
     ]
    }
@@ -805,6 +877,16 @@
      {
       "w": "sinecure",
       "type": "rel"
+     },
+     {
+      "w": "sunder",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "sonder",
+      "type": "cog"
      }
     ]
    }
@@ -1007,6 +1089,10 @@
      {
       "w": "casein",
       "type": "rel"
+     },
+     {
+      "w": "cheese",
+      "type": "from"
      }
     ],
     "de": [
@@ -1044,6 +1130,13 @@
       "w": "kupować",
       "type": "from",
       "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "cheap",
+      "type": "from",
+      "note": "from Old English ceap, 'trade'"
      }
     ]
    },
@@ -1104,6 +1197,16 @@
      {
       "w": "comestible",
       "type": "rel"
+     },
+     {
+      "w": "eat",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "essen",
+      "type": "cog"
      }
     ]
    }
@@ -1124,6 +1227,12 @@
       "w": "non",
       "type": "from",
       "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "non-",
+      "type": "from"
      }
     ]
    }
@@ -1185,8 +1294,20 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "omnibus",
+      "type": "from",
+      "note": "'for all'"
+     },
+     {
+      "w": "omnipotent",
+      "type": "from"
+     }
     ]
-   }
+   },
+   "note_en": "An omnibus is a carriage 'for all'."
   },
   {
    "id": "la:fundo",
@@ -1214,6 +1335,14 @@
      {
       "w": "refund",
       "type": "rel"
+     },
+     {
+      "w": "found (metal)",
+      "type": "from"
+     },
+     {
+      "w": "foundry",
+      "type": "from"
      }
     ]
    }
@@ -1347,6 +1476,12 @@
       "w": "sé",
       "type": "from",
       "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "sich",
+      "type": "cog"
      }
     ]
    }
@@ -1515,50 +1650,6 @@
       "w": "potere",
       "type": "from",
       "deck": true
-     },
-     {
-      "w": "possibile",
-      "type": "from",
-      "deck": true
-     },
-     {
-      "w": "possibilità",
-      "type": "from",
-      "deck": true
-     },
-     {
-      "w": "impossibile",
-      "type": "from",
-      "deck": true
-     },
-     {
-      "w": "potenza",
-      "type": "from",
-      "deck": true
-     }
-    ],
-    "en": [
-     {
-      "w": "possible",
-      "type": "from"
-     },
-     {
-      "w": "impossible",
-      "type": "from"
-     },
-     {
-      "w": "potent",
-      "type": "from"
-     },
-     {
-      "w": "potential",
-      "type": "from"
-     }
-    ],
-    "de": [
-     {
-      "w": "potent",
-      "type": "from"
      }
     ]
    }
@@ -1609,6 +1700,12 @@
       "w": "suo",
       "type": "from",
       "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "sein",
+      "type": "cog"
      }
     ]
    }
@@ -1759,6 +1856,12 @@
       "type": "gr",
       "deck": false
      }
+    ],
+    "de": [
+     {
+      "w": "Therme",
+      "type": "from"
+     }
     ]
    }
   },
@@ -1841,6 +1944,18 @@
       "w": "nas",
       "type": "rel",
       "deck": false
+     }
+    ],
+    "de": [
+     {
+      "w": "uns",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "us",
+      "type": "cog"
      }
     ]
    }
@@ -1980,6 +2095,10 @@
      {
       "w": "lava",
       "type": "rel"
+     },
+     {
+      "w": "laundry",
+      "type": "from"
      }
     ]
    }
@@ -2312,8 +2431,19 @@
       "type": "cog",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "father",
+      "type": "cog"
+     },
+     {
+      "w": "paternal",
+      "type": "from"
+     }
     ]
-   }
+   },
+   "note_en": "Vater, father and pater are the same word, changed by Germanic sound laws (p → f)."
   },
   {
    "id": "la:ubique",
@@ -2357,6 +2487,12 @@
       "w": "Δίας (Zeus)",
       "type": "cog",
       "deck": false
+     }
+    ],
+    "en": [
+     {
+      "w": "deity",
+      "type": "from"
      }
     ]
    }
@@ -2509,6 +2645,16 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "human",
+      "type": "from"
+     },
+     {
+      "w": "homicide",
+      "type": "from"
+     }
     ]
    }
   },
@@ -2561,6 +2707,12 @@
      {
       "w": "colour",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kolorit",
+      "type": "from"
      }
     ]
    }
@@ -2682,8 +2834,19 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "joy",
+      "type": "from"
+     },
+     {
+      "w": "enjoy",
+      "type": "from"
+     }
     ]
-   }
+   },
+   "note_en": "joy comes through French joie from gaudium."
   },
   {
    "id": "la:modus",
@@ -3025,6 +3188,12 @@
      {
       "w": "thy",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "dein",
+      "type": "cog"
      }
     ]
    }
@@ -3380,7 +3549,8 @@
       "type": "rel"
      }
     ]
-   }
+   },
+   "note_en": "Not related to German haben – a famous lookalike. habere is related to geben."
   },
   {
    "id": "la:vester",
@@ -3918,9 +4088,26 @@
      {
       "w": "hostile",
       "type": "rel"
+     },
+     {
+      "w": "guest",
+      "type": "cog",
+      "note": "hostis first meant 'stranger'"
+     },
+     {
+      "w": "host",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Gast",
+      "type": "cog",
+      "note": "hostis first meant 'stranger'"
      }
     ]
-   }
+   },
+   "note_en": "hostis first meant 'stranger' – the same word as Gast and guest. A stranger can be a guest or an enemy."
   },
   {
    "id": "la:lectus",
@@ -4061,6 +4248,18 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "de": [
+     {
+      "w": "unser",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "our",
+      "type": "cog"
+     }
     ]
    }
   },
@@ -4097,6 +4296,16 @@
      {
       "w": "tempo",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Tempo",
+      "type": "from"
+     },
+     {
+      "w": "temporär",
+      "type": "from"
      }
     ]
    }
@@ -4143,11 +4352,19 @@
      {
       "w": "include",
       "type": "from"
+     },
+     {
+      "w": "cloister",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "Klausur",
+      "type": "from"
+     },
+     {
+      "w": "Kloster (claustrum)",
       "type": "from"
      }
     ],
@@ -4496,6 +4713,12 @@
       "w": "urban",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "urban",
+      "type": "from"
+     }
     ]
    }
   },
@@ -4544,7 +4767,8 @@
      },
      {
       "w": "muscle",
-      "type": "rel"
+      "type": "rel",
+      "note": "'little mouse' under the skin"
      }
     ],
     "de": [
@@ -4553,7 +4777,8 @@
       "type": "cog"
      }
     ]
-   }
+   },
+   "note_en": "A muscle is a 'little mouse' moving under the skin."
   },
   {
    "id": "la:multus",
@@ -4614,6 +4839,10 @@
      {
       "w": "Pisces",
       "type": "rel"
+     },
+     {
+      "w": "fish",
+      "type": "cog"
      }
     ],
     "de": [
@@ -4789,6 +5018,12 @@
       "w": "for",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "für",
+      "type": "cog"
+     }
     ]
    }
   },
@@ -4928,6 +5163,16 @@
      {
       "w": "corporal",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Korpus",
+      "type": "from"
+     },
+     {
+      "w": "Korporal",
+      "type": "from"
      }
     ]
    }
@@ -5105,6 +5350,12 @@
       "w": "merchant",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Markt",
+      "type": "from"
+     }
     ]
    }
   },
@@ -5130,6 +5381,10 @@
      {
       "w": "regal",
       "type": "rel"
+     },
+     {
+      "w": "-ric",
+      "type": "cog"
      }
     ],
     "de": [
@@ -5157,8 +5412,16 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "uvula",
+      "type": "from",
+      "note": "'little grape'"
+     }
     ]
-   }
+   },
+   "note_en": "The uvula is the 'little grape' at the back of your throat."
   },
   {
    "id": "la:populus",
@@ -5279,8 +5542,15 @@
       "w": "chives",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Zwiebel",
+      "type": "from"
+     }
     ]
-   }
+   },
+   "note_en": "Zwiebel comes from cepulla, 'little onion'."
   },
   {
    "id": "la:nullus",
@@ -5528,6 +5798,10 @@
      {
       "w": "duet",
       "type": "rel"
+     },
+     {
+      "w": "two",
+      "type": "cog"
      }
     ],
     "de": [
@@ -6437,7 +6711,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "German schreiben is a Roman loan – writing came with the Romans."
   },
   {
    "id": "la:lex",
@@ -6516,6 +6791,16 @@
      {
       "w": "barber",
       "type": "rel"
+     },
+     {
+      "w": "beard",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Bart",
+      "type": "cog"
      }
     ]
    }
@@ -6705,6 +6990,12 @@
      {
       "w": "number",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Nummer",
+      "type": "from"
      }
     ]
    }
@@ -6900,6 +7191,12 @@
      {
       "w": "vocal",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Vokal",
+      "type": "from"
      }
     ]
    }
@@ -7198,6 +7495,12 @@
      {
       "w": "naval",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Navigation",
+      "type": "from"
      }
     ]
    }
@@ -7682,6 +7985,12 @@
       "w": "port",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Port",
+      "type": "from"
+     }
     ]
    }
   },
@@ -7849,7 +8158,8 @@
      },
      {
       "w": "salary",
-      "type": "rel"
+      "type": "rel",
+      "note": "money for salt"
      }
     ],
     "de": [
@@ -7870,7 +8180,8 @@
       "deck": true
      }
     ]
-   }
+   },
+   "note_en": "A salary was money for salt."
   },
   {
    "id": "la:ergo",
@@ -7914,6 +8225,13 @@
       "w": "togliere",
       "type": "from",
       "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "extol",
+      "type": "from",
+      "note": "'lift up'"
      }
     ]
    }
@@ -8152,11 +8470,16 @@
     "en": [
      {
       "w": "biscuit",
-      "type": "rel"
+      "type": "rel",
+      "note": "'twice baked'"
      },
      {
       "w": "bicycle",
       "type": "rel"
+     },
+     {
+      "w": "biscuit ('twice baked')",
+      "type": "from"
      }
     ]
    }
@@ -8187,6 +8510,12 @@
      {
       "w": "plus",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "plus",
+      "type": "from"
      }
     ]
    }
@@ -8470,6 +8799,16 @@
       "w": "cantata",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Kantate",
+      "type": "from"
+     },
+     {
+      "w": "Kantor",
+      "type": "from"
+     }
     ]
    }
   },
@@ -8560,9 +8899,18 @@
      {
       "w": "Signal",
       "type": "from"
+     },
+     {
+      "w": "Segen",
+      "type": "from"
+     },
+     {
+      "w": "segnen",
+      "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "Segen = making the sign of the cross."
   },
   {
    "id": "la:iacio",
@@ -8702,6 +9050,12 @@
      {
       "w": "emperor",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Imperium",
+      "type": "from"
      }
     ]
    }
@@ -9020,6 +9374,12 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "simultaneous",
+      "type": "from"
+     }
     ]
    }
   },
@@ -9175,6 +9535,13 @@
       "w": "donation",
       "type": "rel"
      }
+    ],
+    "el": [
+     {
+      "w": "δώρο",
+      "type": "cog",
+      "deck": true
+     }
     ]
    }
   },
@@ -9237,6 +9604,10 @@
      {
       "w": "lucid",
       "type": "rel"
+     },
+     {
+      "w": "light",
+      "type": "cog"
      }
     ],
     "de": [
@@ -9302,6 +9673,28 @@
      {
       "w": "culinary",
       "type": "rel"
+     },
+     {
+      "w": "kitchen",
+      "type": "from"
+     },
+     {
+      "w": "cook",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Küche",
+      "type": "from"
+     },
+     {
+      "w": "kochen",
+      "type": "from"
+     },
+     {
+      "w": "Koch",
+      "type": "from"
      }
     ]
    }
@@ -9335,6 +9728,10 @@
      {
       "w": "marine",
       "type": "rel"
+     },
+     {
+      "w": "mere",
+      "type": "cog"
      }
     ],
     "de": [
@@ -9495,6 +9892,12 @@
       "w": "lucid",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "leuchten",
+      "type": "cog"
+     }
     ]
    }
   },
@@ -9579,6 +9982,10 @@
      {
       "w": "nocturnal",
       "type": "rel"
+     },
+     {
+      "w": "night",
+      "type": "cog"
      }
     ],
     "de": [
@@ -9663,6 +10070,12 @@
       "w": "pan",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Pfanne",
+      "type": "from"
+     }
     ]
    }
   },
@@ -9703,6 +10116,12 @@
       "w": "φέρνω",
       "type": "cog",
       "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "gebären",
+      "type": "cog"
      }
     ]
    }
@@ -10329,8 +10748,23 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "de": [
+     {
+      "w": "Fenchel",
+      "type": "from",
+      "note": "faeniculum, 'little hay'"
+     }
+    ],
+    "en": [
+     {
+      "w": "fennel",
+      "type": "from",
+      "note": "faeniculum, 'little hay'"
+     }
     ]
-   }
+   },
+   "note_en": "Fennel = faeniculum, 'little hay'."
   },
   {
    "id": "la:frater",
@@ -10359,6 +10793,10 @@
      {
       "w": "fraternal",
       "type": "rel"
+     },
+     {
+      "w": "brother",
+      "type": "cog"
      }
     ],
     "de": [
@@ -10573,6 +11011,12 @@
     "de": [
      {
       "w": "melken",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "milk",
       "type": "cog"
      }
     ]
@@ -10919,6 +11363,12 @@
      {
       "w": "vineyard",
       "type": "rel"
+     }
+    ],
+    "de": [
+     {
+      "w": "Winzer (vinitor)",
+      "type": "from"
      }
     ]
    }
@@ -11491,8 +11941,19 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "Au (gold symbol)",
+      "type": "from"
+     },
+     {
+      "w": "aureole",
+      "type": "from"
+     }
     ]
-   }
+   },
+   "note_en": "The chemical symbol for gold, Au, is short for aurum."
   },
   {
    "id": "la:super",
@@ -11529,6 +11990,16 @@
      {
       "w": "super",
       "type": "from"
+     },
+     {
+      "w": "over",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "über",
+      "type": "cog"
      }
     ]
    }
@@ -11592,6 +12063,10 @@
      {
       "w": "pedestrian",
       "type": "rel"
+     },
+     {
+      "w": "foot",
+      "type": "cog"
      }
     ],
     "de": [
@@ -11764,6 +12239,16 @@
      {
       "w": "voyage",
       "type": "rel"
+     },
+     {
+      "w": "street",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "Straße (via strata)",
+      "type": "from"
      }
     ]
    },
@@ -11848,6 +12333,10 @@
      {
       "w": "matrimony",
       "type": "from"
+     },
+     {
+      "w": "mother",
+      "type": "cog"
      }
     ],
     "de": [
@@ -12080,6 +12569,10 @@
      {
       "w": "solar",
       "type": "rel"
+     },
+     {
+      "w": "sun",
+      "type": "cog"
      }
     ],
     "el": [
@@ -12087,6 +12580,12 @@
       "w": "ήλιος",
       "type": "cog",
       "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Sonne",
+      "type": "cog"
      }
     ]
    }
@@ -12423,6 +12922,13 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "denigrate",
+      "type": "from",
+      "note": "'to blacken'"
+     }
     ]
    }
   },
@@ -12542,7 +13048,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "German took Fenster from the Romans – with glass windows."
   },
   {
    "id": "la:vetus",
@@ -13024,6 +13531,12 @@
       "w": "fausto",
       "type": "from",
       "deck": false
+     }
+    ],
+    "de": [
+     {
+      "w": "Faust (the name)",
+      "type": "from"
      }
     ]
    }
@@ -15321,7 +15834,8 @@
       "type": "from"
      }
     ]
-   }
+   },
+   "note_en": "Stone walls were a Roman novelty for the Germanic tribes."
   },
   {
    "id": "la:pistor",
@@ -17329,6 +17843,12 @@
       "type": "from",
       "deck": true
      }
+    ],
+    "en": [
+     {
+      "w": "minimum",
+      "type": "from"
+     }
     ]
    }
   },
@@ -17432,6 +17952,10 @@
      {
       "w": "stellar",
       "type": "rel"
+     },
+     {
+      "w": "star",
+      "type": "cog"
      }
     ],
     "de": [
@@ -17636,6 +18160,18 @@
       "w": "neve",
       "type": "from",
       "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Schnee",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "snow",
+      "type": "cog"
      }
     ]
    }
@@ -18363,6 +18899,10 @@
      {
       "w": "ventilate",
       "type": "rel"
+     },
+     {
+      "w": "wind",
+      "type": "cog"
      }
     ],
     "de": [
@@ -18550,6 +19090,11 @@
      {
       "w": "Kampagne",
       "type": "from"
+     },
+     {
+      "w": "Kampf",
+      "type": "from",
+      "note": "the field of battle"
      }
     ],
     "pl": [
@@ -19323,6 +19868,16 @@
      {
       "w": "aural",
       "type": "rel"
+     },
+     {
+      "w": "ear",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Ohr",
+      "type": "cog"
      }
     ]
    }
@@ -20204,6 +20759,12 @@
       "w": "gioia",
       "type": "from",
       "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "joy",
+      "type": "from"
      }
     ]
    }
@@ -21172,6 +21733,12 @@
       "w": "pain",
       "type": "rel"
      }
+    ],
+    "de": [
+     {
+      "w": "Pein",
+      "type": "from"
+     }
     ]
    }
   },
@@ -21834,8 +22401,16 @@
       "type": "from",
       "deck": false
      }
+    ],
+    "en": [
+     {
+      "w": "insolent",
+      "type": "from",
+      "note": "'not as usual'"
+     }
     ]
-   }
+   },
+   "note_en": "Insolent = 'not as usual'."
   },
   {
    "id": "la:arbitror",
@@ -22295,8 +22870,16 @@
       "type": "from",
       "deck": false
      }
+    ],
+    "en": [
+     {
+      "w": "charm",
+      "type": "from",
+      "note": "first a magic song"
+     }
     ]
-   }
+   },
+   "note_en": "A charm was first a magic song."
   },
   {
    "id": "la:turba",
@@ -22451,6 +23034,16 @@
      {
       "w": "undulate",
       "type": "rel"
+     },
+     {
+      "w": "water",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Wasser",
+      "type": "cog"
      }
     ]
    }
@@ -23174,6 +23767,10 @@
      {
       "w": "sediment",
       "type": "from"
+     },
+     {
+      "w": "sit",
+      "type": "cog"
      }
     ],
     "de": [
@@ -23228,6 +23825,10 @@
      {
       "w": "sorority",
       "type": "rel"
+     },
+     {
+      "w": "sister",
+      "type": "cog"
      }
     ],
     "de": [
@@ -24267,6 +24868,10 @@
      {
       "w": "canine",
       "type": "rel"
+     },
+     {
+      "w": "hound",
+      "type": "cog"
      }
     ],
     "de": [
@@ -24306,6 +24911,12 @@
       "w": "φρούτο",
       "type": "from",
       "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Frucht",
+      "type": "from"
      }
     ]
    }
@@ -24599,6 +25210,10 @@
      {
       "w": "December",
       "type": "rel"
+     },
+     {
+      "w": "ten",
+      "type": "cog"
      }
     ],
     "de": [
@@ -24954,6 +25569,10 @@
      {
       "w": "sextet",
       "type": "rel"
+     },
+     {
+      "w": "six",
+      "type": "cog"
      }
     ],
     "de": [
@@ -25711,6 +26330,16 @@
      {
       "w": "bovine",
       "type": "rel"
+     },
+     {
+      "w": "cow",
+      "type": "cog"
+     }
+    ],
+    "de": [
+     {
+      "w": "Kuh",
+      "type": "cog"
      }
     ]
    }
@@ -26149,6 +26778,10 @@
      {
       "w": "September",
       "type": "rel"
+     },
+     {
+      "w": "seven",
+      "type": "cog"
      }
     ],
     "de": [
@@ -27208,6 +27841,10 @@
      {
       "w": "octopus",
       "type": "rel"
+     },
+     {
+      "w": "eight",
+      "type": "cog"
      }
     ],
     "de": [
@@ -27545,6 +28182,10 @@
      {
       "w": "November",
       "type": "rel"
+     },
+     {
+      "w": "nine",
+      "type": "cog"
      }
     ],
     "de": [
@@ -28201,7 +28842,11 @@
    "root": {
     "lang": "grc",
     "word": "πλατεῖα (ὁδός)",
-    "gloss": "broad street"
+    "gloss": "broad street",
+    "via": {
+     "lang": "la",
+     "word": "platea"
+    }
    },
    "members": {
     "el": [
@@ -28368,7 +29013,8 @@
      },
      {
       "w": "ecology",
-      "type": "from"
+      "type": "from",
+      "note": "'study of the household' (nature)"
      }
     ],
     "de": [
@@ -28417,7 +29063,8 @@
     "en": [
      {
       "w": "galaxy",
-      "type": "from"
+      "type": "from",
+      "note": "the Milky Way"
      }
     ],
     "de": [
@@ -28468,7 +29115,8 @@
      },
      {
       "w": "podium",
-      "type": "from"
+      "type": "from",
+      "note": "a raised place to stand on"
      }
     ],
     "de": [
@@ -28723,7 +29371,8 @@
      },
      {
       "w": "symphony",
-      "type": "from"
+      "type": "from",
+      "note": "'sounding together'"
      }
     ],
     "de": [
@@ -28781,7 +29430,8 @@
      },
      {
       "w": "dyslexia",
-      "type": "from"
+      "type": "from",
+      "note": "'bad with words'"
      },
      {
       "w": "logic",
@@ -28876,7 +29526,11 @@
    "root": {
     "lang": "grc",
     "word": "φίλος",
-    "gloss": "friend"
+    "gloss": "friend",
+    "via": {
+     "lang": "la",
+     "word": "philosophia"
+    }
    },
    "members": {
     "el": [
@@ -28934,7 +29588,11 @@
    "root": {
     "lang": "grc",
     "word": "πόλις",
-    "gloss": "city"
+    "gloss": "city",
+    "via": {
+     "lang": "la",
+     "word": "polītīa"
+    }
    },
    "members": {
     "el": [
@@ -28961,7 +29619,8 @@
      },
      {
       "w": "metropolis",
-      "type": "from"
+      "type": "from",
+      "note": "'mother city'"
      },
      {
       "w": "police",
@@ -29023,7 +29682,11 @@
    "root": {
     "lang": "grc",
     "word": "κύκλος",
-    "gloss": "circle"
+    "gloss": "circle",
+    "via": {
+     "lang": "la",
+     "word": "cyclus"
+    }
    },
    "members": {
     "el": [
@@ -29087,7 +29750,8 @@
      },
      {
       "w": "cosmetics",
-      "type": "from"
+      "type": "from",
+      "note": "'putting in order', adorning"
      }
     ],
     "de": [
@@ -29139,7 +29803,8 @@
      },
      {
       "w": "atheist",
-      "type": "from"
+      "type": "from",
+      "note": "'without a god'"
      }
     ],
     "de": [
@@ -29186,7 +29851,8 @@
      },
      {
       "w": "philanthropist",
-      "type": "from"
+      "type": "from",
+      "note": "'friend of people'"
      }
     ],
     "de": [
@@ -29226,7 +29892,8 @@
      },
      {
       "w": "polyglot",
-      "type": "from"
+      "type": "from",
+      "note": "'many tongues'"
      }
     ],
     "de": [
@@ -29249,7 +29916,11 @@
    "root": {
     "lang": "grc",
     "word": "στόμαχος",
-    "gloss": "stomach"
+    "gloss": "stomach",
+    "via": {
+     "lang": "la",
+     "word": "stomachus"
+    }
    },
    "members": {
     "el": [
@@ -29400,7 +30071,8 @@
     "en": [
      {
       "w": "psychiatrist",
-      "type": "from"
+      "type": "from",
+      "note": "'soul doctor'"
      },
      {
       "w": "paediatrician",
@@ -29434,7 +30106,11 @@
    "root": {
     "lang": "grc",
     "word": "φάρμακον",
-    "gloss": "medicine, drug"
+    "gloss": "medicine, drug",
+    "via": {
+     "lang": "la",
+     "word": "pharmacum"
+    }
    },
    "members": {
     "el": [
@@ -29487,7 +30163,11 @@
    "root": {
     "lang": "grc",
     "word": "ἀποθήκη",
-    "gloss": "storehouse"
+    "gloss": "storehouse",
+    "via": {
+     "lang": "la",
+     "word": "apothēca"
+    }
    },
    "members": {
     "pl": [
@@ -29593,7 +30273,11 @@
    "root": {
     "lang": "grc",
     "word": "κέντρον",
-    "gloss": "point (of a compass)"
+    "gloss": "point (of a compass)",
+    "via": {
+     "lang": "la",
+     "word": "centrum"
+    }
    },
    "members": {
     "el": [
@@ -29642,7 +30326,11 @@
    "root": {
     "lang": "grc",
     "word": "μουσική",
-    "gloss": "art of the Muses"
+    "gloss": "art of the Muses",
+    "via": {
+     "lang": "la",
+     "word": "mūsica"
+    }
    },
    "members": {
     "el": [
@@ -29700,7 +30388,11 @@
    "root": {
     "lang": "grc",
     "word": "πρόβλημα",
-    "gloss": "something thrown forward"
+    "gloss": "something thrown forward",
+    "via": {
+     "lang": "la",
+     "word": "problēma"
+    }
    },
    "members": {
     "el": [
@@ -29743,7 +30435,11 @@
    "root": {
     "lang": "grc",
     "word": "ὄρυζα",
-    "gloss": "rice"
+    "gloss": "rice",
+    "via": {
+     "lang": "la",
+     "word": "oryza"
+    }
    },
    "members": {
     "el": [
@@ -29786,7 +30482,11 @@
    "root": {
     "lang": "grc",
     "word": "κέρασος",
-    "gloss": "cherry tree"
+    "gloss": "cherry tree",
+    "via": {
+     "lang": "la",
+     "word": "cerasus"
+    }
    },
    "members": {
     "el": [
@@ -29829,7 +30529,11 @@
    "root": {
     "lang": "grc",
     "word": "βούτυρον",
-    "gloss": "'cow cheese'"
+    "gloss": "'cow cheese'",
+    "via": {
+     "lang": "la",
+     "word": "būtȳrum"
+    }
    },
    "members": {
     "el": [
@@ -29975,7 +30679,8 @@
     "en": [
      {
       "w": "Polynesia",
-      "type": "from"
+      "type": "from",
+      "note": "'many islands'"
      },
      {
       "w": "Peloponnese",
@@ -29990,7 +30695,11 @@
    "root": {
     "lang": "grc",
     "word": "πέτρα",
-    "gloss": "rock"
+    "gloss": "rock",
+    "via": {
+     "lang": "la",
+     "word": "petra"
+    }
    },
    "members": {
     "el": [
@@ -30015,18 +30724,32 @@
     "en": [
      {
       "w": "petroleum",
-      "type": "from"
+      "type": "from",
+      "note": "petra + oleum: 'rock oil'"
+     },
+     {
+      "w": "petrify",
+      "type": "from",
+      "note": "'turn to stone'"
      }
     ],
     "pl": [
      {
       "w": "Piotr",
       "type": "from",
-      "deck": false
+      "deck": false,
+      "note": "Peter = 'rock'"
+     }
+    ],
+    "de": [
+     {
+      "w": "Petroleum",
+      "type": "from",
+      "note": "'rock oil'"
      }
     ]
    },
-   "note_en": "Peter (Piotr, Pietro) means 'rock'."
+   "note_en": "Latin borrowed πέτρα as petra, which became Italian pietra (Latin's own word for stone was lapis → lapide). Petroleum = petra + oleum, 'rock oil'. Peter (Piotr, Pietro) means 'rock'."
   },
   {
    "id": "gem:kuningaz",
@@ -31370,7 +32093,11 @@
    "root": {
     "lang": "grc",
     "word": "τύπος",
-    "gloss": "blow, imprint"
+    "gloss": "blow, imprint",
+    "via": {
+     "lang": "la",
+     "word": "typus"
+    }
    },
    "members": {
     "it": [
@@ -31539,7 +32266,11 @@
    "root": {
     "lang": "grc",
     "word": "κυβερνάω",
-    "gloss": "to steer a ship"
+    "gloss": "to steer a ship",
+    "via": {
+     "lang": "la",
+     "word": "gubernāre"
+    }
    },
    "members": {
     "it": [
@@ -31574,6 +32305,65 @@
     ]
    },
    "note_en": "Through Latin gubernare: governing = steering the ship."
+  },
+  {
+   "id": "la:posse",
+   "root": {
+    "lang": "la",
+    "word": "posse, possum",
+    "gloss": "to be able"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "possibile",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "possibilità",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "impossibile",
+      "type": "from",
+      "deck": true
+     },
+     {
+      "w": "potenza",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "en": [
+     {
+      "w": "possible",
+      "type": "from"
+     },
+     {
+      "w": "impossible",
+      "type": "from"
+     },
+     {
+      "w": "potent",
+      "type": "from"
+     },
+     {
+      "w": "potential",
+      "type": "from"
+     }
+    ],
+    "de": [
+     {
+      "w": "potent",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "posse",
+   "la_display": "posse, possum",
+   "gloss": "to be able"
   },
   {
    "id": "grc:συστημα",
@@ -31877,7 +32667,11 @@
    "root": {
     "lang": "grc",
     "word": "βάσις",
-    "gloss": "step, base"
+    "gloss": "step, base",
+    "via": {
+     "lang": "la",
+     "word": "basis"
+    }
    },
    "members": {
     "it": [
@@ -32004,7 +32798,11 @@
    "root": {
     "lang": "grc",
     "word": "παραβολή",
-    "gloss": "comparison, parable"
+    "gloss": "comparison, parable",
+    "via": {
+     "lang": "la",
+     "word": "parabola"
+    }
    },
    "members": {
     "it": [
@@ -32579,7 +33377,11 @@
    "root": {
     "lang": "grc",
     "word": "γῦρος",
-    "gloss": "circle"
+    "gloss": "circle",
+    "via": {
+     "lang": "la",
+     "word": "gȳrus"
+    }
    },
    "members": {
     "it": [
@@ -32835,7 +33637,11 @@
    "root": {
     "lang": "grc",
     "word": "ἐκκλησία",
-    "gloss": "assembly"
+    "gloss": "assembly",
+    "via": {
+     "lang": "la",
+     "word": "ecclēsia"
+    }
    },
    "members": {
     "it": [
@@ -33105,6 +33911,10 @@
      {
       "w": "probieren",
       "type": "from"
+     },
+     {
+      "w": "prüfen",
+      "type": "from"
      }
     ],
     "pl": [
@@ -33255,7 +34065,11 @@
    "root": {
     "lang": "grc",
     "word": "ζώνη",
-    "gloss": "belt"
+    "gloss": "belt",
+    "via": {
+     "lang": "la",
+     "word": "zōna"
+    }
    },
    "members": {
     "it": [
@@ -34156,7 +34970,11 @@
    "root": {
     "lang": "grc",
     "word": "πάππας",
-    "gloss": "papa, father"
+    "gloss": "papa, father",
+    "via": {
+     "lang": "la",
+     "word": "pāpa"
+    }
    },
    "members": {
     "it": [
@@ -34328,6 +35146,22 @@
       "w": "calcio",
       "type": "from",
       "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Kalk",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "chalk",
+      "type": "from"
+     },
+     {
+      "w": "calculate",
+      "type": "from"
      }
     ]
    },
@@ -34793,7 +35627,11 @@
    "root": {
     "lang": "grc",
     "word": "καμάρα",
-    "gloss": "vault"
+    "gloss": "vault",
+    "via": {
+     "lang": "la",
+     "word": "camera"
+    }
    },
    "members": {
     "it": [
@@ -34841,7 +35679,11 @@
    "root": {
     "lang": "grc",
     "word": "τόρνος",
-    "gloss": "lathe"
+    "gloss": "lathe",
+    "via": {
+     "lang": "la",
+     "word": "tornus"
+    }
    },
    "members": {
     "it": [
@@ -36522,7 +37364,11 @@
    "root": {
     "lang": "grc",
     "word": "σάββατον",
-    "gloss": "sabbath (from Hebrew shabbat)"
+    "gloss": "sabbath (from Hebrew shabbat)",
+    "via": {
+     "lang": "la",
+     "word": "sabbatum"
+    }
    },
    "members": {
     "it": [
@@ -37100,7 +37946,11 @@
    "root": {
     "lang": "grc",
     "word": "μᾶζα",
-    "gloss": "barley cake, lump"
+    "gloss": "barley cake, lump",
+    "via": {
+     "lang": "la",
+     "word": "massa"
+    }
    },
    "members": {
     "it": [
@@ -37604,7 +38454,11 @@
    "root": {
     "lang": "grc",
     "word": "κόλαφος",
-    "gloss": "punch"
+    "gloss": "punch",
+    "via": {
+     "lang": "la",
+     "word": "colaphus"
+    }
    },
    "members": {
     "it": [
@@ -37896,7 +38750,11 @@
    "root": {
     "lang": "grc",
     "word": "βαλανεῖον",
-    "gloss": "bath"
+    "gloss": "bath",
+    "via": {
+     "lang": "la",
+     "word": "balneum"
+    }
    },
    "members": {
     "it": [
@@ -38963,11 +39821,19 @@
      {
       "w": "cellular",
       "type": "from"
+     },
+     {
+      "w": "cellar",
+      "type": "from"
      }
     ],
     "de": [
      {
       "w": "Zelle",
+      "type": "from"
+     },
+     {
+      "w": "Keller",
       "type": "from"
      }
     ]
@@ -39440,6 +40306,952 @@
    "la": "profiteor",
    "la_display": "profitērī, profiteor",
    "gloss": "to declare publicly"
+  },
+  {
+   "id": "la:genu",
+   "root": {
+    "lang": "la",
+    "word": "genū, genūs",
+    "gloss": "knee"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "ginocchio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Knie",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "knee",
+      "type": "cog"
+     }
+    ]
+   },
+   "la": "genū",
+   "la_display": "genū, genūs",
+   "gloss": "knee"
+  },
+  {
+   "id": "la:dens",
+   "root": {
+    "lang": "la",
+    "word": "dēns, dentis",
+    "gloss": "tooth"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "dente",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Zahn",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "tooth",
+      "type": "cog"
+     },
+     {
+      "w": "dentist",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "dēns",
+   "la_display": "dēns, dentis",
+   "gloss": "tooth"
+  },
+  {
+   "id": "la:iugum",
+   "root": {
+    "lang": "la",
+    "word": "iugum, iugī",
+    "gloss": "yoke"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "giogo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Joch",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "yoke",
+      "type": "cog"
+     }
+    ]
+   },
+   "la": "iugum",
+   "la_display": "iugum, iugī",
+   "gloss": "yoke"
+  },
+  {
+   "id": "la:veho",
+   "root": {
+    "lang": "la",
+    "word": "vehere, vehō",
+    "gloss": "carry, ride"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "veicolo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Wagen",
+      "type": "cog"
+     },
+     {
+      "w": "bewegen",
+      "type": "cog"
+     }
+    ],
+    "en": [
+     {
+      "w": "wagon",
+      "type": "cog"
+     },
+     {
+      "w": "vehicle",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "vehō",
+   "la_display": "vehere, vehō",
+   "gloss": "carry, ride"
+  },
+  {
+   "id": "la:tegula",
+   "root": {
+    "lang": "la",
+    "word": "tēgula, tēgulae",
+    "gloss": "roof tile"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "tegola",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "de": [
+     {
+      "w": "Ziegel",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "tile",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "tēgula",
+   "la_display": "tēgula, tēgulae",
+   "gloss": "roof tile"
+  },
+  {
+   "id": "la:caesar",
+   "root": {
+    "lang": "la",
+    "word": "Caesar",
+    "gloss": "Caesar"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "Cesare",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "de": [
+     {
+      "w": "Kaiser",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "Kaiser",
+      "type": "from"
+     },
+     {
+      "w": "Czar",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "Caesar",
+   "la_display": "Caesar",
+   "gloss": "Caesar",
+   "note_en": "Every Kaiser and every czar is named after Caesar."
+  },
+  {
+   "id": "la:carcer",
+   "root": {
+    "lang": "la",
+    "word": "carcer, carceris",
+    "gloss": "prison"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "carcere",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Kerker",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "incarcerate",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "carcer",
+   "la_display": "carcer, carceris",
+   "gloss": "prison"
+  },
+  {
+   "id": "la:planta",
+   "root": {
+    "lang": "la",
+    "word": "planta, plantae",
+    "gloss": "plant, sprout"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "pianta",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Pflanze",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "plant",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "planta",
+   "la_display": "planta, plantae",
+   "gloss": "plant, sprout"
+  },
+  {
+   "id": "la:moneta",
+   "root": {
+    "lang": "la",
+    "word": "monēta, monētae",
+    "gloss": "coin, mint"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "moneta",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Münze",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "money",
+      "type": "from",
+      "note": "minted at Juno Moneta's temple"
+     },
+     {
+      "w": "mint",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "monēta",
+   "la_display": "monēta, monētae",
+   "gloss": "coin, mint",
+   "note_en": "Coins were minted at the temple of Juno Moneta – hence money and Münze."
+  },
+  {
+   "id": "la:discus",
+   "root": {
+    "lang": "la",
+    "word": "discus, discī",
+    "gloss": "disc, plate"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "disco",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Tisch",
+      "type": "from",
+      "note": "the round 'disc' table"
+     }
+    ],
+    "en": [
+     {
+      "w": "dish",
+      "type": "from"
+     },
+     {
+      "w": "desk",
+      "type": "from"
+     },
+     {
+      "w": "disc",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "discus",
+   "la_display": "discus, discī",
+   "gloss": "disc, plate",
+   "note_en": "Tisch, dish and desk all come from the round discus."
+  },
+  {
+   "id": "la:cista",
+   "root": {
+    "lang": "la",
+    "word": "cista, cistae",
+    "gloss": "box"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "cesta",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "de": [
+     {
+      "w": "Kiste",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "chest",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "cista",
+   "la_display": "cista, cistae",
+   "gloss": "box"
+  },
+  {
+   "id": "la:asinus",
+   "root": {
+    "lang": "la",
+    "word": "asinus, asinī",
+    "gloss": "donkey"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "asino",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Esel",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "ass",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "asinus",
+   "la_display": "asinus, asinī",
+   "gloss": "donkey"
+  },
+  {
+   "id": "la:radix",
+   "root": {
+    "lang": "la",
+    "word": "rādīx, rādīcis",
+    "gloss": "root"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "radice",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Rettich",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "radish",
+      "type": "from"
+     },
+     {
+      "w": "radical",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "rādīx",
+   "la_display": "rādīx, rādīcis",
+   "gloss": "root",
+   "note_en": "A radical goes to the roots."
+  },
+  {
+   "id": "la:acetum",
+   "root": {
+    "lang": "la",
+    "word": "acētum, acētī",
+    "gloss": "vinegar"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "aceto",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Essig",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "acid",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "acētum",
+   "la_display": "acētum, acētī",
+   "gloss": "vinegar"
+  },
+  {
+   "id": "la:calix",
+   "root": {
+    "lang": "la",
+    "word": "calix, calicis",
+    "gloss": "cup"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "calice",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Kelch",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "chalice",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "calix",
+   "la_display": "calix, calicis",
+   "gloss": "cup"
+  },
+  {
+   "id": "la:speculum",
+   "root": {
+    "lang": "la",
+    "word": "speculum, speculī",
+    "gloss": "mirror"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "specchio",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Spiegel",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "speculate",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "speculum",
+   "la_display": "speculum, speculī",
+   "gloss": "mirror"
+  },
+  {
+   "id": "la:crux",
+   "root": {
+    "lang": "la",
+    "word": "crux, crucis",
+    "gloss": "cross"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "croce",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Kreuz",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "cross",
+      "type": "from"
+     },
+     {
+      "w": "crucial",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "crux",
+   "la_display": "crux, crucis",
+   "gloss": "cross"
+  },
+  {
+   "id": "la:saccus",
+   "root": {
+    "lang": "la",
+    "word": "saccus, saccī",
+    "gloss": "sack"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "sacco",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Sack",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "sack",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "saccus",
+   "la_display": "saccus, saccī",
+   "gloss": "sack"
+  },
+  {
+   "id": "la:praedico",
+   "root": {
+    "lang": "la",
+    "word": "praedicāre, praedicō",
+    "gloss": "proclaim"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "predicare",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "predigen",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "preach",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "praedicō",
+   "la_display": "praedicāre, praedicō",
+   "gloss": "proclaim"
+  },
+  {
+   "id": "la:feriae",
+   "root": {
+    "lang": "la",
+    "word": "fēriae, fēriārum",
+    "gloss": "holidays"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "ferie",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Feier",
+      "type": "from"
+     },
+     {
+      "w": "Ferien",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "fair",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "fēriae",
+   "la_display": "fēriae, fēriārum",
+   "gloss": "holidays"
+  },
+  {
+   "id": "la:angelus",
+   "root": {
+    "lang": "la",
+    "word": "angelus, angelī",
+    "gloss": "angel"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "angelo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Engel",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "angel",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "angelus",
+   "la_display": "angelus, angelī",
+   "gloss": "angel"
+  },
+  {
+   "id": "la:turris",
+   "root": {
+    "lang": "la",
+    "word": "turris, turris",
+    "gloss": "tower"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "torre",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Turm",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "tower",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "turris",
+   "la_display": "turris, turris",
+   "gloss": "tower"
+  },
+  {
+   "id": "la:molina",
+   "root": {
+    "lang": "la",
+    "word": "molīna, molīnae",
+    "gloss": "mill"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "mulino",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Mühle",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "mill",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "molīna",
+   "la_display": "molīna, molīnae",
+   "gloss": "mill"
+  },
+  {
+   "id": "la:catena",
+   "root": {
+    "lang": "la",
+    "word": "catēna, catēnae",
+    "gloss": "chain"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "catena",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Kette",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "chain",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "catēna",
+   "la_display": "catēna, catēnae",
+   "gloss": "chain"
+  },
+  {
+   "id": "la:pirum",
+   "root": {
+    "lang": "la",
+    "word": "pirum, pirī",
+    "gloss": "pear"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "pera",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Birne",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "pear",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "pirum",
+   "la_display": "pirum, pirī",
+   "gloss": "pear"
+  },
+  {
+   "id": "la:prunum",
+   "root": {
+    "lang": "la",
+    "word": "prūnum, prūnī",
+    "gloss": "plum"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "prugna",
+      "type": "from",
+      "deck": false
+     }
+    ],
+    "de": [
+     {
+      "w": "Pflaume",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "plum",
+      "type": "from"
+     },
+     {
+      "w": "prune",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "prūnum",
+   "la_display": "prūnum, prūnī",
+   "gloss": "plum"
+  },
+  {
+   "id": "la:cattus",
+   "root": {
+    "lang": "la",
+    "word": "cattus, cattī",
+    "gloss": "cat"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "gatto",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Katze",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "cat",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "cattus",
+   "la_display": "cattus, cattī",
+   "gloss": "cat"
+  },
+  {
+   "id": "la:mulus",
+   "root": {
+    "lang": "la",
+    "word": "mūlus, mūlī",
+    "gloss": "mule"
+   },
+   "members": {
+    "it": [
+     {
+      "w": "mulo",
+      "type": "from",
+      "deck": true
+     }
+    ],
+    "de": [
+     {
+      "w": "Maultier",
+      "type": "from"
+     }
+    ],
+    "en": [
+     {
+      "w": "mule",
+      "type": "from"
+     }
+    ]
+   },
+   "la": "mūlus",
+   "la_display": "mūlus, mūlī",
+   "gloss": "mule"
   },
   {
    "id": "la:castellum",
@@ -46887,10 +48699,10 @@
    "grc:κυβερναω"
   ],
   "it:possibile": [
-   "la:possum"
+   "la:posse"
   ],
   "it:possibilita": [
-   "la:possum"
+   "la:posse"
   ],
   "it:sistema": [
    "grc:συστημα"
@@ -47001,6 +48813,9 @@
    "la:res"
   ],
   "it:repubblica": [
+   "la:res"
+  ],
+  "la:res": [
    "la:res"
   ],
   "it:strada": [
@@ -47271,6 +49086,9 @@
    "la:culpa"
   ],
   "it:domani": [
+   "la:mane"
+  ],
+  "la:mane": [
    "la:mane"
   ],
   "it:aiuto": [
@@ -47910,10 +49728,10 @@
    "la:tango"
   ],
   "it:impossibile": [
-   "la:possum"
+   "la:posse"
   ],
   "it:potenza": [
-   "la:possum"
+   "la:posse"
   ],
   "it:massa": [
    "grc:μαζα"
@@ -48386,6 +50204,78 @@
   "it:professore": [
    "la:profiteor"
   ],
+  "it:ginocchio": [
+   "la:genu"
+  ],
+  "it:dente": [
+   "la:dens"
+  ],
+  "it:giogo": [
+   "la:iugum"
+  ],
+  "it:veicolo": [
+   "la:veho"
+  ],
+  "it:carcere": [
+   "la:carcer"
+  ],
+  "it:pianta": [
+   "la:planta"
+  ],
+  "it:moneta": [
+   "la:moneta"
+  ],
+  "it:disco": [
+   "la:discus"
+  ],
+  "it:asino": [
+   "la:asinus"
+  ],
+  "it:radice": [
+   "la:radix"
+  ],
+  "it:aceto": [
+   "la:acetum"
+  ],
+  "it:calice": [
+   "la:calix"
+  ],
+  "it:specchio": [
+   "la:speculum"
+  ],
+  "it:croce": [
+   "la:crux"
+  ],
+  "it:sacco": [
+   "la:saccus"
+  ],
+  "it:predicare": [
+   "la:praedico"
+  ],
+  "it:ferie": [
+   "la:feriae"
+  ],
+  "it:angelo": [
+   "la:angelus"
+  ],
+  "it:torre": [
+   "la:turris"
+  ],
+  "it:mulino": [
+   "la:molina"
+  ],
+  "it:catena": [
+   "la:catena"
+  ],
+  "it:pera": [
+   "la:pirum"
+  ],
+  "it:gatto": [
+   "la:cattus"
+  ],
+  "it:mulo": [
+   "la:mulus"
+  ],
   "pl:byc": [
    "la:sum"
   ],
@@ -48441,7 +50331,8 @@
    "la:do"
   ],
   "el:δωρο": [
-   "la:do"
+   "la:do",
+   "la:donum"
   ],
   "pl:pełny": [
    "la:plenus"
@@ -48579,6 +50470,9 @@
    "la:alius"
   ],
   "el:αλλαζω": [
+   "la:alius"
+  ],
+  "la:alius": [
    "la:alius"
   ],
   "it:monaco": [
