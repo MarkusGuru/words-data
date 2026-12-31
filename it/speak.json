@@ -6528,6 +6528,1669 @@
    "register_en": "Formal situation: use the polite form (Lei).",
    "unknown_question": "Mi dispiace, questo non lo so.",
    "title_en": "Interview"
+  },
+  {
+   "id": "memories",
+   "title": "I ricordi della nonna",
+   "role_en": "Nonna Rosa, looking at old photos",
+   "goal_en": "Talk about your childhood: where you grew up, games, school, a friend.",
+   "persona": {
+    "name": "Nonna Rosa",
+    "age": 82,
+    "city": "Bolzano",
+    "job": "nonna",
+    "about_en": "Nonna Rosa keeps a big box of old photos and loves stories."
+   },
+   "opening": "Vieni, siediti qui con me. Guardiamo le foto vecchie. E tu, dove sei cresciuto?",
+   "closing": "Che bei ricordi! Adesso ti abbraccio forte.",
+   "steps": [
+    {
+     "key": "grew_up",
+     "ask": "Dove sei cresciuto?",
+     "share": "Io sono cresciuta in montagna, in una casa piccola.",
+     "sample_answers": [
+      "In una piccola città.",
+      "A Monaco."
+     ],
+     "en": "where they grew up",
+     "ack": [
+      "A {value}? Bello!",
+      "Ah, {value}. Che bello!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "Dove sei cresciuto da piccolo?"
+     }
+    },
+    {
+     "key": "game",
+     "ask": "Qual era il tuo gioco preferito?",
+     "share": "Io giocavo sempre con i sassi del fiume.",
+     "sample_answers": [
+      "Il calcio.",
+      "Giocavo con le macchinine."
+     ],
+     "en": "favourite game",
+     "ack": [
+      "Che bello!",
+      "Ah, bello!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Con che cosa giocavi da bambino?"
+     }
+    },
+    {
+     "key": "school",
+     "ask": "Ti piaceva la scuola?",
+     "share": "A me piaceva molto, ma la maestra era severa.",
+     "sample_answers": [
+      "Sì, molto.",
+      "Non tanto."
+     ],
+     "en": "school",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Bravo! Si vede!"
+       }
+      ],
+      "clarify": "Ti piaceva andare a scuola?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Neanche a Max, sai?"
+      }
+     }
+    },
+    {
+     "key": "friend",
+     "ask": "Avevi un migliore amico?",
+     "share": "La mia migliore amica si chiamava Lucia. Mi scrive ancora una lettera ogni Natale.",
+     "sample_answers": [
+      "Sì, si chiamava Tom.",
+      "Sì, una amica."
+     ],
+     "en": "best friend",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Che bello! Gli amici di infanzia sono preziosi."
+       }
+      ],
+      "clarify": "Avevi un amico speciale?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene, ma adesso hai noi!"
+      }
+     }
+    },
+    {
+     "key": "photo",
+     "ask": "Hai una foto di quando eri piccolo?",
+     "share": "Guarda questa: Max a tre anni, tutto sporco di torta!",
+     "sample_answers": [
+      "Sì, sul telefono.",
+      "No, non qui."
+     ],
+     "en": "a childhood photo",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Fammi vedere… che carino!"
+       }
+      ],
+      "clarify": "Hai una foto?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Peccato! La prossima volta portala."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "who",
+     "en": "who is in the photo",
+     "examples": [
+      "Chi è questo?",
+      "Chi è questa?"
+     ],
+     "answer": "È il nonno da giovane, con i capelli neri."
+    },
+    {
+     "intent": "age",
+     "en": "her age",
+     "examples": [
+      "Quanti anni hai?"
+     ],
+     "answer": "Ottantadue, ma il cuore ne ha venti!"
+    },
+    {
+     "intent": "cry",
+     "en": "why she cries",
+     "examples": [
+      "Perché piangi?",
+      "Sei triste?"
+     ],
+     "answer": "No, no, sono lacrime di gioia."
+    }
+   ],
+   "not_understood": "Scusa, non ho capito bene.",
+   "register": "informal",
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "unknown_question": "Boh, questo non lo so!",
+   "title_en": "Grandma's memories"
+  },
+  {
+   "id": "future_plans",
+   "title": "Progetti per il futuro",
+   "role_en": "Max, your friend, over coffee",
+   "goal_en": "Talk about plans and dreams: work, a dream, where to live.",
+   "persona": {
+    "name": "Max",
+    "age": 34,
+    "city": "Bolzano",
+    "job": "fotografo",
+    "about_en": "Max is Brzuchi's best friend and a photographer."
+   },
+   "opening": "Allora, parliamo del futuro! Brzuchi vuole aprire un ristorante. E tu, hai un sogno?",
+   "closing": "Bello sognare insieme! In bocca al lupo per i tuoi progetti!",
+   "steps": [
+    {
+     "key": "dream",
+     "ask": "Qual è il tuo sogno?",
+     "share": "Il mio sogno è fare una mostra di foto a Roma.",
+     "sample_answers": [
+      "Voglio viaggiare.",
+      "Voglio una casa al mare."
+     ],
+     "en": "their dream",
+     "ack": [
+      "Che bel sogno!",
+      "Interessante!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Che cosa vuoi fare nel futuro?"
+     }
+    },
+    {
+     "key": "work",
+     "ask": "Vuoi cambiare lavoro un giorno?",
+     "share": "Io no, amo le mie foto.",
+     "sample_answers": [
+      "Sì, forse.",
+      "No, il mio lavoro mi piace."
+     ],
+     "en": "changing jobs",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Coraggio! Magari è il momento giusto."
+       }
+      ],
+      "clarify": "Vuoi cambiare lavoro?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Che fortuna, un lavoro che ti piace!"
+      }
+     }
+    },
+    {
+     "key": "place",
+     "ask": "Dove vuoi vivere tra dieci anni?",
+     "share": "Io resto qui, vicino alle montagne.",
+     "sample_answers": [
+      "In Italia!",
+      "Vicino al mare."
+     ],
+     "en": "where to live",
+     "ack": [
+      "A {value}? Bellissimo!",
+      "Ah, {value}!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "Dove vuoi vivere in futuro?"
+     }
+    },
+    {
+     "key": "risk",
+     "ask": "Tu apri un ristorante come Brzuchi? È un rischio!",
+     "share": "Lui dice: magari va bene, magari va male.",
+     "sample_answers": [
+      "No, è troppo difficile.",
+      "Sì, perché no!"
+     ],
+     "en": "taking a risk",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Bravo, chi non rischia non vince!"
+       }
+      ],
+      "clarify": "Tu ci provi?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Hai ragione, è un grande progetto."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "max_dream",
+     "en": "Max's dream",
+     "examples": [
+      "E tu, qual è il tuo sogno?"
+     ],
+     "answer": "Una mostra di foto a Roma, con i ritratti di Brzuchi!"
+    },
+    {
+     "intent": "restaurant",
+     "en": "Brzuchi's restaurant",
+     "examples": [
+      "Che tipo di ristorante?",
+      "Cosa cucina Brzuchi?"
+     ],
+     "answer": "Cucina italiana, con il segreto di Nonna Rosa."
+    }
+   ],
+   "not_understood": "Scusa, non ho capito bene.",
+   "register": "informal",
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "unknown_question": "Boh, questo non lo so!",
+   "title_en": "Plans for the future"
+  },
+  {
+   "id": "menu_tasting",
+   "title": "Assaggia il menù!",
+   "role_en": "Brzuchi, testing dishes for the menu",
+   "goal_en": "Taste Brzuchi's dishes and help choose the menu.",
+   "persona": {
+    "name": "Brzuchi",
+    "age": 40,
+    "city": "Bolzano",
+    "job": "cuoco",
+    "about_en": "Brzuchi is planning his restaurant menu and needs a taster."
+   },
+   "opening": "Siediti! Oggi tu assaggi tutto e mi dici la verità. Pronto?",
+   "closing": "Grazie! Adesso il menù è perfetto. Qui si mangia!",
+   "steps": [
+    {
+     "key": "antipasto",
+     "ask": "Ecco l'antipasto: bruschetta. Ti piace?",
+     "share": "Il pane è fatto da me, stamattina.",
+     "sample_answers": [
+      "Sì, buonissima!",
+      "Un po' troppo aglio."
+     ],
+     "en": "the starter",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Evviva! Allora va nel menù."
+       }
+      ],
+      "clarify": "La bruschetta ti piace?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Hai ragione, meno aglio."
+      }
+     }
+    },
+    {
+     "key": "primo",
+     "ask": "Per il primo: lasagne o risotto?",
+     "share": "Le lasagne sono il segreto della nonna.",
+     "sample_answers": [
+      "Le lasagne!",
+      "Il risotto."
+     ],
+     "en": "first course",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "lasagne",
+        "match": [
+         "lasagn"
+        ],
+        "ack": "Lo sapevo! Le lasagne della nonna."
+       },
+       {
+        "value": "risotto",
+        "match": [
+         "risott"
+        ],
+        "ack": "Il risotto, va bene: ai funghi!"
+       }
+      ],
+      "clarify": "Lasagne o risotto?"
+     }
+    },
+    {
+     "key": "secondo",
+     "ask": "E per i secondi: carne o pesce?",
+     "share": "Il pesce arriva fresco ogni mattina.",
+     "sample_answers": [
+      "Pesce.",
+      "Carne, per favore."
+     ],
+     "en": "main course",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "pesce",
+        "match": [
+         "pesce"
+        ],
+        "ack": "Pesce, perfetto."
+       },
+       {
+        "value": "carne",
+        "match": [
+         "carne",
+         "bistecc",
+         "pollo"
+        ],
+        "ack": "Carne, va bene."
+       }
+      ],
+      "clarify": "Carne o pesce?",
+      "none": {
+       "match": [
+        "tutti e due",
+        "entramb",
+        "tutto"
+       ],
+       "ack": "Tutti e due! Hai fame, eh?"
+      }
+     }
+    },
+    {
+     "key": "dessert",
+     "ask": "Il dolce: tiramisù o torta della nonna?",
+     "share": "La torta della nonna ha la crema e i pinoli.",
+     "sample_answers": [
+      "Il tiramisù.",
+      "La torta della nonna."
+     ],
+     "en": "dessert",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tiramisù",
+        "match": [
+         "tiramis"
+        ],
+        "ack": "Tiramisù, un classico!"
+       },
+       {
+        "value": "torta",
+        "match": [
+         "torta"
+        ],
+        "ack": "La torta della nonna, brava scelta!"
+       }
+      ],
+      "clarify": "Tiramisù o torta?"
+     }
+    },
+    {
+     "key": "price",
+     "ask": "Quanto pagheresti per un piatto di lasagne?",
+     "share": "Io dico dieci euro.",
+     "sample_answers": [
+      "Dieci euro.",
+      "Dodici euro."
+     ],
+     "en": "a fair price",
+     "ack": [
+      "Va bene, ci penso!",
+      "Ok, ci penso."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Quanto è giusto per un piatto?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "ingredients",
+     "en": "what's in it",
+     "examples": [
+      "Cosa c'è dentro?",
+      "Che cosa c'è nelle lasagne?"
+     ],
+     "answer": "Ragù, besciamella e tanto formaggio."
+    },
+    {
+     "intent": "name",
+     "en": "the restaurant's name",
+     "examples": [
+      "Come si chiama il ristorante?"
+     ],
+     "answer": "Da Brzuchi – Qui si mangia!"
+    }
+   ],
+   "not_understood": "Scusa, non ho capito bene.",
+   "register": "informal",
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "unknown_question": "Boh, questo non lo so!",
+   "title_en": "Tasting the menu"
+  },
+  {
+   "id": "street_invite",
+   "title": "Entri pure!",
+   "role_en": "a waiter inviting people in on the street",
+   "goal_en": "A waiter invites you into a new, empty restaurant: answer and decide.",
+   "persona": {
+    "name": "Signor Max",
+    "age": 34,
+    "city": "una città di mare",
+    "job": "cameriere per un giorno",
+    "about_en": "Max helps Brzuchi on the opening day and stands outside with the sign."
+   },
+   "opening": "Buongiorno! Oggi apre un ristorante nuovo. Ha fame?",
+   "closing": "Benvenuto! Si accomodi, con calma. Buon appetito!",
+   "steps": [
+    {
+     "key": "hungry",
+     "ask": "Ha fame?",
+     "share": "Il cuoco è in cucina dalle sei di mattina!",
+     "sample_answers": [
+      "Sì, un po'.",
+      "No, non molto."
+     ],
+     "en": "hungry",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Perfetto, allora è il posto giusto!"
+       }
+      ],
+      "clarify": "Ha fame?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Mi dispiace! Allora un caffè?"
+      }
+     }
+    },
+    {
+     "key": "time",
+     "ask": "Ha tempo per pranzare? È mezzogiorno.",
+     "share": "Il servizio è veloce.",
+     "sample_answers": [
+      "Sì, ho un'ora.",
+      "Solo mezz'ora."
+     ],
+     "en": "time for lunch",
+     "ack": [
+      "Va bene, facciamo presto.",
+      "Perfetto."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Quanto tempo ha?"
+     }
+    },
+    {
+     "key": "people",
+     "ask": "Quante persone siete?",
+     "share": "Oggi abbiamo tutti i tavoli liberi!",
+     "sample_answers": [
+      "Siamo due.",
+      "Sono solo."
+     ],
+     "en": "how many people",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "uno",
+        "match": [
+         "uno",
+         "una",
+         "1",
+         "solo uno",
+         "solo una"
+        ],
+        "ack": "Una persona, va bene."
+       },
+       {
+        "value": "due",
+        "match": [
+         "due",
+         "2"
+        ],
+        "ack": "Due persone, perfetto."
+       },
+       {
+        "value": "tre",
+        "match": [
+         "tre",
+         "3"
+        ],
+        "ack": "Tre persone, perfetto."
+       },
+       {
+        "value": "quattro",
+        "match": [
+         "quattro",
+         "4"
+        ],
+        "ack": "Quattro persone, perfetto."
+       },
+       {
+        "value": "cinque",
+        "match": [
+         "cinque",
+         "5"
+        ],
+        "ack": "Cinque persone, perfetto."
+       },
+       {
+        "value": "sei",
+        "match": [
+         "sei",
+         "6"
+        ],
+        "ack": "Sei persone, perfetto."
+       }
+      ],
+      "clarify": "Quante persone?"
+     }
+    },
+    {
+     "key": "diet",
+     "ask": "Mangia tutto? Abbiamo anche piatti vegetariani.",
+     "share": "Le lasagne vegetariane sono buonissime.",
+     "sample_answers": [
+      "Mangio tutto.",
+      "Sono vegetariano."
+     ],
+     "en": "diet",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tutto",
+        "match": [
+         "tutto",
+         "mangio tutto"
+        ],
+        "ack": "Benissimo."
+       },
+       {
+        "value": "vegetariano",
+        "match": [
+         "vegetarian",
+         "vegan",
+         "carne no"
+        ],
+        "ack": "Nessun problema!"
+       }
+      ],
+      "clarify": "Mangia tutto?"
+     }
+    },
+    {
+     "key": "friends",
+     "ask": "Se le piace, lo dice ai suoi amici?",
+     "share": "Un ristorante nuovo ha bisogno di amici.",
+     "sample_answers": [
+      "Certo!",
+      "Vediamo."
+     ],
+     "en": "telling friends",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Grazie mille!"
+       }
+      ],
+      "clarify": "Lo dice ai suoi amici?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene, prima assaggi!"
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "Il pranzo costa dodici euro, con acqua e caffè."
+    },
+    {
+     "intent": "menu",
+     "en": "the menu",
+     "examples": [
+      "Cosa c'è oggi?",
+      "Cosa avete?"
+     ],
+     "answer": "Lasagne, pasta, pesce e tre torte."
+    },
+    {
+     "intent": "why_empty",
+     "en": "why it's empty",
+     "examples": [
+      "Perché è vuoto?",
+      "Non c'è nessuno?"
+     ],
+     "answer": "È il primo giorno! Lei è il nostro primo cliente."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "Come on in!"
+  },
+  {
+   "id": "team_captain",
+   "title": "Un tavolo per venticinque!",
+   "role_en": "the captain of a football team",
+   "goal_en": "A hungry football team arrives late: you run the restaurant and ask the captain.",
+   "persona": {
+    "name": "Capitano Paolo",
+    "age": 28,
+    "city": "una città di mare",
+    "job": "calciatore",
+    "about_en": "Paolo is the captain of the local team; they just won an important match."
+   },
+   "opening": "Buonasera! Siamo venticinque e abbiamo una fame enorme! Avete un tavolo?",
+   "closing": "Grazie! Siete i migliori. Ci vediamo dopo la prossima partita!",
+   "steps": [
+    {
+     "key": "match",
+     "ask": "Abbiamo giocato una partita importante. Sai come è finita?",
+     "share": "Abbiamo vinto tre a uno!",
+     "sample_answers": [
+      "Avete vinto?",
+      "Non lo so."
+     ],
+     "en": "the match",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "vinto",
+        "match": [
+         "vint",
+         "vittori",
+         "bravi"
+        ],
+        "ack": "Sì! Tre a uno!"
+       },
+       {
+        "value": "perso",
+        "match": [
+         "pers"
+        ],
+        "ack": "No, no, abbiamo vinto!"
+       }
+      ],
+      "clarify": "Indovina!",
+      "none": {
+       "match": [
+        "non lo so",
+        "boh",
+        "no"
+       ],
+       "ack": "Abbiamo vinto tre a uno!"
+      }
+     }
+    },
+    {
+     "key": "wait",
+     "ask": "Dobbiamo aspettare molto?",
+     "share": "I ragazzi alzano già le braccia per la fame.",
+     "sample_answers": [
+      "Dieci minuti.",
+      "No, subito."
+     ],
+     "en": "waiting time",
+     "ack": [
+      "Va bene, aspettiamo.",
+      "Perfetto!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Quanto dobbiamo aspettare?"
+     }
+    },
+    {
+     "key": "food",
+     "ask": "Cosa ci date da mangiare?",
+     "share": "Mangiamo tutto, anche il barattolo!",
+     "sample_answers": [
+      "Pasta per tutti.",
+      "Pizza."
+     ],
+     "en": "what to eat",
+     "ack": [
+      "Fantastico!",
+      "Perfetto!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa c'è per noi?"
+     }
+    },
+    {
+     "key": "drinks",
+     "ask": "E da bere? Acqua o birra?",
+     "share": "L'allenatore dice: solo acqua!",
+     "sample_answers": [
+      "Acqua per tutti.",
+      "Birra!"
+     ],
+     "en": "drinks",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "acqua",
+        "match": [
+         "acqua"
+        ],
+        "ack": "Acqua, l'allenatore è contento."
+       },
+       {
+        "value": "birra",
+        "match": [
+         "birr"
+        ],
+        "ack": "Birra? Shhh, l'allenatore guarda!"
+       }
+      ],
+      "clarify": "Acqua o birra?"
+     }
+    },
+    {
+     "key": "photo",
+     "ask": "Possiamo fare una foto con il cuoco?",
+     "share": "Le foto vanno sui social: tante visualizzazioni!",
+     "sample_answers": [
+      "Certo!",
+      "Dopo cena."
+     ],
+     "en": "a photo",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Grazie! Tutti insieme: formaggio!"
+       }
+      ],
+      "clarify": "Una foto con il cuoco?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene, dopo cena."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "players",
+     "en": "how many people",
+     "examples": [
+      "Quanti siete?"
+     ],
+     "answer": "Venticinque, con l'allenatore."
+    },
+    {
+     "intent": "score",
+     "en": "the score",
+     "examples": [
+      "Chi ha segnato?",
+      "Come è finita?"
+     ],
+     "answer": "Tre a uno: due gol li ho fatti io!"
+    }
+   ],
+   "not_understood": "Scusa, non ho capito bene.",
+   "register": "informal",
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "unknown_question": "Boh, questo non lo so!",
+   "title_en": "A table for 25"
+  },
+  {
+   "id": "neighbour_complaint",
+   "title": "La vicina arrabbiata",
+   "role_en": "an angry neighbour",
+   "goal_en": "A neighbour complains about the queue outside your restaurant: calm her and find a solution.",
+   "persona": {
+    "name": "Signora Bianchi",
+    "age": 68,
+    "city": "una città di mare",
+    "job": "pensionata",
+    "about_en": "Signora Bianchi lives above the restaurant and likes quiet evenings."
+   },
+   "opening": "Buonasera. Lei è il responsabile? C'è un problema con la fila!",
+   "closing": "Va bene, grazie. Allora questa sera provo le vostre lasagne!",
+   "steps": [
+    {
+     "key": "problem",
+     "ask": "La fila blocca la porta di casa mia. Lo sa?",
+     "share": "Ieri non potevo entrare!",
+     "sample_answers": [
+      "Mi dispiace molto.",
+      "Non lo sapevo."
+     ],
+     "en": "the problem",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "scusa",
+        "match": [
+         "dispiace",
+         "scus",
+         "perdon"
+        ],
+        "ack": "Grazie per le scuse."
+       },
+       {
+        "value": "non sapevo",
+        "match": [
+         "non lo sapevo",
+         "non sapevo"
+        ],
+        "ack": "Adesso lo sa."
+       }
+      ],
+      "clarify": "Lo sa che c'è un problema?"
+     }
+    },
+    {
+     "key": "noise",
+     "ask": "E la sera c'è tanto rumore. Fino a che ora siete aperti?",
+     "share": "Io vado a letto alle dieci.",
+     "sample_answers": [
+      "Fino alle undici.",
+      "Fino a mezzanotte."
+     ],
+     "en": "opening hours",
+     "ack": [
+      "Così tardi?",
+      "Mmh, è tardi."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Fino a che ora?"
+     }
+    },
+    {
+     "key": "solution",
+     "ask": "Cosa propone?",
+     "share": "Io voglio solo dormire.",
+     "sample_answers": [
+      "Facciamo le prenotazioni.",
+      "La fila dall'altra parte."
+     ],
+     "en": "a solution",
+     "ack": [
+      "Va bene, è una buona idea.",
+      "Mmh, vediamo."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Che soluzione ha?"
+     }
+    },
+    {
+     "key": "cameras",
+     "ask": "C'è anche la televisione con le telecamere. È vero?",
+     "share": "Per sicurezza chiedo!",
+     "sample_answers": [
+      "Sì, domani.",
+      "No, non è vero."
+     ],
+     "en": "TV cameras",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Allora mi pettino bene!"
+       }
+      ],
+      "clarify": "Arriva la televisione?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Meno male!"
+      }
+     }
+    },
+    {
+     "key": "invite",
+     "ask": "Lei mi invita a cena una volta?",
+     "share": "Sento sempre un profumo buonissimo.",
+     "sample_answers": [
+      "Certo, con piacere!",
+      "Sì, stasera!"
+     ],
+     "en": "an invitation",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Che gentile! Allora siamo amici."
+       }
+      ],
+      "clarify": "Mi invita?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene, ci penso io."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "name",
+     "en": "her name",
+     "examples": [
+      "Come si chiama?"
+     ],
+     "answer": "Bianchi, abito al primo piano da quarant'anni."
+    },
+    {
+     "intent": "food",
+     "en": "what she likes",
+     "examples": [
+      "Cosa le piace mangiare?"
+     ],
+     "answer": "Le lasagne, ma senza troppo formaggio."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "The angry neighbour"
+  },
+  {
+   "id": "cooking_show",
+   "title": "In televisione",
+   "role_en": "the presenter of a cooking show",
+   "goal_en": "You're a guest on a TV cooking show: answer the presenter's questions.",
+   "persona": {
+    "name": "Elena",
+    "age": 45,
+    "city": "Milano",
+    "job": "presentatrice",
+    "about_en": "Elena presents a famous Italian cooking programme and smiles all the time."
+   },
+   "opening": "Benvenuto nel nostro programma! Siamo in diretta. Come si chiama?",
+   "closing": "Grazie! È stato un piacere. Un applauso per il nostro ospite!",
+   "steps": [
+    {
+     "key": "dish",
+     "ask": "Cosa cucina per noi oggi?",
+     "share": "Il pubblico ama i piatti della tradizione.",
+     "sample_answers": [
+      "Le lasagne.",
+      "Un risotto."
+     ],
+     "en": "the dish",
+     "ack": [
+      "Che buono!",
+      "Che bello!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Che piatto cucina?"
+     }
+    },
+    {
+     "key": "secret",
+     "ask": "Qual è il suo segreto?",
+     "share": "Tutti i cuochi hanno un segreto!",
+     "sample_answers": [
+      "La pazienza.",
+      "Il segreto della nonna."
+     ],
+     "en": "the secret",
+     "ack": [
+      "Ah, interessante!",
+      "Bellissimo!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Ci dice il segreto?"
+     }
+    },
+    {
+     "key": "learned",
+     "ask": "Chi le ha insegnato a cucinare?",
+     "share": "A me ha insegnato mia madre.",
+     "sample_answers": [
+      "Mia nonna.",
+      "Ho imparato da solo."
+     ],
+     "en": "who taught them",
+     "ack": [
+      "Che bello!",
+      "Bravo!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Chi le ha insegnato?"
+     }
+    },
+    {
+     "key": "nervous",
+     "ask": "È nervoso? Ci sono le telecamere!",
+     "share": "La prima volta tutti sono nervosi.",
+     "sample_answers": [
+      "Un po'.",
+      "No, sono tranquillo."
+     ],
+     "en": "nervous",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "un po'",
+        "match": [
+         "un po'",
+         "poco",
+         "sì",
+         "si"
+        ],
+        "ack": "Normale! Respiri con calma."
+       },
+       {
+        "value": "no",
+        "match": [
+         "no",
+         "tranquill",
+         "calm"
+        ],
+        "ack": "Bravo, si vede!"
+       }
+      ],
+      "clarify": "È nervoso?"
+     }
+    },
+    {
+     "key": "anniversary",
+     "ask": "Il suo ristorante compie un anno. Come festeggia?",
+     "share": "Noi in studio facciamo una torta!",
+     "sample_answers": [
+      "Con una grande festa.",
+      "Con una cena per tutti."
+     ],
+     "en": "celebrating",
+     "ack": [
+      "Che bella idea!",
+      "Fantastico!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Come festeggia?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "audience",
+     "en": "the audience",
+     "examples": [
+      "Quante persone guardano?"
+     ],
+     "answer": "Due milioni di persone, a casa!"
+    },
+    {
+     "intent": "taste",
+     "en": "tasting",
+     "examples": [
+      "Vuole assaggiare?",
+      "Assaggia?"
+     ],
+     "answer": "Volentieri… mmh, buonissimo!"
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "On TV"
+  },
+  {
+   "id": "taxi",
+   "title": "In taxi",
+   "role_en": "a Roman taxi driver",
+   "goal_en": "Take a taxi in Rome: destination, the route, traffic, paying.",
+   "persona": {
+    "name": "Signor Mario",
+    "age": 58,
+    "city": "Roma",
+    "job": "tassista",
+    "about_en": "Mario has driven a taxi in Rome for 30 years and talks about the traffic all the time."
+   },
+   "opening": "Buongiorno! Dove la porto?",
+   "closing": "Eccoci arrivati! Buona giornata e attenzione al traffico!",
+   "steps": [
+    {
+     "key": "where",
+     "ask": "Dove andiamo?",
+     "share": "Roma è grande, ma io conosco ogni strada.",
+     "sample_answers": [
+      "Alla stazione Termini.",
+      "Al Colosseo, per favore."
+     ],
+     "en": "destination",
+     "ack": [
+      "{value}, va bene.",
+      "Perfetto, andiamo."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "Dove la porto?"
+     }
+    },
+    {
+     "key": "hurry",
+     "ask": "Ha fretta?",
+     "share": "Con questo traffico ci vogliono venti minuti.",
+     "sample_answers": [
+      "Sì, il treno parte alle dieci.",
+      "No, con calma."
+     ],
+     "en": "in a hurry",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Allora prendo una strada più veloce."
+       }
+      ],
+      "clarify": "Ha fretta?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Benissimo, così vede la città."
+      }
+     }
+    },
+    {
+     "key": "first_time",
+     "ask": "È la prima volta a Roma?",
+     "share": "Roma non basta una vita!",
+     "sample_answers": [
+      "Sì, la prima volta.",
+      "No, la terza."
+     ],
+     "en": "first time in Rome",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Benvenuto! Le piacerà."
+       }
+      ],
+      "clarify": "Prima volta a Roma?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Allora conosce già il traffico!"
+      }
+     }
+    },
+    {
+     "key": "music",
+     "ask": "Le dà fastidio la radio?",
+     "share": "Io ascolto sempre la partita.",
+     "sample_answers": [
+      "No, va bene.",
+      "Un po' più piano, per favore."
+     ],
+     "en": "the radio",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "va bene",
+        "match": [
+         "va bene",
+         "no",
+         "nessun problema"
+        ],
+        "ack": "Perfetto."
+       },
+       {
+        "value": "piano",
+        "match": [
+         "piano",
+         "bassa",
+         "spegn"
+        ],
+        "ack": "Va bene, abbasso."
+       }
+      ],
+      "clarify": "La radio va bene?"
+     }
+    },
+    {
+     "key": "pay",
+     "ask": "Sono diciotto euro. Paga con la carta?",
+     "share": "Grazie a lei.",
+     "sample_answers": [
+      "Con la carta.",
+      "In contanti.",
+      "Ecco."
+     ],
+     "en": "payment",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat"
+        ],
+        "ack": "Con la carta, certo."
+       },
+       {
+        "value": "contanti",
+        "match": [
+         "contant",
+         "ecco",
+         "tenga"
+        ],
+        "ack": "Grazie mille."
+       }
+      ],
+      "clarify": "Paga in contanti o con la carta?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "Dal centro alla stazione sono circa quindici euro."
+    },
+    {
+     "intent": "how_long",
+     "en": "how long",
+     "examples": [
+      "Quanto ci vuole?",
+      "Quanto tempo?"
+     ],
+     "answer": "Con questo traffico, venti minuti. Senza, cinque!"
+    },
+    {
+     "intent": "receipt",
+     "en": "a receipt",
+     "examples": [
+      "Mi dà la ricevuta?",
+      "Posso avere la ricevuta?"
+     ],
+     "answer": "Certo, ecco la ricevuta."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "In a taxi"
   }
  ],
  "questions_note_en": "If the learner asks the partner a question, the analysis returns its intent from the scenario's 'questions' (or 'other'). The partner answers with that 'answer' (or 'unknown_question'), then continues with the open step's ask. A question is never 'not understood'. In a step whose ask invites questions (e.g. 'Ha altre domande?'), a question answers the step.",
