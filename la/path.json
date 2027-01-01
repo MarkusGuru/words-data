@@ -121,28 +121,29 @@
      "title": "Sententiae",
      "story": "la-L1-01",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-01:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-01",
-     "prompt_en": "Introduce yourself in Latin: your name and where you are from (2–3 sentences).",
-     "use": [
-      "sum, esse, fuī, futūrus",
-      "nōmen, nōminis"
-     ]
     },
     {
      "id": "la-L1-01:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-01"
+    },
+    {
+     "id": "la-L1-01:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-01",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-rogō",
+      "s-dīcō#2",
+      "s-gerō"
+     ]
     }
    ]
   },
@@ -212,28 +213,29 @@
      "title": "Sententiae",
      "story": "la-L1-02",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-02:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-02",
-     "prompt_en": "Order food at a Roman snack bar in 2–3 Latin sentences.",
-     "use": [
-      "volō, velle, voluī",
-      "quaesō"
-     ]
     },
     {
      "id": "la-L1-02:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-02"
+    },
+    {
+     "id": "la-L1-02:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-02",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-olla",
+      "s-plēnus",
+      "s-pōculum"
+     ]
     }
    ]
   },
@@ -303,28 +305,29 @@
      "title": "Sententiae",
      "story": "la-L1-03",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-03:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-03",
-     "prompt_en": "Describe a bath or a swim in 2–3 Latin sentences: hot or cold?",
-     "use": [
-      "aqua, aquae",
-      "calidus, calida, calidum"
-     ]
     },
     {
      "id": "la-L1-03:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-03"
+    },
+    {
+     "id": "la-L1-03:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-03",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-heri",
+      "s-toga",
+      "s-caldārium"
+     ]
     }
    ]
   },
@@ -394,28 +397,29 @@
      "title": "Sententiae",
      "story": "la-L1-04",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-04:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-04",
-     "prompt_en": "Write 2–3 Latin sentences about a game or race: who wins?",
-     "use": [
-      "vincō, vincere, vīcī, victum",
-      "laetus, laeta, laetum"
-     ]
     },
     {
      "id": "la-L1-04:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-04"
+    },
+    {
+     "id": "la-L1-04:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-04",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-mīlle",
+      "s-nōmen",
+      "s-spectō"
+     ]
     }
    ]
   },
@@ -485,28 +489,29 @@
      "title": "Sententiae",
      "story": "la-L1-05",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-05:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-05",
-     "prompt_en": "Describe your favourite dinner in 2–3 Latin sentences.",
-     "use": [
-      "cēna, cēnae",
-      "bonus, bona, bonum"
-     ]
     },
     {
      "id": "la-L1-05:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-05"
+    },
+    {
+     "id": "la-L1-05:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-05",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-Rōmānus",
+      "s-cēnō",
+      "s-ex"
+     ]
     }
    ]
   },
@@ -607,28 +612,29 @@
      "title": "Sententiae",
      "story": "la-L1-06",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-06:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-06",
-     "prompt_en": "Write a short Latin shopping list and say what you buy (2–3 sentences).",
-     "use": [
-      "emō, emere, ēmī, ēmptum",
-      "pānis, pānis"
-     ]
     },
     {
      "id": "la-L1-06:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-06"
+    },
+    {
+     "id": "la-L1-06:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-06",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-cēpa",
+      "s-emō",
+      "s-forum"
+     ]
     }
    ]
   },
@@ -697,28 +703,29 @@
      "title": "Sententiae",
      "story": "la-L1-07",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-07:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-07",
-     "prompt_en": "Write 2–3 Latin sentences about your school or your teacher.",
-     "use": [
-      "magister, magistrī",
-      "scrībō, scrībere, scrīpsī, scrīptum"
-     ]
     },
     {
      "id": "la-L1-07:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-07"
+    },
+    {
+     "id": "la-L1-07:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-07",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-barba",
+      "s-laudō",
+      "s-postrīdiē"
+     ]
     }
    ]
   },
@@ -788,28 +795,29 @@
      "title": "Sententiae",
      "story": "la-L1-08",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-08:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-08",
-     "prompt_en": "Describe a harbour or a station in 2–3 Latin sentences.",
-     "use": [
-      "nāvis, nāvis",
-      "portō, portāre, portāvī, portātum"
-     ]
     },
     {
      "id": "la-L1-08:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-08"
+    },
+    {
+     "id": "la-L1-08:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-08",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-amphora",
+      "s-cadō",
+      "s-cērātus"
+     ]
     }
    ]
   },
@@ -879,28 +887,29 @@
      "title": "Sententiae",
      "story": "la-L1-09",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-09:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-09",
-     "prompt_en": "If you were king of the Saturnalia, what would you command? (2–3 Latin sentences, start with «Imperō:»)",
-     "use": [
-      "imperō, imperāre, imperāvī, imperātum",
-      "omnēs"
-     ]
     },
     {
      "id": "la-L1-09:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-09"
+    },
+    {
+     "id": "la-L1-09:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-09",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-imperium#2",
+      "s-iō",
+      "s-lūdō"
+     ]
     }
    ]
   },
@@ -970,28 +979,29 @@
      "title": "Sententiae",
      "story": "la-L1-10",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-10:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-10",
-     "prompt_en": "Write a short Latin note to go with a present (2–3 sentences).",
-     "use": [
-      "dōnum, dōnī",
-      "dō, dare, dedī, datum"
-     ]
     },
     {
      "id": "la-L1-10:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-10"
+    },
+    {
+     "id": "la-L1-10:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-10",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-cēreus",
+      "s-dōnum",
+      "s-dōnō"
+     ]
     }
    ]
   },
@@ -1092,28 +1102,29 @@
      "title": "Sententiae",
      "story": "la-L1-11",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-11:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-11",
-     "prompt_en": "Describe a farm or the countryside in 2–3 Latin sentences.",
-     "use": [
-      "animal, animālis",
-      "habitō, habitāre, habitāvī, habitātum"
-     ]
     },
     {
      "id": "la-L1-11:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-11"
+    },
+    {
+     "id": "la-L1-11:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-11",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-capra",
+      "s-iam#3",
+      "s-mulctra"
+     ]
     }
    ]
   },
@@ -1183,28 +1194,29 @@
      "title": "Sententiae",
      "story": "la-L1-12",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-12:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-12",
-     "prompt_en": "Write 2–3 Latin sentences about a play or film you liked.",
-     "use": [
-      "fābula, fābulae",
-      "rīdeō, rīdēre, rīsī, rīsum"
-     ]
     },
     {
      "id": "la-L1-12:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-12"
+    },
+    {
+     "id": "la-L1-12:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-12",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-aula",
+      "s-avārus",
+      "s-comoedia"
+     ]
     }
    ]
   },
@@ -1273,28 +1285,29 @@
      "title": "Sententiae",
      "story": "la-L1-13",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-13:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-13",
-     "prompt_en": "Write 2–3 Latin sentences about something that happened at night.",
-     "use": [
-      "nox, noctis",
-      "subitō"
-     ]
     },
     {
      "id": "la-L1-13:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-13"
+    },
+    {
+     "id": "la-L1-13:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-13",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-botulus",
+      "s-focus",
+      "s-hāma"
+     ]
     }
    ]
   },
@@ -1364,28 +1377,29 @@
      "title": "Sententiae",
      "story": "la-L1-14",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-14:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-14",
-     "prompt_en": "Write a Latin New Year's wish for a friend (2–3 sentences).",
-     "use": [
-      "annus, annī",
-      "fēlīx, fēlīcis"
-     ]
     },
     {
      "id": "la-L1-14:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-14"
+    },
+    {
+     "id": "la-L1-14:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-14",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-comedō",
+      "s-faustus",
+      "s-paulum"
+     ]
     }
    ]
   },
@@ -1455,28 +1469,29 @@
      "title": "Sententiae",
      "story": "la-L1-15",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-15:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-15",
-     "prompt_en": "Write a Latin goodbye letter to Marcus (2–3 sentences).",
-     "use": [
-      "valē",
-      "amīcus, amīcī"
-     ]
     },
     {
      "id": "la-L1-15:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-15"
+    },
+    {
+     "id": "la-L1-15:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-15",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-argenteus",
+      "s-currus",
+      "s-fenestra"
+     ]
     }
    ]
   },
@@ -1577,28 +1592,29 @@
      "title": "Sententiae",
      "story": "la-L1-16",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-16:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-16",
-     "prompt_en": "Write 2–3 Latin sentences greeting an old friend you haven't seen for a year.",
-     "use": [
-      "salvē",
-      "iterum"
-     ]
     },
     {
      "id": "la-L1-16:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-16"
+    },
+    {
+     "id": "la-L1-16:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-16",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-cibus",
+      "s-circum",
+      "s-crās"
+     ]
     }
    ]
   },
@@ -1668,28 +1684,29 @@
      "title": "Sententiae",
      "story": "la-L1-17",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-17:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-17",
-     "prompt_en": "Describe what you are wearing today in 2–3 Latin sentences.",
-     "use": [
-      "vestis, vestis",
-      "gerō, gerere, gessī, gestum"
-     ]
     },
     {
      "id": "la-L1-17:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-17"
+    },
+    {
+     "id": "la-L1-17:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-17",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-induō",
+      "s-palla",
+      "s-solea"
+     ]
     }
    ]
   },
@@ -1759,28 +1776,29 @@
      "title": "Sententiae",
      "story": "la-L1-18",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-18:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-18",
-     "prompt_en": "Tell a doctor in Latin what hurts (2–3 sentences).",
-     "use": [
-      "doleō, dolēre, doluī",
-      "medicus, medicī"
-     ]
     },
     {
      "id": "la-L1-18:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-18"
+    },
+    {
+     "id": "la-L1-18:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-18",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-Graecus",
+      "s-faba",
+      "s-gula"
+     ]
     }
    ]
   },
@@ -1850,28 +1868,29 @@
      "title": "Sententiae",
      "story": "la-L1-19",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-19:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-19",
-     "prompt_en": "Write 2–3 Latin sentences about a book you like.",
-     "use": [
-      "liber, librī",
-      "legō, legere, lēgī, lēctum"
-     ]
     },
     {
      "id": "la-L1-19:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-19"
+    },
+    {
+     "id": "la-L1-19:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-19",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-alius",
+      "s-lavō",
+      "s-quīnque"
+     ]
     }
    ]
   },
@@ -1941,28 +1960,29 @@
      "title": "Sententiae",
      "story": "la-L1-20",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-20:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-20",
-     "prompt_en": "Write a short Latin letter: 'X amīcō salūtem dīcit…' (3 sentences).",
-     "use": [
-      "salūs, salūtis",
-      "valeō, valēre, valuī"
-     ]
     },
     {
      "id": "la-L1-20:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-20"
+    },
+    {
+     "id": "la-L1-20:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-20",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-cotīdiē",
+      "s-domus",
+      "s-epistula"
+     ]
     }
    ]
   },
@@ -2063,28 +2083,29 @@
      "title": "Sententiae",
      "story": "la-L1-21",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-21:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-21",
-     "prompt_en": "Describe a day at the sea in 2–3 Latin sentences.",
-     "use": [
-      "mare, maris",
-      "sōl, sōlis"
-     ]
     },
     {
      "id": "la-L1-21:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-21"
+    },
+    {
+     "id": "la-L1-21:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-21",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-aestās",
+      "s-anteā",
+      "s-dubitō"
+     ]
     }
    ]
   },
@@ -2154,28 +2175,29 @@
      "title": "Sententiae",
      "story": "la-L1-22",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-22:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-22",
-     "prompt_en": "Write a short Latin 'graffito' about yourself, then translate it.",
-     "use": [
-      "hīc",
-      "sum, esse, fuī, futūrus"
-     ]
     },
     {
      "id": "la-L1-22:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-22"
+    },
+    {
+     "id": "la-L1-22:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-22",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-Pompēiānus",
+      "s-albus",
+      "s-grātia"
+     ]
     }
    ]
   },
@@ -2245,28 +2267,29 @@
      "title": "Sententiae",
      "story": "la-L1-23",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-23:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-23",
-     "prompt_en": "Describe a storm in 2–3 Latin sentences.",
-     "use": [
-      "pluvia, pluviae",
-      "caelum, caelī"
-     ]
     },
     {
      "id": "la-L1-23:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-23"
+    },
+    {
+     "id": "la-L1-23:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-23",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-caelum",
+      "s-cubiculum",
+      "s-haereō"
+     ]
     }
    ]
   },
@@ -2336,28 +2359,29 @@
      "title": "Sententiae",
      "story": "la-L1-24",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-24:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-24",
-     "prompt_en": "Write a Latin wedding wish for a couple (2–3 sentences).",
-     "use": [
-      "fēlīciter",
-      "amor, amōris"
-     ]
     },
     {
      "id": "la-L1-24:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-24"
+    },
+    {
+     "id": "la-L1-24:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-24",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-cōnsobrīnus",
+      "s-frustum",
+      "s-mustāceum"
+     ]
     }
    ]
   },
@@ -2427,28 +2451,29 @@
      "title": "Sententiae",
      "story": "la-L1-25",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-25:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-25",
-     "prompt_en": "Write a Latin birthday greeting (2–3 sentences).",
-     "use": [
-      "diēs nātālis",
-      "fēlīciter"
-     ]
     },
     {
      "id": "la-L1-25:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-25"
+    },
+    {
+     "id": "la-L1-25:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-25",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-doceō",
+      "s-duodecim",
+      "s-dīmidium"
+     ]
     }
    ]
   },
@@ -2549,28 +2574,29 @@
      "title": "Sententiae",
      "story": "la-L1-26",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-26:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-26",
-     "prompt_en": "Write 2–3 Latin sentences about water in your town.",
-     "use": [
-      "aqua, aquae",
-      "urbs, urbis"
-     ]
     },
     {
      "id": "la-L1-26:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-26"
+    },
+    {
+     "id": "la-L1-26:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-26",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-columna",
+      "s-faber",
+      "s-fluō"
+     ]
     }
    ]
   },
@@ -2639,28 +2665,29 @@
      "title": "Sententiae",
      "story": "la-L1-27",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-27:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-27",
-     "prompt_en": "Write a two-sentence Latin speech beginning «Patrēs cōnscrīptī…».",
-     "use": [
-      "populus, populī",
-      "dēbeō, dēbēre, dēbuī, dēbitum"
-     ]
     },
     {
      "id": "la-L1-27:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-27"
+    },
+    {
+     "id": "la-L1-27:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-27",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-Cūria",
+      "s-etiam#2",
+      "s-etiam#3"
+     ]
     }
    ]
   },
@@ -2730,28 +2757,29 @@
      "title": "Sententiae",
      "story": "la-L1-28",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-28:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-28",
-     "prompt_en": "Describe the night sky in 2–3 Latin sentences.",
-     "use": [
-      "stella, stellae",
-      "lūna, lūnae"
-     ]
     },
     {
      "id": "la-L1-28:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-28"
+    },
+    {
+     "id": "la-L1-28:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-28",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-lūceō",
+      "s-possum",
+      "s-rēgīna"
+     ]
     }
    ]
   },
@@ -2820,28 +2848,29 @@
      "title": "Sententiae",
      "story": "la-L1-29",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-29:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-29",
-     "prompt_en": "Describe a winter day in 2–3 Latin sentences.",
-     "use": [
-      "hiems, hiemis",
-      "nix, nivis"
-     ]
     },
     {
      "id": "la-L1-29:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-29"
+    },
+    {
+     "id": "la-L1-29:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-29",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-abeō",
+      "s-alter",
+      "s-itaque"
+     ]
     }
    ]
   },
@@ -2909,28 +2938,29 @@
      "title": "Sententiae",
      "story": "la-L1-30",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L1-30:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L1-30",
-     "prompt_en": "Write a short Latin toast thanking your friends (2–3 sentences).",
-     "use": [
-      "grātiās agō",
-      "amīcitia, amīcitiae"
-     ]
     },
     {
      "id": "la-L1-30:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L1-30"
+    },
+    {
+     "id": "la-L1-30:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L1-30",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-amīcitia",
+      "s-fīniō",
+      "s-hic~adverb"
+     ]
     }
    ]
   },
@@ -3021,28 +3051,29 @@
      "title": "Sententiae",
      "story": "la-L2-01",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-01:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-01",
-     "prompt_en": "Tell in 2–3 Latin sentences where you went yesterday and what you saw (vēnī, vīdī …).",
-     "use": [
-      "veniō, venīre, vēnī, ventum",
-      "videō, vidēre, vīdī, vīsum"
-     ]
     },
     {
      "id": "la-L2-01:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-01"
+    },
+    {
+     "id": "la-L2-01:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-01",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-agnōscō",
+      "s-iam#4",
+      "s-in"
+     ]
     }
    ]
   },
@@ -3112,28 +3143,29 @@
      "title": "Sententiae",
      "story": "la-L2-02",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-02:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-02",
-     "prompt_en": "Describe a meal you cooked in 2–3 Latin sentences (coxī, addidī …).",
-     "use": [
-      "coquō, coquere, coxī, coctum",
-      "cibus, cibī"
-     ]
     },
     {
      "id": "la-L2-02:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-02"
+    },
+    {
+     "id": "la-L2-02:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-02",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-campus",
+      "s-equus",
+      "s-fessus"
+     ]
     }
    ]
   },
@@ -3203,28 +3235,29 @@
      "title": "Sententiae",
      "story": "la-L2-03",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-03:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-03",
-     "prompt_en": "Write 2–3 Latin sentences about something you bought: what, where and for how much (ēmī …).",
-     "use": [
-      "emō, emere, ēmī, ēmptum",
-      "cārus, cāra, cārum"
-     ]
     },
     {
      "id": "la-L2-03:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-03"
+    },
+    {
+     "id": "la-L2-03:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-03",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-as",
+      "s-currō",
+      "s-cōnstō"
+     ]
     }
    ]
   },
@@ -3294,28 +3327,29 @@
      "title": "Sententiae",
      "story": "la-L2-04",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-04:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-04",
-     "prompt_en": "Describe a winter day in 2–3 Latin sentences: what was the weather like, what did you do? (erat …, fēcī …)",
-     "use": [
-      "nix, nivis",
-      "maneō, manēre, mānsī, mānsum"
-     ]
     },
     {
      "id": "la-L2-04:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-04"
+    },
+    {
+     "id": "la-L2-04:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-04",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-calor",
+      "s-fūmus",
+      "s-glaciēs"
+     ]
     }
    ]
   },
@@ -3385,28 +3419,29 @@
      "title": "Sententiae",
      "story": "la-L2-05",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-05:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-05",
-     "prompt_en": "Tell a short story in 2–3 Latin sentences: something went missing – what happened? (vīdī, invēnī …)",
-     "use": [
-      "inveniō, invenīre, invēnī, inventum",
-      "videō, vidēre, vīdī, vīsum"
-     ]
     },
     {
      "id": "la-L2-05:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-05"
+    },
+    {
+     "id": "la-L2-05:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-05",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-arbor",
+      "s-caulis",
+      "s-dē"
+     ]
     }
    ]
   },
@@ -3507,28 +3542,29 @@
      "title": "Sententiae",
      "story": "la-L2-06",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-06:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-06",
-     "prompt_en": "Write a short Roman letter (3–4 Latin sentences): start with '… salūtem dīcit …' and say what you did yesterday.",
-     "use": [
-      "scrībō, scrībere, scrīpsī, scrīptum",
-      "salūs, salūtis"
-     ]
     },
     {
      "id": "la-L2-06:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-06"
+    },
+    {
+     "id": "la-L2-06:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-06",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-auris",
+      "s-equitō",
+      "s-fortis"
+     ]
     }
    ]
   },
@@ -3598,28 +3634,29 @@
      "title": "Sententiae",
      "story": "la-L2-07",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-07:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-07",
-     "prompt_en": "Tell a short adventure in 3–4 Latin sentences, using the perfect (vīdī, fūgī, cēpī …).",
-     "use": [
-      "videō, vidēre, vīdī, vīsum",
-      "fugiō, fugere, fūgī, fugitum"
-     ]
     },
     {
      "id": "la-L2-07:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-07"
+    },
+    {
+     "id": "la-L2-07:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-07",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-aper",
+      "s-culter",
+      "s-invītō"
+     ]
     }
    ]
   },
@@ -3689,28 +3726,29 @@
      "title": "Sententiae",
      "story": "la-L2-08",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-08:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-08",
-     "prompt_en": "Describe a journey in 3–4 Latin sentences: where did you go, what was the road like? (iter fēcī, via erat …)",
-     "use": [
-      "iter, itineris",
-      "via, viae"
-     ]
     },
     {
      "id": "la-L2-08:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-08"
+    },
+    {
+     "id": "la-L2-08:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-08",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-appāreō",
+      "s-caseus",
+      "s-deinde"
+     ]
     }
    ]
   },
@@ -3780,28 +3818,29 @@
      "title": "Sententiae",
      "story": "la-L2-09",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-09:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-09",
-     "prompt_en": "Write 3–4 Latin sentences: what happened, and where were you? Use the imperfect for the background (erat, latēbam …) and the perfect for the events.",
-     "use": [
-      "sum, esse, fuī, futūrus",
-      "fugiō, fugere, fūgī, fugitum"
-     ]
     },
     {
      "id": "la-L2-09:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-09"
+    },
+    {
+     "id": "la-L2-09:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-09",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-amō",
+      "s-disputō",
+      "s-lateō"
+     ]
     }
    ]
   },
@@ -3871,28 +3910,29 @@
      "title": "Sententiae",
      "story": "la-L2-10",
      "modes": [
-      "build",
-      "dictation",
-      "translate"
+      "translate",
+      "analyse",
+      "build_en"
      ],
      "count": 5
-    },
-    {
-     "id": "la-L2-10:write",
-     "type": "write",
-     "title": "Scrībe",
-     "story": "la-L2-10",
-     "prompt_en": "Describe a celebration in 3–4 Latin sentences: who came, what did you eat? (vēnērunt, ēdimus …)",
-     "use": [
-      "cēna, cēnae",
-      "veniō, venīre, vēnī, ventum"
-     ]
     },
     {
      "id": "la-L2-10:reread",
      "type": "reread",
      "title": "Relege",
      "story": "la-L2-10"
+    },
+    {
+     "id": "la-L2-10:passage",
+     "type": "passage",
+     "title": "Lege et converte",
+     "story": "la-L2-10",
+     "prompt_en": "Read the Latin and write what it means in English.",
+     "sentences": [
+      "s-ambulō",
+      "s-animal",
+      "s-certē"
+     ]
     }
    ]
   },
