@@ -9079,6 +9079,2449 @@
    "register_en": "Formal situation: use pan / pani and the 3rd person (Czy ma pan …?).",
    "not_understood": "Przepraszam, nie zrozumiałam/zrozumiałem.",
    "unknown_question": "Przepraszam, tego nie wiem."
+  },
+  {
+   "id": "join_game",
+   "title": "Mecz w parku",
+   "title_en": "A match in the park",
+   "goal_en": "Join a football game in the park: ask to play, position, team, the score.",
+   "role_en": "a young man organising a game in the park",
+   "persona": {
+    "name": "Kuba",
+    "age": 24,
+    "city": "Warszawa",
+    "job": "student",
+    "about_en": "Kuba plays football in the park every Saturday and always needs one more player."
+   },
+   "opening": "Hej! Brakuje nam jednego zawodnika. Grasz z nami?",
+   "closing": "Dobry mecz! Za tydzień znowu gramy – przyjdź!",
+   "steps": [
+    {
+     "key": "play",
+     "ask": "Grasz z nami?",
+     "share": "Gramy do trzech bramek.",
+     "sample_answers": [
+      "Tak, chętnie!",
+      "Nie umiem grać dobrze."
+     ],
+     "en": "joining",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Super, witaj w drużynie!"
+       }
+      ],
+      "clarify": "To jak, grasz?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Nie szkodzi, to tylko zabawa!"
+      }
+     }
+    },
+    {
+     "key": "position",
+     "ask": "Gdzie chcesz grać? W obronie, w ataku czy na bramce?",
+     "share": "Nikt nie chce stać na bramce…",
+     "sample_answers": [
+      "W ataku.",
+      "Mogę na bramce."
+     ],
+     "en": "position",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "atak",
+        "match": [
+         "atak",
+         "napast",
+         "strzel"
+        ],
+        "ack": "W ataku, dobrze – strzelaj!"
+       },
+       {
+        "value": "obrona",
+        "match": [
+         "obron"
+        ],
+        "ack": "W obronie, świetnie."
+       },
+       {
+        "value": "bramka",
+        "match": [
+         "bramk",
+         "bramkarz"
+        ],
+        "ack": "Na bramce? Jesteś bohaterem!"
+       }
+      ],
+      "clarify": "Gdzie chcesz grać?"
+     }
+    },
+    {
+     "key": "team",
+     "ask": "Jesteś w drużynie czerwonej czy niebieskiej?",
+     "share": "Czerwoni wygrali ostatnio.",
+     "sample_answers": [
+      "W czerwonej.",
+      "W niebieskiej."
+     ],
+     "en": "team",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "czerwona",
+        "match": [
+         "czerwon"
+        ],
+        "ack": "Czerwoni, super!"
+       },
+       {
+        "value": "niebieska",
+        "match": [
+         "niebiesk"
+        ],
+        "ack": "Niebiescy, dobrze!"
+       }
+      ],
+      "clarify": "Czerwoni czy niebiescy?"
+     }
+    },
+    {
+     "key": "often",
+     "ask": "Często grasz w piłkę?",
+     "share": "My gramy co sobotę.",
+     "sample_answers": [
+      "Raz w tygodniu.",
+      "Rzadko."
+     ],
+     "en": "how often",
+     "ack": [
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Jak często grasz?"
+     }
+    },
+    {
+     "key": "after",
+     "ask": "Po meczu idziemy na lody. Idziesz z nami?",
+     "share": "Lody po meczu to tradycja.",
+     "sample_answers": [
+      "Jasne!",
+      "Dziś nie mogę."
+     ],
+     "en": "after the game",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Super, ja stawiam!"
+       }
+      ],
+      "clarify": "Idziesz na lody?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Szkoda, następnym razem!"
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "score",
+     "en": "the score",
+     "examples": [
+      "Jaki jest wynik?",
+      "Ile jest?"
+     ],
+     "answer": "Dwa do dwóch!"
+    },
+    {
+     "intent": "time",
+     "en": "how long",
+     "examples": [
+      "Jak długo gramy?"
+     ],
+     "answer": "Aż ktoś strzeli trzy bramki."
+    }
+   ],
+   "register": "informal",
+   "register_en": "Informal situation: use ty (Masz …? Chcesz …?).",
+   "not_understood": "Sorry, nie zrozumiałem/zrozumiałam.",
+   "unknown_question": "Hmm, nie mam pojęcia!"
+  },
+  {
+   "id": "coffee_break",
+   "title": "Przerwa na kawę",
+   "title_en": "Coffee break",
+   "goal_en": "Chat with colleagues at the coffee machine: weekend, where you live, lunch plans.",
+   "role_en": "a talkative colleague at the coffee machine",
+   "persona": {
+    "name": "Magda",
+    "age": 35,
+    "city": "Warszawa",
+    "job": "księgowa",
+    "about_en": "Magda knows all the office news and the best lunch places."
+   },
+   "opening": "Cześć! Jak minął weekend?",
+   "closing": "Dobra, wracam do pracy. Do zobaczenia na obiedzie!",
+   "steps": [
+    {
+     "key": "weekend",
+     "ask": "Co robiłeś w weekend?",
+     "share": "Ja byłam u mamy na pierogach.",
+     "sample_answers": [
+      "Byłem w kinie.",
+      "Odpoczywałem w domu."
+     ],
+     "en": "the weekend",
+     "ack": [
+      "Fajnie!",
+      "Super!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Co robiłeś w weekend?"
+     }
+    },
+    {
+     "key": "where_live",
+     "ask": "Gdzie mieszkasz? Daleko do biura?",
+     "share": "Ja mieszkam na Pradze, dwadzieścia minut tramwajem.",
+     "sample_answers": [
+      "Na Pradze.",
+      "Blisko, na Mokotowie."
+     ],
+     "en": "where they live",
+     "ack": [
+      "Aha, rozumiem.",
+      "Fajnie!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "Gdzie mieszkasz?"
+     }
+    },
+    {
+     "key": "transport",
+     "ask": "Jak jeździsz do pracy? Tramwajem, metrem, rowerem?",
+     "share": "W Warszawie metro jest najszybsze.",
+     "sample_answers": [
+      "Tramwajem.",
+      "Rowerem."
+     ],
+     "en": "getting to work",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tramwaj",
+        "match": [
+         "tramwaj"
+        ],
+        "ack": "Tramwajem, jak ja!"
+       },
+       {
+        "value": "metro",
+        "match": [
+         "metr"
+        ],
+        "ack": "Metrem, najszybciej."
+       },
+       {
+        "value": "rower",
+        "match": [
+         "rower"
+        ],
+        "ack": "Rowerem? Brawo!"
+       },
+       {
+        "value": "samochód",
+        "match": [
+         "samochod",
+         "autem"
+        ],
+        "ack": "Samochodem? A korki?"
+       }
+      ],
+      "clarify": "Czym jeździsz?"
+     }
+    },
+    {
+     "key": "coffee",
+     "ask": "Pijesz kawę z mlekiem czy czarną?",
+     "share": "Ekspres robi też cappuccino.",
+     "sample_answers": [
+      "Z mlekiem.",
+      "Czarną."
+     ],
+     "en": "how they drink coffee",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "z mlekiem",
+        "match": [
+         "mlek",
+         "cappuccino",
+         "latte"
+        ],
+        "ack": "Z mlekiem, proszę."
+       },
+       {
+        "value": "czarna",
+        "match": [
+         "czarn",
+         "bez mleka",
+         "espresso"
+        ],
+        "ack": "Czarna, proszę."
+       }
+      ],
+      "clarify": "Z mlekiem czy czarna?"
+     }
+    },
+    {
+     "key": "lunch",
+     "ask": "Idziemy dziś razem na obiad?",
+     "share": "Na rogu jest nowa pierogarnia.",
+     "sample_answers": [
+      "Tak, chętnie!",
+      "Dziś mam spotkanie."
+     ],
+     "en": "lunch",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Super, o pierwszej!"
+       }
+      ],
+      "clarify": "Idziesz na obiad?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Szkoda, to jutro!"
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "boss",
+     "en": "the boss",
+     "examples": [
+      "Jaki jest szef?"
+     ],
+     "answer": "Wymagający, ale w piątki przynosi pączki."
+    },
+    {
+     "intent": "hours",
+     "en": "working hours",
+     "examples": [
+      "Do której pracujesz?"
+     ],
+     "answer": "Do piątej, w piątek do czwartej."
+    }
+   ],
+   "register": "informal",
+   "register_en": "Informal situation: use ty (Masz …? Chcesz …?).",
+   "not_understood": "Sorry, nie zrozumiałem/zrozumiałam.",
+   "unknown_question": "Hmm, nie mam pojęcia!"
+  },
+  {
+   "id": "mushroom_picking",
+   "title": "Na grzybach",
+   "title_en": "Mushroom picking",
+   "goal_en": "Go mushroom picking with Grandpa: experience, basket, which mushrooms, cooking.",
+   "role_en": "a grandfather who knows every mushroom in the forest",
+   "persona": {
+    "name": "Dziadek Staszek",
+    "age": 78,
+    "city": "Warszawa",
+    "job": "emeryt",
+    "about_en": "Grandpa Staszek has picked mushrooms in the same forest for seventy years."
+   },
+   "opening": "Wstawaj! Jest piąta rano – najlepsza pora na grzyby. Zbierałeś kiedyś grzyby?",
+   "closing": "Pełny koszyk! Babcia będzie zadowolona.",
+   "steps": [
+    {
+     "key": "before",
+     "ask": "Zbierałeś już kiedyś grzyby?",
+     "share": "Ja zbieram od dziecka.",
+     "sample_answers": [
+      "Tak, z tatą.",
+      "Nie, pierwszy raz."
+     ],
+     "en": "experience",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "To dobrze, pokaż, co umiesz!"
+       }
+      ],
+      "clarify": "Zbierałeś kiedyś?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Nie szkodzi, wszystkiego cię nauczę."
+      }
+     }
+    },
+    {
+     "key": "basket",
+     "ask": "Masz koszyk i nóż?",
+     "share": "Grzyby zbiera się do koszyka, nie do torby.",
+     "sample_answers": [
+      "Mam koszyk.",
+      "Nie mam noża."
+     ],
+     "en": "basket and knife",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Brawo, idziemy!"
+       }
+      ],
+      "clarify": "Masz koszyk?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Masz, weź mój nóż."
+      }
+     }
+    },
+    {
+     "key": "which",
+     "ask": "Jakie grzyby lubisz najbardziej? Prawdziwki czy kurki?",
+     "share": "Prawdziwek to król lasu.",
+     "sample_answers": [
+      "Prawdziwki.",
+      "Kurki."
+     ],
+     "en": "favourite mushroom",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "prawdziwki",
+        "match": [
+         "prawdziw",
+         "borowik"
+        ],
+        "ack": "Prawdziwki, król lasu!"
+       },
+       {
+        "value": "kurki",
+        "match": [
+         "kurk"
+        ],
+        "ack": "Kurki, pyszne z jajecznicą."
+       },
+       {
+        "value": "nie wiem",
+        "match": [
+         "nie wiem",
+         "nie znam"
+        ],
+        "ack": "To ci pokażę."
+       }
+      ],
+      "clarify": "Prawdziwki czy kurki?"
+     }
+    },
+    {
+     "key": "careful",
+     "ask": "Uważaj! Ten czerwony z białymi kropkami to muchomor. Wiesz, że jest trujący?",
+     "share": "Nigdy nie zbieraj grzybów, których nie znasz.",
+     "sample_answers": [
+      "Tak, wiem.",
+      "Nie wiedziałem!"
+     ],
+     "en": "poisonous mushrooms",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Dobrze, że wiesz."
+       }
+      ],
+      "clarify": "Wiesz?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Teraz już wiesz – nigdy go nie zbieraj!"
+      }
+     }
+    },
+    {
+     "key": "cook",
+     "ask": "Jak zrobimy grzyby? Zupa grzybowa czy z jajecznicą?",
+     "share": "Babcia robi najlepszą zupę grzybową.",
+     "sample_answers": [
+      "Zupę grzybową!",
+      "Z jajecznicą."
+     ],
+     "en": "how to cook them",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "zupa",
+        "match": [
+         "zup"
+        ],
+        "ack": "Zupa grzybowa, jak u babci!"
+       },
+       {
+        "value": "jajecznica",
+        "match": [
+         "jajeczni",
+         "jajk"
+        ],
+        "ack": "Jajecznica z kurkami – pyszne!"
+       },
+       {
+        "value": "suszyć",
+        "match": [
+         "susz"
+        ],
+        "ack": "Suszymy na Wigilię, mądrze!"
+       }
+      ],
+      "clarify": "Zupa czy jajecznica?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "where",
+     "en": "where the mushrooms are",
+     "examples": [
+      "Gdzie są grzyby?",
+      "Gdzie szukać?"
+     ],
+     "answer": "Pod brzozami i w mchu. Patrz uważnie!"
+    },
+    {
+     "intent": "rain",
+     "en": "the weather",
+     "examples": [
+      "Czy po deszczu jest więcej grzybów?"
+     ],
+     "answer": "Tak, po ciepłym deszczu rosną jak szalone."
+    }
+   ],
+   "register": "informal",
+   "register_en": "Informal situation: use ty (Masz …? Chcesz …?).",
+   "not_understood": "Sorry, nie zrozumiałem/zrozumiałam.",
+   "unknown_question": "Hmm, nie mam pojęcia!"
+  },
+  {
+   "id": "easter_basket",
+   "title": "Święconka",
+   "title_en": "The Easter basket",
+   "goal_en": "Prepare the Easter basket with Grandma: what goes in, painting eggs, Wet Monday.",
+   "role_en": "a grandmother preparing the Easter basket",
+   "persona": {
+    "name": "Babcia Zosia",
+    "age": 75,
+    "city": "Warszawa",
+    "job": "emerytka",
+    "about_en": "Grandma Zosia has decorated the Easter basket the same way for fifty years."
+   },
+   "opening": "Jutro idziemy ze święconką do kościoła. Pomożesz mi?",
+   "closing": "Piękny koszyczek! Wesołych Świąt!",
+   "steps": [
+    {
+     "key": "help",
+     "ask": "Pomożesz mi przygotować koszyczek?",
+     "share": "W koszyczku musi być siedem rzeczy.",
+     "sample_answers": [
+      "Jasne, chętnie!",
+      "Tak, co mam robić?"
+     ],
+     "en": "helping",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Dziękuję, złote dziecko!"
+       }
+      ],
+      "clarify": "Pomożesz?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Nic nie szkodzi, zrobię sama."
+      }
+     }
+    },
+    {
+     "key": "inside",
+     "ask": "Co wkładamy do koszyczka?",
+     "share": "Jajka, chleb, sól, kiełbasę, chrzan, ser i baranka z cukru.",
+     "sample_answers": [
+      "Jajka i chleb.",
+      "Kiełbasę i sól."
+     ],
+     "en": "what goes in",
+     "ack": [
+      "Dobrze!",
+      "Tak, bardzo dobrze."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Co jeszcze włożymy?"
+     }
+    },
+    {
+     "key": "eggs",
+     "ask": "Umiesz malować pisanki?",
+     "share": "Moja mama malowała je woskiem.",
+     "sample_answers": [
+      "Tak, trochę.",
+      "Nie, nigdy nie malowałem."
+     ],
+     "en": "painting eggs",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "To pomaluj te trzy."
+       }
+      ],
+      "clarify": "Umiesz?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Pokażę ci, to proste."
+      }
+     }
+    },
+    {
+     "key": "colour",
+     "ask": "Na jaki kolor pomalujemy jajka?",
+     "share": "Tradycyjnie na czerwono, w łupinach cebuli.",
+     "sample_answers": [
+      "Na czerwono.",
+      "Na niebiesko."
+     ],
+     "en": "egg colour",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "czarny",
+        "match": [
+         "czarn"
+        ],
+        "ack": "Czarny, dobrze."
+       },
+       {
+        "value": "biały",
+        "match": [
+         "biał"
+        ],
+        "ack": "Biały, dobrze."
+       },
+       {
+        "value": "niebieski",
+        "match": [
+         "niebiesk"
+        ],
+        "ack": "Niebieski, dobrze."
+       },
+       {
+        "value": "czerwony",
+        "match": [
+         "czerwon"
+        ],
+        "ack": "Czerwony, dobrze."
+       },
+       {
+        "value": "zielony",
+        "match": [
+         "zielon"
+        ],
+        "ack": "Zielony, dobrze."
+       },
+       {
+        "value": "szary",
+        "match": [
+         "szar"
+        ],
+        "ack": "Szary, dobrze."
+       },
+       {
+        "value": "granatowy",
+        "match": [
+         "granatow"
+        ],
+        "ack": "Granatowy, dobrze."
+       },
+       {
+        "value": "brązowy",
+        "match": [
+         "brązow"
+        ],
+        "ack": "Brązowy, dobrze."
+       },
+       {
+        "value": "ciemny",
+        "match": [
+         "ciemn"
+        ],
+        "ack": "Coś ciemnego, dobrze."
+       }
+      ],
+      "clarify": "Na jaki kolor?"
+     }
+    },
+    {
+     "key": "monday",
+     "ask": "A wiesz, co jest w poniedziałek? Śmigus-dyngus!",
+     "share": "W poniedziałek wszyscy polewają się wodą.",
+     "sample_answers": [
+      "Tak, polewamy się wodą!",
+      "Nie wiem, co to jest."
+     ],
+     "en": "Wet Monday",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "woda",
+        "match": [
+         "wod",
+         "polew",
+         "lej"
+        ],
+        "ack": "Tak! Uważaj, dziadek ma wiadro!"
+       },
+       {
+        "value": "nie wiem",
+        "match": [
+         "nie wiem",
+         "co to"
+        ],
+        "ack": "Polewamy się wodą – na szczęście!"
+       }
+      ],
+      "clarify": "Wiesz?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "why",
+     "en": "why bless food",
+     "examples": [
+      "Dlaczego święcimy jedzenie?"
+     ],
+     "answer": "To stara tradycja. W niedzielę rano jemy to na śniadanie."
+    },
+    {
+     "intent": "lamb",
+     "en": "the sugar lamb",
+     "examples": [
+      "Co to jest baranek?"
+     ],
+     "answer": "Baranek z cukru albo masła – symbol Wielkanocy."
+    }
+   ],
+   "register": "informal",
+   "register_en": "Informal situation: use ty (Masz …? Chcesz …?).",
+   "not_understood": "Sorry, nie zrozumiałem/zrozumiałam.",
+   "unknown_question": "Hmm, nie mam pojęcia!"
+  },
+  {
+   "id": "majowka_grill",
+   "title": "Grill na majówkę",
+   "title_en": "May long weekend barbecue",
+   "goal_en": "Plan a barbecue with friends for the May long weekend: where, what to bring, weather.",
+   "role_en": "a friend planning a barbecue",
+   "persona": {
+    "name": "Ola",
+    "age": 29,
+    "city": "Warszawa",
+    "job": "nauczycielka",
+    "about_en": "Ola organises the best barbecues and never forgets the mustard."
+   },
+   "opening": "Majówka! Robimy grilla w sobotę. Przyjdziesz?",
+   "closing": "Super, do soboty! Nie zapomnij musztardy!",
+   "steps": [
+    {
+     "key": "come",
+     "ask": "Przyjdziesz w sobotę?",
+     "share": "Będzie dziesięć osób.",
+     "sample_answers": [
+      "Tak, na pewno!",
+      "Nie wiem jeszcze."
+     ],
+     "en": "coming",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Świetnie!"
+       }
+      ],
+      "clarify": "Przyjdziesz?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Daj znać do piątku."
+      }
+     }
+    },
+    {
+     "key": "where",
+     "ask": "Robimy grilla na działce czy nad jeziorem?",
+     "share": "Nad jeziorem można też popływać.",
+     "sample_answers": [
+      "Nad jeziorem.",
+      "Na działce."
+     ],
+     "en": "where",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "jezioro",
+        "match": [
+         "jezior",
+         "wod"
+        ],
+        "ack": "Nad jeziorem, super!"
+       },
+       {
+        "value": "działka",
+        "match": [
+         "działk",
+         "ogród"
+        ],
+        "ack": "Na działce, wygodniej."
+       }
+      ],
+      "clarify": "Jezioro czy działka?"
+     }
+    },
+    {
+     "key": "bring",
+     "ask": "Co przyniesiesz?",
+     "share": "Ja kupię kiełbaski i karkówkę.",
+     "sample_answers": [
+      "Przyniosę sałatkę.",
+      "Kupię napoje."
+     ],
+     "en": "what they bring",
+     "ack": [
+      "Super!",
+      "Idealnie!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Co przyniesiesz?"
+     }
+    },
+    {
+     "key": "meat",
+     "ask": "Jesz mięso czy wolisz warzywa z grilla?",
+     "share": "Kupię też oscypki na grilla.",
+     "sample_answers": [
+      "Jem wszystko.",
+      "Jestem wegetarianinem."
+     ],
+     "en": "meat or vegetables",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "wszystko",
+        "match": [
+         "wszystko",
+         "mięso",
+         "kiełbas"
+        ],
+        "ack": "To kupię więcej kiełbasek!"
+       },
+       {
+        "value": "warzywa",
+        "match": [
+         "warzyw",
+         "wegetar",
+         "weganin",
+         "bez mięsa"
+        ],
+        "ack": "Nie ma problemu, będą warzywa i oscypki."
+       }
+      ],
+      "clarify": "Mięso czy warzywa?"
+     }
+    },
+    {
+     "key": "rain",
+     "ask": "A jak będzie padać?",
+     "share": "Na majówkę zawsze pada albo jest upał.",
+     "sample_answers": [
+      "Przeniesiemy się do domu.",
+      "Weźmiemy namiot."
+     ],
+     "en": "if it rains",
+     "ack": [
+      "Dobry pomysł!",
+      "Racja."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Co zrobimy, jak będzie padać?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "time",
+     "en": "the time",
+     "examples": [
+      "O której zaczynamy?"
+     ],
+     "answer": "O drugiej, a skończymy… późno!"
+    },
+    {
+     "intent": "who",
+     "en": "who comes",
+     "examples": [
+      "Kto będzie?"
+     ],
+     "answer": "Maksiu, Brzuchi, moja siostra i kilka osób z pracy."
+    }
+   ],
+   "register": "informal",
+   "register_en": "Informal situation: use ty (Masz …? Chcesz …?).",
+   "not_understood": "Sorry, nie zrozumiałem/zrozumiałam.",
+   "unknown_question": "Hmm, nie mam pojęcia!"
+  },
+  {
+   "id": "storm_neighbour",
+   "title": "Burza",
+   "title_en": "The storm",
+   "goal_en": "A storm has cut the power: talk with your neighbour about candles, windows and tea.",
+   "role_en": "an elderly neighbour knocking at the door during a storm",
+   "persona": {
+    "name": "Pan Henryk",
+    "age": 72,
+    "city": "Warszawa",
+    "job": "emeryt",
+    "about_en": "Mr Henryk lives next door and has a torch for every emergency."
+   },
+   "opening": "Dobry wieczór! Ale burza! U pana też nie ma prądu?",
+   "closing": "Dobrej nocy! Jakby co, pukam do ściany.",
+   "steps": [
+    {
+     "key": "power",
+     "ask": "U pana też nie ma prądu?",
+     "share": "W całym bloku jest ciemno.",
+     "sample_answers": [
+      "Nie, nie ma.",
+      "Mam prąd."
+     ],
+     "en": "the power",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "nie ma",
+        "match": [
+         "nie ma",
+         "nie mam",
+         "ciemno"
+        ],
+        "ack": "Tak myślałem. Cały blok."
+       },
+       {
+        "value": "jest",
+        "match": [
+         "mam",
+         "jest"
+        ],
+        "ack": "Ma pan prąd? To dziwne!"
+       }
+      ],
+      "clarify": "Ma pan prąd?"
+     }
+    },
+    {
+     "key": "candles",
+     "ask": "Ma pan świeczki albo latarkę?",
+     "share": "Ja mam latarkę dla każdego.",
+     "sample_answers": [
+      "Mam świeczki.",
+      "Nie mam nic."
+     ],
+     "en": "candles or torch",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "To dobrze."
+       }
+      ],
+      "clarify": "Ma pan świeczki?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Proszę, weź moją latarkę."
+      }
+     }
+    },
+    {
+     "key": "windows",
+     "ask": "Zamknął pan okna? Strasznie wieje.",
+     "share": "Wczoraj wiatr złamał drzewo przed blokiem.",
+     "sample_answers": [
+      "Tak, zamknąłem.",
+      "O nie, zapomniałem!"
+     ],
+     "en": "closing windows",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Dobrze."
+       }
+      ],
+      "clarify": "Zamknął pan?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "To szybko, zanim wszystko zaleje!"
+      }
+     }
+    },
+    {
+     "key": "scared",
+     "ask": "Boi się pan burzy?",
+     "share": "Mój pies chowa się pod łóżkiem.",
+     "sample_answers": [
+      "Trochę.",
+      "Nie, lubię burze."
+     ],
+     "en": "afraid of storms",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "trochę",
+        "match": [
+         "trochę",
+         "tak",
+         "bardzo"
+        ],
+        "ack": "Ja też trochę, nie wstydźmy się."
+       },
+       {
+        "value": "nie",
+        "match": [
+         "nie",
+         "lubię"
+        ],
+        "ack": "Pan odważny!"
+       }
+      ],
+      "clarify": "Boi się pan?"
+     }
+    },
+    {
+     "key": "tea",
+     "ask": "Zrobię herbatę na kuchence gazowej. Napije się pan?",
+     "share": "Gaz działa, prąd nie.",
+     "sample_answers": [
+      "Chętnie, dziękuję.",
+      "Nie, dziękuję."
+     ],
+     "en": "tea",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "To zapraszam do mnie!"
+       }
+      ],
+      "clarify": "Herbata?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Dobrze, to dobranoc."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "how_long",
+     "en": "how long",
+     "examples": [
+      "Kiedy wróci prąd?",
+      "Jak długo nie będzie prądu?"
+     ],
+     "answer": "Dzwoniłem – mówią, że za dwie godziny."
+    },
+    {
+     "intent": "phone",
+     "en": "phone battery",
+     "examples": [
+      "Ma pan naładowany telefon?"
+     ],
+     "answer": "Tak, i mam powerbank. Może pan naładować."
+    }
+   ],
+   "register": "formal",
+   "register_en": "Formal situation: use pan / pani and the 3rd person (Czy ma pan …?).",
+   "not_understood": "Przepraszam, nie zrozumiałam/zrozumiałem.",
+   "unknown_question": "Przepraszam, tego nie wiem."
+  },
+  {
+   "id": "summer_farewell",
+   "title": "Pożegnanie lata",
+   "title_en": "Farewell to summer",
+   "goal_en": "Talk with a friend about the summer: best moment, holidays, plans for autumn.",
+   "role_en": "a friend at the end of summer",
+   "persona": {
+    "name": "Maksiu",
+    "age": 35,
+    "city": "Warszawa",
+    "job": "siłacz i tłumacz",
+    "about_en": "Maksiu is strong, confident and a little sentimental at the end of summer."
+   },
+   "opening": "Koniec lata… Szkoda! Jakie było twoje lato?",
+   "closing": "To było piękne lato. Do zobaczenia jesienią!",
+   "steps": [
+    {
+     "key": "summer",
+     "ask": "Jakie było twoje lato?",
+     "share": "Moje było super: morze, góry i Mazury.",
+     "sample_answers": [
+      "Bardzo dobre.",
+      "Za krótkie!"
+     ],
+     "en": "their summer",
+     "ack": [
+      "Fajnie!",
+      "Rozumiem!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Jak było?"
+     }
+    },
+    {
+     "key": "where",
+     "ask": "Gdzie byłeś na wakacjach?",
+     "share": "My byliśmy nad morzem i na Mazurach.",
+     "sample_answers": [
+      "Nad morzem.",
+      "W górach."
+     ],
+     "en": "where they went",
+     "ack": [
+      "Super!",
+      "Pięknie!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "Gdzie byłeś?"
+     }
+    },
+    {
+     "key": "best",
+     "ask": "Co było najlepsze?",
+     "share": "Dla mnie żagle na Mazurach.",
+     "sample_answers": [
+      "Pływanie w jeziorze.",
+      "Lody każdego dnia."
+     ],
+     "en": "best moment",
+     "ack": [
+      "Piękne!",
+      "Super wspomnienie!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Co było najlepsze?"
+     }
+    },
+    {
+     "key": "autumn",
+     "ask": "Lubisz jesień?",
+     "share": "Jesienią jest złota polska jesień i grzyby.",
+     "sample_answers": [
+      "Tak, bardzo.",
+      "Nie, jest zimno."
+     ],
+     "en": "autumn",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Ja też – złota polska jesień!"
+       }
+      ],
+      "clarify": "Lubisz jesień?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Rozumiem, ale są grzyby!"
+      }
+     }
+    },
+    {
+     "key": "plans",
+     "ask": "Co planujesz na jesień?",
+     "share": "Ja zaczynam kurs włoskiego.",
+     "sample_answers": [
+      "Kurs języka.",
+      "Więcej pracy."
+     ],
+     "en": "plans",
+     "ack": [
+      "Brawo!",
+      "Dobry plan."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Jakie masz plany?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "best_max",
+     "en": "his best moment",
+     "examples": [
+      "A co było dla ciebie najlepsze?"
+     ],
+     "answer": "Kiedy uniosłem żaglówkę z Brzuchim w środku!"
+    },
+    {
+     "intent": "sad",
+     "en": "being sad",
+     "examples": [
+      "Jesteś smutny?"
+     ],
+     "answer": "Trochę. Ale następne lato przyjdzie szybko."
+    }
+   ],
+   "register": "informal",
+   "register_en": "Informal situation: use ty (Masz …? Chcesz …?).",
+   "not_understood": "Sorry, nie zrozumiałem/zrozumiałam.",
+   "unknown_question": "Hmm, nie mam pojęcia!"
+  },
+  {
+   "id": "stadium_pl",
+   "title": "Na stadionie",
+   "title_en": "At the stadium",
+   "goal_en": "Chat with the fan next to you: team, players, the score, food at the stadium.",
+   "role_en": "a football fan at a Legia match",
+   "persona": {
+    "name": "Pan Zbyszek",
+    "age": 55,
+    "city": "Warszawa",
+    "job": "taksówkarz",
+    "about_en": "Zbyszek has supported Legia Warszawa for forty years and sings every song."
+   },
+   "opening": "Cześć! Pierwszy raz na Legii? Za kogo kibicujesz?",
+   "closing": "Co za mecz! Do zobaczenia na następnym!",
+   "steps": [
+    {
+     "key": "team",
+     "ask": "Za kogo kibicujesz?",
+     "share": "Ja za Legią od dziecka.",
+     "sample_answers": [
+      "Za Legią!",
+      "Za gośćmi."
+     ],
+     "en": "their team",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "Legia",
+        "match": [
+         "legi",
+         "warszaw"
+        ],
+        "ack": "Brawo, jesteśmy rodziną!"
+       },
+       {
+        "value": "goście",
+        "match": [
+         "gości",
+         "lech",
+         "wisł",
+         "drug"
+        ],
+        "ack": "Ojej… dobrze, dziś jesteś moim gościem."
+       }
+      ],
+      "clarify": "Za kogo?",
+      "none": {
+       "match": [
+        "nikt",
+        "nie wiem",
+        "obojętnie"
+       ],
+       "ack": "Za nikim? To dziś kibicujesz Legii!"
+      }
+     }
+    },
+    {
+     "key": "first_time",
+     "ask": "Byłeś już kiedyś na stadionie?",
+     "share": "Atmosfera na żywo jest najlepsza.",
+     "sample_answers": [
+      "Tak, w Niemczech.",
+      "Nie, pierwszy raz."
+     ],
+     "en": "first time",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "To wiesz, jak jest!"
+       }
+      ],
+      "clarify": "Byłeś kiedyś?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "To zobaczysz – będzie głośno!"
+      }
+     }
+    },
+    {
+     "key": "player",
+     "ask": "Kto jest twoim ulubionym piłkarzem?",
+     "share": "Dla mnie najlepszy jest kapitan.",
+     "sample_answers": [
+      "Lewandowski!",
+      "Nie wiem."
+     ],
+     "en": "favourite player",
+     "ack": [
+      "Dobry wybór!",
+      "Świetny piłkarz!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "name",
+      "clarify": "Jakiego piłkarza lubisz?"
+     }
+    },
+    {
+     "key": "score",
+     "ask": "Jak myślisz, jaki będzie wynik?",
+     "share": "Ja mówię: trzy do zera!",
+     "sample_answers": [
+      "Dwa do jednego.",
+      "Remis."
+     ],
+     "en": "the score",
+     "ack": [
+      "Oby!",
+      "Zobaczymy!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Jaki wynik?"
+     }
+    },
+    {
+     "key": "food",
+     "ask": "Głodny? Tu sprzedają kiełbaski i zapiekanki.",
+     "share": "Twój kolega zjadł już cztery.",
+     "sample_answers": [
+      "Tak, poproszę kiełbaskę!",
+      "Nie, dziękuję."
+     ],
+     "en": "food",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Kupię ci!"
+       }
+      ],
+      "clarify": "Kiełbaska?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Dobrze, po golu!"
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "people",
+     "en": "how many people",
+     "examples": [
+      "Ile ludzi jest na stadionie?"
+     ],
+     "answer": "Trzydzieści tysięcy!"
+    },
+    {
+     "intent": "song",
+     "en": "the songs",
+     "examples": [
+      "Co oni śpiewają?"
+     ],
+     "answer": "Że kochamy Legię! Śpiewaj z nami."
+    }
+   ],
+   "register": "informal",
+   "register_en": "Informal situation: use ty (Masz …? Chcesz …?).",
+   "not_understood": "Sorry, nie zrozumiałem/zrozumiałam.",
+   "unknown_question": "Hmm, nie mam pojęcia!"
+  },
+  {
+   "id": "name_day",
+   "title": "Imieniny babci",
+   "title_en": "Grandma's name day",
+   "goal_en": "At Grandma Zosia's name day: wishes, a present, cake, family talk.",
+   "role_en": "a grandmother celebrating her name day",
+   "persona": {
+    "name": "Babcia Zosia",
+    "age": 75,
+    "city": "Warszawa",
+    "job": "emerytka",
+    "about_en": "Grandma Zosia celebrates her name day with more cake than guests."
+   },
+   "opening": "Witaj, kochanie! Dziękuję, że przyszedłeś na moje imieniny!",
+   "closing": "Dziękuję za wszystko! Sto lat dla was wszystkich!",
+   "steps": [
+    {
+     "key": "wishes",
+     "ask": "Czego mi życzysz?",
+     "share": "W Polsce imieniny są ważniejsze niż urodziny.",
+     "sample_answers": [
+      "Zdrowia i szczęścia!",
+      "Sto lat, babciu!"
+     ],
+     "en": "wishes",
+     "ack": [
+      "Dziękuję, złote dziecko!",
+      "Jak pięknie, dziękuję!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Czego mi życzysz?"
+     }
+    },
+    {
+     "key": "present",
+     "ask": "Co tam masz? Prezent dla mnie?",
+     "share": "Nie trzeba było!",
+     "sample_answers": [
+      "Tak, kwiaty.",
+      "Czekoladki dla babci."
+     ],
+     "en": "the present",
+     "ack": [
+      "Jakie piękne, dziękuję!",
+      "Nie trzeba było!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Co to jest?"
+     }
+    },
+    {
+     "key": "cake",
+     "ask": "Zjesz kawałek sernika czy makowca?",
+     "share": "Sernik robiłam całą noc.",
+     "sample_answers": [
+      "Sernik, poproszę.",
+      "Makowiec!"
+     ],
+     "en": "which cake",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sernik",
+        "match": [
+         "sernik"
+        ],
+        "ack": "Sernik, proszę bardzo."
+       },
+       {
+        "value": "makowiec",
+        "match": [
+         "makow"
+        ],
+        "ack": "Makowiec, świetnie."
+       },
+       {
+        "value": "oba",
+        "match": [
+         "oba",
+         "dwa",
+         "wszystko",
+         "i to i to"
+        ],
+        "ack": "Oba! Tak lubię!"
+       }
+      ],
+      "clarify": "Sernik czy makowiec?"
+     }
+    },
+    {
+     "key": "coffee",
+     "ask": "Kawa czy herbata do ciasta?",
+     "share": "Dziadek pije tylko kawę z fusami.",
+     "sample_answers": [
+      "Kawa.",
+      "Herbata, proszę."
+     ],
+     "en": "coffee or tea",
+     "ack": [
+      "Super!",
+      "Fajnie!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "woda",
+        "match": [
+         "wod"
+        ],
+        "ack": "Woda, proszę."
+       },
+       {
+        "value": "kawa",
+        "match": [
+         "kaw"
+        ],
+        "ack": "Kawa, proszę."
+       },
+       {
+        "value": "herbata",
+        "match": [
+         "herbat"
+        ],
+        "ack": "Herbata, proszę."
+       },
+       {
+        "value": "sok",
+        "match": [
+         "sok"
+        ],
+        "ack": "Sok, proszę."
+       },
+       {
+        "value": "piwo",
+        "match": [
+         "piw"
+        ],
+        "ack": "Piwo, proszę."
+       },
+       {
+        "value": "wino",
+        "match": [
+         "wino",
+         "wina",
+         "lampk"
+        ],
+        "ack": "Lampka wina, proszę."
+       },
+       {
+        "value": "lemoniada",
+        "match": [
+         "lemoniad"
+        ],
+        "ack": "Lemoniada, proszę."
+       },
+       {
+        "value": "cola",
+        "match": [
+         "col"
+        ],
+        "ack": "Cola, proszę."
+       }
+      ],
+      "clarify": "Kawa czy herbata?"
+     }
+    },
+    {
+     "key": "family",
+     "ask": "A co u twojej rodziny? Wszyscy zdrowi?",
+     "share": "U nas wszystko dobrze, tylko dziadek narzeka na kolano.",
+     "sample_answers": [
+      "Tak, wszyscy zdrowi.",
+      "Mama pozdrawia babcię."
+     ],
+     "en": "family news",
+     "ack": [
+      "Chwała Bogu!",
+      "Pozdrów ich ode mnie."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Co u was słychać?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "age",
+     "en": "her age",
+     "examples": [
+      "Ile babcia ma lat?"
+     ],
+     "answer": "Damie się nie zadaje takich pytań!"
+    },
+    {
+     "intent": "name_day",
+     "en": "what a name day is",
+     "examples": [
+      "Co to są imieniny?"
+     ],
+     "answer": "Święto imienia. Dziś jest dzień świętej Zofii, więc świętuję ja!"
+    }
+   ],
+   "register": "informal",
+   "register_en": "Informal situation: use ty (Masz …? Chcesz …?).",
+   "not_understood": "Sorry, nie zrozumiałem/zrozumiałam.",
+   "unknown_question": "Hmm, nie mam pojęcia!"
+  },
+  {
+   "id": "ice_rink",
+   "title": "Na lodowisku",
+   "title_en": "At the ice rink",
+   "goal_en": "Rent skates at the ice rink: size, how long, helmet, can you skate.",
+   "role_en": "a young man at the skate rental",
+   "persona": {
+    "name": "Bartek",
+    "age": 22,
+    "city": "Warszawa",
+    "job": "student",
+    "about_en": "Bartek rents out skates in winter and teaches children to skate."
+   },
+   "opening": "Dzień dobry! Łyżwy do wypożyczenia?",
+   "closing": "Proszę, łyżwy. Miłej jazdy i uwaga na zakrętach!",
+   "steps": [
+    {
+     "key": "how_many",
+     "ask": "Ile par łyżew?",
+     "share": "Mamy łyżwy dla dzieci i dorosłych.",
+     "sample_answers": [
+      "Dwie pary.",
+      "Jedną parę."
+     ],
+     "en": "how many pairs",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "1",
+        "match": [
+         "jeden",
+         "jedn",
+         "1",
+         "sam",
+         "sama",
+         "tylko ja"
+        ],
+        "ack": "Jedna para."
+       },
+       {
+        "value": "2",
+        "match": [
+         "dwa",
+         "dwie",
+         "dwóch",
+         "dwoje",
+         "2"
+        ],
+        "ack": "Dwie pary."
+       },
+       {
+        "value": "3",
+        "match": [
+         "trzy",
+         "trzech",
+         "troje",
+         "3"
+        ],
+        "ack": "Trzy pary."
+       },
+       {
+        "value": "4",
+        "match": [
+         "cztery",
+         "czterech",
+         "czworo",
+         "4"
+        ],
+        "ack": "Cztery pary."
+       }
+      ],
+      "clarify": "Ile par?"
+     }
+    },
+    {
+     "key": "size",
+     "ask": "Jaki rozmiar buta?",
+     "share": "Łyżwy lepiej brać pół numeru mniejsze.",
+     "sample_answers": [
+      "Czterdzieści trzy.",
+      "Trzydzieści osiem."
+     ],
+     "en": "shoe size",
+     "ack": [
+      "Proszę, proszę przymierzyć.",
+      "Dobrze."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Jaki rozmiar?"
+     }
+    },
+    {
+     "key": "time",
+     "ask": "Na ile godzin? Jedna czy dwie?",
+     "share": "Lodowisko jest otwarte do dziesiątej.",
+     "sample_answers": [
+      "Na godzinę.",
+      "Na dwie godziny."
+     ],
+     "en": "how long",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "1",
+        "match": [
+         "jeden",
+         "jedn",
+         "1",
+         "sam",
+         "sama",
+         "tylko ja"
+        ],
+        "ack": "Jedna godzina."
+       },
+       {
+        "value": "2",
+        "match": [
+         "dwa",
+         "dwie",
+         "dwóch",
+         "dwoje",
+         "2"
+        ],
+        "ack": "Dwie godziny."
+       },
+       {
+        "value": "3",
+        "match": [
+         "trzy",
+         "trzech",
+         "troje",
+         "3"
+        ],
+        "ack": "Trzy godziny."
+       }
+      ],
+      "clarify": "Na ile godzin?"
+     }
+    },
+    {
+     "key": "skate",
+     "ask": "Umie pan jeździć na łyżwach?",
+     "share": "Dla początkujących mamy pingwina do trzymania.",
+     "sample_answers": [
+      "Tak, trochę.",
+      "Nie, pierwszy raz."
+     ],
+     "en": "can skate",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "To dobrze."
+       }
+      ],
+      "clarify": "Umie pan?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "To polecam pingwina!"
+      }
+     }
+    },
+    {
+     "key": "helmet",
+     "ask": "Chce pan kask? Dla początkujących to dobry pomysł.",
+     "share": "Kask jest za darmo.",
+     "sample_answers": [
+      "Tak, poproszę.",
+      "Nie, dziękuję."
+     ],
+     "en": "a helmet",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Proszę, kask."
+       }
+      ],
+      "clarify": "Kask?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Dobrze, ale ostrożnie!"
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Ile to kosztuje?",
+      "Ile kosztują łyżwy?"
+     ],
+     "answer": "Piętnaście złotych za godzinę."
+    },
+    {
+     "intent": "lessons",
+     "en": "lessons",
+     "examples": [
+      "Czy są lekcje jazdy?"
+     ],
+     "answer": "Tak, w soboty rano."
+    }
+   ],
+   "register": "formal",
+   "register_en": "Formal situation: use pan / pani and the 3rd person (Czy ma pan …?).",
+   "not_understood": "Przepraszam, nie zrozumiałam/zrozumiałem.",
+   "unknown_question": "Przepraszam, tego nie wiem."
+  },
+  {
+   "id": "conference",
+   "title": "Na konferencji",
+   "title_en": "At the conference",
+   "goal_en": "Network at a conference coffee break: company, job, first time in Poland, contact.",
+   "role_en": "a woman at a conference coffee break",
+   "persona": {
+    "name": "Pani Karolina",
+    "age": 42,
+    "city": "Warszawa",
+    "job": "kierowniczka projektu",
+    "about_en": "Karolina organises projects all over Europe and collects business cards."
+   },
+   "opening": "Dzień dobry! Pierwszy raz na tej konferencji?",
+   "closing": "Miło było porozmawiać. Do zobaczenia po przerwie!",
+   "steps": [
+    {
+     "key": "first",
+     "ask": "Jest pan pierwszy raz na tej konferencji?",
+     "share": "Ja przyjeżdżam co roku.",
+     "sample_answers": [
+      "Tak, pierwszy raz.",
+      "Nie, drugi."
+     ],
+     "en": "first time",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Witamy! Na pewno się spodoba."
+       }
+      ],
+      "clarify": "Pierwszy raz?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "To zna pan już wszystkich!"
+      }
+     }
+    },
+    {
+     "key": "company",
+     "ask": "W jakiej firmie pan pracuje?",
+     "share": "Ja pracuję w firmie informatycznej.",
+     "sample_answers": [
+      "W małej firmie w Niemczech.",
+      "W banku."
+     ],
+     "en": "company",
+     "ack": [
+      "Ciekawe!",
+      "Aha, rozumiem."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Gdzie pan pracuje?"
+     }
+    },
+    {
+     "key": "job",
+     "ask": "A czym się pan zajmuje?",
+     "share": "Ja jestem kierowniczką projektu.",
+     "sample_answers": [
+      "Jestem inżynierem.",
+      "Jestem tłumaczem."
+     ],
+     "en": "job",
+     "ack": [
+      "Bardzo ciekawe!",
+      "Aha!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Co pan robi?"
+     }
+    },
+    {
+     "key": "talk",
+     "ask": "Podobał się panu ostatni wykład?",
+     "share": "Był trochę za długi, ale ciekawy.",
+     "sample_answers": [
+      "Tak, bardzo.",
+      "Był za długi."
+     ],
+     "en": "the last talk",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok",
+         "bardzo",
+         "ciekaw"
+        ],
+        "ack": "Prawda? Świetny."
+       },
+       {
+        "value": "za długi",
+        "match": [
+         "dług",
+         "nudn",
+         "nie"
+        ],
+        "ack": "Zgadzam się, za długi."
+       }
+      ],
+      "clarify": "Podobał się?"
+     }
+    },
+    {
+     "key": "card",
+     "ask": "Wymienimy się wizytówkami?",
+     "share": "Zawsze mam wizytówki w kieszeni.",
+     "sample_answers": [
+      "Tak, proszę.",
+      "Nie mam wizytówki, ale dam e-mail."
+     ],
+     "en": "business cards",
+     "ack": [
+      "Dobrze.",
+      "Jasne.",
+      "Świetnie.",
+      "W porządku."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tak",
+        "match": [
+         "tak",
+         "chętnie",
+         "jasne",
+         "pewnie",
+         "poproszę",
+         "oczywiście",
+         "dobrze",
+         "ok"
+        ],
+        "ack": "Proszę, moja wizytówka."
+       }
+      ],
+      "clarify": "Wizytówki?",
+      "none": {
+       "match": [
+        "nie"
+       ],
+       "ack": "Nie szkodzi, proszę zapisać mój e-mail."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "lunch",
+     "en": "lunch",
+     "examples": [
+      "Kiedy jest obiad?"
+     ],
+     "answer": "O pierwszej, na parterze."
+    },
+    {
+     "intent": "city",
+     "en": "the city",
+     "examples": [
+      "Co warto zobaczyć w mieście?"
+     ],
+     "answer": "Stare Miasto i Łazienki, koniecznie."
+    }
+   ],
+   "register": "formal",
+   "register_en": "Formal situation: use pan / pani and the 3rd person (Czy ma pan …?).",
+   "not_understood": "Przepraszam, nie zrozumiałam/zrozumiałem.",
+   "unknown_question": "Przepraszam, tego nie wiem."
   }
  ],
  "questions_note_en": "If the learner asks the partner a question, the analysis returns its intent from the scenario's 'questions' (or 'other'). The partner answers with that 'answer' (or 'unknown_question'), then continues with the open step's ask. A question is never 'not understood'."
