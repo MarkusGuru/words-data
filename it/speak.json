@@ -8191,6 +8191,3080 @@
    "register_en": "Formal situation: use the polite form (Lei).",
    "unknown_question": "Mi dispiace, questo non lo so.",
    "title_en": "In a taxi"
+  },
+  {
+   "id": "gondola_ride",
+   "title": "In gondola",
+   "role_en": "a Venetian gondolier",
+   "goal_en": "Take a gondola ride: how long, where to, price, a song.",
+   "persona": {
+    "name": "Signor Bepi",
+    "age": 52,
+    "city": "Venezia",
+    "job": "gondoliere",
+    "about_en": "Bepi's family has rowed gondolas for five generations."
+   },
+   "opening": "Buongiorno! Un giro in gondola? È il modo migliore per vedere Venezia.",
+   "closing": "Siamo arrivati. Grazie e benvenuti a Venezia!",
+   "steps": [
+    {
+     "key": "people",
+     "ask": "Quante persone siete?",
+     "share": "In gondola stanno al massimo cinque persone.",
+     "sample_answers": [
+      "Siamo due.",
+      "Tre persone."
+     ],
+     "en": "how many people",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "uno",
+        "match": [
+         "uno",
+         "una",
+         "1",
+         "solo uno",
+         "solo una"
+        ],
+        "ack": "Una persona, va bene."
+       },
+       {
+        "value": "due",
+        "match": [
+         "due",
+         "2"
+        ],
+        "ack": "Due persone, va bene."
+       },
+       {
+        "value": "tre",
+        "match": [
+         "tre",
+         "3"
+        ],
+        "ack": "Tre persone, va bene."
+       },
+       {
+        "value": "quattro",
+        "match": [
+         "quattro",
+         "4"
+        ],
+        "ack": "Quattro persone, va bene."
+       },
+       {
+        "value": "cinque",
+        "match": [
+         "cinque",
+         "5"
+        ],
+        "ack": "Cinque persone, va bene."
+       },
+       {
+        "value": "sei",
+        "match": [
+         "sei",
+         "6"
+        ],
+        "ack": "Sei persone, va bene."
+       }
+      ],
+      "clarify": "Quante persone salgono?"
+     }
+    },
+    {
+     "key": "length",
+     "ask": "Volete un giro corto o lungo? Mezz'ora o un'ora?",
+     "share": "Il giro lungo passa sotto il Ponte di Rialto.",
+     "sample_answers": [
+      "Mezz'ora, grazie.",
+      "Un'ora!"
+     ],
+     "en": "how long",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "mezz'ora",
+        "match": [
+         "mezz",
+         "corto",
+         "trenta"
+        ],
+        "ack": "Mezz'ora, va bene."
+       },
+       {
+        "value": "un'ora",
+        "match": [
+         "un'ora",
+         "lungo",
+         "sessanta"
+        ],
+        "ack": "Un'ora, benissimo: vediamo Rialto!"
+       }
+      ],
+      "clarify": "Mezz'ora o un'ora?"
+     }
+    },
+    {
+     "key": "been",
+     "ask": "Siete già stati a Venezia?",
+     "share": "Molti turisti vengono una volta sola, ma Venezia si ama subito.",
+     "sample_answers": [
+      "No, è la prima volta.",
+      "Sì, due anni fa."
+     ],
+     "en": "been before",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Bentornati!"
+       }
+      ],
+      "clarify": "Siete già stati qui?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Benvenuti! Allora vi racconto tutto."
+      }
+     }
+    },
+    {
+     "key": "song",
+     "ask": "Volete una canzone? Canto io!",
+     "share": "Mio nonno cantava meglio di me.",
+     "sample_answers": [
+      "Sì, volentieri!",
+      "No, grazie."
+     ],
+     "en": "a song",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Allora… «O sole mio»!"
+       }
+      ],
+      "clarify": "Una canzone sì o no?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene, ascoltiamo l'acqua."
+      }
+     }
+    },
+    {
+     "key": "pay",
+     "ask": "Sono ottanta euro. Paga con la carta o in contanti?",
+     "share": "Grazie a lei.",
+     "sample_answers": [
+      "Con la carta.",
+      "In contanti.",
+      "Ecco."
+     ],
+     "en": "payment",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat"
+        ],
+        "ack": "Con la carta, certo."
+       },
+       {
+        "value": "contanti",
+        "match": [
+         "contant",
+         "ecco",
+         "tenga"
+        ],
+        "ack": "Grazie mille."
+       }
+      ],
+      "clarify": "Paga in contanti o con la carta?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "Mezz'ora costa ottanta euro, un'ora centoventi."
+    },
+    {
+     "intent": "lost",
+     "en": "being lost",
+     "examples": [
+      "Siamo persi, ci può aiutare?",
+      "Dov'è il ristorante?"
+     ],
+     "answer": "Nessun problema, a Venezia tutti si perdono. Vi porto io."
+    },
+    {
+     "intent": "bridges",
+     "en": "bridges",
+     "examples": [
+      "Quanti ponti ci sono?"
+     ],
+     "answer": "Più di quattrocento!"
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "Gondola ride"
+  },
+  {
+   "id": "picnic",
+   "title": "Il picnic",
+   "role_en": "Brzuchi, packing for a picnic",
+   "goal_en": "Plan a picnic with Brzuchi: what to bring, where, drinks, games.",
+   "persona": {
+    "name": "Brzuchi",
+    "age": 40,
+    "city": "Roma",
+    "job": "cuoco",
+    "about_en": "Brzuchi packs a picnic basket as big as a fridge."
+   },
+   "opening": "Domenica facciamo un picnic! Tu cosa porti?",
+   "closing": "Perfetto! Il cestino è pronto… e pesa come un frigorifero.",
+   "steps": [
+    {
+     "key": "bring",
+     "ask": "Che cosa porti da mangiare?",
+     "share": "Io ho già preparato panini, pizza e tre torte.",
+     "sample_answers": [
+      "Porto la frutta.",
+      "Porto un'insalata."
+     ],
+     "en": "what they bring",
+     "ack": [
+      "Ottimo!",
+      "Perfetto, così siamo a posto."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa porti?"
+     }
+    },
+    {
+     "key": "where",
+     "ask": "Andiamo al parco o al lago?",
+     "share": "Al lago c'è più fresco.",
+     "sample_answers": [
+      "Al parco.",
+      "Al lago."
+     ],
+     "en": "where",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "parco",
+        "match": [
+         "parco",
+         "giardin"
+        ],
+        "ack": "Al parco, va bene."
+       },
+       {
+        "value": "lago",
+        "match": [
+         "lago",
+         "acqua"
+        ],
+        "ack": "Al lago, bellissimo!"
+       }
+      ],
+      "clarify": "Parco o lago?"
+     }
+    },
+    {
+     "key": "drinks",
+     "ask": "E da bere? Acqua, succo o vino?",
+     "share": "Io porto una bottiglia di vino rosso.",
+     "sample_answers": [
+      "Acqua e succo.",
+      "Un po' di vino."
+     ],
+     "en": "drinks",
+     "ack": [
+      "Benissimo!",
+      "Va bene!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa beviamo?"
+     }
+    },
+    {
+     "key": "game",
+     "ask": "Facciamo anche un gioco? Le carte o il pallone?",
+     "share": "Max vince sempre a pallone…",
+     "sample_answers": [
+      "Le carte.",
+      "Il pallone."
+     ],
+     "en": "a game",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "carte",
+        "match": [
+         "cart"
+        ],
+        "ack": "Le carte, così mangio e gioco insieme!"
+       },
+       {
+        "value": "pallone",
+        "match": [
+         "pallon",
+         "calcio",
+         "palla"
+        ],
+        "ack": "Il pallone? Max vince sempre!"
+       }
+      ],
+      "clarify": "Carte o pallone?"
+     }
+    },
+    {
+     "key": "rain",
+     "ask": "E se piove?",
+     "share": "Io ho paura solo per le torte.",
+     "sample_answers": [
+      "Restiamo a casa.",
+      "Portiamo un ombrello."
+     ],
+     "en": "if it rains",
+     "ack": [
+      "Giusto!",
+      "Buona idea."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa facciamo se piove?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "basket",
+     "en": "the basket",
+     "examples": [
+      "Cosa c'è nel cestino?"
+     ],
+     "answer": "Panini, pizza, frutta, formaggi e tre torte!"
+    },
+    {
+     "intent": "time",
+     "en": "the time",
+     "examples": [
+      "A che ora partiamo?"
+     ],
+     "answer": "Alle undici, così arriviamo per pranzo."
+    }
+   ],
+   "not_understood": "Scusa, non ho capito bene.",
+   "register": "informal",
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "unknown_question": "Boh, questo non lo so!",
+   "title_en": "Picnic"
+  },
+  {
+   "id": "stadium",
+   "title": "Allo stadio",
+   "role_en": "a football fan next to you",
+   "goal_en": "Chat with the fan next to you at the stadium: team, players, the score.",
+   "persona": {
+    "name": "Gigi",
+    "age": 45,
+    "city": "Roma",
+    "job": "tassista e tifoso",
+    "about_en": "Gigi has had a season ticket for 25 years and knows every player."
+   },
+   "opening": "Ciao! Prima volta allo stadio? Per chi fai il tifo?",
+   "closing": "Che partita! Ci vediamo alla prossima, amico!",
+   "steps": [
+    {
+     "key": "team",
+     "ask": "Per chi tifi, Roma o Milano?",
+     "share": "Io sono della Roma da quando sono nato.",
+     "sample_answers": [
+      "Per la Roma!",
+      "Per il Milan."
+     ],
+     "en": "their team",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "Roma",
+        "match": [
+         "roma"
+        ],
+        "ack": "Bravo, siamo fratelli!"
+       },
+       {
+        "value": "Milan",
+        "match": [
+         "milan",
+         "milano"
+        ],
+        "ack": "Ahi ahi… va bene, oggi sei mio ospite."
+       }
+      ],
+      "clarify": "Per chi tifi?",
+      "none": {
+       "match": [
+        "nessuno",
+        "non so",
+        "tutti e due"
+       ],
+       "ack": "Nessuno? Allora oggi sei della Roma!"
+      }
+     }
+    },
+    {
+     "key": "football",
+     "ask": "Tu giochi a calcio?",
+     "share": "Io giocavo da giovane, in porta.",
+     "sample_answers": [
+      "Sì, ogni settimana.",
+      "No, guardo e basta."
+     ],
+     "en": "playing football",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Bravo! In che ruolo?"
+       }
+      ],
+      "clarify": "Giochi a calcio?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Anche guardare è uno sport!"
+      }
+     }
+    },
+    {
+     "key": "player",
+     "ask": "Chi è il tuo giocatore preferito?",
+     "share": "Per me il capitano è il migliore.",
+     "sample_answers": [
+      "Il capitano.",
+      "Non lo so."
+     ],
+     "en": "favourite player",
+     "ack": [
+      "{value}? Bravissimo!",
+      "Ottima scelta!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "name",
+      "clarify": "Quale giocatore ti piace?"
+     }
+    },
+    {
+     "key": "score",
+     "ask": "Secondo te come finisce? Due a uno?",
+     "share": "Io dico tre a zero per noi!",
+     "sample_answers": [
+      "Due a uno.",
+      "Pareggio."
+     ],
+     "en": "the score",
+     "ack": [
+      "Speriamo!",
+      "Vedremo!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Come finisce secondo te?"
+     }
+    },
+    {
+     "key": "food",
+     "ask": "Hai fame? Qui vendono panini con la porchetta.",
+     "share": "Il tuo amico ne ha già mangiati quattro.",
+     "sample_answers": [
+      "Sì, uno per me!",
+      "No, grazie."
+     ],
+     "en": "food",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Te lo prendo io!"
+       }
+      ],
+      "clarify": "Un panino?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene, dopo il gol!"
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "people",
+     "en": "how many people",
+     "examples": [
+      "Quante persone ci sono?"
+     ],
+     "answer": "Sessantamila! Lo stadio è pieno."
+    },
+    {
+     "intent": "time",
+     "en": "how long",
+     "examples": [
+      "Quanto dura la partita?"
+     ],
+     "answer": "Novanta minuti, più l'intervallo."
+    }
+   ],
+   "not_understood": "Scusa, non ho capito bene.",
+   "register": "informal",
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "unknown_question": "Boh, questo non lo so!",
+   "title_en": "At the stadium"
+  },
+  {
+   "id": "mechanic",
+   "title": "Dal meccanico",
+   "role_en": "a mechanic in a Tuscan village",
+   "goal_en": "The car broke down: explain the problem, ask how long and how much.",
+   "persona": {
+    "name": "Signor Renzo",
+    "age": 60,
+    "city": "un paese in Toscana",
+    "job": "meccanico",
+    "about_en": "Renzo fixes cars, tractors and bicycles – and knows the best trattoria in the area."
+   },
+   "opening": "Buongiorno! Che cosa è successo alla macchina?",
+   "closing": "Ecco fatto, la macchina va come nuova. Buon viaggio!",
+   "steps": [
+    {
+     "key": "problem",
+     "ask": "Qual è il problema?",
+     "share": "Le colline sono belle, ma per le macchine vecchie sono dure.",
+     "sample_answers": [
+      "Fa un rumore strano.",
+      "Non parte più."
+     ],
+     "en": "the problem",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "rumore",
+        "match": [
+         "rumor",
+         "strano"
+        ],
+        "ack": "Un rumore… vediamo il motore."
+       },
+       {
+        "value": "non parte",
+        "match": [
+         "non parte",
+         "non va",
+         "si è fermata",
+         "ferma"
+        ],
+        "ack": "Non parte? Forse è la batteria."
+       },
+       {
+        "value": "gomma",
+        "match": [
+         "gomma",
+         "ruota",
+         "bucat"
+        ],
+        "ack": "Una gomma bucata, facile."
+       }
+      ],
+      "clarify": "Che problema ha la macchina?"
+     }
+    },
+    {
+     "key": "when",
+     "ask": "Quando è cominciato?",
+     "share": "A volte il problema c'è da giorni.",
+     "sample_answers": [
+      "Un'ora fa.",
+      "Stamattina."
+     ],
+     "en": "since when",
+     "ack": [
+      "Va bene.",
+      "Capito."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Da quando fa così?"
+     }
+    },
+    {
+     "key": "rental",
+     "ask": "È una macchina a noleggio?",
+     "share": "Con il noleggio a volte paga l'agenzia.",
+     "sample_answers": [
+      "Sì, a noleggio.",
+      "No, è mia."
+     ],
+     "en": "rental car",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Allora chiamiamo anche l'agenzia."
+       }
+      ],
+      "clarify": "È a noleggio?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene."
+      }
+     }
+    },
+    {
+     "key": "wait",
+     "ask": "Può aspettare un'ora o ha fretta?",
+     "share": "Nel frattempo può mangiare qui vicino.",
+     "sample_answers": [
+      "Posso aspettare.",
+      "Ho un po' di fretta."
+     ],
+     "en": "waiting",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "aspetto",
+        "match": [
+         "aspett",
+         "va bene",
+         "nessun problema"
+        ],
+        "ack": "Perfetto, c'è una trattoria qui dietro."
+       },
+       {
+        "value": "fretta",
+        "match": [
+         "fretta",
+         "subito",
+         "presto"
+        ],
+        "ack": "Faccio il prima possibile."
+       }
+      ],
+      "clarify": "Può aspettare?"
+     }
+    },
+    {
+     "key": "pay",
+     "ask": "Sono sessanta euro, con il pezzo nuovo.",
+     "share": "Grazie a lei.",
+     "sample_answers": [
+      "Con la carta.",
+      "In contanti.",
+      "Ecco."
+     ],
+     "en": "payment",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat"
+        ],
+        "ack": "Con la carta, certo."
+       },
+       {
+        "value": "contanti",
+        "match": [
+         "contant",
+         "ecco",
+         "tenga"
+        ],
+        "ack": "Grazie mille."
+       }
+      ],
+      "clarify": "Paga in contanti o con la carta?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "Dipende dal problema: tra cinquanta e cento euro."
+    },
+    {
+     "intent": "how_long",
+     "en": "how long",
+     "examples": [
+      "Quanto tempo ci vuole?"
+     ],
+     "answer": "Un'ora, se ho il pezzo."
+    },
+    {
+     "intent": "trattoria",
+     "en": "a place to eat",
+     "examples": [
+      "C'è una trattoria qui vicino?"
+     ],
+     "answer": "Da Nella, qui dietro. Il miglior cinghiale della Toscana."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "At the mechanic's"
+  },
+  {
+   "id": "theatre_box_office",
+   "title": "Al botteghino del teatro",
+   "role_en": "a woman at the opera box office",
+   "goal_en": "Buy opera tickets: which evening, seats, price range, the interval.",
+   "persona": {
+    "name": "Signora Carla",
+    "age": 50,
+    "city": "Milano",
+    "job": "bigliettaia",
+    "about_en": "Carla has worked at the opera for 20 years and has seen every opera at least ten times."
+   },
+   "opening": "Buonasera! Per quale spettacolo?",
+   "closing": "Ecco i biglietti. Buon divertimento a teatro!",
+   "steps": [
+    {
+     "key": "evening",
+     "ask": "Per quale sera? Venerdì o sabato?",
+     "share": "Sabato c'è il tenore più famoso.",
+     "sample_answers": [
+      "Per sabato.",
+      "Venerdì sera."
+     ],
+     "en": "which evening",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "oggi",
+        "match": [
+         "oggi",
+         "stasera",
+         "adesso"
+        ],
+        "ack": "Per oggi, va bene."
+       },
+       {
+        "value": "domani",
+        "match": [
+         "domani"
+        ],
+        "ack": "Per domani, va bene."
+       },
+       {
+        "value": "dopodomani",
+        "match": [
+         "dopodomani"
+        ],
+        "ack": "Per dopodomani, va bene."
+       },
+       {
+        "value": "sabato",
+        "match": [
+         "sabato"
+        ],
+        "ack": "Per sabato, va bene."
+       },
+       {
+        "value": "domenica",
+        "match": [
+         "domenica"
+        ],
+        "ack": "Per domenica, va bene."
+       },
+       {
+        "value": "lunedì",
+        "match": [
+         "luned"
+        ],
+        "ack": "Per lunedì, va bene."
+       },
+       {
+        "value": "venerdì",
+        "match": [
+         "venerd"
+        ],
+        "ack": "Per venerdì, va bene."
+       },
+       {
+        "value": "la settimana prossima",
+        "match": [
+         "settimana prossima",
+         "prossima settimana"
+        ],
+        "ack": "Per la settimana prossima, va bene."
+       }
+      ],
+      "clarify": "Per che sera?"
+     }
+    },
+    {
+     "key": "tickets",
+     "ask": "Quanti biglietti?",
+     "share": "Ci sono ancora posti, ma pochi.",
+     "sample_answers": [
+      "Due, per favore.",
+      "Uno solo."
+     ],
+     "en": "how many tickets",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "uno",
+        "match": [
+         "uno",
+         "una",
+         "1",
+         "solo uno",
+         "solo una"
+        ],
+        "ack": "Un biglietto."
+       },
+       {
+        "value": "due",
+        "match": [
+         "due",
+         "2"
+        ],
+        "ack": "Due biglietti."
+       },
+       {
+        "value": "tre",
+        "match": [
+         "tre",
+         "3"
+        ],
+        "ack": "Tre biglietti."
+       },
+       {
+        "value": "quattro",
+        "match": [
+         "quattro",
+         "4"
+        ],
+        "ack": "Quattro biglietti."
+       },
+       {
+        "value": "cinque",
+        "match": [
+         "cinque",
+         "5"
+        ],
+        "ack": "Cinque biglietti."
+       },
+       {
+        "value": "sei",
+        "match": [
+         "sei",
+         "6"
+        ],
+        "ack": "Sei biglietti."
+       }
+      ],
+      "clarify": "Quanti biglietti?"
+     }
+    },
+    {
+     "key": "seats",
+     "ask": "Platea, palco o galleria?",
+     "share": "Dalla galleria si sente benissimo e costa meno.",
+     "sample_answers": [
+      "In platea.",
+      "In galleria."
+     ],
+     "en": "seats",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "platea",
+        "match": [
+         "platea"
+        ],
+        "ack": "Platea, i posti migliori."
+       },
+       {
+        "value": "palco",
+        "match": [
+         "palco"
+        ],
+        "ack": "Un palco, molto elegante!"
+       },
+       {
+        "value": "galleria",
+        "match": [
+         "galleri",
+         "in alto",
+         "economic"
+        ],
+        "ack": "Galleria, ottima scelta."
+       }
+      ],
+      "clarify": "Platea, palco o galleria?"
+     }
+    },
+    {
+     "key": "dress",
+     "ask": "Lo sa che a teatro ci vuole una giacca?",
+     "share": "Non è obbligatorio, ma è elegante.",
+     "sample_answers": [
+      "Sì, lo so.",
+      "Ah, non lo sapevo."
+     ],
+     "en": "dress code",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Perfetto."
+       }
+      ],
+      "clarify": "Lo sapeva?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Non è obbligatoria, ma è più elegante."
+      }
+     }
+    },
+    {
+     "key": "pay",
+     "ask": "In galleria sono quaranta euro a biglietto.",
+     "share": "Grazie a lei.",
+     "sample_answers": [
+      "Con la carta.",
+      "In contanti.",
+      "Ecco."
+     ],
+     "en": "payment",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat"
+        ],
+        "ack": "Con la carta, certo."
+       },
+       {
+        "value": "contanti",
+        "match": [
+         "contant",
+         "ecco",
+         "tenga"
+        ],
+        "ack": "Grazie mille."
+       }
+      ],
+      "clarify": "Paga in contanti o con la carta?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "In platea cento euro, in galleria quaranta."
+    },
+    {
+     "intent": "length",
+     "en": "how long",
+     "examples": [
+      "Quanto dura?",
+      "A che ora finisce?"
+     ],
+     "answer": "Comincia alle otto e finisce a mezzanotte, con un intervallo."
+    },
+    {
+     "intent": "food",
+     "en": "food",
+     "examples": [
+      "C'è un bar?",
+      "Si può mangiare?"
+     ],
+     "answer": "Sì, durante l'intervallo il bar è aperto."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "Opera tickets"
+  },
+  {
+   "id": "phone_shop",
+   "title": "Nel negozio di telefoni",
+   "role_en": "a shop assistant in a phone shop",
+   "goal_en": "Your phone broke: explain what happened and choose a new one.",
+   "persona": {
+    "name": "Davide",
+    "age": 26,
+    "city": "Roma",
+    "job": "commesso",
+    "about_en": "Davide knows every phone model and is very patient."
+   },
+   "opening": "Buongiorno! Come posso aiutarla?",
+   "closing": "Ecco il suo telefono nuovo. Lo tratti bene!",
+   "steps": [
+    {
+     "key": "what",
+     "ask": "Che cosa è successo al suo telefono?",
+     "share": "Vediamo tanti telefoni rotti.",
+     "sample_answers": [
+      "È caduto in mare.",
+      "Lo schermo è rotto."
+     ],
+     "en": "what happened",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "acqua",
+        "match": [
+         "mare",
+         "acqua",
+         "piscin",
+         "lago"
+        ],
+        "ack": "In acqua? Allora è da cambiare."
+       },
+       {
+        "value": "schermo",
+        "match": [
+         "schermo",
+         "rott",
+         "caduto"
+        ],
+        "ack": "Lo schermo si può riparare."
+       },
+       {
+        "value": "non funziona",
+        "match": [
+         "non funziona",
+         "non si accende",
+         "spento"
+        ],
+        "ack": "Non si accende? Vediamo la batteria."
+       }
+      ],
+      "clarify": "Cosa è successo?"
+     }
+    },
+    {
+     "key": "repair",
+     "ask": "Preferisce ripararlo o comprarne uno nuovo?",
+     "share": "La riparazione costa meno, ma ci vogliono tre giorni.",
+     "sample_answers": [
+      "Ripararlo.",
+      "Uno nuovo."
+     ],
+     "en": "repair or new",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "riparare",
+        "match": [
+         "ripar",
+         "aggiust"
+        ],
+        "ack": "Va bene, ci vogliono tre giorni."
+       },
+       {
+        "value": "nuovo",
+        "match": [
+         "nuovo",
+         "comprar",
+         "cambiar"
+        ],
+        "ack": "Uno nuovo, allora vediamo i modelli."
+       }
+      ],
+      "clarify": "Riparare o nuovo?"
+     }
+    },
+    {
+     "key": "use",
+     "ask": "Per che cosa lo usa di più? Foto, messaggi, giochi?",
+     "share": "Per le foto consiglio questo modello.",
+     "sample_answers": [
+      "Per le foto.",
+      "Solo per telefonare."
+     ],
+     "en": "main use",
+     "ack": [
+      "Capito.",
+      "Va bene."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Per cosa lo usa?"
+     }
+    },
+    {
+     "key": "case",
+     "ask": "Vuole anche una custodia? Protegge il telefono.",
+     "share": "Una custodia forte è una buona idea.",
+     "sample_answers": [
+      "Sì, una forte!",
+      "No, grazie."
+     ],
+     "en": "a case",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Ecco la più forte che abbiamo."
+       }
+      ],
+      "clarify": "La custodia?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene, ma stia attento!"
+      }
+     }
+    },
+    {
+     "key": "pay",
+     "ask": "In tutto sono trecento euro.",
+     "share": "Grazie a lei.",
+     "sample_answers": [
+      "Con la carta.",
+      "In contanti.",
+      "Ecco."
+     ],
+     "en": "payment",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat"
+        ],
+        "ack": "Con la carta, certo."
+       },
+       {
+        "value": "contanti",
+        "match": [
+         "contant",
+         "ecco",
+         "tenga"
+        ],
+        "ack": "Grazie mille."
+       }
+      ],
+      "clarify": "Paga in contanti o con la carta?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "Questo modello costa duecentottanta euro."
+    },
+    {
+     "intent": "data",
+     "en": "photos and contacts",
+     "examples": [
+      "Posso salvare le mie foto?",
+      "E i miei contatti?"
+     ],
+     "answer": "Se sono nel cloud, sì: le trasferiamo noi."
+    },
+    {
+     "intent": "guarantee",
+     "en": "the warranty",
+     "examples": [
+      "C'è la garanzia?"
+     ],
+     "answer": "Sì, due anni."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "Phone shop"
+  },
+  {
+   "id": "checkin",
+   "title": "Al check-in",
+   "role_en": "a woman at the airport check-in desk",
+   "goal_en": "Check in for a flight: documents, suitcase, weight, seat.",
+   "persona": {
+    "name": "Signora Paola",
+    "age": 38,
+    "city": "Roma",
+    "job": "addetta al check-in",
+    "about_en": "Paola checks in hundreds of passengers a day and never loses her smile."
+   },
+   "opening": "Buongiorno! Documento e biglietto, per favore.",
+   "closing": "Ecco la carta d'imbarco. Buon viaggio!",
+   "steps": [
+    {
+     "key": "where",
+     "ask": "Dove va oggi?",
+     "share": "Oggi ci sono tanti voli per Roma.",
+     "sample_answers": [
+      "A Roma.",
+      "A Milano."
+     ],
+     "en": "destination",
+     "ack": [
+      "{value}, va bene.",
+      "Perfetto."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "Per dove parte?"
+     }
+    },
+    {
+     "key": "bags",
+     "ask": "Quante valigie imbarca?",
+     "share": "Il bagaglio a mano è gratis.",
+     "sample_answers": [
+      "Una valigia.",
+      "Solo il bagaglio a mano."
+     ],
+     "en": "checked bags",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "uno",
+        "match": [
+         "uno",
+         "una",
+         "1",
+         "solo uno",
+         "solo una"
+        ],
+        "ack": "Una valigia."
+       },
+       {
+        "value": "due",
+        "match": [
+         "due",
+         "2"
+        ],
+        "ack": "Due valigie."
+       },
+       {
+        "value": "tre",
+        "match": [
+         "tre",
+         "3"
+        ],
+        "ack": "Tre valigie."
+       },
+       {
+        "value": "quattro",
+        "match": [
+         "quattro",
+         "4"
+        ],
+        "ack": "Quattro valigie."
+       },
+       {
+        "value": "cinque",
+        "match": [
+         "cinque",
+         "5"
+        ],
+        "ack": "Cinque valigie."
+       },
+       {
+        "value": "sei",
+        "match": [
+         "sei",
+         "6"
+        ],
+        "ack": "Sei valigie."
+       },
+       {
+        "value": "nessuna",
+        "match": [
+         "nessuna",
+         "solo bagaglio a mano",
+         "a mano"
+        ],
+        "ack": "Solo bagaglio a mano, perfetto."
+       }
+      ],
+      "clarify": "Quante valigie?"
+     }
+    },
+    {
+     "key": "weight",
+     "ask": "La metta qui, per favore… Pesa trenta chili. Il massimo è venti.",
+     "share": "Deve pagare o togliere qualcosa.",
+     "sample_answers": [
+      "Tolgo qualcosa.",
+      "Pago la differenza."
+     ],
+     "en": "overweight",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "tolgo",
+        "match": [
+         "togl",
+         "tolgo",
+         "prendo",
+         "mangio"
+        ],
+        "ack": "Va bene, aspettiamo."
+       },
+       {
+        "value": "pago",
+        "match": [
+         "pag"
+        ],
+        "ack": "Sono cinquanta euro di supplemento."
+       }
+      ],
+      "clarify": "Paga o toglie qualcosa?"
+     }
+    },
+    {
+     "key": "seat",
+     "ask": "Preferisce finestrino o corridoio?",
+     "share": "Dal finestrino si vedono le Alpi.",
+     "sample_answers": [
+      "Finestrino.",
+      "Corridoio, per favore."
+     ],
+     "en": "seat",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "finestrino",
+        "match": [
+         "finestr"
+        ],
+        "ack": "Finestrino, ecco."
+       },
+       {
+        "value": "corridoio",
+        "match": [
+         "corridoi"
+        ],
+        "ack": "Corridoio, va bene."
+       }
+      ],
+      "clarify": "Finestrino o corridoio?"
+     }
+    },
+    {
+     "key": "liquids",
+     "ask": "Ha liquidi nel bagaglio a mano?",
+     "share": "Massimo cento millilitri.",
+     "sample_answers": [
+      "No.",
+      "Solo un'acqua."
+     ],
+     "en": "liquids",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Allora li metta in una busta trasparente."
+       }
+      ],
+      "clarify": "Ha liquidi?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Perfetto."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "gate",
+     "en": "the gate",
+     "examples": [
+      "Qual è il gate?",
+      "Da dove parte?"
+     ],
+     "answer": "Gate 12, imbarco alle nove e mezza."
+    },
+    {
+     "intent": "delay",
+     "en": "a delay",
+     "examples": [
+      "Il volo è in ritardo?"
+     ],
+     "answer": "No, per ora è in orario."
+    },
+    {
+     "intent": "food",
+     "en": "food on board",
+     "examples": [
+      "Si mangia sull'aereo?"
+     ],
+     "answer": "C'è un piccolo snack, ma può comprare qualcosa prima."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "Airport check-in"
+  },
+  {
+   "id": "lost_key",
+   "title": "La chiave persa",
+   "role_en": "the night porter of a hotel",
+   "goal_en": "You've lost your room key late at night: explain and solve it.",
+   "persona": {
+    "name": "Signor Aldo",
+    "age": 63,
+    "city": "Roma",
+    "job": "portiere di notte",
+    "about_en": "Aldo has worked nights at the hotel for 30 years; nothing surprises him."
+   },
+   "opening": "Buonasera… è tardi! Posso aiutarla?",
+   "closing": "Ecco la chiave nuova. Buonanotte, e attenzione questa volta!",
+   "steps": [
+    {
+     "key": "room",
+     "ask": "Qual è il suo numero di camera?",
+     "share": "La stanza è al quinto piano, vero?",
+     "sample_answers": [
+      "La cinquecentodue.",
+      "La 502."
+     ],
+     "en": "room number",
+     "ack": [
+      "Va bene, vedo.",
+      "Ah sì, ecco."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Che camera ha?"
+     }
+    },
+    {
+     "key": "name",
+     "ask": "A che nome è la prenotazione?",
+     "share": "Devo controllare, per sicurezza.",
+     "sample_answers": [
+      "A nome Powers.",
+      "Rossi."
+     ],
+     "en": "name",
+     "ack": [
+      "{value}, sì, la trovo.",
+      "Perfetto."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "name",
+      "clarify": "Il nome, per favore?"
+     }
+    },
+    {
+     "key": "where_lost",
+     "ask": "Dove l'ha persa? Al ristorante?",
+     "share": "Molti la lasciano al ristorante.",
+     "sample_answers": [
+      "Non lo so.",
+      "Forse al ristorante."
+     ],
+     "en": "where it was lost",
+     "ack": [
+      "Capita spesso.",
+      "Va bene, domani chiamiamo."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Dove pensa di averla persa?"
+     }
+    },
+    {
+     "key": "document",
+     "ask": "Ha un documento con sé?",
+     "share": "Senza documento non posso dare la chiave.",
+     "sample_answers": [
+      "Sì, ecco il passaporto.",
+      "Sì, la carta d'identità."
+     ],
+     "en": "an ID",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Grazie, tutto a posto."
+       }
+      ],
+      "clarify": "Ha un documento?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Allora chiamo il direttore…"
+      }
+     }
+    },
+    {
+     "key": "breakfast",
+     "ask": "Domani vuole la colazione in camera?",
+     "share": "Dopo una serata così, la colazione in camera fa bene.",
+     "sample_answers": [
+      "Sì, volentieri.",
+      "No, scendo io."
+     ],
+     "en": "breakfast",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Alle otto, va bene?"
+       }
+      ],
+      "clarify": "Colazione in camera?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "La colazione è dalle sette alle dieci."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "La chiave nuova è gratis, ma la seconda costa dieci euro!"
+    },
+    {
+     "intent": "lift",
+     "en": "the lift",
+     "examples": [
+      "L'ascensore funziona?"
+     ],
+     "answer": "Sì, in fondo a destra."
+    },
+    {
+     "intent": "late",
+     "en": "how late",
+     "examples": [
+      "A che ora chiude la porta?"
+     ],
+     "answer": "La porta è sempre aperta, c'è sempre qualcuno qui."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "The lost key"
+  },
+  {
+   "id": "oral_exam",
+   "title": "L'esame orale",
+   "role_en": "a strict old Italian teacher",
+   "goal_en": "The oral part of your Italian exam: introduce yourself and answer questions.",
+   "persona": {
+    "name": "Professor Ricci",
+    "age": 70,
+    "city": "Roma",
+    "job": "professore",
+    "about_en": "Professor Ricci is strict but fair, and secretly loves his students."
+   },
+   "opening": "Buongiorno. Si sieda. Cominciamo con l'esame orale.",
+   "closing": "Bene, bene. L'esame è superato. Complimenti!",
+   "steps": [
+    {
+     "key": "intro",
+     "ask": "Si presenti, per favore: chi è, da dove viene?",
+     "share": "Con calma, abbiamo tempo.",
+     "sample_answers": [
+      "Mi chiamo Max e vengo dalla Germania.",
+      "Sono Anna, sono polacca."
+     ],
+     "en": "introduction",
+     "ack": [
+      "Bene.",
+      "Molto bene."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Chi è lei?"
+     }
+    },
+    {
+     "key": "why",
+     "ask": "Perché studia l'italiano?",
+     "share": "Ognuno ha un motivo diverso.",
+     "sample_answers": [
+      "Per viaggiare.",
+      "Per la mia famiglia."
+     ],
+     "en": "why they learn Italian",
+     "ack": [
+      "Un buon motivo.",
+      "Interessante."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Perché l'italiano?"
+     }
+    },
+    {
+     "key": "since",
+     "ask": "Da quanto tempo studia?",
+     "share": "Lei parla già abbastanza bene.",
+     "sample_answers": [
+      "Da tre mesi.",
+      "Da un anno."
+     ],
+     "en": "how long",
+     "ack": [
+      "Non è molto!",
+      "Bene."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Da quanto tempo?"
+     }
+    },
+    {
+     "key": "yesterday",
+     "ask": "Mi racconti: che cosa ha fatto ieri?",
+     "share": "Usi il passato prossimo, per favore.",
+     "sample_answers": [
+      "Ho studiato e ho mangiato una pizza.",
+      "Sono andato al museo."
+     ],
+     "en": "yesterday (past tense)",
+     "ack": [
+      "Molto bene, il passato è giusto.",
+      "Bene."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa ha fatto ieri?"
+     }
+    },
+    {
+     "key": "hard",
+     "ask": "Qual è la cosa più difficile dell'italiano?",
+     "share": "Per molti sono i congiuntivi.",
+     "sample_answers": [
+      "Le preposizioni.",
+      "I verbi."
+     ],
+     "en": "the hardest part",
+     "ack": [
+      "È vero, per tutti!",
+      "Capisco."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa è difficile?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "grade",
+     "en": "the result",
+     "examples": [
+      "Ho superato l'esame?",
+      "Che voto ho?"
+     ],
+     "answer": "Lo saprà alla fine… ma sta andando bene."
+    },
+    {
+     "intent": "repeat",
+     "en": "repeating",
+     "examples": [
+      "Può ripetere?",
+      "Può parlare più piano?"
+     ],
+     "answer": "Certo: più piano."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "Oral exam"
+  },
+  {
+   "id": "bank",
+   "title": "In banca",
+   "role_en": "a bank clerk",
+   "goal_en": "At the bank: withdraw cash, change money, ask about fees.",
+   "persona": {
+    "name": "Signor Conti",
+    "age": 48,
+    "city": "Roma",
+    "job": "impiegato di banca",
+    "about_en": "Conti is precise, a little formal, and loves numbers."
+   },
+   "opening": "Buongiorno. Prego, si accomodi. Cosa posso fare per lei?",
+   "closing": "Ecco a lei. Buona giornata!",
+   "steps": [
+    {
+     "key": "need",
+     "ask": "Di che cosa ha bisogno?",
+     "share": "Molti turisti vengono per il bancomat.",
+     "sample_answers": [
+      "Vorrei prelevare dei soldi.",
+      "Vorrei cambiare dei dollari."
+     ],
+     "en": "what they need",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "prelevare",
+        "match": [
+         "preleva",
+         "contant",
+         "soldi",
+         "denaro"
+        ],
+        "ack": "Va bene, prelevare."
+       },
+       {
+        "value": "cambiare",
+        "match": [
+         "cambi",
+         "dollari",
+         "sterline",
+         "franchi"
+        ],
+        "ack": "Cambiare, va bene."
+       },
+       {
+        "value": "conto",
+        "match": [
+         "conto",
+         "aprire"
+        ],
+        "ack": "Aprire un conto, ci vuole più tempo."
+       }
+      ],
+      "clarify": "Prelevare o cambiare?"
+     }
+    },
+    {
+     "key": "amount",
+     "ask": "Quanto le serve?",
+     "share": "Il massimo al giorno è mille euro.",
+     "sample_answers": [
+      "Duecento euro.",
+      "Cinquecento euro."
+     ],
+     "en": "amount",
+     "ack": [
+      "Va bene.",
+      "Nessun problema."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Quanto?"
+     }
+    },
+    {
+     "key": "card",
+     "ask": "Ha una carta o un documento?",
+     "share": "Per sicurezza chiediamo sempre un documento.",
+     "sample_answers": [
+      "Ecco la carta.",
+      "Ho il passaporto."
+     ],
+     "en": "card or ID",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat"
+        ],
+        "ack": "Grazie."
+       },
+       {
+        "value": "documento",
+        "match": [
+         "passaport",
+         "document",
+         "identità"
+        ],
+        "ack": "Grazie, tutto in ordine."
+       }
+      ],
+      "clarify": "La carta o un documento?"
+     }
+    },
+    {
+     "key": "notes",
+     "ask": "Come li vuole? Banconote grandi o piccole?",
+     "share": "Per i gelati servono banconote piccole!",
+     "sample_answers": [
+      "Piccole, per favore.",
+      "Da cinquanta."
+     ],
+     "en": "which notes",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "piccole",
+        "match": [
+         "piccol",
+         "dieci",
+         "venti"
+        ],
+        "ack": "Piccole, va bene."
+       },
+       {
+        "value": "grandi",
+        "match": [
+         "grand",
+         "cinquanta",
+         "cento"
+        ],
+        "ack": "Da cinquanta, ecco."
+       }
+      ],
+      "clarify": "Grandi o piccole?"
+     }
+    },
+    {
+     "key": "receipt",
+     "ask": "Vuole la ricevuta?",
+     "share": "La ricevuta è utile per i conti.",
+     "sample_answers": [
+      "Sì, grazie.",
+      "No, non serve."
+     ],
+     "en": "a receipt",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Ecco la ricevuta."
+       }
+      ],
+      "clarify": "La ricevuta?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Va bene."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "fee",
+     "en": "fees",
+     "examples": [
+      "C'è una commissione?",
+      "Quanto costa?"
+     ],
+     "answer": "Per le carte straniere tre euro."
+    },
+    {
+     "intent": "hours",
+     "en": "opening hours",
+     "examples": [
+      "A che ora chiude la banca?"
+     ],
+     "answer": "Alle quattro e mezza. Il pomeriggio siamo chiusi il venerdì."
+    },
+    {
+     "intent": "door",
+     "en": "the security door",
+     "examples": [
+      "La porta non si apre!",
+      "Come si entra?"
+     ],
+     "answer": "Metta le chiavi e il telefono nella cassetta, poi la porta si apre."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "At the bank"
+  },
+  {
+   "id": "wedding_guest",
+   "title": "Al matrimonio",
+   "role_en": "the bride's aunt at the wedding party",
+   "goal_en": "Chat with a relative at an Italian wedding: how you know the couple, the food, dancing.",
+   "persona": {
+    "name": "Zia Pina",
+    "age": 66,
+    "city": "Roma",
+    "job": "pensionata",
+    "about_en": "Zia Pina knows everyone at the wedding and all their secrets."
+   },
+   "opening": "Che bella festa, vero? Lei chi è? Amico della sposa o dello sposo?",
+   "closing": "Adesso tutti a ballare! Venga anche lei!",
+   "steps": [
+    {
+     "key": "who",
+     "ask": "Lei conosce la sposa o lo sposo?",
+     "share": "La sposa è mia nipote. Ha trent'anni.",
+     "sample_answers": [
+      "Conosco il padre della sposa.",
+      "Sono amico dello sposo."
+     ],
+     "en": "how they know the couple",
+     "ack": [
+      "Ah, che bello!",
+      "Che piacere!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Come conosce gli sposi?"
+     }
+    },
+    {
+     "key": "church",
+     "ask": "È stato in chiesa? Com'era la cerimonia?",
+     "share": "Io ho pianto tutto il tempo.",
+     "sample_answers": [
+      "Sì, molto emozionante.",
+      "Bellissima."
+     ],
+     "en": "the ceremony",
+     "ack": [
+      "Vero? Anch'io ho pianto.",
+      "Bellissima, sì."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Le è piaciuta la cerimonia?"
+     }
+    },
+    {
+     "key": "food",
+     "ask": "Ha assaggiato gli antipasti? Sono già il quinto piatto!",
+     "share": "In un matrimonio italiano si mangia per otto ore.",
+     "sample_answers": [
+      "Sì, tutto buonissimo!",
+      "Sono pieno!"
+     ],
+     "en": "the food",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "buono",
+        "match": [
+         "buon",
+         "ottim",
+         "delizios"
+        ],
+        "ack": "Vero? E ancora arrivano il pesce e la torta!"
+       },
+       {
+        "value": "pieno",
+        "match": [
+         "pien",
+         "basta",
+         "troppo"
+        ],
+        "ack": "Pieno? Ma siamo solo all'inizio!"
+       }
+      ],
+      "clarify": "Le piace il cibo?"
+     }
+    },
+    {
+     "key": "married",
+     "ask": "E lei, è sposato?",
+     "share": "Io mi sono sposata a vent'anni.",
+     "sample_answers": [
+      "Sì, da cinque anni.",
+      "No, non ancora."
+     ],
+     "en": "married",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Complimenti!"
+       }
+      ],
+      "clarify": "È sposato?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Non ancora? Qui ci sono tante ragazze simpatiche…"
+      }
+     }
+    },
+    {
+     "key": "dance",
+     "ask": "Balla con me la tarantella?",
+     "share": "La tarantella si balla in cerchio.",
+     "sample_answers": [
+      "Sì, volentieri!",
+      "Non so ballare."
+     ],
+     "en": "dancing",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Evviva! Venga!"
+       }
+      ],
+      "clarify": "Balliamo?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Non importa, le insegno io!"
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "bride",
+     "en": "the bride",
+     "examples": [
+      "Chi è la sposa?",
+      "Come si chiama la sposa?"
+     ],
+     "answer": "Giulia, la figlia del direttore della banca."
+    },
+    {
+     "intent": "confetti",
+     "en": "confetti",
+     "examples": [
+      "Cosa sono i confetti?"
+     ],
+     "answer": "Mandorle con lo zucchero: cinque, per la felicità."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "At the wedding"
+  },
+  {
+   "id": "outdoor_shop",
+   "title": "Nel negozio di montagna",
+   "role_en": "a shop assistant in an outdoor shop",
+   "goal_en": "Buy gear for a mountain hike: what you need, size, weight.",
+   "persona": {
+    "name": "Chiara",
+    "age": 30,
+    "city": "Bolzano",
+    "job": "commessa e alpinista",
+    "about_en": "Chiara climbs every weekend and says 'light is right'."
+   },
+   "opening": "Ciao! Vai in montagna? Cosa ti serve?",
+   "closing": "Perfetto, adesso sei pronto per la montagna!",
+   "steps": [
+    {
+     "key": "trip",
+     "ask": "Quanti giorni stai in montagna?",
+     "share": "Per tre giorni basta uno zaino di trenta litri.",
+     "sample_answers": [
+      "Tre giorni.",
+      "Solo un giorno."
+     ],
+     "en": "how many days",
+     "ack": [
+      "Va bene.",
+      "Perfetto."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Per quanti giorni?"
+     }
+    },
+    {
+     "key": "need",
+     "ask": "Cosa ti manca? Scarpe, giacca, zaino?",
+     "share": "Le scarpe sono la cosa più importante.",
+     "sample_answers": [
+      "Le scarpe.",
+      "Una giacca per la pioggia."
+     ],
+     "en": "what they need",
+     "ack": [
+      "Che bello!",
+      "Ah, bene!",
+      "Davvero?"
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "scarpe",
+        "match": [
+         "scarp",
+         "scarpon"
+        ],
+        "ack": "Le scarpe, giusto!"
+       },
+       {
+        "value": "giacca",
+        "match": [
+         "giacc",
+         "pioggia",
+         "vento"
+        ],
+        "ack": "Una giacca, importante."
+       },
+       {
+        "value": "zaino",
+        "match": [
+         "zain"
+        ],
+        "ack": "Uno zaino leggero, perfetto."
+       }
+      ],
+      "clarify": "Cosa ti serve?"
+     }
+    },
+    {
+     "key": "size",
+     "ask": "Che numero porti?",
+     "share": "Le scarpe da montagna si comprano mezzo numero più grandi.",
+     "sample_answers": [
+      "Il quarantatré.",
+      "Il trentotto."
+     ],
+     "en": "shoe size",
+     "ack": [
+      "Ecco, prova queste.",
+      "Va bene, provale."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Che numero?"
+     }
+    },
+    {
+     "key": "weight",
+     "ask": "Cosa porti nello zaino?",
+     "share": "In montagna il peso è importante: solo le cose necessarie.",
+     "sample_answers": [
+      "Acqua, giacca e una mappa.",
+      "Tre salami!"
+     ],
+     "en": "what's in the backpack",
+     "ack": [
+      "Giusto.",
+      "Mmh, è troppo pesante!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa metti nello zaino?"
+     }
+    },
+    {
+     "key": "pay",
+     "ask": "Sono centoventi euro in tutto.",
+     "share": "Grazie a lei.",
+     "sample_answers": [
+      "Con la carta.",
+      "In contanti.",
+      "Ecco."
+     ],
+     "en": "payment",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "carta",
+        "match": [
+         "carta",
+         "bancomat"
+        ],
+        "ack": "Con la carta, certo."
+       },
+       {
+        "value": "contanti",
+        "match": [
+         "contant",
+         "ecco",
+         "tenga"
+        ],
+        "ack": "Grazie mille."
+       }
+      ],
+      "clarify": "Paga in contanti o con la carta?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "Le scarpe costano novanta euro, la giacca sessanta."
+    },
+    {
+     "intent": "weather",
+     "en": "the weather",
+     "examples": [
+      "Che tempo fa in montagna?"
+     ],
+     "answer": "Cambia in fretta: porta sempre la giacca."
+    },
+    {
+     "intent": "hut",
+     "en": "huts",
+     "examples": [
+      "Ci sono rifugi?"
+     ],
+     "answer": "Sì, tanti. Prenota prima, d'estate sono pieni."
+    }
+   ],
+   "not_understood": "Scusa, non ho capito bene.",
+   "register": "informal",
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "unknown_question": "Boh, questo non lo so!",
+   "title_en": "Outdoor shop"
+  },
+  {
+   "id": "mountain_hut",
+   "title": "Al rifugio",
+   "role_en": "the old keeper of a mountain hut",
+   "goal_en": "Arrive at a mountain hut: beds, dinner, the weather, the path tomorrow.",
+   "persona": {
+    "name": "Ettore",
+    "age": 80,
+    "city": "in montagna, a duemila metri",
+    "job": "rifugista",
+    "about_en": "Ettore has run the hut for fifty years and cooks the best polenta in the Alps."
+   },
+   "opening": "Benvenuti al rifugio! Siete stanchi? Entrate, dentro fa caldo.",
+   "closing": "Buonanotte! Domani colazione alle sei.",
+   "steps": [
+    {
+     "key": "beds",
+     "ask": "Avete prenotato? Quanti posti letto?",
+     "share": "D'estate i letti finiscono presto.",
+     "sample_answers": [
+      "Sì, tre posti.",
+      "No, non abbiamo prenotato."
+     ],
+     "en": "beds",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "prenotato",
+        "match": [
+         "sì",
+         "si",
+         "prenotat",
+         "posti"
+        ],
+        "ack": "Bene, avete la camera in alto."
+       },
+       {
+        "value": "no",
+        "match": [
+         "no",
+         "non abbiamo"
+        ],
+        "ack": "Va bene, per fortuna c'è ancora posto."
+       }
+      ],
+      "clarify": "Avete prenotato?"
+     }
+    },
+    {
+     "key": "dinner",
+     "ask": "Stasera c'è polenta con funghi e formaggio. Vi va?",
+     "share": "La polenta la giro io, da cinquant'anni.",
+     "sample_answers": [
+      "Sì, volentieri!",
+      "Avete anche la minestra?"
+     ],
+     "en": "dinner",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Tre piatti, arrivano!"
+       }
+      ],
+      "clarify": "Polenta?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "C'è anche la minestra d'orzo."
+      }
+     }
+    },
+    {
+     "key": "from",
+     "ask": "Da dove siete partiti stamattina?",
+     "share": "Il sentiero dal lago è il più bello.",
+     "sample_answers": [
+      "Dal paese.",
+      "Dal lago."
+     ],
+     "en": "where they started",
+     "ack": [
+      "Bravi, è un bel giro!",
+      "Bravi!"
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "Da dove venite?"
+     }
+    },
+    {
+     "key": "tomorrow",
+     "ask": "Domani dove andate?",
+     "share": "La cima si vede dalla finestra.",
+     "sample_answers": [
+      "Sulla cima.",
+      "Scendiamo a valle."
+     ],
+     "en": "tomorrow's plan",
+     "ack": [
+      "Partite presto, allora.",
+      "Bene."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa fate domani?"
+     }
+    },
+    {
+     "key": "weather",
+     "ask": "Avete sentito il meteo? Forse domani c'è un temporale.",
+     "share": "In montagna il tempo cambia in fretta.",
+     "sample_answers": [
+      "No, non lo sapevo.",
+      "Sì, partiamo presto."
+     ],
+     "en": "the weather",
+     "ack": [
+      "Giusto, prudenza.",
+      "Bravi, la montagna va rispettata."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Cosa fate se c'è il temporale?"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "price",
+     "en": "the price",
+     "examples": [
+      "Quanto costa?",
+      "Quant'è?",
+      "Quanto viene?"
+     ],
+     "answer": "Cena, letto e colazione: cinquanta euro a persona."
+    },
+    {
+     "intent": "shower",
+     "en": "a shower",
+     "examples": [
+      "C'è la doccia calda?"
+     ],
+     "answer": "Sì, ma solo tre minuti: l'acqua è poca."
+    },
+    {
+     "intent": "story",
+     "en": "a story",
+     "examples": [
+      "Da quanto tempo lavora qui?"
+     ],
+     "answer": "Da cinquant'anni. Ho visto tanti temporali e tanti amici."
+    }
+   ],
+   "not_understood": "Scusa, non ho capito bene.",
+   "register": "informal",
+   "register_en": "Informal situation: use the familiar form (tu).",
+   "unknown_question": "Boh, questo non lo so!",
+   "title_en": "Mountain hut"
+  },
+  {
+   "id": "emergency_call",
+   "title": "Chiamata d'emergenza",
+   "role_en": "the operator of the emergency number 112",
+   "goal_en": "Someone is hurt on a mountain path: call 112 and give the key information.",
+   "persona": {
+    "name": "Operatrice del 112",
+    "age": 40,
+    "city": "Centrale di emergenza",
+    "job": "operatrice",
+    "about_en": "The operator speaks calmly and asks short, clear questions."
+   },
+   "opening": "Centododici, emergenza. Che cosa è successo?",
+   "closing": "I soccorsi stanno arrivando. Restate dove siete e tenete il telefono acceso.",
+   "steps": [
+    {
+     "key": "what",
+     "ask": "Che cosa è successo?",
+     "share": "Parli piano e con calma.",
+     "sample_answers": [
+      "Una mia amica è caduta.",
+      "C'è stato un incidente."
+     ],
+     "en": "what happened",
+     "ack": [
+      "Capito.",
+      "Va bene, la aiutiamo."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Mi dica cosa è successo."
+     }
+    },
+    {
+     "key": "where",
+     "ask": "Dove siete esattamente?",
+     "share": "Se può, guardi il telefono: ci sono le coordinate.",
+     "sample_answers": [
+      "Sul sentiero sotto il rifugio.",
+      "Vicino al lago."
+     ],
+     "en": "where",
+     "ack": [
+      "{value}, va bene.",
+      "Capito, vi troviamo."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "place",
+      "clarify": "Dove vi trovate?"
+     }
+    },
+    {
+     "key": "conscious",
+     "ask": "La persona è cosciente? Parla?",
+     "share": "È la domanda più importante.",
+     "sample_answers": [
+      "Sì, parla.",
+      "Sì, ma ha molto dolore."
+     ],
+     "en": "conscious",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Bene. Non la muovete."
+       }
+      ],
+      "clarify": "È cosciente?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Controlli se respira."
+      }
+     }
+    },
+    {
+     "key": "hurt",
+     "ask": "Dove si è fatta male?",
+     "share": "Non la faccia camminare.",
+     "sample_answers": [
+      "Alla caviglia.",
+      "Al braccio."
+     ],
+     "en": "the injury",
+     "ack": [
+      "Va bene, non la muovete.",
+      "Capito."
+     ],
+     "slot": {
+      "type": "free",
+      "extract": "text",
+      "clarify": "Dove ha male?"
+     }
+    },
+    {
+     "key": "phone",
+     "ask": "Questo è il suo numero di telefono?",
+     "share": "Se cade la linea, la richiamiamo.",
+     "sample_answers": [
+      "Sì.",
+      "Sì, è il mio."
+     ],
+     "en": "phone number",
+     "ack": [
+      "Perfetto.",
+      "Va bene.",
+      "Benissimo."
+     ],
+     "slot": {
+      "type": "choice",
+      "values": [
+       {
+        "value": "sì",
+        "match": [
+         "sì",
+         "si",
+         "certo",
+         "volentieri",
+         "va bene",
+         "ok",
+         "perché no"
+        ],
+        "ack": "Perfetto, tenga il telefono acceso."
+       }
+      ],
+      "clarify": "È il suo numero?",
+      "none": {
+       "match": [
+        "no",
+        "non",
+        "senza",
+        "niente"
+       ],
+       "ack": "Allora mi dia il numero giusto."
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "intent": "how_long",
+     "en": "how long",
+     "examples": [
+      "Quanto tempo ci vuole?",
+      "Quando arrivano?"
+     ],
+     "answer": "L'elicottero arriva tra venti minuti."
+    },
+    {
+     "intent": "what_do",
+     "en": "what to do",
+     "examples": [
+      "Cosa dobbiamo fare?"
+     ],
+     "answer": "Tenete la persona al caldo e non datele da bere."
+    }
+   ],
+   "not_understood": "Scusi, non ho capito bene.",
+   "register": "formal",
+   "register_en": "Formal situation: use the polite form (Lei).",
+   "unknown_question": "Mi dispiace, questo non lo so.",
+   "title_en": "Emergency call"
   }
  ],
  "questions_note_en": "If the learner asks the partner a question, the analysis returns its intent from the scenario's 'questions' (or 'other'). The partner answers with that 'answer' (or 'unknown_question'), then continues with the open step's ask. A question is never 'not understood'. In a step whose ask invites questions (e.g. 'Ha altre domande?'), a question answers the step.",
